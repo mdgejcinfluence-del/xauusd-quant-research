@@ -300,6 +300,106 @@
    "partition": "part_000342.parquet",
    "when": "2026-11-28T11:59:40.478387+00:00",
    "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000343.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000344.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000345.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000346.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000347.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000348.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000283.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000284.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000285.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000286.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000287.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000288.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000289.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000290.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000291.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000292.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000293.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000294.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000295.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
+  },
+  {
+   "partition": "part_000296.parquet",
+   "when": "2026-11-28T12:04:19.208572+00:00",
+   "result": "ECHEC_DRIVE"
   }
  ]
 }
