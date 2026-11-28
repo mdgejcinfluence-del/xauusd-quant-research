@@ -1,0 +1,102 @@
+{
+ "episodes": 172,
+ "buy_vs_sell": {
+  "buy": 69,
+  "sell": 103,
+  "profit_median_buy_usc": 30.769999999999996,
+  "profit_median_sell_usc": 23.97
+ },
+ "duree_vs_resultat": {
+  "duree_mediane_gagnants_min": 6.65,
+  "episodes_plus_longs": [
+   {
+    "n": 10,
+    "dir": "sell",
+    "vol": 0.7999999999999999,
+    "profit": 288.47999999999996,
+    "duree_s": 55728.0,
+    "excursion_adverse_bp": 37.26437404418294,
+    "heure": 4
+   },
+   {
+    "n": 10,
+    "dir": "buy",
+    "vol": 0.6100000000000001,
+    "profit": 20.65999999999991,
+    "duree_s": 53160.0,
+    "excursion_adverse_bp": 69.68193167337297,
+    "heure": 16
+   },
+   {
+    "n": 7,
+    "dir": "sell",
+    "vol": 0.6299999999999999,
+    "profit": 913.95,
+    "duree_s": 39494.0,
+    "excursion_adverse_bp": 28.46703313394314,
+    "heure": 9
+   },
+   {
+    "n": 11,
+    "dir": "sell",
+    "vol": 0.8799999999999999,
+    "profit": 413.35999999999996,
+    "duree_s": 39406.0,
+    "excursion_adverse_bp": 43.20636725412042,
+    "heure": 5
+   },
+   {
+    "n": 11,
+    "dir": "sell",
+    "vol": 0.6600000000000001,
+    "profit": 58.380000000000024,
+    "duree_s": 26319.0,
+    "excursion_adverse_bp": 29.09450271496019,
+    "heure": 5
+   }
+  ]
+ },
+ "excursion_adverse_bp": {
+  "mediane": 1.126062419188406e-12,
+  "p90": 13.518254376921455,
+  "max": 69.68193167337297
+ },
+ "seul_episode_perdant": [
+  {
+   "n": 7,
+   "dir": "buy",
+   "vol": 0.6299999999999999,
+   "profit": -6.569999999999979,
+   "duree_s": 4231.0,
+   "excursion_adverse_bp": 25.44332116278563,
+   "heure": 8
+  }
+ ],
+ "absence_intervention": {
+  "intervalle_median_entre_episodes_min": 145.68333333333334,
+  "part_intervalles_>_24h": 0.04678362573099415,
+  "jours_sans_episode_dans_fenetre": null
+ },
+ "heures_debut_episode": {
+  "16": 14,
+  "7": 12,
+  "9": 12,
+  "15": 8,
+  "5": 13,
+  "12": 7,
+  "4": 13,
+  "6": 15,
+  "14": 8,
+  "8": 6,
+  "10": 7,
+  "17": 13,
+  "11": 10,
+  "19": 10,
+  "13": 6,
+  "18": 18
+ },
+ "relation_profondeur_resultat": {
+  "corr_n_positions_profit": 0.408021559863987,
+  "corr_duree_profit": 0.5977960951874832
+ }
+}

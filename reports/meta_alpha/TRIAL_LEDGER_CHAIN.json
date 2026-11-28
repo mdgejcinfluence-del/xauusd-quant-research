@@ -6938,6 +6938,16 @@
     "protocole": "EXP-T3-3 gele: meme geometrie mesuree (pas 7,8bp, cible +3,7bp, sans stop, max 13 ajouts, Bid/Ask 1min). A neutre: paniers buy+sell a l ouverture de chaque jour UTC (identique EXP-T3-2). B replis (variante primaire unique declaree): buy seulement apres rendement 15min <= -15bp, sell apres >= +15bp, au plus un panier par direction et par jour. Decouverte 2015-2016, validation 2017-2019 (Kaggle verifie). Mesures par panier: ferme/ouvert, PnL, drawdown flottant max, duree, ajouts; stress: distribution des DD et paniers au plafond. Aucune optimisation, aucune variante secondaire. Analyses risque et comportementales (172 episodes) en parallele depuis le releve certifie."
    },
    "entry_hash": "61206d6a9b8795fefec1adb433ec1d6f99410de449710562c0e8694a9d2ac2d7"
+  },
+  {
+   "seq": 553,
+   "prev_hash": "61206d6a9b8795fefec1adb433ec1d6f99410de449710562c0e8694a9d2ac2d7",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "EXP-T3-3+RISK",
+    "resultats": "EXP-T3-3 (532 paniers, decouverte/validation): le declencheur repli reduit DD flottant median (5,7-6,4 vs 7,2-9,0bp) et duree (16-18 vs 42-54min) dans les 2 segments, mais l effet net change de signe entre segments -> avantage de timing NON ETABLI. Risque: DD p95 35-56bp, excursion reelle max 69,7bp, queue non bornee sans stop. Analyse comportementale: Sell majoritaires (103/172), seul episode perdant = buy 7 positions -6,57 USC, intervalles medians entre episodes 146min. Prochaine: EXP-T3-4 grille adaptative a la volatilite. Aucune validation I."
+   },
+   "entry_hash": "ca67054b5eefa7eacfd0dff1d4522287d0eb8788b4d357cd3b3d4e20ea407399"
   }
  ]
 }
