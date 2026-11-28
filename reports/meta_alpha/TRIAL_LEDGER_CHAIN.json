@@ -6697,6 +6697,16 @@
     "resultats": "4 cycles CI, 80 tentatives horodatees, 66/66 partitions tentees, 0 recuperee: Drive repond non-conforme (interstitiels) depuis les IP CI sur toute la fenetre; indisponibilite etablie pour cette source/fenetre, non definitive; reprise automatique par registre des la fenetre favorable. Integrite stricte (taille+PAR1+lignes) jamais relachee. Mission A: analyse durees/paniers ajoutee (N2 inchange). Mission B: inchangee, GO-LIVE toujours PARTIEL sans verdict inter-segments. Missions OPEN."
    },
    "entry_hash": "92d0e028f7cce6a1845c89d2cefe97b066ef82bef949e7bc8951937a76024b94"
+  },
+  {
+   "seq": 529,
+   "prev_hash": "92d0e028f7cce6a1845c89d2cefe97b066ef82bef949e7bc8951937a76024b94",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "LIVE-VISIBILITY-007",
+    "protocole": "Journal d activite persistant incremental (JSONL commite dans Git, champs mission/tache/cycle/moteur/action/commande/resultat/statut/erreur/correction/preuve/suivante), rendu HTML auto-actualise regenere a chaque cycle, evenements reels uniquement (historique reconstruit depuis le registre et les runs, source etiquetee). Missions A/B non suspendues: cycle de recuperation 006 relance en parallele. Aucun evenement fabrique, main intacte."
+   },
+   "entry_hash": "b14c22778918ac6df7b2dbb66148cfa73b6d68dcacc0abf3c878c41a4ada29e0"
   }
  ]
 }

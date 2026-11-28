@@ -71,3 +71,16 @@ def test_backup_restore_fresh_environment_no_loss_no_duplicate():
         k2 = Kernel(f"{td}/backup.db")  # environnement vierge = nouvelle connexion sur la sauvegarde
         assert k2.verify_journal() and k2.mission(m)["status"] == "OPEN"
         assert k2.publication_count() == 1 and k2.get(t)["status"] == "COMPLETED"
+
+from ere.activity import ActivityLog
+
+def test_activity_log_incremental_and_resume():
+    with tempfile.TemporaryDirectory() as td:
+        p = f"{td}/ACTIVITY.jsonl"
+        log = ActivityLog(p)
+        log.emit("chargement partition", mission="M-B", engine="F", resource="part_000245", status="OK")
+        log.emit("telechargement", mission="M-B", status="ECHEC", error="interstitiel 2040 octets", correction="repli Kaggle SHA")
+        log2 = ActivityLog(p)  # reprise apres "actualisation": historique retrouve
+        rows = log2.read()
+        assert len(rows) == 2 and rows[1]["correction"].startswith("repli")
+        assert log2.last()["status"] == "ECHEC"

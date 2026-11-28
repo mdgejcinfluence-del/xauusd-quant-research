@@ -28,6 +28,10 @@ def export_state(k, missions):
     return out
 
 def main():
+    from ere.activity import ActivityLog
+    act = ActivityLog('reports/meta_alpha/activity/ACTIVITY.jsonl')
+    act.emit("cycle ERE demarre", status="EN_COURS", cycle="ere_cycle", engine="noyau",
+             command="python3 ci_tools/ere_cycle_ci.py", next_="reconstruction des missions")
     prev = json.loads(STATE.read_text()) if STATE.exists() else {"missions": []}
     k = Kernel(DB)
     ids = []
@@ -38,8 +42,14 @@ def main():
         for m in prev["missions"]:
             ids.append(k.create_mission(m["objective"], m["stream"]))  # idempotent par hash
     STATE.parent.mkdir(parents=True, exist_ok=True)
-    STATE.write_text(json.dumps(export_state(k, ids), indent=1, sort_keys=True))
-    print(json.dumps(export_state(k, ids), indent=1, sort_keys=True))
+    st = export_state(k, ids)
+    STATE.write_text(json.dumps(st, indent=1, sort_keys=True))
+    act.emit("etat des missions exporte", mission=",".join(ids), cycle="ere_cycle", engine="noyau",
+             resource="reports/meta_alpha/ere_state/STATE.json",
+             result=f"{len(ids)} missions OPEN, taches meta-recherche: {[m['meta_research_task'] for m in st['missions']]}",
+             evidence="commit du workflow ere_cycle", next_="prochain cycle ou campagne scientifique")
+    import subprocess; subprocess.run(['python3', 'ci_tools/activity_render.py'], check=False)
+    print(json.dumps(st, indent=1, sort_keys=True))
 
 if __name__ == '__main__':
     main()
