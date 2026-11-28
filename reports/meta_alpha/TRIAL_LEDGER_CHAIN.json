@@ -7138,6 +7138,16 @@
     "protocole": "META ALPHA TRADER_003 RECONSTRUCTED CANDIDATE V1, regles figees avant test. Activation (candidate explicite, non copie exacte): a la cloture M1, fenetre serveur 04h-19h (UTC+2 en janvier-fevrier), aucun panier ouvert; ACHAT si rendement 30min <= -15bp ET rendement 3min >= 0; VENTE symetrique. Renforcement: ajout a chaque mouvement adverse de 7,8bp depuis le dernier prix d entree (clotures M1), lot constant, max 14 positions. Liquidation: cloture collective des que le prix atteint +3,7bp par rapport au prix moyen pondere (clotures M1, Bid/Ask reels). Aucun stop (sauf scenario C). Periode de test: 2026-01-05 au 2026-02-27 (Dukascopy public), jamais utilisee pour construire les regles (construites sur sept-nov 2026). Scenarios: A reference; B sans renforcement; C risque plafonne (max 5 positions, stop panier -60bp); D sans filtre de retournement 3min. Couts: spread Bid/Ask inclus; glissement additionnel 0 / 0,5 / 1,5bp par transaction en sensibilite. Paniers ouverts en fin de periode: latents, jamais comptes comme gains. Metriques: paniers, taux de cloture, PnL net bp, DD flottant max, duree, exposition max."
    },
    "entry_hash": "2df8d38b7c71c2932757cc047d6b9ce60aea0dfdd2484498d855593196484a94"
+  },
+  {
+   "seq": 573,
+   "prev_hash": "2df8d38b7c71c2932757cc047d6b9ce60aea0dfdd2484498d855593196484a94",
+   "entry": {
+    "type": "CORRECTION_TECHNIQUE",
+    "campaign": "FINAL-BACKTEST-2026-INVALIDATION",
+    "fait": "Le run 46187800516 est INVALIDE comme backtest: collecte parallele limitee par le flux (118/960 heures livrees, 19 jours partiels), barres M1 compressees a travers les trous (ret30/durees faux, paniers portes a travers des jours absents). Ses chiffres (+1622bp scenario A, DD -903bp) ne doivent pas etre cites comme resultats. Correction: collecte SEQUENTIELLE (le run sequentiel initial etait lent, ~7s/heure, pas bloque), fenetre compacte 2026-01-05 -> 2026-01-23, et regle de continuite: tout trou >10min censure le panier en cours (latent) et reinitialise les indicateurs. Regles V1 et scenarios inchanges (seq572)."
+   },
+   "entry_hash": "5ac0157f82db0becf0f0582ac54cef5da00a58adb38312ff9493742ee5425956"
   }
  ]
 }

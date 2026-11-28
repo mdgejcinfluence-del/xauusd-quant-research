@@ -11,10 +11,8 @@ OUT = pathlib.Path('docs/checkpoints/TRADER_003_BACKTEST_2026'); OUT.mkdir(paren
 STEP, TARGET, MAXPOS = 7.8, 3.7, 14
 
 def collect():
-    from concurrent.futures import ThreadPoolExecutor
-    heures = list(pd.date_range('2026-01-05 00:00', '2026-02-13 23:00', freq='h'))
-    with ThreadPoolExecutor(max_workers=16) as ex:
-        resultats = list(ex.map(telecharger_heure, heures))
+    heures = list(pd.date_range('2026-01-05 00:00', '2026-01-23 23:00', freq='h'))
+    resultats = [telecharger_heure(h) for h in heures]  # sequentiel: le flux public limite les acces paralleles
     man, frames = {}, []
     for h, df in zip(heures, resultats):
         if df is None or len(df) == 0:
@@ -35,6 +33,12 @@ def simulate(b, scenario):
     paniers, cur = [], None
     for i in range(31, len(b)):
         t = b.index[i]
+        if (t - b.index[i-1]).total_seconds() > 600:  # trou de donnees: censure, jamais de continuite fictive
+            if cur is not None:
+                s0 = cur['signe']; w0 = sum(p0 for p0, _ in cur['pos']) / len(cur['pos'])
+                m0 = float(mid.iloc[i-1]); cur.update({'fin': None, 'pnl_bp': float(s0 * (m0 / w0 - 1) * 10000), 'ouvert': 1, 'stop': False})
+                paniers.append(cur); cur = None
+            continue
         prix_bid, prix_ask = float(b.bid.iloc[i]), float(b.ask.iloc[i])
         m = (prix_bid + prix_ask) / 2
         if cur is not None:
