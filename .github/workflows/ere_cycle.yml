@@ -19,7 +19,7 @@ jobs:
       - name: Commit de l'etat (idempotent)
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/meta_alpha/ere_state || true
+          git add reports/meta_alpha/ere_state reports/meta_alpha/activity docs/checkpoints/LIVE_007 || true
           git diff --cached --quiet && exit 0
           git commit -m "ERE cycle: etat des missions mis a jour"
           git pull --rebase origin arena/afe12737-xauusd-quant-research || true
