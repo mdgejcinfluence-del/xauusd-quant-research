@@ -1,0 +1,60 @@
+{
+ "episodes_avec_contexte": 8,
+ "part_contre_prix_avant_entree": 0.5,
+ "ret15_signe_median_episodes_bp": 3.4486500254593544,
+ "ret15_signe_median_base_aleatoire_bp": -0.046999793073543294,
+ "limites": [
+  "fuseau releve vs UTC des ticks: inconnu; comparaison faite a decalage nul, a titre descriptif",
+  "couverture ticks: 20-27 nov 2026 seulement; les episodes sept-oct 2026 n'ont pas de contexte tick disponible (corpus certifie s'arrete au 30 sept 2026, jour d'ouverture du compte)"
+ ],
+ "episodes": [
+  {
+   "debut": "2026.11.20 11:32:00",
+   "direction": "buy",
+   "n": 1,
+   "ret15_avant_signe_bp": -2.0631692230910215
+  },
+  {
+   "debut": "2026.11.24 08:55:00",
+   "direction": "sell",
+   "n": 1,
+   "ret15_avant_signe_bp": 7.645038383889968
+  },
+  {
+   "debut": "2026.11.24 10:48:00",
+   "direction": "sell",
+   "n": 1,
+   "ret15_avant_signe_bp": -0.7477383329712595
+  },
+  {
+   "debut": "2026.11.25 04:56:00",
+   "direction": "buy",
+   "n": 1,
+   "ret15_avant_signe_bp": 8.803393923333402
+  },
+  {
+   "debut": "2026.11.25 14:21:00",
+   "direction": "sell",
+   "n": 3,
+   "ret15_avant_signe_bp": 11.452748975611104
+  },
+  {
+   "debut": "2026.11.25 18:30:00",
+   "direction": "sell",
+   "n": 1,
+   "ret15_avant_signe_bp": -12.495009075697006
+  },
+  {
+   "debut": "2026.11.26 17:26:00",
+   "direction": "buy",
+   "n": 1,
+   "ret15_avant_signe_bp": -2.5618770299007387
+  },
+  {
+   "debut": "2026.11.27 06:59:00",
+   "direction": "buy",
+   "n": 1,
+   "ret15_avant_signe_bp": 16.402967607906938
+  }
+ ]
+}

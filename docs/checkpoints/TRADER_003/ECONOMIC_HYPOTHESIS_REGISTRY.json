@@ -1,0 +1,59 @@
+{
+ "trader": "TRADER-003 (releve certifie seq549, identite protegee)",
+ "ancien_trader": "TRADER-CANDIDATE-002 conserve separement, jamais melange",
+ "observations_cles": [
+  "374 trades certifies, 172 episodes reconstruits, 76 multi-positions",
+  "ajouts monotones contre le prix: 69/72 episodes mono-directionnels evalues",
+  "episodes gagnants au niveau groupe: 171/172 (fermetures groupees simultanees frequentes)",
+  "SL/TP absents du releve (0.00 partout): aucune protection par ordre visible",
+  "volumes discrets repetes: 0.06-0.09 et 0.16-0.19 (deux gammes)"
+ ],
+ "mesures_internes": {
+  "espacement_ajouts_bp_median": 7.8172131612587465,
+  "n_ajouts": 160,
+  "resultat_panier_bp_median": 3.6975125877202477,
+  "part_paniers_positifs": 0.9825581395348837
+ },
+ "hypotheses": [
+  {
+   "id": "T3-H1",
+   "mecanisme": "grille de moyenne a la baisse/haute (averaging) sans stop, sortie de panier a objectif net faible",
+   "sources": [
+    "ajouts contre-prix 69/72",
+    "171/172 episodes positifs",
+    "SL/TP absents"
+   ],
+   "statut": "FORTE COMPATIBILITE descriptive — non identifie",
+   "prediction_divergente": "les espacements d'ajouts se concentrent autour de valeurs discretes et la sortie survient des que le panier repasse positif; un mecanisme a signal directionnel predit des ajouts dans le sens du prix",
+   "experience": "EXP-T3-1: mesurer espacements et regle de sortie sur les episodes (fait, interne); EXP-T3-2: simulation hors echantillon du mecanisme reconstruit sur corpus Kaggle 2015-2019 vs variantes (stop, pas d'ajout)"
+  },
+  {
+   "id": "T3-H2",
+   "mecanisme": "entrees sur signal directionnel (continuation) avec renforcements de conviction",
+   "sources": [
+    "bio price-action du trader precedent — NON transferable, a re-deriver"
+   ],
+   "statut": "CONTREDITE par les ajouts contre-prix (69/72)",
+   "experience": "EXP-T3-1 (interne)"
+  },
+  {
+   "id": "T3-H3",
+   "mecanisme": "market-making / capture de spread par limites passives des deux cotes",
+   "sources": [
+    "episodes mixtes buy/sell: 4 seulement"
+   ],
+   "statut": "PEU COMPATIBLE",
+   "experience": "verifier les prix d'entree vs Mid aux horodatages (contexte, fuseau)"
+  },
+  {
+   "id": "T3-H0",
+   "mecanisme": "hypothese nulle: echantillon d'un compte survivant, geometrie sans avantage transferable",
+   "sources": [
+    "biais de selection: un seul releve, periode courte"
+   ],
+   "statut": "REtenue par defaut",
+   "experience": "EXP-T3-2 hors echantillon tranche"
+  }
+ ],
+ "prochaine_experience": "EXP-T3-2 (simulation hors echantillon du mecanisme grille reconstruit, parametres mesures sur le releve, aucune optimisation)"
+}

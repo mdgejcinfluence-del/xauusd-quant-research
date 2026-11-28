@@ -1,0 +1,53 @@
+{
+ "source_sha256": "e72bd1ab2e37bdf837bd187e2f15782fdb3cb06dbb473e75ad5ebf5efc2b8478",
+ "source_bytes": 201198,
+ "devise_compte": "USC (jamais converti en USD)",
+ "n_operations_cloturees_extraites": 374,
+ "buy": 172,
+ "sell": 202,
+ "gagnantes": 273,
+ "perdantes": 100,
+ "nulles": 1,
+ "profit_total_extrait_usc": 7323.59,
+ "tickets_uniques": 374,
+ "doublons_tickets": 0,
+ "champs_manquants": {
+  "ticket": 0,
+  "open_time": 0,
+  "type": 0,
+  "size": 0,
+  "item": 0,
+  "open_price": 0,
+  "sl": 0,
+  "tp": 0,
+  "close_time": 0,
+  "close_price": 0,
+  "commission": 0,
+  "taxes": 0,
+  "swap": 0,
+  "profit": 0
+ },
+ "symboles": {
+  "xauusdc": 374
+ },
+ "periode": [
+  "2026.09.30 16:26:28",
+  "2026.11.27 19:03:00"
+ ],
+ "chronologie_ouverture_stricte": true,
+ "sl_nuls": 374,
+ "tp_nuls": 374,
+ "resume_du_releve": {
+  "closed_profit_loss": 7323.59,
+  "total_trades": null,
+  "profitable_trades": null,
+  "loss_trades": null
+ },
+ "lignes_balance_non_trading": 16,
+ "limites": [
+  "positions encore ouvertes: absentes par construction d'un releve d'operations cloturees (a verifier: section Open Transactions)",
+  "fuseau du serveur MT4 non indique dans le releve: UNKNOWN, aucun decalage suppose",
+  "numero de compte et nom du titulaire exclus de tous les artefacts (protection, seq549)"
+ ],
+ "integrite": "copie originale conservee par le fondateur; empreinte ci-dessus permet la verification"
+}

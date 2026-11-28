@@ -6898,6 +6898,26 @@
     "resultats": "Rupture confirmee sur preuves de code: A a ingere le dossier reel (seq504-507), mais C jamais alimente par le profil reel, selection sans aucune entree trader, GO-LIVE-005 a 011 a 100% d origine marche, aucun retour vers les hypotheses TA. Correction: ere/traceability.py (chaine OBS->TA->EXP depuis le dossier reel), next_selection v2 priorisant Mission A avec registre anti-repetition, tests 39/39. EXP-TA-1 executee (semaine du trader): continuation Mid +0,58bp/1min mais PnL executable negatif (-0,81/-0,69bp) -> forme continuation de TA-1 refutee comme executable; fenetres GMT+2 (scenario non retenu) precedees d impulsions fortes. Chaine prouvee sur un cycle complet."
    },
    "entry_hash": "6d5ca90e4cf2fa6016b3efb6f11580d29a60fa10a549a2c5954f3fd2d3db2197"
+  },
+  {
+   "seq": 549,
+   "prev_hash": "6d5ca90e4cf2fa6016b3efb6f11580d29a60fa10a549a2c5954f3fd2d3db2197",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "TRADER-003-RECONSTRUCTION",
+    "protocole": "Nouveau trader (releve DetailedStatement.htm, SHA consigne hors rapport public; numero de compte et nom jamais publies). Phase1: extraction ligne a ligne, certification (comptes Buy/Sell, gagnantes/perdantes, tickets uniques, doublons, manques, chronologie, reconciliation avec les statistiques du releve). Phase2: reconstruction de sequences (groupes de positions, pas tickets independants). Phase3: contexte marche selon disponibilite, fuseau jamais suppose. Phase4: hypotheses concurrentes depuis les observations. Phase5: premiere experience discriminante hors echantillon. Selecteur: priorite Mission A. Ancien trader conserve, dossiers jamais melanges."
+   },
+   "entry_hash": "53fb5cabc9c8dfc844e379e7e9c4e2667821fc745d10269e17637e19bba75730"
+  },
+  {
+   "seq": 550,
+   "prev_hash": "53fb5cabc9c8dfc844e379e7e9c4e2667821fc745d10269e17637e19bba75730",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "EXP-T3-2",
+    "protocole": "Experience discriminante derivee de T3-H1 (TRADER-003). Parametres MESURES sur le releve (jamais optimises): ajout tous les 7,8bp defavorables, sortie panier a +3,7bp pondere, aucun stop, max 13 ajouts (max observe). Declencheur neutre declare (pas un signal pretendu): un panier buy et un panier sell par jour UTC, ouverture a la premiere barre 1min. Corpus Kaggle verifie 2015-2019 (hors echantillon du releve 2026). Execution Bid/Ask 1min. Mesures: paniers fermes/ouverts, PnL realise par panier, ajouts utilises, excursion adverse max. Si la geometrie seule perd hors echantillon, l avantage du trader n est pas dans la geometrie (timing d entree ou risque non observe)."
+   },
+   "entry_hash": "78922eb4bb7b5cac52870206c904a28cbba9c9f5862baef3d246b79d4f369ee2"
   }
  ]
 }
