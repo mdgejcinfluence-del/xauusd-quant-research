@@ -6928,6 +6928,16 @@
     "resultats": "Jalon 1 demontre: 374 trades certifies (P/L reconcilie 7323,59 USC), 172 episodes reconstruits, mecanisme grille contre-prix identifie descriptivement (ajouts 7,8bp, sortie panier +3,7bp, 171/172 episodes positifs, aucun SL/TP). EXP-T3-2 hors echantillon: la geometrie seule reproduit la forme (91,7% paniers fermes +, queue latente -11/-17bp) sans identifier l avantage. Reconstruction: confirme/probable/refute/non-identifiable separes dans MODEL_RECONSTRUCTION_REPORT.md. Prochaine: EXP-T3-3 (geometrie vs timing)."
    },
    "entry_hash": "9a81d08b1310c16c57e19becc5655b2e404e79a7c512328701c0a3444a98c89f"
+  },
+  {
+   "seq": 552,
+   "prev_hash": "9a81d08b1310c16c57e19becc5655b2e404e79a7c512328701c0a3444a98c89f",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "EXP-T3-3+RISK",
+    "protocole": "EXP-T3-3 gele: meme geometrie mesuree (pas 7,8bp, cible +3,7bp, sans stop, max 13 ajouts, Bid/Ask 1min). A neutre: paniers buy+sell a l ouverture de chaque jour UTC (identique EXP-T3-2). B replis (variante primaire unique declaree): buy seulement apres rendement 15min <= -15bp, sell apres >= +15bp, au plus un panier par direction et par jour. Decouverte 2015-2016, validation 2017-2019 (Kaggle verifie). Mesures par panier: ferme/ouvert, PnL, drawdown flottant max, duree, ajouts; stress: distribution des DD et paniers au plafond. Aucune optimisation, aucune variante secondaire. Analyses risque et comportementales (172 episodes) en parallele depuis le releve certifie."
+   },
+   "entry_hash": "61206d6a9b8795fefec1adb433ec1d6f99410de449710562c0e8694a9d2ac2d7"
   }
  ]
 }
