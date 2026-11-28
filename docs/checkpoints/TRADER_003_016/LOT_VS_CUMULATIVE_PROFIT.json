@@ -1,0 +1,12 @@
+{
+ "regime_bas_ep1-83": {
+  "corr_lot_profit_cumule": 0.9099506881099773,
+  "profit_cumule_debut": 0.0,
+  "profit_cumule_fin": 3529.270000000001
+ },
+ "regime_haut_ep84-172": {
+  "corr_lot_profit_cumule": 0.9095058722671359,
+  "profit_cumule_debut": 3541.690000000001,
+  "profit_cumule_fin": 7249.430000000005
+ }
+}
