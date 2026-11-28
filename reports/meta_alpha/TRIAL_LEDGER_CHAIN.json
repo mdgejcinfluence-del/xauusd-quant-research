@@ -6767,6 +6767,16 @@
     "resultats": "Boucle d agent demontree dans l intervention (aucun message humain): GO-LIVE-003 reversion longue toutes geometries negatives 2 segments -> famille close par decision d agent; GO-LIVE-004 effets horaires choisis automatiquement, incident CSV corrige et relance, aucune heure candidate (criteres geles). Audit ARENA: aucun mecanisme pris en charge ne reveille l agent apres un workflow; session perpetuelle BLOQUEE PAR AUTORISATION (invocation externe de l agent, cle/plafond fondateur); continuite reelle = boucle par intervention + cycles GitHub/Kaggle + etat persistant. Non simule."
    },
    "entry_hash": "794a6b422c82deee9c1d8eeb6c3cf5087a7b186bb0a992af245035db09d4c9d5"
+  },
+  {
+   "seq": 536,
+   "prev_hash": "794a6b422c82deee9c1d8eeb6c3cf5087a7b186bb0a992af245035db09d4c9d5",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "GO-LIVE-005",
+    "protocole": "Session de travail continu (ordre fondateur). Famille nouvelle: conditionnement par le spread. Par partition Kaggle verifiee (2010-2019, decouverte <=2014 / validation 2015-2019): terciles du spread relatif 5min (bp) -> amplitude 5min suivante et spread suivant (persistance du spread); ecart-type du spread intra-barre -> volatilite suivante. Reponse attendue si microstructure informative: amplitude suivante croissante avec spread. Aucune direction, aucune rentabilite; N4 maximum. Enchainements conditionnes aux resultats, recovery et cycles en parallele."
+   },
+   "entry_hash": "96e8a15dcd4bd76356d1e70da14248970a711acad86fa0b99c492bf38b60e102"
   }
  ]
 }

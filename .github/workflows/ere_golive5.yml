@@ -1,0 +1,35 @@
+name: ERE GO-LIVE-005 (conditionnement spread, Kaggle verifie, seq536)
+on:
+  workflow_dispatch: {}
+  push:
+    branches: ["arena/afe12737-xauusd-quant-research"]
+    paths: ["import_trigger/ere_golive5.txt"]
+permissions: { contents: write }
+jobs:
+  golive3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q pandas pyarrow numpy kaggle six
+      - name: Campagne GO-LIVE-005 + activite
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
+        run: python3 ci_tools/ere_golive5_ci.py
+      - name: Page d'activite
+        if: always()
+        run: python3 ci_tools/activity_render.py || true
+      - name: Commit (toujours)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/checkpoints/GO_LIVE_005 reports/meta_alpha/activity docs/checkpoints/LIVE_007 || true
+          git diff --cached --quiet && exit 0
+          git commit -m "GO-LIVE-005: conditionnement spread (protocole seq536)"
+          git pull --rebase origin arena/afe12737-xauusd-quant-research || true
+          git push origin HEAD:arena/afe12737-xauusd-quant-research
