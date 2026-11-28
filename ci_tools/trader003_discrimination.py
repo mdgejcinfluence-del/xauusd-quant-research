@@ -7,6 +7,7 @@ import numpy as np, pandas as pd
 import sys
 OUT = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else 'docs/checkpoints/TRADER_003_017'); OUT.mkdir(parents=True, exist_ok=True)
 GLOB_TICKS = sys.argv[1] if len(sys.argv) > 1 else 'research/MA-EDGE-02/data/duka_2026-11-2*.parquet'
+TZ_H = float(sys.argv[3]) if len(sys.argv) > 3 else 2.0  # defaut 2.0 = protocole MA-017 (novembre); octobre = 3.0 (seq568, heure d ete)
 fmt = '%Y.%m.%d %H:%M:%S'
 
 def main():
@@ -20,8 +21,8 @@ def main():
         if cur and t['o'] > end: eps.append(cur); cur, end = [], None
         cur.append(t); end = max(end or t['c'], t['c'])
     if cur: eps.append(cur)
-    interv = [(min(t['o'] for t in g) - dt.timedelta(hours=2), max(t['c'] for t in g) - dt.timedelta(hours=2)) for g in eps]
-    starts = {pd.Timestamp(min(t['o'] for t in g) - dt.timedelta(hours=2)).floor('min'): g[0]['type'] for g in eps}
+    interv = [(min(t['o'] for t in g) - dt.timedelta(hours=TZ_H), max(t['c'] for t in g) - dt.timedelta(hours=TZ_H)) for g in eps]
+    starts = {pd.Timestamp(min(t['o'] for t in g) - dt.timedelta(hours=TZ_H)).floor('min'): g[0]['type'] for g in eps}
     dfs = []
     for f in sorted(glob.glob(GLOB_TICKS)):
         d = pd.read_parquet(f)

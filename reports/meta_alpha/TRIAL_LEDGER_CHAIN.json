@@ -7088,6 +7088,16 @@
     "protocole": "Audit avant acquisition: (A) identifier le mecanisme ayant produit les ticks Dukascopy 20-27 nov 2026 et le reutiliser tel quel pour une fenetre sept-oct-nov 2026 couvrant le maximum d episodes non alignes, via workflows existants uniquement; verification par appariement de prix UTC+2 avant tout usage. (B) Extraire du releve original conserve localement les sections Open Transactions et lignes de balance (dates, types, montants; aucun identifiant de compte ni nom publie). (C) Si fenetre obtenue: reexecuter trader003_discrimination.py SANS modifier criteres ni variables, comparer a MA-017."
    },
    "entry_hash": "85ede589672a85c7f62796801deb7c76462032e4c593591a6a19b029d87b6256"
+  },
+  {
+   "seq": 568,
+   "prev_hash": "85ede589672a85c7f62796801deb7c76462032e4c593591a6a19b029d87b6256",
+   "entry": {
+    "type": "CORRECTION_TECHNIQUE",
+    "campaign": "MA-018-ALIGNEMENT-DST",
+    "fait": "La verification independante d octobre REFUTE UTC+2 pour cette fenetre: meilleur decalage -3h (erreur mediane 0,79bp, 88 evenements) contre 20,5bp a -2h. Le serveur MT4 suit donc l heure d ete (UTC+3 en octobre, UTC+2 fin novembre, transition fin octobre coherente avec EET/EEST). Consequence: les resultats MA-018 d octobre calcules a -2h (8 entrees, signes inverses) sont INVALIDES et remplaces; le protocole MA-017 est reexecute a -3h pour octobre, correction documentee, criteres et variables inchanges. Le fuseau de novembre (UTC+2, seq557) reste valide pour sa fenetre."
+   },
+   "entry_hash": "61d09c35968673a8bcae7fe5a1ce2e6c720ef8f8d770fe3132b246b7d76d6376"
   }
  ]
 }
