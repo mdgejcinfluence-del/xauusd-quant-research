@@ -6777,6 +6777,16 @@
     "protocole": "Session de travail continu (ordre fondateur). Famille nouvelle: conditionnement par le spread. Par partition Kaggle verifiee (2010-2019, decouverte <=2014 / validation 2015-2019): terciles du spread relatif 5min (bp) -> amplitude 5min suivante et spread suivant (persistance du spread); ecart-type du spread intra-barre -> volatilite suivante. Reponse attendue si microstructure informative: amplitude suivante croissante avec spread. Aucune direction, aucune rentabilite; N4 maximum. Enchainements conditionnes aux resultats, recovery et cycles en parallele."
    },
    "entry_hash": "96e8a15dcd4bd76356d1e70da14248970a711acad86fa0b99c492bf38b60e102"
+  },
+  {
+   "seq": 537,
+   "prev_hash": "96e8a15dcd4bd76356d1e70da14248970a711acad86fa0b99c492bf38b60e102",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "GO-LIVE-006",
+    "decision_agent": "GO-LIVE-005: le spread persiste (2,9 vs 2,1bp) mais ne conditionne pas la volatilite suivante (3,78/3,77 et 2,95/3,08bp) -> variable d etat, pas signal; famille close. Cycle suivant choisi automatiquement: semivariance signee. Protocole gele: par heure, ratio semivariance haussiere/baissiere (barres 5min); tercile haut/bas -> rendement signe et amplitude de l heure suivante. Corpus Kaggle verifie, decouverte <=2014 / validation 2015-2019. Direction candidate seulement si signe stable et mediane >0.5bp dans les 2 segments."
+   },
+   "entry_hash": "3c1bbdcb9abde71120705a7308cf2eeac96326bd393503d72e1e35f4784d3515"
   }
  ]
 }
