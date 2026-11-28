@@ -6817,6 +6817,16 @@
     "resultats": "Ruptures de volatilite (20 partitions Kaggle verifiees): voir CSV pour les valeurs par segment journalisees dans le rapport de session; duree de retour au calme mesuree. Incident: resultats du premier run 46151753709 perdus (commit bot en course avec les commits concurrents), relance 46152178738 commitee 09162d1. Session continue terminee sur ce checkpoint propre; missions OPEN."
    },
    "entry_hash": "61545031e84d15f756c992def95132b3d60c599182c7b6b571ad652ac7361f1f"
+  },
+  {
+   "seq": 541,
+   "prev_hash": "61545031e84d15f756c992def95132b3d60c599182c7b6b571ad652ac7361f1f",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "GO-LIVE-008+CHAIN",
+    "protocole": "Depuis seq540. Exploitation des signatures de regime: (1) interaction activite x regime: gain activite->volatilite suivante selon tercile de volatilite courant (calme/agite); (2) transitions calme->agite: volatilite de l heure suivante et duree de l episode agite (barres consecutives au-dessus du tercile haut). Corpus Kaggle verifie, decouverte <=2014 / validation 2015-2019. Chaine automatique: le workflow de campagne dispatche ensuite ere_cycle (workflow_dispatch par GITHUB_TOKEN, exception documentee a la suppression des declenchements par token), qui dispatche la recovery: 3 maillons verifies concretement, garde anti-boucle par compteur de chaine dans l etat."
+   },
+   "entry_hash": "7a48eb0451d364269d03aac7886b243cc06a45e1bd40a5448100bae301ae1cb8"
   }
  ]
 }
