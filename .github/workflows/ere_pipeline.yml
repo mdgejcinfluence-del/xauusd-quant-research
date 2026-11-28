@@ -15,24 +15,47 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install -q pandas pyarrow numpy kaggle six
-      - name: GO-LIVE-009 (sessions)
+      - name: GO-LIVE-010 (interaction activite x spread)
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
-        run: python3 ci_tools/ere_golive9_ci.py
+        run: python3 ci_tools/ere_golive10_ci.py
       - name: Commit campagne + activite
         if: always()
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 ci_tools/activity_render.py || true
-          git add docs/checkpoints/GO_LIVE_009 reports/meta_alpha/activity docs/checkpoints/LIVE_007 || true
+          git add docs/checkpoints/GO_LIVE_010 reports/meta_alpha/activity docs/checkpoints/LIVE_007 || true
           git diff --cached --quiet && exit 0
-          git commit -m "PIPELINE/1 campagne GO-LIVE-009 (seq542)"
+          git commit -m "PIPELINE/1 campagne GO-LIVE-010 (seq544)"
+          git pull --rebase origin arena/afe12737-xauusd-quant-research || true
+          git push origin HEAD:arena/afe12737-xauusd-quant-research
+  analyse:
+    needs: campagne
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q pandas
+      - name: Analyse et selection automatique (NEXT.json)
+        run: |
+          git pull -q origin arena/afe12737-xauusd-quant-research || true
+          python3 ci_tools/next_selection.py
+      - name: Commit analyse
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/meta_alpha/ere_state/NEXT.json || true
+          git diff --cached --quiet && exit 0
+          git commit -m "PIPELINE/2 analyse et selection automatique"
           git pull --rebase origin arena/afe12737-xauusd-quant-research || true
           git push origin HEAD:arena/afe12737-xauusd-quant-research
   cycle:
-    needs: campagne
+    needs: analyse
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -50,7 +73,7 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add reports/meta_alpha/ere_state reports/meta_alpha/activity docs/checkpoints/LIVE_007 || true
           git diff --cached --quiet && exit 0
-          git commit -m "PIPELINE/2 cycle ERE"
+          git commit -m "PIPELINE/3 cycle ERE"
           git pull --rebase origin arena/afe12737-xauusd-quant-research || true
           git push origin HEAD:arena/afe12737-xauusd-quant-research
   recovery:
@@ -79,6 +102,6 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/checkpoints/RECOVERY_006 || true
           git diff --cached --quiet && exit 0
-          git commit -m "PIPELINE/3 recovery 006"
+          git commit -m "PIPELINE/4 recovery 006"
           git pull --rebase origin arena/afe12737-xauusd-quant-research || true
           git push origin HEAD:arena/afe12737-xauusd-quant-research

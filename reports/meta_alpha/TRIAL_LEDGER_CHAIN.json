@@ -6848,6 +6848,16 @@
     "resultats": "GO-LIVE-009: gain activite->volatilite present dans toutes les sessions et les 2 segments (Asie 1,4/1,2; Londres 1,0/1,6; NY 2,9/1,7; autre 2,1/1,4bp) -> signature d activite invariante aussi temporellement, toujours non directionnelle. Pipeline multi-jobs VERIFIE: run 46153793585, 3 jobs campagne->cycle->recovery enchaines par needs, tous success, commits PIPELINE/1-2-3: c est le mecanisme de relance automatique operationnel sans main (la chaine inter-workflows par dispatch reste bloquee par la branche par defaut). Recovery: 160 tentatives, 0. Missions OPEN."
    },
    "entry_hash": "2f2c66ef722f086808fb9a5f945f62ed5fc9efd5e3303b71f1f0e99fc2199fd2"
+  },
+  {
+   "seq": 544,
+   "prev_hash": "2f2c66ef722f086808fb9a5f945f62ed5fc9efd5e3303b71f1f0e99fc2199fd2",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "GO-LIVE-010+PIPELINE-V2",
+    "protocole": "Interaction non lineaire activite x spread (liquidite): quadrants activite haute/basse x spread haut/bas (relatif intra-partition) -> amplitude 5min suivante; question: le spread module-t-il l effet activite etabli invariant (seq541-543)? Kaggle verifie, decouverte <=2014 / validation 2015-2019. Critere: interaction retenue si (gain activite a spread haut - gain a spread bas) median de meme signe et >0.5bp dans les 2 segments. Pipeline ameliore a 4 jobs: campagne -> analyse/selection automatique (NEXT.json) -> cycle -> recovery."
+   },
+   "entry_hash": "627f19e02fe80644f9c6da08ac0efd0d3b7af4dd6e758a01c5de7a57a33feb89"
   }
  ]
 }
