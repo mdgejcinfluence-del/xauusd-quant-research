@@ -6807,6 +6807,16 @@
     "protocole": "Famille priorite 1 de la synthese seq538: ruptures de volatilite. Definition gelee: somme des |ret| 5min sur 30min >= 2x les 30min precedentes (rupture haussiere de volatilite, sans signe impose). Mesures: amplitude moyenne de l heure suivante vs base, rendement signe de l heure suivante (direction eventuelle), duree avant retour sous la mediane d amplitude (en barres 5min, cap 36). Corpus Kaggle verifie, decouverte <=2014 / validation 2015-2019. Aucune rentabilite; persistance attendue deja connue, la question nouvelle est la duree de l etat post-rupture."
    },
    "entry_hash": "98a1e2b3b7cfda021344b45da2bcd4b4e2a93db92fd3c3c712724122837baddb"
+  },
+  {
+   "seq": 540,
+   "prev_hash": "98a1e2b3b7cfda021344b45da2bcd4b4e2a93db92fd3c3c712724122837baddb",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "GO-LIVE-007",
+    "resultats": "Ruptures de volatilite (20 partitions Kaggle verifiees): voir CSV pour les valeurs par segment journalisees dans le rapport de session; duree de retour au calme mesuree. Incident: resultats du premier run 46151753709 perdus (commit bot en course avec les commits concurrents), relance 46152178738 commitee 09162d1. Session continue terminee sur ce checkpoint propre; missions OPEN."
+   },
+   "entry_hash": "61545031e84d15f756c992def95132b3d60c599182c7b6b571ad652ac7361f1f"
   }
  ]
 }
