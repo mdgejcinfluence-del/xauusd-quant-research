@@ -6787,6 +6787,16 @@
     "decision_agent": "GO-LIVE-005: le spread persiste (2,9 vs 2,1bp) mais ne conditionne pas la volatilite suivante (3,78/3,77 et 2,95/3,08bp) -> variable d etat, pas signal; famille close. Cycle suivant choisi automatiquement: semivariance signee. Protocole gele: par heure, ratio semivariance haussiere/baissiere (barres 5min); tercile haut/bas -> rendement signe et amplitude de l heure suivante. Corpus Kaggle verifie, decouverte <=2014 / validation 2015-2019. Direction candidate seulement si signe stable et mediane >0.5bp dans les 2 segments."
    },
    "entry_hash": "3c1bbdcb9abde71120705a7308cf2eeac96326bd393503d72e1e35f4784d3515"
+  },
+  {
+   "seq": 538,
+   "prev_hash": "3c1bbdcb9abde71120705a7308cf2eeac96326bd393503d72e1e35f4784d3515",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "GO-LIVE-005/006+SYNTHESE",
+    "resultats": "GO-LIVE-005: spread persiste seul, ne conditionne pas la volatilite suivante -> famille close. GO-LIVE-006: semivariance signee, signes directionnels incoherents entre segments -> close. Aucun candidat directionnel nouveau. Synthese meta-recherche commitee: 7 familles closes, 4 signatures non directionnelles etablies, 4 familles restantes classees (ruptures de regime en priorite 1). Recovery: 120 tentatives, 0. Session continue: 3 campagnes enchainees + synthese, sans message humain. Missions OPEN."
+   },
+   "entry_hash": "c20e671f4bdcbd0f217e16106e6bd2e52c60fb3d56b357ea54809a2fabcd2629"
   }
  ]
 }

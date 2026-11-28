@@ -1,0 +1,36 @@
+{
+ "closes_refutees": [
+  "continuation directionnelle 5min (seq515,532)",
+  "reversion post-impulsion tous horizons (seq531-533, mode H)",
+  "asymetrie directionnelle (seq509/511/515, mode G)",
+  "contraction->expansion (seq511)",
+  "effets horaires (seq534)",
+  "conditionnement spread -> volatilite (seq536)",
+  "semivariance signee -> direction (seq537)"
+ ],
+ "signatures_etablies_non_directionnelles": [
+  "persistance de volatilite/regimes (N4, invariante)",
+  "activite -> volatilite suivante (~2.3x)",
+  "rafale -> amplitude suivante",
+  "persistance propre du spread (etat, seq536)"
+ ],
+ "familles_non_explorees_classees": [
+  {
+   "famille": "ruptures de regime et duree d'etat (modeles de changement de point)",
+   "priorite": 1
+  },
+  {
+   "famille": "microstructure tick: intensite de mise a jour des cotations vs nombre de ticks",
+   "priorite": 2
+  },
+  {
+   "famille": "queues extremes: comportement apres mouvements > d99.9 et temps de retour au calme",
+   "priorite": 3
+  },
+  {
+   "famille": "interactions activite x regime (l activite predit-elle plus en regime calme?)",
+   "priorite": 4
+  }
+ ],
+ "contrainte": "confirmation 2023+ toujours indisponible (Drive/Kaggle) -> toute validation reste bornee a 2019"
+}
