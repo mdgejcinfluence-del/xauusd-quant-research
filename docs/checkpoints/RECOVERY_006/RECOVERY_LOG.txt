@@ -1,0 +1,3 @@
+absentes: 66, deja recuperees: 0, a tenter: 66
+registre: 0 recuperees au total
+exit=0
