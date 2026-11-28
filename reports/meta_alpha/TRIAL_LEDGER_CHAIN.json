@@ -6707,6 +6707,16 @@
     "protocole": "Journal d activite persistant incremental (JSONL commite dans Git, champs mission/tache/cycle/moteur/action/commande/resultat/statut/erreur/correction/preuve/suivante), rendu HTML auto-actualise regenere a chaque cycle, evenements reels uniquement (historique reconstruit depuis le registre et les runs, source etiquetee). Missions A/B non suspendues: cycle de recuperation 006 relance en parallele. Aucun evenement fabrique, main intacte."
    },
    "entry_hash": "b14c22778918ac6df7b2dbb66148cfa73b6d68dcacc0abf3c878c41a4ada29e0"
+  },
+  {
+   "seq": 530,
+   "prev_hash": "b14c22778918ac6df7b2dbb66148cfa73b6d68dcacc0abf3c878c41a4ada29e0",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "LIVE-VISIBILITY-007",
+    "resultats": "Journal d activite persistant JSONL (ere/activity.py, 38/38 tests), page HTML auto-actualisee regeneree par chaque cycle CI (docs/checkpoints/LIVE_007/LIVE_ACTIVITY.html), evenements reels uniquement: 5 historiques etiquetes source registre + evenements de cycle produits en direct par le run CI 46145288903 et suivants, committes par le bot (a3afe16). Actualisation = relire le fichier sur GitHub, les travaux ne dependent pas de l onglet. Missions A/B OPEN, recherches non suspendues."
+   },
+   "entry_hash": "f1a5ad2f8c331c5f0abc330b540275c6f62fb33e604e579ff9f1fd22c6bcbd2c"
   }
  ]
 }
