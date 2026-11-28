@@ -7028,6 +7028,16 @@
     "resultats": "Timeframe: premieres entrees a :00-:01 = 43,6% (vs ~3% uniforme), aucune concentration M5/M10/M15/M30/M60 -> horloge d activation M1 sur cloture de barre, horloges M5+ exclues comme principales. Attente: timer fixe REFUTE (mediane 146min, p10 3min, p90 863min, correlations <=0,25 avec le panier precedent) -> attente conditionnelle de marche. Bandes de lot RESOLUES: episodes 1-83 bande 0,06-0,09 puis 84-172 bande 0,16-0,19, une seule bascule (dernier bas 2026-10-30, premier haut 2026-11-02); dans chaque bande lot croissant (corr 0,93/0,91) -> dimensionnement proportionnel au compte par pas de 0,01 + doublement discret du coefficient (parametre ou depot non tranchable). Moteur I: specification forte, edge non valide."
    },
    "entry_hash": "bb620d3cc7857f2d0e255e98fe1ca2b29d11e8c55b251e486c89f4548beb963b"
+  },
+  {
+   "seq": 562,
+   "prev_hash": "bb620d3cc7857f2d0e255e98fe1ca2b29d11e8c55b251e486c89f4548beb963b",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MISSION-015-RECTIFICATION",
+    "resultats": "Rectification de tracabilite: le commit seq561 contenait ACTIVATION_ANALYSIS.json et le registre mais pas les 19 livrables textuels (erreur de syntaxe dans le script de generation). Ils sont produits au seq562 depuis le meme fichier de resultats, sans aucun chiffre modifie. Resultats inchanges: horloge M1, timer refute, lot proportionnel + bascule 2026-11-02."
+   },
+   "entry_hash": "7739cce46d6028bea1dee9579d2269cf0d4bbf5cf8320e82941a507b00feb241"
   }
  ]
 }
