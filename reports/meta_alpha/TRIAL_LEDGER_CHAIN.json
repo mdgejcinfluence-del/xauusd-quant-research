@@ -6858,6 +6858,16 @@
     "protocole": "Interaction non lineaire activite x spread (liquidite): quadrants activite haute/basse x spread haut/bas (relatif intra-partition) -> amplitude 5min suivante; question: le spread module-t-il l effet activite etabli invariant (seq541-543)? Kaggle verifie, decouverte <=2014 / validation 2015-2019. Critere: interaction retenue si (gain activite a spread haut - gain a spread bas) median de meme signe et >0.5bp dans les 2 segments. Pipeline ameliore a 4 jobs: campagne -> analyse/selection automatique (NEXT.json) -> cycle -> recovery."
    },
    "entry_hash": "627f19e02fe80644f9c6da08ac0efd0d3b7af4dd6e758a01c5de7a57a33feb89"
+  },
+  {
+   "seq": 545,
+   "prev_hash": "627f19e02fe80644f9c6da08ac0efd0d3b7af4dd6e758a01c5de7a57a33feb89",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "GO-LIVE-011",
+    "decision_agent": "Pipeline v2 (run 46155154728, 4 jobs success): interaction activite x spread refutee comme modulation (+0,30/+0,17bp < seuil 0,5); selection automatique NEXT.json = sequences d evenements. Protocole gele: rafale = |ret|5min >= d90 intra-partition; simple = rafale isolee, double = 2 rafales consecutives; amplitude moyenne aux barres +1/+2/+3 apres l evenement, ratio double/simple. Kaggle verifie, decouverte <=2014 / validation 2015-2019. Dependance de sequence retenue si ratio median >1,1 aux 3 horizons dans les 2 segments."
+   },
+   "entry_hash": "391050f0e657e1e1f7bef8c70bfce2da4a0a8048166f616df27b357e82062215"
   }
  ]
 }
