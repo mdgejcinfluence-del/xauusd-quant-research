@@ -6968,6 +6968,26 @@
     "resultats": "Renforcement: pas quasi fixe 7,8bp (IQR 6,7-8,7; 89% entre 5-12bp) mesure sur 160 ajouts du releve. Liquidation: objectif de panier +3,7bp median, 88% de clotures a la meme seconde. EXP-T3-4: adaptatif ~ fixe (DD p95 identique) -> adaptation refutee, geometrie fixe confirmee. Entree/contexte: non concluant (164/172 sans ticks, fuseau UNKNOWN). Moteur I: reconstruction comportementale etayee, identification de l edge refusee en l etat. 16 livrables TRADER_003_012."
    },
    "entry_hash": "a4debe6d7ce8f4c9a36058db2252f131b34cbbed3b93a04705822274835d3b69"
+  },
+  {
+   "seq": 556,
+   "prev_hash": "a4debe6d7ce8f4c9a36058db2252f131b34cbbed3b93a04705822274835d3b69",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MISSION-013-TRIGGER",
+    "protocole": "Identification du fuseau par appariement de prix (preuve independante, pas par performance): pour chaque evenement ouverture/cloture du releve situe dans la fenetre tick Dukascopy 20-27 nov 2026, erreur mediane |prix releve - Mid tick| selon decalages candidats -12h..+12h par pas de 30min; fuseau retenu seulement si minimum net et stable entre ouvertures et clotures. Ensuite, si aligne: conditions d entree des episodes de la fenetre vs moments temoins des memes jours (memes heures, sans entree), variables gelees: rendement signe directionnel 5/15/60min avant, volatilite 60min, distance a l extreme 4h. Aucun indicateur classique sans hypothese. Le reste: modele parametrique consolide depuis seq549-555."
+   },
+   "entry_hash": "5178bf51d896162035381865775e0e9b03bd0b997b075a42647f8c666919e4af"
+  },
+  {
+   "seq": 557,
+   "prev_hash": "5178bf51d896162035381865775e0e9b03bd0b997b075a42647f8c666919e4af",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MISSION-013-TRIGGER",
+    "resultats": "Fuseau IDENTIFIE par appariement de prix (82 evenements, fenetre tick): decalage -2h, erreur mediane 0,79bp contre >=12bp ailleurs, stable ouvertures/clotures -> serveur du releve = UTC+2 (premier fuseau prouve de META ALPHA). Declencheur aligne (n=7 episodes): rendement signe 15min avant entree median -23,7bp, 0/7 positif -> activation contraire sur repli, coherent avec T3-H4; n insuffisant pour identifier. Modele parametrique consolide (fiche a niveaux de confiance). Moteur I: avancee reconnue, verdict d edge refuse maintenu. Preuves manquantes: >=30 episodes alignes, positions ouvertes, marge."
+   },
+   "entry_hash": "21b5613956f8b9e7b9fa917d0d64d9b79668a7564e47a943fd17dfa427f7b67d"
   }
  ]
 }

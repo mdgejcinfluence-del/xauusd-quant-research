@@ -1,0 +1,97 @@
+{
+ "n_episodes_alignes": 7,
+ "n_temoins": 280,
+ "comparaison": {
+  "ret5_signe": {
+   "episodes_med": 1.4367849739016503,
+   "temoins_med": -0.6340032624690961,
+   "part_episodes_positive": 0.5714285714285714
+  },
+  "ret15_signe": {
+   "episodes_med": -23.739716587281023,
+   "temoins_med": -1.0481789722693868,
+   "part_episodes_positive": 0.0
+  },
+  "ret60_signe": {
+   "episodes_med": 5.048961977907052,
+   "temoins_med": -1.5361652334244802,
+   "part_episodes_positive": 0.5714285714285714
+  },
+  "vol60_bp": {
+   "episodes_med": 5.694207059440917,
+   "temoins_med": 4.711717760933958,
+   "part_episodes_positive": 1.0
+  },
+  "dist_extreme4h_bp": {
+   "episodes_med": -46.45612742331329,
+   "temoins_med": -45.08878147370277,
+   "part_episodes_positive": 0.0
+  }
+ },
+ "episodes": [
+  {
+   "debut_releve": "2026.11.24 08:55:00",
+   "direction": "sell",
+   "ret5_signe": 1.4367849739016503,
+   "ret15_signe": -23.739716587281023,
+   "ret60_signe": 8.35594393946204,
+   "vol60_bp": 5.694207059440917,
+   "dist_extreme4h_bp": -45.756772168368265
+  },
+  {
+   "debut_releve": "2026.11.24 10:48:00",
+   "direction": "sell",
+   "ret5_signe": -1.4133583739073252,
+   "ret15_signe": -32.16459197787014,
+   "ret60_signe": -9.709891462015285,
+   "vol60_bp": 5.048464135150076,
+   "dist_extreme4h_bp": -46.45612742331329
+  },
+  {
+   "debut_releve": "2026.11.25 04:56:00",
+   "direction": "buy",
+   "ret5_signe": 2.6970265141912364,
+   "ret15_signe": -16.838947673946116,
+   "ret60_signe": 5.048961977907052,
+   "vol60_bp": 5.786110131365011,
+   "dist_extreme4h_bp": -56.83638009670311
+  },
+  {
+   "debut_releve": "2026.11.25 14:21:00",
+   "direction": "sell",
+   "ret5_signe": -1.410898158160645,
+   "ret15_signe": -60.20203117362621,
+   "ret60_signe": 15.15940281570205,
+   "vol60_bp": 8.145345959277307,
+   "dist_extreme4h_bp": -82.79015336045914
+  },
+  {
+   "debut_releve": "2026.11.25 18:30:00",
+   "direction": "sell",
+   "ret5_signe": -3.112459442342619,
+   "ret15_signe": -43.27083423964373,
+   "ret60_signe": -64.00857903860802,
+   "vol60_bp": 6.876656764452839,
+   "dist_extreme4h_bp": -93.07687039042278
+  },
+  {
+   "debut_releve": "2026.11.26 17:26:00",
+   "direction": "buy",
+   "ret5_signe": 5.385032632065911,
+   "ret15_signe": -8.329210653563734,
+   "ret60_signe": -2.076613763125623,
+   "vol60_bp": 4.735016745803699,
+   "dist_extreme4h_bp": -31.39945064904337
+  },
+  {
+   "debut_releve": "2026.11.27 06:59:00",
+   "direction": "buy",
+   "ret5_signe": 1.954590189885419,
+   "ret15_signe": -9.294485317874468,
+   "ret60_signe": 10.221864043697959,
+   "vol60_bp": 2.5746272058638255,
+   "dist_extreme4h_bp": -11.6977874549129
+  }
+ ],
+ "avertissement": "n faible: descriptif discriminant, pas une identification; a repliquer si davantage de ticks alignes deviennent disponibles"
+}

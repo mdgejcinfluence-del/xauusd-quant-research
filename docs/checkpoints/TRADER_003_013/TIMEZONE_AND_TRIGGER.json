@@ -1,0 +1,39 @@
+{
+ "evenements_apparies": 82,
+ "meilleurs_decalages": {
+  "-2.0": {
+   "n": 56,
+   "erreur_mediane_bp": 0.7859087132686553,
+   "erreur_p90_bp": 1.7083170425881384
+  },
+  "-3.0": {
+   "n": 52,
+   "erreur_mediane_bp": 12.618040383224,
+   "erreur_p90_bp": 46.17233588915395
+  },
+  "-1.5": {
+   "n": 57,
+   "erreur_mediane_bp": 14.976542764345002,
+   "erreur_p90_bp": 35.18669850099692
+  },
+  "-4.0": {
+   "n": 52,
+   "erreur_mediane_bp": 20.342550364638107,
+   "erreur_p90_bp": 37.501463764416386
+  },
+  "-3.5": {
+   "n": 53,
+   "erreur_mediane_bp": 21.76670016825475,
+   "erreur_p90_bp": 42.93633592291167
+  },
+  "-7.0": {
+   "n": 53,
+   "erreur_mediane_bp": 25.986795898300173,
+   "erreur_p90_bp": 162.31714914481373
+  }
+ },
+ "decalage_retenu_h": -2.0,
+ "critere": "erreur mediane minimale, a confirmer par stabilite ouvertures/clotures",
+ "erreur_open_au_mieux_bp": 0.8812551347323839,
+ "erreur_close_au_mieux_bp": 0.7387895785198736
+}

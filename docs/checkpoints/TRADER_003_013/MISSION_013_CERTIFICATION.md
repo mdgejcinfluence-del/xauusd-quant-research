@@ -1,0 +1,2 @@
+# MISSION 013 — Certification
+Checkpoints 010/011/012 verifies et preserves. Registres relus: aucune experience repetee; la presente mission attaque l'inconnue n.1 (declencheur) par une voie nouvelle: l'appariement de prix. Voir DATA_COVERAGE_AUDIT.md.
