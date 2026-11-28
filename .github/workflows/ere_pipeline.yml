@@ -1,0 +1,84 @@
+name: ERE Pipeline (campagne -> cycle -> recovery, un seul run)
+on:
+  workflow_dispatch: {}
+  push:
+    branches: ["arena/afe12737-xauusd-quant-research"]
+    paths: ["import_trigger/ere_pipeline.txt"]
+permissions: { contents: write }
+jobs:
+  campagne:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q pandas pyarrow numpy kaggle six
+      - name: GO-LIVE-009 (sessions)
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
+        run: python3 ci_tools/ere_golive9_ci.py
+      - name: Commit campagne + activite
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 ci_tools/activity_render.py || true
+          git add docs/checkpoints/GO_LIVE_009 reports/meta_alpha/activity docs/checkpoints/LIVE_007 || true
+          git diff --cached --quiet && exit 0
+          git commit -m "PIPELINE/1 campagne GO-LIVE-009 (seq542)"
+          git pull --rebase origin arena/afe12737-xauusd-quant-research || true
+          git push origin HEAD:arena/afe12737-xauusd-quant-research
+  cycle:
+    needs: campagne
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Cycle ERE (etat + activite)
+        run: |
+          git pull -q origin arena/afe12737-xauusd-quant-research || true
+          python3 ci_tools/ere_cycle_ci.py
+      - name: Commit cycle
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/meta_alpha/ere_state reports/meta_alpha/activity docs/checkpoints/LIVE_007 || true
+          git diff --cached --quiet && exit 0
+          git commit -m "PIPELINE/2 cycle ERE"
+          git pull --rebase origin arena/afe12737-xauusd-quant-research || true
+          git push origin HEAD:arena/afe12737-xauusd-quant-research
+  recovery:
+    needs: cycle
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q gdown pandas pyarrow requests kaggle six
+      - name: Recovery 006 (reprise automatique enchaine)
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          git pull -q origin arena/afe12737-xauusd-quant-research || true
+          mkdir -p docs/checkpoints/RECOVERY_006
+          python3 ci_tools/ere_recover66_ci.py > docs/checkpoints/RECOVERY_006/RECOVERY_LOG.txt 2>&1; echo "exit=$?" >> docs/checkpoints/RECOVERY_006/RECOVERY_LOG.txt
+          tail -3 docs/checkpoints/RECOVERY_006/RECOVERY_LOG.txt
+      - name: Commit recovery
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/checkpoints/RECOVERY_006 || true
+          git diff --cached --quiet && exit 0
+          git commit -m "PIPELINE/3 recovery 006"
+          git pull --rebase origin arena/afe12737-xauusd-quant-research || true
+          git push origin HEAD:arena/afe12737-xauusd-quant-research
