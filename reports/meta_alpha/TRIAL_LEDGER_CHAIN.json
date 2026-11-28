@@ -6687,6 +6687,16 @@
     "protocole": "Recuperation autonome des 66 partitions absentes (audit seq526): tentative Drive avec integrite (taille exacte manifeste + PAR1 + lignes relues vs manifeste), rejet de tout interstitiel; succes -> upload Kaggle (nouveau dataset post2020) + registre de disponibilite commite; echecs journalises avec heure et backoff, aucune relance humaine. Puis reprise GO-LIVE-001 (protocole gele seq521 inchange) sur les partitions recuperees. Mission A poursuivie en parallele sur dossier reel."
    },
    "entry_hash": "08162f168f87a9902a0511f228fbab309ab312630d084dc511567375a61f338d"
+  },
+  {
+   "seq": 528,
+   "prev_hash": "08162f168f87a9902a0511f228fbab309ab312630d084dc511567375a61f338d",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "RECOVERY-006",
+    "resultats": "4 cycles CI, 80 tentatives horodatees, 66/66 partitions tentees, 0 recuperee: Drive repond non-conforme (interstitiels) depuis les IP CI sur toute la fenetre; indisponibilite etablie pour cette source/fenetre, non definitive; reprise automatique par registre des la fenetre favorable. Integrite stricte (taille+PAR1+lignes) jamais relachee. Mission A: analyse durees/paniers ajoutee (N2 inchange). Mission B: inchangee, GO-LIVE toujours PARTIEL sans verdict inter-segments. Missions OPEN."
+   },
+   "entry_hash": "92d0e028f7cce6a1845c89d2cefe97b066ef82bef949e7bc8951937a76024b94"
   }
  ]
 }
