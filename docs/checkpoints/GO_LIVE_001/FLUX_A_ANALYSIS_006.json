@@ -1,0 +1,53 @@
+{
+ "source": "dossier_brut.json (reel, seq504-507)",
+ "niveau": "N2 NOT_IDENTIFIED — inchange",
+ "episodes": [
+  {
+   "ouverture": "2026-11-27 04:05:31",
+   "n_positions": 2,
+   "duree_s": 14.0,
+   "volumes": [
+    0.08,
+    0.08
+   ],
+   "resultats": [
+    53.12,
+    45.12
+   ]
+  },
+  {
+   "ouverture": "2026-11-27 07:22:04",
+   "n_positions": 2,
+   "duree_s": 60.0,
+   "volumes": [
+    0.01,
+    0.1
+   ],
+   "resultats": [
+    0.57,
+    5.6
+   ]
+  },
+  {
+   "ouverture": "2026-11-27 10:19:39",
+   "n_positions": 2,
+   "duree_s": 81.0,
+   "volumes": [
+    0.01,
+    0.1
+   ],
+   "resultats": [
+    1.35,
+    13.0
+   ]
+  }
+ ],
+ "faits_nouveaux_mesures": "durees par episode calculees depuis les horodatages du dossier: positions simultanees fermees a la meme seconde (gestion en panier, pas independante)",
+ "hypotheses": {
+  "TA-1_entrees_groupees": "COMPATIBLE (3/3 episodes doubles) — non identifiable a n=3",
+  "TA-2_sorties_rapides": "durees 14-81 s selon episode — descriptif seulement",
+  "TA-3_regime": "toujours subordonnee au fuseau UNKNOWN",
+  "TA-NULLE": "reste l'hypothese par defaut (puissance insuffisante, mode B)"
+ },
+ "prochaine_information_discriminante": "fuseau documente OU export prix+identifiants (piece unique, inchangee)"
+}

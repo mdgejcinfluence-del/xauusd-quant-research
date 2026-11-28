@@ -25,6 +25,9 @@ def main():
     absent = [r for r in audit.to_dict('records') if r['statut'] == 'ABSENTE']
     reg = json.loads(REG.read_text()) if REG.exists() else {'recovered': {}, 'attempts': []}
     todo = [r for r in absent if r['partition'] not in reg['recovered']]
+    n_att = {}
+    for a in reg['attempts']: n_att[a['partition']] = n_att.get(a['partition'], 0) + 1
+    todo.sort(key=lambda r: n_att.get(r['partition'], 0))  # rotation: les moins tentees d'abord (backoff par partition)
     print(f"absentes: {len(absent)}, deja recuperees: {len(absent)-len(todo)}, a tenter: {len(todo)}", flush=True)
     stamp = dt.datetime.now(dt.timezone.utc).isoformat()
     new_ok = []
