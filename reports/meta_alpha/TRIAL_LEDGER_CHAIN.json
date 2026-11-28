@@ -7148,6 +7148,16 @@
     "fait": "Le run 46187800516 est INVALIDE comme backtest: collecte parallele limitee par le flux (118/960 heures livrees, 19 jours partiels), barres M1 compressees a travers les trous (ret30/durees faux, paniers portes a travers des jours absents). Ses chiffres (+1622bp scenario A, DD -903bp) ne doivent pas etre cites comme resultats. Correction: collecte SEQUENTIELLE (le run sequentiel initial etait lent, ~7s/heure, pas bloque), fenetre compacte 2026-01-05 -> 2026-01-23, et regle de continuite: tout trou >10min censure le panier en cours (latent) et reinitialise les indicateurs. Regles V1 et scenarios inchanges (seq572)."
    },
    "entry_hash": "5ac0157f82db0becf0f0582ac54cef5da00a58adb38312ff9493742ee5425956"
+  },
+  {
+   "seq": 574,
+   "prev_hash": "5ac0157f82db0becf0f0582ac54cef5da00a58adb38312ff9493742ee5425956",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "FINAL-BACKTEST-2026-V1",
+    "resultats": "Backtest execute sur fragments Dukascopy 5-23 janv 2026 (82/456 heures livrees par le flux, 15 jours partiels; regles gelees seq572, censure sur trous seq573). Scenario A: 104 paniers, 89 fermes, +428,6bp cumules sur fragments (+125,6 apres glissement -1,5bp/position); B sans renforcement negatif (-165,7); C plafonne proche de A; D sans filtre 3min proche de A (filtre sans apport mesurable sur fragments). Fermes positifs par construction (sortie sur objectif): tautologie assumee. Queue tronquee par les trous: risque maximal non mesurable. Verdict Moteur I: candidat NON VALIDE, backtest NON CONCLUANT faute de periode 2026 continue certifiee. Aucun deploiement."
+   },
+   "entry_hash": "0ad615dea2936bba52ce6b04240c2a9cadf2440171f955e8835820c8cf60f9d0"
   }
  ]
 }

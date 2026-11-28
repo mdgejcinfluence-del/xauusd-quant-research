@@ -1,0 +1,9 @@
+{
+ "mission": "FINAL-BACKTEST-2026",
+ "candidat": "TRADER_003 RECONSTRUCTED CANDIDATE V1",
+ "verdict": "NON CONCLUANT — couverture fragmentaire (82/456 heures), candidat NON VALIDE par le Moteur I",
+ "periode_effective": "fragments 2026-01-05 -> 2026-01-23 (15 jours partiels)",
+ "scenario_A_bp_fragments": 428.6,
+ "queue_risque": "non mesurable sur fragments; reference: simulations corpus complet MA-010/011",
+ "prochaine_action": "Backtest recevable seulement sur periode 2026 continue certifiee (recovery du corpus ou fenetre a completude horaire verifiee)."
+}
