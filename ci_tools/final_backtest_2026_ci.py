@@ -11,10 +11,12 @@ OUT = pathlib.Path('docs/checkpoints/TRADER_003_BACKTEST_2026'); OUT.mkdir(paren
 STEP, TARGET, MAXPOS = 7.8, 3.7, 14
 
 def collect():
-    heures = pd.date_range('2026-01-05 00:00', '2026-02-27 23:00', freq='h')
+    from concurrent.futures import ThreadPoolExecutor
+    heures = list(pd.date_range('2026-01-05 00:00', '2026-02-13 23:00', freq='h'))
+    with ThreadPoolExecutor(max_workers=16) as ex:
+        resultats = list(ex.map(telecharger_heure, heures))
     man, frames = {}, []
-    for h in heures:
-        df = telecharger_heure(h)
+    for h, df in zip(heures, resultats):
         if df is None or len(df) == 0:
             man[str(h)] = 0; continue
         man[str(h)] = int(len(df)); frames.append(df)
