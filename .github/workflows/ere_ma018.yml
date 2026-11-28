@@ -20,7 +20,7 @@ jobs:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
-        run: python3 ci_tools/ma018_collect.py && python3 ci_tools/ma018_verify_align.py && python3 ci_tools/trader003_discrimination.py "research/MA-EDGE-02/data/duka_2026-10-*.parquet" docs/checkpoints/TRADER_003_018
+        run: python3 ci_tools/ma018_collect.py && python3 ci_tools/ma018_verify_align.py && python3 ci_tools/trader003_discrimination.py "research/MA-EDGE-02/data/duka_2026-10-*.parquet" docs/checkpoints/TRADER_003_018 3
       - name: Page d'activite
         if: always()
         run: python3 ci_tools/activity_render.py || true
