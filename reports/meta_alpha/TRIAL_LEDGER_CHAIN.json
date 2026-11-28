@@ -6757,6 +6757,16 @@
     "decision_agent": "GO-LIVE-003: toutes geometries de reversion negatives dans les 2 segments (d90/d99 x 15/30min) -> famille reversion close definitivement. Choix automatique du cycle suivant sans message humain: famille directionnelle horaire non testee. Protocole gele: rendement signe moyen des barres 5min par heure UTC, corpus Kaggle verifie, decouverte <=2014 / validation 2015-2019; une heure n est candidate que si signe identique et mediane >0.5bp en valeur absolue dans les 2 segments. Descriptif N4 maximum, aucune executable/rentabilite."
    },
    "entry_hash": "534f76731963e34ee433f78c9e1db18137008a48b0596e6b4c7396e99eb1136e"
+  },
+  {
+   "seq": 535,
+   "prev_hash": "534f76731963e34ee433f78c9e1db18137008a48b0596e6b4c7396e99eb1136e",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "GO-LIVE-003/004+ARENA-LOOP-008",
+    "resultats": "Boucle d agent demontree dans l intervention (aucun message humain): GO-LIVE-003 reversion longue toutes geometries negatives 2 segments -> famille close par decision d agent; GO-LIVE-004 effets horaires choisis automatiquement, incident CSV corrige et relance, aucune heure candidate (criteres geles). Audit ARENA: aucun mecanisme pris en charge ne reveille l agent apres un workflow; session perpetuelle BLOQUEE PAR AUTORISATION (invocation externe de l agent, cle/plafond fondateur); continuite reelle = boucle par intervention + cycles GitHub/Kaggle + etat persistant. Non simule."
+   },
+   "entry_hash": "794a6b422c82deee9c1d8eeb6c3cf5087a7b186bb0a992af245035db09d4c9d5"
   }
  ]
 }
