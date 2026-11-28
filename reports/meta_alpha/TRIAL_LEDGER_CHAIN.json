@@ -6827,6 +6827,17 @@
     "protocole": "Depuis seq540. Exploitation des signatures de regime: (1) interaction activite x regime: gain activite->volatilite suivante selon tercile de volatilite courant (calme/agite); (2) transitions calme->agite: volatilite de l heure suivante et duree de l episode agite (barres consecutives au-dessus du tercile haut). Corpus Kaggle verifie, decouverte <=2014 / validation 2015-2019. Chaine automatique: le workflow de campagne dispatche ensuite ere_cycle (workflow_dispatch par GITHUB_TOKEN, exception documentee a la suppression des declenchements par token), qui dispatche la recovery: 3 maillons verifies concretement, garde anti-boucle par compteur de chaine dans l etat."
    },
    "entry_hash": "7a48eb0451d364269d03aac7886b243cc06a45e1bd40a5448100bae301ae1cb8"
+  },
+  {
+   "seq": 542,
+   "prev_hash": "7a48eb0451d364269d03aac7886b243cc06a45e1bd40a5448100bae301ae1cb8",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "GO-LIVE-009+PIPELINE",
+    "resultats_partiels": "GO-LIVE-008: gain activite invariant selon regime (+2,24 calme/+2,25 agite decouverte; +1,89/+1,64 validation) -> effet additif, pas d interaction; episodes agites medians = 1 barre (5min): le regime 5min est tres court. Chaine inter-workflows par dispatch token: AUCUN run cree (meme limite branche par defaut, malgre l exemption theorique) -> mecanisme de relance retenu et verifie: pipeline multi-jobs a dependances dans UN run (campagne -> cycle -> recovery).",
+    "protocole": "GO-LIVE-009 gele: effet activite->volatilite suivante par session UTC (Asie 00-07, Londres 07-13, New York 13-21, autre): gain par session, decouverte <=2014 / validation 2015-2019, Kaggle verifie. Pipeline ere_pipeline.yml: 3 jobs enchaines par needs dans un seul run, verifies concretement."
+   },
+   "entry_hash": "a6dc4dbbf879217817a458e2506dc5f5a652d0f5e1c00ee3a1d95ddf0a51dd20"
   }
  ]
 }
