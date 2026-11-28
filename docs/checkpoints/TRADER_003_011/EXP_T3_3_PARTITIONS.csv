@@ -1,0 +1,6 @@
+partition,annee,segment,statut,n_paniers
+part_000240.parquet,2015,decouverte,OK,108
+part_000250.parquet,2016,decouverte,OK,107
+part_000259.parquet,2017,validation,OK,106
+part_000269.parquet,2018,validation,OK,103
+part_000278.parquet,2019,validation,OK,108
