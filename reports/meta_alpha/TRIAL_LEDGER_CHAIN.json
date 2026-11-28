@@ -6988,6 +6988,26 @@
     "resultats": "Fuseau IDENTIFIE par appariement de prix (82 evenements, fenetre tick): decalage -2h, erreur mediane 0,79bp contre >=12bp ailleurs, stable ouvertures/clotures -> serveur du releve = UTC+2 (premier fuseau prouve de META ALPHA). Declencheur aligne (n=7 episodes): rendement signe 15min avant entree median -23,7bp, 0/7 positif -> activation contraire sur repli, coherent avec T3-H4; n insuffisant pour identifier. Modele parametrique consolide (fiche a niveaux de confiance). Moteur I: avancee reconnue, verdict d edge refuse maintenu. Preuves manquantes: >=30 episodes alignes, positions ouvertes, marge."
    },
    "entry_hash": "21b5613956f8b9e7b9fa917d0d64d9b79668a7564e47a943fd17dfa427f7b67d"
+  },
+  {
+   "seq": 558,
+   "prev_hash": "21b5613956f8b9e7b9fa917d0d64d9b79668a7564e47a943fd17dfa427f7b67d",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MISSION-014-BOT-FINGERPRINT",
+    "protocole": "Empreintes de systeme algorithmique depuis le releve certifie uniquement (aucun tick requis): (1) distribution des secondes/minutes des ouvertures et clotures (signature de sondage vs cloture de bar); (2) delais inter-evenements et temporisation post-liquidation; (3) progression des tailles selon la profondeur du panier; (4) stabilite temporelle des parametres (separation mediane: premiere vs seconde moitie des episodes) pas 7,8bp et objectif +3,7bp; (5) machine a etats reconstruite: une position a la fois? paniers simultanes? alternance directionnelle; (6) liquidations partielles vs totales (clotures groupees). Regles gelees avant calcul; fuseau UTC+2 (seq557) pour les heures."
+   },
+   "entry_hash": "35c5c6d5ef4a75d56b58b54df6b4e3d474c8643f2359c5d38f2f4a198f635f00"
+  },
+  {
+   "seq": 559,
+   "prev_hash": "35c5c6d5ef4a75d56b58b54df6b4e3d474c8643f2359c5d38f2f4a198f635f00",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MISSION-014-BOT-FINGERPRINT",
+    "resultats": "Empreintes algorithmiques: 62/374 ouvertures a la seconde :00 (+23 a :01) -> decision sur cloture de barre; clotures dispersees -> liquidation surveillee en continu. Machine a etats: panier UNIQUE (0 chevauchement/172), fenetre active 04h-19h serveur UTC+2, attente mediane 146min post-liquidation. Taille: lot CONSTANT dans le panier (ratio ajout1/premier=1,0), aucune martingale; bandes entre paniers 0,06-0,09 / 0,16-0,19 (regle de bande non identifiee). Parametres stables entre moities (pas 7,81/7,86bp; objectif 3,45/3,96bp). Moteur I: architecture comportementale forte, edge toujours non valide."
+   },
+   "entry_hash": "bd5d756e22b6a027449b0b4f551f0e3883e8f087d83f7e594c00d117f8d1a7c6"
   }
  ]
 }
