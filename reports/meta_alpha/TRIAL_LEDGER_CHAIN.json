@@ -6717,6 +6717,16 @@
     "resultats": "Journal d activite persistant JSONL (ere/activity.py, 38/38 tests), page HTML auto-actualisee regeneree par chaque cycle CI (docs/checkpoints/LIVE_007/LIVE_ACTIVITY.html), evenements reels uniquement: 5 historiques etiquetes source registre + evenements de cycle produits en direct par le run CI 46145288903 et suivants, committes par le bot (a3afe16). Actualisation = relire le fichier sur GitHub, les travaux ne dependent pas de l onglet. Missions A/B OPEN, recherches non suspendues."
    },
    "entry_hash": "f1a5ad2f8c331c5f0abc330b540275c6f62fb33e604e579ff9f1fd22c6bcbd2c"
+  },
+  {
+   "seq": 531,
+   "prev_hash": "f1a5ad2f8c331c5f0abc330b540275c6f62fb33e604e579ff9f1fd22c6bcbd2c",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "GO-LIVE-002",
+    "protocole": "Flux B, corpus Kaggle verifie uniquement (2010-2019, SHA a chaque partition). Question discriminante issue de GO-LIVE-001: reversion post-impulsion 5min. Segments geles: decouverte <=2014, validation 2015-2019. Metriques par partition (2/an): continuation Mid suivante signee; PnL executable de reversion (vente apres impulsion haussiere au Bid, rachat a l Ask barre suivante, symetrique) brut des seuls spreads observes, aucun autre cout; spread median aux impulsions. Verdict: reversion retenue seulement si mediane executable >0 dans les 2 segments; sinon refutee ou mode B/H. Flux A: aucune donnee nouvelle, tache de veille documentaire maintenue. Recuperation 006: cycle supplementaire."
+   },
+   "entry_hash": "fbd89f630ac8689cb8f22029dec69f8b7caf6a0d593e46e1605a78a5f2fa079f"
   }
  ]
 }
