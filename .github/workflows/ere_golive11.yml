@@ -1,9 +1,9 @@
-name: ERE GO-LIVE-005 (conditionnement spread, Kaggle verifie, seq536)
+name: ERE GO-LIVE-011 (sequences, Kaggle verifie, seq545)
 on:
   workflow_dispatch: {}
   push:
     branches: ["arena/afe12737-xauusd-quant-research"]
-    paths: ["import_trigger/ere_golive5.txt"]
+    paths: ["import_trigger/ere_golive11.txt"]
 permissions: { contents: write }
 jobs:
   golive3:
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install -q pandas pyarrow numpy kaggle six
-      - name: Campagne GO-LIVE-005 + activite
+      - name: Campagne GO-LIVE-011 + activite
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
