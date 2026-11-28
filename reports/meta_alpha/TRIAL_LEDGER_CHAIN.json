@@ -6918,6 +6918,16 @@
     "protocole": "Experience discriminante derivee de T3-H1 (TRADER-003). Parametres MESURES sur le releve (jamais optimises): ajout tous les 7,8bp defavorables, sortie panier a +3,7bp pondere, aucun stop, max 13 ajouts (max observe). Declencheur neutre declare (pas un signal pretendu): un panier buy et un panier sell par jour UTC, ouverture a la premiere barre 1min. Corpus Kaggle verifie 2015-2019 (hors echantillon du releve 2026). Execution Bid/Ask 1min. Mesures: paniers fermes/ouverts, PnL realise par panier, ajouts utilises, excursion adverse max. Si la geometrie seule perd hors echantillon, l avantage du trader n est pas dans la geometrie (timing d entree ou risque non observe)."
    },
    "entry_hash": "78922eb4bb7b5cac52870206c904a28cbba9c9f5862baef3d246b79d4f369ee2"
+  },
+  {
+   "seq": 551,
+   "prev_hash": "78922eb4bb7b5cac52870206c904a28cbba9c9f5862baef3d246b79d4f369ee2",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "TRADER-003-JALON-1",
+    "resultats": "Jalon 1 demontre: 374 trades certifies (P/L reconcilie 7323,59 USC), 172 episodes reconstruits, mecanisme grille contre-prix identifie descriptivement (ajouts 7,8bp, sortie panier +3,7bp, 171/172 episodes positifs, aucun SL/TP). EXP-T3-2 hors echantillon: la geometrie seule reproduit la forme (91,7% paniers fermes +, queue latente -11/-17bp) sans identifier l avantage. Reconstruction: confirme/probable/refute/non-identifiable separes dans MODEL_RECONSTRUCTION_REPORT.md. Prochaine: EXP-T3-3 (geometrie vs timing)."
+   },
+   "entry_hash": "9a81d08b1310c16c57e19becc5655b2e404e79a7c512328701c0a3444a98c89f"
   }
  ]
 }

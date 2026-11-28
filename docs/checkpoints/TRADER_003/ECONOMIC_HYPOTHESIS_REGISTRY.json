@@ -55,5 +55,13 @@
    "experience": "EXP-T3-2 hors echantillon tranche"
   }
  ],
- "prochaine_experience": "EXP-T3-2 (simulation hors echantillon du mecanisme grille reconstruit, parametres mesures sur le releve, aucune optimisation)"
+ "prochaine_experience": "EXP-T3-3: conditionner le declencheur (entree seulement apres repli >= X bp mesure) et comparer a declencheur neutre, meme geometrie, hors echantillon — discrimine geometrie vs timing",
+ "resultats_experiences": {
+  "EXP-T3-2": {
+   "question": "la geometrie grille seule (declencheur neutre) produit-elle l'avantage hors echantillon?",
+   "donnees": "Kaggle verifie 2015-2019, 5 partitions, 3765 paniers simules Bid/Ask 1min",
+   "resultat": "paniers fermes 3451 (91,7%), PnL median ferme +4,7 a +5,4bp; paniers restes ouverts 8,3%, PnL latent median -11 a -17bp; plafond d'ajouts atteint dans 0,3-1,2% des paniers",
+   "verdict": "geometrie COMPATIBLE avec le profil observe mais NON IDENTIFIEE comme source d'avantage: elle fabrique mecaniquement beaucoup de petits gains et une queue de pertes latentes; le 171/172 du trader exige en plus un timing d'entree, une patience (durees jusqu'a ~15h) ou releve du biais de selection (T3-H0 toujours ouverte)"
+  }
+ }
 }
