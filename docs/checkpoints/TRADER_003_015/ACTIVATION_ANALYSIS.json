@@ -1,0 +1,78 @@
+{
+ "timeframe_frontieres": {
+  "M1": {
+   "part_frontiere": 1.0,
+   "attendu_uniforme": 1.0,
+   "ratio": 1.0,
+   "part_secondes_0_1_premieres_entrees": 0.436046511627907
+  },
+  "M2": {
+   "part_frontiere": 0.47674418604651164,
+   "attendu_uniforme": 0.5,
+   "ratio": 0.9534883720930233,
+   "part_secondes_0_1_premieres_entrees": 0.436046511627907
+  },
+  "M3": {
+   "part_frontiere": 0.36046511627906974,
+   "attendu_uniforme": 0.3333333333333333,
+   "ratio": 1.0813953488372092,
+   "part_secondes_0_1_premieres_entrees": 0.436046511627907
+  },
+  "M5": {
+   "part_frontiere": 0.20348837209302326,
+   "attendu_uniforme": 0.2,
+   "ratio": 1.0174418604651163,
+   "part_secondes_0_1_premieres_entrees": 0.436046511627907
+  },
+  "M10": {
+   "part_frontiere": 0.09883720930232558,
+   "attendu_uniforme": 0.1,
+   "ratio": 0.9883720930232558,
+   "part_secondes_0_1_premieres_entrees": 0.436046511627907
+  },
+  "M15": {
+   "part_frontiere": 0.0872093023255814,
+   "attendu_uniforme": 0.06666666666666667,
+   "ratio": 1.308139534883721,
+   "part_secondes_0_1_premieres_entrees": 0.436046511627907
+  },
+  "M30": {
+   "part_frontiere": 0.046511627906976744,
+   "attendu_uniforme": 0.03333333333333333,
+   "ratio": 1.3953488372093024,
+   "part_secondes_0_1_premieres_entrees": 0.436046511627907
+  },
+  "M60": {
+   "part_frontiere": 0.029069767441860465,
+   "attendu_uniforme": 0.016666666666666666,
+   "ratio": 1.744186046511628,
+   "part_secondes_0_1_premieres_entrees": 0.436046511627907
+  }
+ },
+ "attente": {
+  "n": 171,
+  "mediane": 145.68333333333334,
+  "p10": 3.066666666666667,
+  "p90": 862.6666666666666,
+  "part_moins_15min": 0.14035087719298245,
+  "part_plus_6h": 0.30994152046783624,
+  "spearman_profit_precedent": 0.06406748746010033,
+  "spearman_duree_precedente": 0.25246118031055753,
+  "spearman_profondeur_precedente": 0.1634482924136607,
+  "part_meme_direction_suivante": 0.6783625730994152
+ },
+ "bandes_lot": {
+  "n_haute": 89,
+  "n_basse": 83,
+  "sequence": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+  "part_haute_par_direction": {
+   "buy": 0.5797101449275363,
+   "sell": 0.47572815533980584
+  },
+  "part_haute_premiere_moitie": 0.03488372093023256,
+  "part_haute_seconde_moitie": 1.0,
+  "heure_mediane_haute": 12.0,
+  "heure_mediane_basse": 10.0,
+  "alternances": 1
+ }
+}

@@ -7008,6 +7008,26 @@
     "resultats": "Empreintes algorithmiques: 62/374 ouvertures a la seconde :00 (+23 a :01) -> decision sur cloture de barre; clotures dispersees -> liquidation surveillee en continu. Machine a etats: panier UNIQUE (0 chevauchement/172), fenetre active 04h-19h serveur UTC+2, attente mediane 146min post-liquidation. Taille: lot CONSTANT dans le panier (ratio ajout1/premier=1,0), aucune martingale; bandes entre paniers 0,06-0,09 / 0,16-0,19 (regle de bande non identifiee). Parametres stables entre moities (pas 7,81/7,86bp; objectif 3,45/3,96bp). Moteur I: architecture comportementale forte, edge toujours non valide."
    },
    "entry_hash": "bd5d756e22b6a027449b0b4f551f0e3883e8f087d83f7e594c00d117f8d1a7c6"
+  },
+  {
+   "seq": 560,
+   "prev_hash": "bd5d756e22b6a027449b0b4f551f0e3883e8f087d83f7e594c00d117f8d1a7c6",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MISSION-015-ACTIVATION",
+    "protocole": "Trois tests d architecture depuis le releve certifie, criteres geles: (B) TIMEFRAME: part des premieres ouvertures tombant sur les frontieres de chaque periodicite candidate (1,2,3,5,10,15,30,60min) comparee a la part attendue sous uniformite; le timeframe retenu exige une concentration nette et superieure aux periodicites concurrentes (garde-fou: une concentration M1 triviale a :00 ne suffit pas). (C) ATTENTE: distribution des delais post-liquidation, recherche de valeurs repetees/seuils, association (Spearman) avec resultat, duree et profondeur du panier precedent, heure; timer rejete si dispersion large sans mode dominant. (D) BANDES DE LOT: bande de la premiere taille (basse 0,06-0,09 vs haute 0,16-0,19) croisee avec heure/session, direction, resultat/duree/profondeur du panier precedent, tendance temporelle (point de rupture eventuel); aucune regle retenue sans separation nette."
+   },
+   "entry_hash": "e81f92a3f27d0f21c28ffdf71e1e182364247d2646550be6b329307bd2be8074"
+  },
+  {
+   "seq": 561,
+   "prev_hash": "e81f92a3f27d0f21c28ffdf71e1e182364247d2646550be6b329307bd2be8074",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MISSION-015-ACTIVATION",
+    "resultats": "Timeframe: premieres entrees a :00-:01 = 43,6% (vs ~3% uniforme), aucune concentration M5/M10/M15/M30/M60 -> horloge d activation M1 sur cloture de barre, horloges M5+ exclues comme principales. Attente: timer fixe REFUTE (mediane 146min, p10 3min, p90 863min, correlations <=0,25 avec le panier precedent) -> attente conditionnelle de marche. Bandes de lot RESOLUES: episodes 1-83 bande 0,06-0,09 puis 84-172 bande 0,16-0,19, une seule bascule (dernier bas 2026-10-30, premier haut 2026-11-02); dans chaque bande lot croissant (corr 0,93/0,91) -> dimensionnement proportionnel au compte par pas de 0,01 + doublement discret du coefficient (parametre ou depot non tranchable). Moteur I: specification forte, edge non valide."
+   },
+   "entry_hash": "bb620d3cc7857f2d0e255e98fe1ca2b29d11e8c55b251e486c89f4548beb963b"
   }
  ]
 }
