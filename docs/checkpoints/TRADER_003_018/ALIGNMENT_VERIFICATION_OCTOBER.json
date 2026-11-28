@@ -2,29 +2,29 @@
  "evenements": 88,
  "meilleurs_decalages": {
   "-3.0": {
-   "n": 34,
-   "erreur_mediane_bp": 0.7904268234064227
+   "n": 50,
+   "erreur_mediane_bp": 0.6931913471072103
   },
   "-4.0": {
-   "n": 42,
-   "erreur_mediane_bp": 5.788937087375536
-  },
-  "-6.0": {
-   "n": 35,
-   "erreur_mediane_bp": 8.843990079244438
+   "n": 52,
+   "erreur_mediane_bp": 5.4359938606743246
   },
   "-2.5": {
-   "n": 40,
-   "erreur_mediane_bp": 10.884972167225463
+   "n": 55,
+   "erreur_mediane_bp": 8.76790913893829
   },
-  "-8.0": {
-   "n": 26,
-   "erreur_mediane_bp": 14.58813194917216
+  "-3.5": {
+   "n": 51,
+   "erreur_mediane_bp": 13.284623048822137
+  },
+  "-4.5": {
+   "n": 46,
+   "erreur_mediane_bp": 18.054232985168248
   }
  },
  "decalage_attendu_-2h_bp": {
-  "n": 42,
-  "erreur_mediane_bp": 20.491808450858866
+  "n": 63,
+  "erreur_mediane_bp": 20.51985229555262
  },
  "alignement_confirme": false
 }

@@ -1,9 +1,7 @@
 {
  "2026-10-05 20:00:00": {
-  "ticks": 3415,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-05 21:00:00": {
   "ticks": 0,
@@ -22,64 +20,44 @@
   "ts_croissants": true
  },
  "2026-10-06 00:00:00": {
-  "ticks": 4791,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 01:00:00": {
-  "ticks": 7615,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 02:00:00": {
-  "ticks": 6758,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 03:00:00": {
-  "ticks": 4884,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 04:00:00": {
-  "ticks": 3705,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 05:00:00": {
-  "ticks": 4158,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 06:00:00": {
-  "ticks": 7510,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 07:00:00": {
-  "ticks": 13619,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 08:00:00": {
-  "ticks": 12985,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 09:00:00": {
-  "ticks": 9819,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 10:00:00": {
   "ticks": 8176,
@@ -88,8 +66,10 @@
   "ts_croissants": true
  },
  "2026-10-06 11:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 11645,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-06 12:00:00": {
   "ticks": 15130,
@@ -126,10 +106,8 @@
   "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 18:00:00": {
-  "ticks": 9591,
-  "statut": "OK",
-  "bid_lt_ask_violations": 0,
-  "ts_croissants": true
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 19:00:00": {
   "ticks": 6402,
@@ -138,24 +116,32 @@
   "ts_croissants": true
  },
  "2026-10-06 20:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 2572,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-06 21:00:00": {
   "ticks": 0,
   "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-06 22:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 1940,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-06 23:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 2032,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-07 00:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 6507,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-07 01:00:00": {
   "ticks": 0,
@@ -166,8 +152,10 @@
   "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-07 03:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 5172,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-07 04:00:00": {
   "ticks": 4102,
@@ -176,12 +164,16 @@
   "ts_croissants": true
  },
  "2026-10-07 05:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 5449,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-07 06:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 6159,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-07 07:00:00": {
   "ticks": 0,
@@ -216,14 +208,14 @@
   "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-07 15:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
- },
- "2026-10-07 16:00:00": {
-  "ticks": 12867,
+  "ticks": 18106,
   "statut": "OK",
   "bid_lt_ask_violations": 0,
   "ts_croissants": true
+ },
+ "2026-10-07 16:00:00": {
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-07 17:00:00": {
   "ticks": 0,
@@ -262,22 +254,26 @@
   "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-08 02:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
- },
- "2026-10-08 03:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
- },
- "2026-10-08 04:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
- },
- "2026-10-08 05:00:00": {
-  "ticks": 8156,
+  "ticks": 8265,
   "statut": "OK",
   "bid_lt_ask_violations": 0,
   "ts_croissants": true
+ },
+ "2026-10-08 03:00:00": {
+  "ticks": 5712,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
+ },
+ "2026-10-08 04:00:00": {
+  "ticks": 3876,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
+ },
+ "2026-10-08 05:00:00": {
+  "ticks": 0,
+  "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-08 06:00:00": {
   "ticks": 0,
@@ -324,12 +320,16 @@
   "statut": "VIDE_OU_INDISPONIBLE"
  },
  "2026-10-08 17:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 10708,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-08 18:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 4789,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-08 19:00:00": {
   "ticks": 4804,
@@ -338,8 +338,10 @@
   "ts_croissants": true
  },
  "2026-10-08 20:00:00": {
-  "ticks": 0,
-  "statut": "VIDE_OU_INDISPONIBLE"
+  "ticks": 2521,
+  "statut": "OK",
+  "bid_lt_ask_violations": 0,
+  "ts_croissants": true
  },
  "2026-10-08 21:00:00": {
   "ticks": 0,

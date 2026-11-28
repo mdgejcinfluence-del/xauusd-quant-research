@@ -1,76 +1,76 @@
 {
- "n_entrees": 8,
- "n_nonentrees": 809,
+ "n_entrees": 11,
+ "n_nonentrees": 1291,
  "discrimination": {
   "ret15_signe": {
-   "entrees_mediane": 4.723994563727296,
-   "nonentrees_mediane": -6.254294534931981,
-   "part_nonentrees_au_dela_mediane_entrees": 0.0,
-   "entrees_p10": -10.024930013907028,
-   "entrees_p90": 22.093232723200515
+   "entrees_mediane": -10.013275084453932,
+   "nonentrees_mediane": -6.524539249554984,
+   "part_nonentrees_au_dela_mediane_entrees": 0.29047250193648333,
+   "entrees_p10": -23.761912634843174,
+   "entrees_p90": -3.921691660915272
   },
   "ret30_signe": {
-   "entrees_mediane": 3.6521031277536586,
-   "nonentrees_mediane": -9.347424646163338,
-   "part_nonentrees_au_dela_mediane_entrees": 0.1619283065512979,
-   "entrees_p10": -13.388507222410917,
-   "entrees_p90": 24.054273586282868
+   "entrees_mediane": -9.824999002999713,
+   "nonentrees_mediane": -8.206171911446791,
+   "part_nonentrees_au_dela_mediane_entrees": 0.42912470952749804,
+   "entrees_p10": -15.641035226700017,
+   "entrees_p90": -3.8272875915934534
   },
   "ret3_signe": {
-   "entrees_mediane": -1.6293532397898547,
-   "nonentrees_mediane": -1.3922561751356088,
-   "part_nonentrees_au_dela_mediane_entrees": 0.4672435105067985,
-   "entrees_p10": -5.468176373182754,
-   "entrees_p90": 1.5915790522372797
+   "entrees_mediane": 1.1240083345809282,
+   "nonentrees_mediane": -1.3170645651627844,
+   "part_nonentrees_au_dela_mediane_entrees": 0.23547637490317583,
+   "entrees_p10": -0.9921811287150195,
+   "entrees_p90": 5.918198942904684
   },
   "dist_sma20_bp": {
-   "entrees_mediane": 3.181807512634971,
-   "nonentrees_mediane": -4.083564524830496,
-   "part_nonentrees_au_dela_mediane_entrees": 0.013597033374536464,
-   "entrees_p10": -5.841151532991917,
-   "entrees_p90": 11.304359338711542
+   "entrees_mediane": -6.94932996287867,
+   "nonentrees_mediane": -4.184683888450724,
+   "part_nonentrees_au_dela_mediane_entrees": 0.2532920216886135,
+   "entrees_p10": -10.699672831337992,
+   "entrees_p90": -2.6881389608623962
   },
   "dist_sma60_bp": {
-   "entrees_mediane": 12.989396703226852,
-   "nonentrees_mediane": -9.17780217728592,
-   "part_nonentrees_au_dela_mediane_entrees": 0.0630407911001236,
-   "entrees_p10": -12.56854048979672,
-   "entrees_p90": 25.35086210409387
+   "entrees_mediane": -9.474326017959722,
+   "nonentrees_mediane": -7.151472370082734,
+   "part_nonentrees_au_dela_mediane_entrees": 0.40356312935708755,
+   "entrees_p10": -11.49459348786852,
+   "entrees_p90": 0.18213308234926728
   },
   "rsi_extremite": {
-   "entrees_mediane": -11.607112162664805,
-   "nonentrees_mediane": 12.114371708052154,
-   "part_nonentrees_au_dela_mediane_entrees": 0.0,
-   "entrees_p10": -36.80967605718755,
-   "entrees_p90": 13.434540963357223
+   "entrees_mediane": 20.65077319587695,
+   "nonentrees_mediane": 12.771417291752172,
+   "part_nonentrees_au_dela_mediane_entrees": 0.2501936483346243,
+   "entrees_p10": 8.5553582001196,
+   "entrees_p90": 36.527514231492006
   },
   "dist_bande_bp": {
-   "entrees_mediane": 12.09855942610006,
-   "nonentrees_mediane": 3.4723585939378747,
-   "part_nonentrees_au_dela_mediane_entrees": 0.08529048207663782,
-   "entrees_p10": 2.035159680043094,
-   "entrees_p90": 31.61429501623259
+   "entrees_mediane": 4.8744216057302525,
+   "nonentrees_mediane": 3.3411196759222532,
+   "part_nonentrees_au_dela_mediane_entrees": 0.3330751355538342,
+   "entrees_p10": 2.8147523221619624,
+   "entrees_p90": 10.973999218394887
   },
   "dist_extreme60_bp": {
-   "entrees_mediane": 24.290266905867583,
-   "nonentrees_mediane": 4.76901010524233,
-   "part_nonentrees_au_dela_mediane_entrees": 0.14709517923362175,
-   "entrees_p10": 0.0,
-   "entrees_p90": 67.52799400566718
+   "entrees_mediane": 8.696366368253345,
+   "nonentrees_mediane": 5.139931019242121,
+   "part_nonentrees_au_dela_mediane_entrees": 0.3555383423702556,
+   "entrees_p10": 1.9326385437733784,
+   "entrees_p90": 22.047880205716275
   },
   "ratio_vol_15_60": {
-   "entrees_mediane": 0.8591676477056792,
-   "nonentrees_mediane": 0.8693506623853843,
-   "part_nonentrees_au_dela_mediane_entrees": 0.4894932014833127,
-   "entrees_p10": 0.4677300772599866,
-   "entrees_p90": 1.4214925087214645
+   "entrees_mediane": 0.9260419989341165,
+   "nonentrees_mediane": 0.8970698198918754,
+   "part_nonentrees_au_dela_mediane_entrees": 0.4562354763749032,
+   "entrees_p10": 0.4177262547485373,
+   "entrees_p90": 1.0992304196946523
   },
   "spread_bp": {
-   "entrees_mediane": 1.5018677612989517,
-   "nonentrees_mediane": 1.3409560298111063,
-   "part_nonentrees_au_dela_mediane_entrees": 0.23362175525339926,
-   "entrees_p10": 1.3230846553126292,
-   "entrees_p90": 1.5750699459336035
+   "entrees_mediane": 1.5487274421201294,
+   "nonentrees_mediane": 1.355149629089255,
+   "part_nonentrees_au_dela_mediane_entrees": 0.17428350116189,
+   "entrees_p10": 1.2747294511151064,
+   "entrees_p90": 1.5725248458938854
   }
  },
  "lecture": "part proche de 0.5 = aucun pouvoir; proche de 0 = les entrees occupent une queue extreme des non-entrees"
