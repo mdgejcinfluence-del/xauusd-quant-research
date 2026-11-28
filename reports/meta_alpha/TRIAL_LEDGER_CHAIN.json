@@ -6838,6 +6838,16 @@
     "protocole": "GO-LIVE-009 gele: effet activite->volatilite suivante par session UTC (Asie 00-07, Londres 07-13, New York 13-21, autre): gain par session, decouverte <=2014 / validation 2015-2019, Kaggle verifie. Pipeline ere_pipeline.yml: 3 jobs enchaines par needs dans un seul run, verifies concretement."
    },
    "entry_hash": "a6dc4dbbf879217817a458e2506dc5f5a652d0f5e1c00ee3a1d95ddf0a51dd20"
+  },
+  {
+   "seq": 543,
+   "prev_hash": "a6dc4dbbf879217817a458e2506dc5f5a652d0f5e1c00ee3a1d95ddf0a51dd20",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "GO-LIVE-009+PIPELINE",
+    "resultats": "GO-LIVE-009: gain activite->volatilite present dans toutes les sessions et les 2 segments (Asie 1,4/1,2; Londres 1,0/1,6; NY 2,9/1,7; autre 2,1/1,4bp) -> signature d activite invariante aussi temporellement, toujours non directionnelle. Pipeline multi-jobs VERIFIE: run 46153793585, 3 jobs campagne->cycle->recovery enchaines par needs, tous success, commits PIPELINE/1-2-3: c est le mecanisme de relance automatique operationnel sans main (la chaine inter-workflows par dispatch reste bloquee par la branche par defaut). Recovery: 160 tentatives, 0. Missions OPEN."
+   },
+   "entry_hash": "2f2c66ef722f086808fb9a5f945f62ed5fc9efd5e3303b71f1f0e99fc2199fd2"
   }
  ]
 }
