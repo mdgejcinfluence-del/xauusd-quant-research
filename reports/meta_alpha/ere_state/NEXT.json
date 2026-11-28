@@ -1,0 +1,19 @@
+{
+ "connaissances": {
+  "interaction_activite_x_spread": {
+   "interaction_decouverte_bp": 0.29703988350920907,
+   "interaction_validation_bp": 0.17155509074083253,
+   "verdict": "REFUTEE_COMME_MODULATION"
+  }
+ },
+ "prochaine_experience": {
+  "experience": "sequences_d_evenements: double rafale vs rafale simple -> decroissance de volatilite +1/+2/+3 barres",
+  "raison": "les effets simples sont additifs; tester les dependances de sequence"
+ },
+ "candidats_en_attente": [
+  {
+   "experience": "recovery partitions 2020-2026 (registre, backoff)",
+   "raison": "confirmation toujours manquante"
+  }
+ ]
+}
