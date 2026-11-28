@@ -7128,6 +7128,16 @@
     "resultats": "Rapprochement executions/flux: ecarts medians prix execute vs cote executable Dukascopy 0,11bp (oct ouvertures) a 0,61bp (nov clotures), p90 <=2,7bp, sur 104 evenements alignes des deux fenetres. Les flux sont proches a l echelle des decisions (10-30bp): hypothese flux broker comme explication principale de la selectivite fortement affaiblie. Familles restantes: etat interne (memoire/compteur/verrouillage), indescriptibles avec les traces. Moteur I confirme la limite d identification pour la regle complete, cloture positive de la reconstruction comportementale, edge toujours NON VALIDE."
    },
    "entry_hash": "2f8e5917d1297ca28b3cbe73d565b1329f552932d22e1576b4512de442edf06c"
+  },
+  {
+   "seq": 572,
+   "prev_hash": "2f8e5917d1297ca28b3cbe73d565b1329f552932d22e1576b4512de442edf06c",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "FINAL-BACKTEST-2026-V1",
+    "protocole": "META ALPHA TRADER_003 RECONSTRUCTED CANDIDATE V1, regles figees avant test. Activation (candidate explicite, non copie exacte): a la cloture M1, fenetre serveur 04h-19h (UTC+2 en janvier-fevrier), aucun panier ouvert; ACHAT si rendement 30min <= -15bp ET rendement 3min >= 0; VENTE symetrique. Renforcement: ajout a chaque mouvement adverse de 7,8bp depuis le dernier prix d entree (clotures M1), lot constant, max 14 positions. Liquidation: cloture collective des que le prix atteint +3,7bp par rapport au prix moyen pondere (clotures M1, Bid/Ask reels). Aucun stop (sauf scenario C). Periode de test: 2026-01-05 au 2026-02-27 (Dukascopy public), jamais utilisee pour construire les regles (construites sur sept-nov 2026). Scenarios: A reference; B sans renforcement; C risque plafonne (max 5 positions, stop panier -60bp); D sans filtre de retournement 3min. Couts: spread Bid/Ask inclus; glissement additionnel 0 / 0,5 / 1,5bp par transaction en sensibilite. Paniers ouverts en fin de periode: latents, jamais comptes comme gains. Metriques: paniers, taux de cloture, PnL net bp, DD flottant max, duree, exposition max."
+   },
+   "entry_hash": "2df8d38b7c71c2932757cc047d6b9ce60aea0dfdd2484498d855593196484a94"
   }
  ]
 }
