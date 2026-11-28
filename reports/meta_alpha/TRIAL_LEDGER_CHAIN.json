@@ -6868,6 +6868,16 @@
     "decision_agent": "Pipeline v2 (run 46155154728, 4 jobs success): interaction activite x spread refutee comme modulation (+0,30/+0,17bp < seuil 0,5); selection automatique NEXT.json = sequences d evenements. Protocole gele: rafale = |ret|5min >= d90 intra-partition; simple = rafale isolee, double = 2 rafales consecutives; amplitude moyenne aux barres +1/+2/+3 apres l evenement, ratio double/simple. Kaggle verifie, decouverte <=2014 / validation 2015-2019. Dependance de sequence retenue si ratio median >1,1 aux 3 horizons dans les 2 segments."
    },
    "entry_hash": "391050f0e657e1e1f7bef8c70bfce2da4a0a8048166f616df27b357e82062215"
+  },
+  {
+   "seq": 546,
+   "prev_hash": "391050f0e657e1e1f7bef8c70bfce2da4a0a8048166f616df27b357e82062215",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "GO-LIVE-010/011",
+    "resultats": "GO-LIVE-010 (pipeline v2 run 46155154728, 4/4 jobs): interaction activite x spread +0,30/+0,17bp sous le seuil gele 0,5 -> modulation refutee, effets additifs confirmes. GO-LIVE-011 (selection automatique NEXT.json): decroissance post-double-rafale rapide (13,4->6,0bp en 3 barres) vs simple (3,3->5,3, artefact partiel de definition); ratios 4,3/1,5/1,2 et 3,9/1,4/1,3: dependance de sequence = clustering de volatilite deja etabli, pas un mecanisme nouveau. Familles restantes: queues extremes d99.9 et retour au calme; microstructure des mises a jour de cotations. Missions OPEN, pipeline v2 operationnel."
+   },
+   "entry_hash": "44f69aa5b4cf82ad020f807dc72a67de6c7c8dd9e2846be7bd7fdd2c9f5aa8b1"
   }
  ]
 }
