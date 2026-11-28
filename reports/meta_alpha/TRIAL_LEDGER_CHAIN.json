@@ -7078,6 +7078,16 @@
     "resultats": "Registres produits: 17 entrees alignees documentees (ENTRY_DECISION_REGISTER.csv) et 3887 barres eligibles sans entree (NON_ENTRY_REGISTER.csv), memes variables. Discrimination mesuree: le retournement signe 3min est la variable la plus discriminante (seules 20% des non-entrees au-dela de la mediane des entrees), puis distance a la bande (14%), repli 30min (27%), SMA60 (25%); volatilite et spread quasi nuls (0,47/0,39). Aucune variable ni paire deja testee n est suffisante: l etat interne non observable devient l explication la plus parcimonieuse de la selectivite. Reconstruction comportementale ELEVEE, activation MOYENNE, edge NON VALIDE (Moteur I). Limite demontree: une seule fenetre tick alignee."
    },
    "entry_hash": "53720782f3d599ba516a21f08c7cb8a18bb1d00cb7fdf75bf9e66d273959a2e2"
+  },
+  {
+   "seq": 567,
+   "prev_hash": "53720782f3d599ba516a21f08c7cb8a18bb1d00cb7fdf75bf9e66d273959a2e2",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-018-ACQUISITION",
+    "protocole": "Audit avant acquisition: (A) identifier le mecanisme ayant produit les ticks Dukascopy 20-27 nov 2026 et le reutiliser tel quel pour une fenetre sept-oct-nov 2026 couvrant le maximum d episodes non alignes, via workflows existants uniquement; verification par appariement de prix UTC+2 avant tout usage. (B) Extraire du releve original conserve localement les sections Open Transactions et lignes de balance (dates, types, montants; aucun identifiant de compte ni nom publie). (C) Si fenetre obtenue: reexecuter trader003_discrimination.py SANS modifier criteres ni variables, comparer a MA-017."
+   },
+   "entry_hash": "85ede589672a85c7f62796801deb7c76462032e4c593591a6a19b029d87b6256"
   }
  ]
 }

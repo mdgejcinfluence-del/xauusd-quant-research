@@ -4,7 +4,9 @@ Registres CSV + statistiques de discrimination. Fenetre tick, UTC+2."""
 import csv, glob, json, pathlib, datetime as dt
 import numpy as np, pandas as pd
 
-OUT = pathlib.Path('docs/checkpoints/TRADER_003_017'); OUT.mkdir(parents=True, exist_ok=True)
+import sys
+OUT = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else 'docs/checkpoints/TRADER_003_017'); OUT.mkdir(parents=True, exist_ok=True)
+GLOB_TICKS = sys.argv[1] if len(sys.argv) > 1 else 'research/MA-EDGE-02/data/duka_2026-11-2*.parquet'
 fmt = '%Y.%m.%d %H:%M:%S'
 
 def main():
@@ -21,7 +23,7 @@ def main():
     interv = [(min(t['o'] for t in g) - dt.timedelta(hours=2), max(t['c'] for t in g) - dt.timedelta(hours=2)) for g in eps]
     starts = {pd.Timestamp(min(t['o'] for t in g) - dt.timedelta(hours=2)).floor('min'): g[0]['type'] for g in eps}
     dfs = []
-    for f in sorted(glob.glob('research/MA-EDGE-02/data/duka_2026-11-2*.parquet')):
+    for f in sorted(glob.glob(GLOB_TICKS)):
         d = pd.read_parquet(f)
         low = {c.lower(): c for c in d.columns}
         ts_c = next(low[k] for k in ('ts', 'timestamp', 'timestamp_utc', 'time') if k in low)
@@ -61,8 +63,8 @@ def main():
             d = -1 if ret[15].iloc[j] > 0 else 1
             r = row(j, d)
             if all(np.isfinite(v) for v in r.values()): non.append({'barre_utc': str(t), 'direction_candidate': 'buy' if d > 0 else 'sell', **r})
-    pd.DataFrame(entries).to_csv(OUT / 'ENTRY_DECISION_REGISTER.csv', index=False)
-    pd.DataFrame(non).to_csv(OUT / 'NON_ENTRY_REGISTER.csv', index=False)
+    pd.DataFrame(entries).to_csv(OUT / 'EXTENDED_ENTRY_REGISTER.csv' if '018' in str(OUT) else OUT / 'ENTRY_DECISION_REGISTER.csv', index=False)
+    pd.DataFrame(non).to_csv(OUT / 'EXTENDED_NON_ENTRY_REGISTER.csv' if '018' in str(OUT) else OUT / 'NON_ENTRY_REGISTER.csv', index=False)
     keys = [k for k in entries[0] if k not in ('barre_utc', 'direction')]
     disc = {}
     for k in keys:
