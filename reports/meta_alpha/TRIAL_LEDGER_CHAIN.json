@@ -6878,6 +6878,26 @@
     "resultats": "GO-LIVE-010 (pipeline v2 run 46155154728, 4/4 jobs): interaction activite x spread +0,30/+0,17bp sous le seuil gele 0,5 -> modulation refutee, effets additifs confirmes. GO-LIVE-011 (selection automatique NEXT.json): decroissance post-double-rafale rapide (13,4->6,0bp en 3 barres) vs simple (3,3->5,3, artefact partiel de definition); ratios 4,3/1,5/1,2 et 3,9/1,4/1,3: dependance de sequence = clustering de volatilite deja etabli, pas un mecanisme nouveau. Familles restantes: queues extremes d99.9 et retour au calme; microstructure des mises a jour de cotations. Missions OPEN, pipeline v2 operationnel."
    },
    "entry_hash": "44f69aa5b4cf82ad020f807dc72a67de6c7c8dd9e2846be7bd7fdd2c9f5aa8b1"
+  },
+  {
+   "seq": 547,
+   "prev_hash": "44f69aa5b4cf82ad020f807dc72a67de6c7c8dd9e2846be7bd7fdd2c9f5aa8b1",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "TRACEABILITY-AUDIT-001",
+    "protocole": "Audit de tracabilite trader->moteur sur code reel (appels, donnees consommees), statuts PROUVE/PARTIEL/NON PROUVE/ABSENT par maillon. Si rupture: correction minimale (module de tracabilite reliant observations du dossier reel aux hypotheses et experiences; NEXT.json v2 priorisant les experiences derivees du trader non executees). Experience derivee gelee EXP-TA-1: sur ticks Dukascopy 20-27 nov 2026 (incluant le jour d activite du trader), impulsions haussieres 1min >= d90 -> rendement Mid signe +1/+3min et PnL executable d achat (Ask->Bid) aux memes horizons; fenetres des 3 episodes examinees sous scenarios de fuseau sans en retenir aucun (officiel UNKNOWN). Aucune donnee trader modifiee."
+   },
+   "entry_hash": "077c587923b67b7995d472ffd86d548fa4e895afe1f373d6fb65ace8d8dd20bf"
+  },
+  {
+   "seq": 548,
+   "prev_hash": "077c587923b67b7995d472ffd86d548fa4e895afe1f373d6fb65ace8d8dd20bf",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "TRACEABILITY-AUDIT-001",
+    "resultats": "Rupture confirmee sur preuves de code: A a ingere le dossier reel (seq504-507), mais C jamais alimente par le profil reel, selection sans aucune entree trader, GO-LIVE-005 a 011 a 100% d origine marche, aucun retour vers les hypotheses TA. Correction: ere/traceability.py (chaine OBS->TA->EXP depuis le dossier reel), next_selection v2 priorisant Mission A avec registre anti-repetition, tests 39/39. EXP-TA-1 executee (semaine du trader): continuation Mid +0,58bp/1min mais PnL executable negatif (-0,81/-0,69bp) -> forme continuation de TA-1 refutee comme executable; fenetres GMT+2 (scenario non retenu) precedees d impulsions fortes. Chaine prouvee sur un cycle complet."
+   },
+   "entry_hash": "6d5ca90e4cf2fa6016b3efb6f11580d29a60fa10a549a2c5954f3fd2d3db2197"
   }
  ]
 }

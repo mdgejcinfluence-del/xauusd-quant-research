@@ -84,3 +84,13 @@ def test_activity_log_incremental_and_resume():
         rows = log2.read()
         assert len(rows) == 2 and rows[1]["correction"].startswith("repli")
         assert log2.last()["status"] == "ECHEC"
+
+from ere.traceability import build_chain, next_trader_experiment
+
+def test_traceability_chain_from_real_dossier():
+    ch = build_chain("docs/checkpoints/TRADER_CANDIDATE_002/dossier_brut.json")
+    assert len(ch["episodes"]) == 3 and all(e["n_positions"] == 2 for e in ch["episodes"])
+    ta1 = [h for h in ch["hypotheses"] if h["id"] == "TA-1"][0]
+    assert "OBS-BASKET" in ta1["sources"] and ta1["experience"]["id"] == "EXP-TA-1"
+    assert next_trader_experiment(ch, set())["experience"] == "EXP-TA-1"
+    assert next_trader_experiment(ch, {"EXP-TA-1"}) is None  # pas de repetition

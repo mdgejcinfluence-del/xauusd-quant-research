@@ -1,0 +1,66 @@
+{
+ "source": "EXP-TA-1 derivee de TA-1 (OBS-BASKET/OBS-ALLBUY/OBS-BIO)",
+ "jours": [
+  "2026-11-20",
+  "2026-11-22",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27"
+ ],
+ "n_barres_1min": 5669,
+ "n_impulsions": 567,
+ "continuation_1min_bp": 0.579574284256989,
+ "pnl_achat_executable_1min_bp": -0.8075400282050141,
+ "continuation_3min_bp": -0.06361853952031366,
+ "pnl_achat_executable_3min_bp": -0.69470073007744,
+ "episodes_scenarios": {
+  "04:05:31": {
+   "UTC": {
+    "ret_1min_avant_bp": 0.6615041778124109,
+    "ret_3min_apres_bp": -1.8465770112185975,
+    "spread_median_bp": 1.3782970588519061
+   },
+   "GMT+2": {
+    "ret_1min_avant_bp": 32.618000720678886,
+    "ret_3min_apres_bp": 2.8650380240358153,
+    "spread_median_bp": 1.5968795584831257
+   },
+   "GMT+3": {
+    "ret_1min_avant_bp": 16.489063203357635,
+    "ret_3min_apres_bp": -10.335935395155982,
+    "spread_median_bp": 1.6177843000055396
+   }
+  },
+  "07:22:04": {
+   "UTC": {
+    "ret_1min_avant_bp": 5.4337276602023366,
+    "ret_3min_apres_bp": -2.978388241104968,
+    "spread_median_bp": 1.3798954695016579
+   },
+   "GMT+2": {
+    "ret_1min_avant_bp": 12.602325252561997,
+    "ret_3min_apres_bp": 9.432992164308818,
+    "spread_median_bp": 1.3728023150938242
+   },
+   "GMT+3": {
+    "ret_1min_avant_bp": -1.8437466031717697,
+    "ret_3min_apres_bp": 4.486359951942909,
+    "spread_median_bp": 1.238212901077295
+   }
+  },
+  "10:19:39": {
+   "GMT+2": {
+    "ret_1min_avant_bp": 19.918175454269882,
+    "ret_3min_apres_bp": -1.8281498376071514,
+    "spread_median_bp": 1.4874281727870133
+   },
+   "GMT+3": {
+    "ret_1min_avant_bp": -4.309950316041533,
+    "ret_3min_apres_bp": 2.5009857026980775,
+    "spread_median_bp": 1.3396360017600675
+   }
+  }
+ }
+}
