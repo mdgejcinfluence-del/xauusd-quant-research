@@ -1,0 +1,77 @@
+{
+ "n_entrees": 8,
+ "n_nonentrees": 809,
+ "discrimination": {
+  "ret15_signe": {
+   "entrees_mediane": 4.723994563727296,
+   "nonentrees_mediane": -6.254294534931981,
+   "part_nonentrees_au_dela_mediane_entrees": 0.0,
+   "entrees_p10": -10.024930013907028,
+   "entrees_p90": 22.093232723200515
+  },
+  "ret30_signe": {
+   "entrees_mediane": 3.6521031277536586,
+   "nonentrees_mediane": -9.347424646163338,
+   "part_nonentrees_au_dela_mediane_entrees": 0.1619283065512979,
+   "entrees_p10": -13.388507222410917,
+   "entrees_p90": 24.054273586282868
+  },
+  "ret3_signe": {
+   "entrees_mediane": -1.6293532397898547,
+   "nonentrees_mediane": -1.3922561751356088,
+   "part_nonentrees_au_dela_mediane_entrees": 0.4672435105067985,
+   "entrees_p10": -5.468176373182754,
+   "entrees_p90": 1.5915790522372797
+  },
+  "dist_sma20_bp": {
+   "entrees_mediane": 3.181807512634971,
+   "nonentrees_mediane": -4.083564524830496,
+   "part_nonentrees_au_dela_mediane_entrees": 0.013597033374536464,
+   "entrees_p10": -5.841151532991917,
+   "entrees_p90": 11.304359338711542
+  },
+  "dist_sma60_bp": {
+   "entrees_mediane": 12.989396703226852,
+   "nonentrees_mediane": -9.17780217728592,
+   "part_nonentrees_au_dela_mediane_entrees": 0.0630407911001236,
+   "entrees_p10": -12.56854048979672,
+   "entrees_p90": 25.35086210409387
+  },
+  "rsi_extremite": {
+   "entrees_mediane": -11.607112162664805,
+   "nonentrees_mediane": 12.114371708052154,
+   "part_nonentrees_au_dela_mediane_entrees": 0.0,
+   "entrees_p10": -36.80967605718755,
+   "entrees_p90": 13.434540963357223
+  },
+  "dist_bande_bp": {
+   "entrees_mediane": 12.09855942610006,
+   "nonentrees_mediane": 3.4723585939378747,
+   "part_nonentrees_au_dela_mediane_entrees": 0.08529048207663782,
+   "entrees_p10": 2.035159680043094,
+   "entrees_p90": 31.61429501623259
+  },
+  "dist_extreme60_bp": {
+   "entrees_mediane": 24.290266905867583,
+   "nonentrees_mediane": 4.76901010524233,
+   "part_nonentrees_au_dela_mediane_entrees": 0.14709517923362175,
+   "entrees_p10": 0.0,
+   "entrees_p90": 67.52799400566718
+  },
+  "ratio_vol_15_60": {
+   "entrees_mediane": 0.8591676477056792,
+   "nonentrees_mediane": 0.8693506623853843,
+   "part_nonentrees_au_dela_mediane_entrees": 0.4894932014833127,
+   "entrees_p10": 0.4677300772599866,
+   "entrees_p90": 1.4214925087214645
+  },
+  "spread_bp": {
+   "entrees_mediane": 1.5018677612989517,
+   "nonentrees_mediane": 1.3409560298111063,
+   "part_nonentrees_au_dela_mediane_entrees": 0.23362175525339926,
+   "entrees_p10": 1.3230846553126292,
+   "entrees_p90": 1.5750699459336035
+  }
+ },
+ "lecture": "part proche de 0.5 = aucun pouvoir; proche de 0 = les entrees occupent une queue extreme des non-entrees"
+}
