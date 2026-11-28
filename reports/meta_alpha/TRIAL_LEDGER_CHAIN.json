@@ -6958,6 +6958,16 @@
     "protocole": "Audit checkpoints 010/011 d abord. Analyses internes au releve certifie (les prix du releve sont des prix de marche: renforcements et liquidations mesurables sans appariement tick): EXP-T3-6 renforcement (distance fixe vs adaptation: dispersion des espacements, relation au temps ecoule et a la profondeur), EXP-T3-7 liquidation (distance de sortie au prix moyen pondere, duree, groupement des clotures), EXP-T3-5 contexte d entree limite aux 8 episodes avec ticks (deja mesure, non concluant) + heures internes. EXP-T3-4 CI: pas adaptatif = 7,8bp x (volatilite 1h mediane / sa mediane longue) calibre pour pas median egal, contre pas fixe, meme geometrie/cibles, Kaggle 2015-2019 decouverte/validation. Registre anti-repetition par question/variables/periode."
    },
    "entry_hash": "051336274b2089f73fbeffecaa1ef0ae131ca89eb572418c79657fc8035f292f"
+  },
+  {
+   "seq": 555,
+   "prev_hash": "051336274b2089f73fbeffecaa1ef0ae131ca89eb572418c79657fc8035f292f",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MISSION-012-CONDITIONS",
+    "resultats": "Renforcement: pas quasi fixe 7,8bp (IQR 6,7-8,7; 89% entre 5-12bp) mesure sur 160 ajouts du releve. Liquidation: objectif de panier +3,7bp median, 88% de clotures a la meme seconde. EXP-T3-4: adaptatif ~ fixe (DD p95 identique) -> adaptation refutee, geometrie fixe confirmee. Entree/contexte: non concluant (164/172 sans ticks, fuseau UNKNOWN). Moteur I: reconstruction comportementale etayee, identification de l edge refusee en l etat. 16 livrables TRADER_003_012."
+   },
+   "entry_hash": "a4debe6d7ce8f4c9a36058db2252f131b34cbbed3b93a04705822274835d3b69"
   }
  ]
 }
