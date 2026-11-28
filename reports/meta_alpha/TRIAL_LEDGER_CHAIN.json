@@ -6737,6 +6737,16 @@
     "resultats": "Corpus Kaggle verifie 20/20 partitions, 57,9M ticks, SHA conformes. Reversion post-impulsion au Mid confirmee faible (-0,149 decouverte / -0,302bp validation) mais PnL executable de reversion negatif dans 0/20 partitions (medianes -2,0/-1,9bp), spread aux impulsions 2,2-2,5bp: famille REFUTEE comme exploitable, diagnostic mode H. Signature Mid = propriete de microstructure non exploitable a cet horizon. Recovery: 100 tentatives, toujours 0 recuperee. Missions OPEN; activite en direct: 50 evenements."
    },
    "entry_hash": "73b05d9973f6cc35bd4b9a3209e080afb9b08d4069253daacbbc96c73b5c08b3"
+  },
+  {
+   "seq": 533,
+   "prev_hash": "73b05d9973f6cc35bd4b9a3209e080afb9b08d4069253daacbbc96c73b5c08b3",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "GO-LIVE-003+ARENA-LOOP-008",
+    "protocole": "Audit honnete des capacites ARENA (session, reprise, reveil) documente separement; aucun reveil d agent par workflow ne sera pretendu s il n existe pas. Boucle reelle dans cette intervention: cycles successifs sans message humain. GO-LIVE-003 gele: suite au mode H de GO-LIVE-002, geometries a plus grande marge: reversion post-impulsion executable aux horizons 15 et 30 min, seuils d90 et d99, corpus Kaggle verifie 2010-2019, segments decouverte <=2014 / validation 2015-2019. Decision du cycle suivant conditionnee au resultat, prise par l agent sans intervention."
+   },
+   "entry_hash": "f0f0b7c6b11a57d3940934fb7e0f9b3c25f5c82a4e3ddc58a3e66e983db87482"
   }
  ]
 }
