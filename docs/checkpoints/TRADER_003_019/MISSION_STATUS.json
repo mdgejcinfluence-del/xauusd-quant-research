@@ -1,0 +1,12 @@
+{
+ "mission": "MA-019",
+ "cloture": "MIXTE: reconstruction comportementale cloturee positivement; activation complete a limite d identification; edge non valide",
+ "flux_broker": "teste par rapprochement des executions: ecarts medians 0,1-0,6bp, hypothese fortement affaiblie; flux tick broker non disponible",
+ "activation": "composantes confirmees sur 2 fenetres (28 episodes); regle complete NON IDENTIFIEE (etat interne)",
+ "moteur_I": "limite confirmee; edge NON VALIDE",
+ "informations_decisives_manquantes": [
+  "parametres ou journal de l EA",
+  "ticks du broker du bot",
+  "positions ouvertes et historique de compte complet"
+ ]
+}

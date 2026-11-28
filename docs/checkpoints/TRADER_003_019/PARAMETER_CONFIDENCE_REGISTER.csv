@@ -1,0 +1,14 @@
+parametre,valeur,origine,confiance
+Fuseau serveur,UTC+3 ete / UTC+2 hiver,"appariement prix 0,79bp x2 fenetres",ELEVEE
+Fenetre active,04h-19h serveur,172 episodes,ELEVEE
+Horloge activation,clotures M1,"43,6% ouvertures a :00-:01",ELEVEE
+Pas de renforcement,"7,8bp fixe (IQR 6,7-8,7)",160 ajouts,ELEVEE
+Objectif liquidation,"+3,7bp au prix moyen (IQR 3,1-5,1)",172 episodes,ELEVEE
+Lot par panier,constant; proportionnel au capital entre paniers,374 trades + balance,ELEVEE
+Bascule de lot 2026-11-02,depot 5270 USC le 2026-11-01,lignes de balance,ELEVEE
+Positions max,14 observees,releve,MOYENNE
+Activation (composantes),repli 10-30min + retournement 3min,"28 episodes, 2 fenetres",MOYENNE
+Activation (regle complete),inconnue,selectivite residuelle,NON IDENTIFIEE
+Stop-loss,aucun observe,374 trades SL=0,MOYENNE (absence != preuve)
+Marge / liquidation forcee,inconnue,non documentee,NON IDENTIFIEE
+Edge economique,non valide,Moteur I,NON VALIDE

@@ -1,0 +1,26 @@
+{
+ "novembre/cloture": {
+  "n": 27,
+  "ecart_median_bp": 0.610103022280524,
+  "ecart_p90_abs_bp": 2.5733701377913203,
+  "spread_duka_median_bp": 1.2599536337057704
+ },
+ "novembre/ouverture": {
+  "n": 27,
+  "ecart_median_bp": 0.5488342900398087,
+  "ecart_p90_abs_bp": 2.6698049331766605,
+  "spread_duka_median_bp": 1.3004464866265497
+ },
+ "octobre/cloture": {
+  "n": 25,
+  "ecart_median_bp": 0.18093412670893635,
+  "ecart_p90_abs_bp": 1.508046831603828,
+  "spread_duka_median_bp": 1.3470135386897173
+ },
+ "octobre/ouverture": {
+  "n": 25,
+  "ecart_median_bp": 0.10825075204220519,
+  "ecart_p90_abs_bp": 1.079376226528883,
+  "spread_duka_median_bp": 1.4024380660377311
+ }
+}

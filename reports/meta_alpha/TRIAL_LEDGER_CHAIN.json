@@ -7108,6 +7108,26 @@
     "resultats": "Fenetre octobre obtenue (Dukascopy public via CI): 11 episodes alignes supplementaires apres correction DST (serveur UTC+3 en octobre, UTC+2 en novembre, prouve par appariement 0,79bp; premier calcul a -2h invalide publiquement seq568). Total aligne: 28 episodes, deux fenetres independantes. Discrimination repliquee en signe et ordre de grandeur (retournement 3min toujours parmi les plus discriminantes); toujours insuffisante: regle complete non identifiee. Balance recuperee du releve original: depots 1680 (09-09), 4200 (09-22), 5270 USC le 2026-11-01 -> bascule de lot du 02-11 EXPLIQUEE (lot proportionnel au capital). Positions ouvertes: absentes du releve, 0 recuperee. Situation B; Moteur I: edge non valide."
    },
    "entry_hash": "27d89cafbe10109e55e825a76f5a63826a11d564e3d3167217a9f087100134a9"
+  },
+  {
+   "seq": 570,
+   "prev_hash": "27d89cafbe10109e55e825a76f5a63826a11d564e3d3167217a9f087100134a9",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-019-BROKER-FEED",
+    "protocole": "Rapprochement prix executes vs flux Dukascopy: pour chaque ouverture/cloture du releve situee dans les deux fenetres tick (octobre UTC+3, novembre UTC+2, decalages etablis par appariement), ecart en bp entre le prix execute et le cote executable Dukascopy au tick le plus proche (<=5s): achat ouverture vs Ask, vente ouverture vs Bid, achat cloture vs Bid, vente cloture vs Ask. Criteres geles: si l ecart median est de l ordre du bp ou moins et le p90 reste faible devant les amplitudes discriminantes (repli 10-30bp), l hypothese ecart de flux comme explication principale de la selectivite residuelle sera jugee peu plausible; aucune donnee broker inventee. Consolidation ensuite des deux fenetres sans fusion prematuree."
+   },
+   "entry_hash": "f3661b86c65c07a717bec3b2b0549a85bf8808c82a10707dcc737f13fe331882"
+  },
+  {
+   "seq": 571,
+   "prev_hash": "f3661b86c65c07a717bec3b2b0549a85bf8808c82a10707dcc737f13fe331882",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-019-BROKER-FEED",
+    "resultats": "Rapprochement executions/flux: ecarts medians prix execute vs cote executable Dukascopy 0,11bp (oct ouvertures) a 0,61bp (nov clotures), p90 <=2,7bp, sur 104 evenements alignes des deux fenetres. Les flux sont proches a l echelle des decisions (10-30bp): hypothese flux broker comme explication principale de la selectivite fortement affaiblie. Familles restantes: etat interne (memoire/compteur/verrouillage), indescriptibles avec les traces. Moteur I confirme la limite d identification pour la regle complete, cloture positive de la reconstruction comportementale, edge toujours NON VALIDE."
+   },
+   "entry_hash": "2f8e5917d1297ca28b3cbe73d565b1329f552932d22e1576b4512de442edf06c"
   }
  ]
 }
