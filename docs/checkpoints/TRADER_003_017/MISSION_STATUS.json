@@ -1,0 +1,18 @@
+{
+ "mission": "MA-017",
+ "statut": "TERMINEE A LA LIMITE DES DONNEES",
+ "couverture_episodes_alignes": 17,
+ "non_entrees_analysees": 3887,
+ "conclusions": {
+  "architecture": "IDENTIFIEE",
+  "activation_composantes": "ETAYEES",
+  "activation_regle_complete": "NON IDENTIFIEE",
+  "edge_economique": "NON VALIDE"
+ },
+ "prochaine_action": "Obtenir une seconde fenetre tick couvrant d autres episodes du meme bot (sept-oct 2026), ses positions ouvertes et ses lignes de balance; re-executer alors ci_tools/trader003_discrimination.py sans modifier les criteres.",
+ "bloquants": [
+  "jours tick manquants dans la fenetre 20-27 nov 2026",
+  "aucune fenetre tick avant le 20 nov 2026 pour ce bot",
+  "positions ouvertes et balance detaillee absentes du releve"
+ ]
+}
