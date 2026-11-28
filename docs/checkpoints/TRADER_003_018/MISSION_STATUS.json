@@ -1,0 +1,15 @@
+{
+ "mission": "MA-018",
+ "situation": "B — MECANISME PARTIELLEMENT IDENTIFIE",
+ "fenetre_octobre": {
+  "episodes_alignes": 11,
+  "non_entrees": 1291,
+  "alignement": "UTC+3 confirme par appariement (0,79bp); UTC+2 refute"
+ },
+ "total_episodes_alignes": 28,
+ "positions_ouvertes_recuperees": 0,
+ "balance_recuperee": true,
+ "bascule_lot": "EXPLIQUEE: depot 5270 USC le 2026-11-01, lot proportionnel au capital",
+ "moteur_I": "composantes confirmees (MOYENNE+), regle complete NON IDENTIFIEE, edge NON VALIDE",
+ "prochaine_action": "Identifier la variable complementaire exigerait les ticks du broker du bot ou un export de ses parametres; a defaut, etendre les fenetres alignees par le meme mecanisme public."
+}

@@ -7098,6 +7098,16 @@
     "fait": "La verification independante d octobre REFUTE UTC+2 pour cette fenetre: meilleur decalage -3h (erreur mediane 0,79bp, 88 evenements) contre 20,5bp a -2h. Le serveur MT4 suit donc l heure d ete (UTC+3 en octobre, UTC+2 fin novembre, transition fin octobre coherente avec EET/EEST). Consequence: les resultats MA-018 d octobre calcules a -2h (8 entrees, signes inverses) sont INVALIDES et remplaces; le protocole MA-017 est reexecute a -3h pour octobre, correction documentee, criteres et variables inchanges. Le fuseau de novembre (UTC+2, seq557) reste valide pour sa fenetre."
    },
    "entry_hash": "61d09c35968673a8bcae7fe5a1ce2e6c720ef8f8d770fe3132b246b7d76d6376"
+  },
+  {
+   "seq": 569,
+   "prev_hash": "61d09c35968673a8bcae7fe5a1ce2e6c720ef8f8d770fe3132b246b7d76d6376",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-018-ACQUISITION",
+    "resultats": "Fenetre octobre obtenue (Dukascopy public via CI): 11 episodes alignes supplementaires apres correction DST (serveur UTC+3 en octobre, UTC+2 en novembre, prouve par appariement 0,79bp; premier calcul a -2h invalide publiquement seq568). Total aligne: 28 episodes, deux fenetres independantes. Discrimination repliquee en signe et ordre de grandeur (retournement 3min toujours parmi les plus discriminantes); toujours insuffisante: regle complete non identifiee. Balance recuperee du releve original: depots 1680 (09-09), 4200 (09-22), 5270 USC le 2026-11-01 -> bascule de lot du 02-11 EXPLIQUEE (lot proportionnel au capital). Positions ouvertes: absentes du releve, 0 recuperee. Situation B; Moteur I: edge non valide."
+   },
+   "entry_hash": "27d89cafbe10109e55e825a76f5a63826a11d564e3d3167217a9f087100134a9"
   }
  ]
 }

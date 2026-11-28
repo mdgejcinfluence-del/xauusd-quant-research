@@ -1,0 +1,3 @@
+fenetre,decalage_serveur_verifie,episodes_alignes,barres_sans_entree,source_ticks,verification
+2026-11-20/27,UTC+2,17,3887,duka_2026-11-2*.parquet (Dukascopy),"appariement prix 0,79bp (seq557)"
+2026-10-06/08,UTC+3 (heure d ete),11,1291,"duka_2026-10-*.parquet (Dukascopy, collecte MA-018)","appariement prix 0,79bp a -3h; -2h refute a 20,5bp (seq568)"
