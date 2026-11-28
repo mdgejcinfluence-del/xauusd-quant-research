@@ -6747,6 +6747,16 @@
     "protocole": "Audit honnete des capacites ARENA (session, reprise, reveil) documente separement; aucun reveil d agent par workflow ne sera pretendu s il n existe pas. Boucle reelle dans cette intervention: cycles successifs sans message humain. GO-LIVE-003 gele: suite au mode H de GO-LIVE-002, geometries a plus grande marge: reversion post-impulsion executable aux horizons 15 et 30 min, seuils d90 et d99, corpus Kaggle verifie 2010-2019, segments decouverte <=2014 / validation 2015-2019. Decision du cycle suivant conditionnee au resultat, prise par l agent sans intervention."
    },
    "entry_hash": "f0f0b7c6b11a57d3940934fb7e0f9b3c25f5c82a4e3ddc58a3e66e983db87482"
+  },
+  {
+   "seq": 534,
+   "prev_hash": "f0f0b7c6b11a57d3940934fb7e0f9b3c25f5c82a4e3ddc58a3e66e983db87482",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "GO-LIVE-004",
+    "decision_agent": "GO-LIVE-003: toutes geometries de reversion negatives dans les 2 segments (d90/d99 x 15/30min) -> famille reversion close definitivement. Choix automatique du cycle suivant sans message humain: famille directionnelle horaire non testee. Protocole gele: rendement signe moyen des barres 5min par heure UTC, corpus Kaggle verifie, decouverte <=2014 / validation 2015-2019; une heure n est candidate que si signe identique et mediane >0.5bp en valeur absolue dans les 2 segments. Descriptif N4 maximum, aucune executable/rentabilite."
+   },
+   "entry_hash": "534f76731963e34ee433f78c9e1db18137008a48b0596e6b4c7396e99eb1136e"
   }
  ]
 }
