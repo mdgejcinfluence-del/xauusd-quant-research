@@ -1,0 +1,60 @@
+{
+ "EXP_T3_6_renforcement": {
+  "n_ajouts": 160,
+  "espacement_bp": {
+   "mediane": 7.8172131612587465,
+   "p25": 6.681602930474046,
+   "p75": 8.66759973194569,
+   "part_entre_5_et_12bp": 0.89375
+  },
+  "delai_entre_ajouts_min": {
+   "mediane": 5.041666666666666,
+   "p90": 18.963333333333324
+  },
+  "corr_espacement_delai": 0.32114682327607563,
+  "espacement_par_profondeur": {
+   "1": 6.683744822268949,
+   "2": 8.064359763157698,
+   "3": 9.027666523175464,
+   "4": 8.540936797489882,
+   "5": 9.694207380511624
+  },
+  "verdict": "distance dominante, adaptation temporelle faible"
+ },
+ "EXP_T3_7_liquidation": {
+  "distance_sortie_bp": {
+   "mediane": 3.6975125877202477,
+   "p25": 3.108261594570057,
+   "p75": 5.097550516301609
+  },
+  "part_clotures_meme_seconde": 0.8837209302325582,
+  "corr_distance_duree": 0.24823037559913527,
+  "verdict": "objectif de panier en distance au prix moyen; pas de regle de duree dominante"
+ },
+ "EXP_T3_5_entree": {
+  "heures_premiere_entree": {
+   "16": 14,
+   "7": 12,
+   "9": 12,
+   "15": 8,
+   "5": 13,
+   "12": 7,
+   "4": 13,
+   "6": 15,
+   "14": 8,
+   "8": 6,
+   "10": 7,
+   "17": 13,
+   "11": 10,
+   "19": 10,
+   "13": 6,
+   "18": 18
+  },
+  "directions_episodes": {
+   "buy": 69,
+   "sell": 103
+  },
+  "contexte_tick": "8 episodes avec ticks (20-27 nov 2026): non concluant a decalage nul; fuseau UNKNOWN",
+  "limite": "164/172 episodes sans contexte tick direct (corpus certifie <= 2026-09-30, Dukascopy 20-27 nov)"
+ }
+}

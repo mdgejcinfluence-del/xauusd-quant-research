@@ -6948,6 +6948,16 @@
     "resultats": "EXP-T3-3 (532 paniers, decouverte/validation): le declencheur repli reduit DD flottant median (5,7-6,4 vs 7,2-9,0bp) et duree (16-18 vs 42-54min) dans les 2 segments, mais l effet net change de signe entre segments -> avantage de timing NON ETABLI. Risque: DD p95 35-56bp, excursion reelle max 69,7bp, queue non bornee sans stop. Analyse comportementale: Sell majoritaires (103/172), seul episode perdant = buy 7 positions -6,57 USC, intervalles medians entre episodes 146min. Prochaine: EXP-T3-4 grille adaptative a la volatilite. Aucune validation I."
    },
    "entry_hash": "ca67054b5eefa7eacfd0dff1d4522287d0eb8788b4d357cd3b3d4e20ea407399"
+  },
+  {
+   "seq": 554,
+   "prev_hash": "ca67054b5eefa7eacfd0dff1d4522287d0eb8788b4d357cd3b3d4e20ea407399",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MISSION-012-CONDITIONS",
+    "protocole": "Audit checkpoints 010/011 d abord. Analyses internes au releve certifie (les prix du releve sont des prix de marche: renforcements et liquidations mesurables sans appariement tick): EXP-T3-6 renforcement (distance fixe vs adaptation: dispersion des espacements, relation au temps ecoule et a la profondeur), EXP-T3-7 liquidation (distance de sortie au prix moyen pondere, duree, groupement des clotures), EXP-T3-5 contexte d entree limite aux 8 episodes avec ticks (deja mesure, non concluant) + heures internes. EXP-T3-4 CI: pas adaptatif = 7,8bp x (volatilite 1h mediane / sa mediane longue) calibre pour pas median egal, contre pas fixe, meme geometrie/cibles, Kaggle 2015-2019 decouverte/validation. Registre anti-repetition par question/variables/periode."
+   },
+   "entry_hash": "051336274b2089f73fbeffecaa1ef0ae131ca89eb572418c79657fc8035f292f"
   }
  ]
 }
