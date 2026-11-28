@@ -6797,6 +6797,16 @@
     "resultats": "GO-LIVE-005: spread persiste seul, ne conditionne pas la volatilite suivante -> famille close. GO-LIVE-006: semivariance signee, signes directionnels incoherents entre segments -> close. Aucun candidat directionnel nouveau. Synthese meta-recherche commitee: 7 familles closes, 4 signatures non directionnelles etablies, 4 familles restantes classees (ruptures de regime en priorite 1). Recovery: 120 tentatives, 0. Session continue: 3 campagnes enchainees + synthese, sans message humain. Missions OPEN."
    },
    "entry_hash": "c20e671f4bdcbd0f217e16106e6bd2e52c60fb3d56b357ea54809a2fabcd2629"
+  },
+  {
+   "seq": 539,
+   "prev_hash": "c20e671f4bdcbd0f217e16106e6bd2e52c60fb3d56b357ea54809a2fabcd2629",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "GO-LIVE-007",
+    "protocole": "Famille priorite 1 de la synthese seq538: ruptures de volatilite. Definition gelee: somme des |ret| 5min sur 30min >= 2x les 30min precedentes (rupture haussiere de volatilite, sans signe impose). Mesures: amplitude moyenne de l heure suivante vs base, rendement signe de l heure suivante (direction eventuelle), duree avant retour sous la mediane d amplitude (en barres 5min, cap 36). Corpus Kaggle verifie, decouverte <=2014 / validation 2015-2019. Aucune rentabilite; persistance attendue deja connue, la question nouvelle est la duree de l etat post-rupture."
+   },
+   "entry_hash": "98a1e2b3b7cfda021344b45da2bcd4b4e2a93db92fd3c3c712724122837baddb"
   }
  ]
 }
