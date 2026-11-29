@@ -7218,6 +7218,16 @@
     "resultats": "References MA-021 gelees (REF-A/B/C/D) et replication verifiee a 0,1bp depuis les artefacts commites. Chronologie interne 2026: A positif en janvier (+2922bp) et fevrier (+5381bp), queue presente les deux mois (DD -524/-464bp). Modele economique formalise: portage d inventaire contrarien apres repli, remunere par le retour partiel du prix (+3,7bp au prix moyen), risque de derive sans stop; market making et flux contraints restent hypothetiques non demontres. Selectivite: V1 prend les configurations non filtrees (~28/jour contre ~3); la fonction du filtre reel reste non identifiee (MA-020). Moteur I: mecanisme etaye, edge NON VALIDE; aucune conversion en rendement de compte."
    },
    "entry_hash": "7a7524726a6cfda609c48ed1a11a82252d4dce46b2cf485b3e6fbbeebb1286f0"
+  },
+  {
+   "seq": 581,
+   "prev_hash": "7a7524726a6cfda609c48ed1a11a82252d4dce46b2cf485b3e6fbbeebb1286f0",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-023-MAR-SEP",
+    "protocole": "REF-A et REF-C strictement inchanges (seq572/MA-021) sur le corpus certifie mars-septembre 2026 (partitions 343-348, SHA-256 reverifies contre le manifeste MA-021 avant lecture). Application du fuseau saisonnier etabli (seq557/568): fenetre serveur 04h-19h = 02h-17h UTC hors ete, 01h-16h UTC du 29 mars au 30 septembre; regles, pas 7,8bp, cible +3,7bp, scenarios identiques. Resultats mensuels separes par mois de debut du panier, jamais melanges a janvier-fevrier. Censure sur trous >10min conservee. Aucune optimisation."
+   },
+   "entry_hash": "8837a2f3440c202ada8a6e793b23315bfec9392ce8047cc4e0ef97ec5192a031"
   }
  ]
 }
