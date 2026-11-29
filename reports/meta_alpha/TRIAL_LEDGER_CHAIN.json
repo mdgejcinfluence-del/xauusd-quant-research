@@ -7528,6 +7528,16 @@
     "resultats": "Collecte CI octobre reussie apres correction de la cause racine (permissions contents: write absente, 3 runs perdus documentes): 22 journees partielles au total. Moteurs toujours indiscernables: REF-C +1181bp, V04 +1226bp, V12 +1155bp; net V04 445 > REF-C 405 > V12 314; zero panier dangereux. Episodes de derive detectes par la definition gelee mais contamines par la concatenation de journees discontinues (premier episode artificiellement etendu sur les trous). Criteres de suffisance NON atteints (60 jours complets ou episode propre). REF-C MOTEUR-001, aucune promotion."
    },
    "entry_hash": "0061812492c8b6dddeaeb5d4cdfcda92321e4a5269129f566fc5434a1d2e5490"
+  },
+  {
+   "seq": 612,
+   "prev_hash": "0061812492c8b6dddeaeb5d4cdfcda92321e4a5269129f566fc5434a1d2e5490",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-038-FINANCIAL-SIM",
+    "protocole": "REF-C intacte. Reconstruction financiere mars-septembre 2026: rejeu du moteur gele avec enregistrement du prix moyen pondere de chaque panier (controle: total +14058bp a retrouver). Parametres: contract size 1 (documente au projet et verifie par l arithmetique du releve certifie: profit USC = ecart de prix x lots x 100), levier 1:200 (page HFM), lot minimal/pas 0,01 (hypothese etiquetee, increments observes de 0,01), taux FCFA/USD en scenarios hypothetiques dates et etiquetes (550/600/650). Dimensionnement proportionnel explicite: lot par position = equity/1000 arrondi au pas de 0,01, plancher 0,01. Aucune donnee inventee presentee comme verifiee."
+   },
+   "entry_hash": "71d77fe4d7c655f7e5d1607336b964fe8e9dfcecb18dffbcfd4ca3b760702566"
   }
  ]
 }
