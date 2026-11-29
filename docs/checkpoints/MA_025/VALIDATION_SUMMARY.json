@@ -1,0 +1,65 @@
+{
+ "seuil_vol60_bp": 5.926669950616576,
+ "contrefactuel_stops_mars_sept": {
+  "paniers_stoppes": 112,
+  "recuperent_cible_sous_48h": 77,
+  "excursion_min_mediane_48h_bp": -204.85,
+  "delai_recuperation_median_h": 2.7
+ },
+ "jan_fev": {
+  "REF-A": {
+   "paniers": 1118,
+   "fermes": 1110,
+   "ouverts": 8,
+   "pnl_total_bp": 8338.047500136092,
+   "dd_flottant_min_bp": -523.679994543973,
+   "dangereux_dd_moins100": 17,
+   "stops": 0,
+   "positions_totales": 2535
+  },
+  "REF-STOP": {
+   "paniers": 1300,
+   "fermes": 1298,
+   "ouverts": 2,
+   "pnl_total_bp": 6776.264979205253,
+   "dd_flottant_min_bp": -155.66956148986066,
+   "dangereux_dd_moins100": 6,
+   "stops": 51,
+   "positions_totales": 2793
+  },
+  "SEL-VOL1": {
+   "paniers": 606,
+   "fermes": 601,
+   "ouverts": 5,
+   "pnl_total_bp": 3572.729244760285,
+   "dd_flottant_min_bp": -108.69078100483432,
+   "dangereux_dd_moins100": 2,
+   "stops": 0,
+   "positions_totales": 1316,
+   "entrees_refusees_vol": 2340
+  }
+ },
+ "mars_sept_descriptif": {
+  "SEL-VOL1": {
+   "paniers": 2427,
+   "fermes": 2397,
+   "ouverts": 30,
+   "pnl_total_bp": 11566.710229494782,
+   "dd_flottant_min_bp": -663.0480733762445,
+   "dangereux_dd_moins100": 21,
+   "stops": 0,
+   "positions_totales": 5418,
+   "entrees_refusees_vol": 3719
+  },
+  "REF-STOP": {
+   "paniers": 3892,
+   "fermes": 3886,
+   "ouverts": 6,
+   "pnl_total_bp": 18154.818404291735,
+   "dd_flottant_min_bp": -136.1696510037147,
+   "dangereux_dd_moins100": 2,
+   "stops": 112,
+   "positions_totales": 8514
+  }
+ }
+}
