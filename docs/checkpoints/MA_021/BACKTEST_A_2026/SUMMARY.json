@@ -1,0 +1,23 @@
+{
+ "scenario": "A",
+ "paniers": 1110,
+ "fermes": 1103,
+ "ouverts": 7,
+ "taux_cloture": 0.9936936936936936,
+ "pnl_total_bp": 8302.879542862607,
+ "pnl_median_fermes_bp": 6.148585981016197,
+ "part_fermes_positifs": 1.0,
+ "dd_flottant_min_bp": -523.679994543973,
+ "latent_ouverts_bp": [
+  -31.1,
+  -103.6,
+  -84.4,
+  -121.8,
+  -22.1,
+  2.6,
+  -59.3
+ ],
+ "positions_max": 14,
+ "duree_moyenne_min": 18.11151405258386,
+ "stops_C": 0
+}
