@@ -7348,6 +7348,26 @@
     "resultats": "Second moteur independant (aucune fonction de decision partagee) compare decision par decision sur mars-septembre certifies: 4045/4045 paniers concordants, 0 divergence, PnL identique 14057,5bp, pire flottant identique -136,2bp. Ecart stop mesure: pire perte realisee -138,8bp malgre le seuil -60bp (franchissement entre clotures). Concentration faible (top-10 paniers = 3% du profit). Aucune fenetre 2026 vierge pour une validation independante nouvelle: non inventee. Capital/marge non modelisables faute de parametres. Qualification: NIVEAU 2 TECHNIQUEMENT QUALIFIEE; niveaux 3-4 non attribues; aucun trading reel autorise."
    },
    "entry_hash": "36b8bff473db0c060f61b2df1724ccf1132acb5d6c1411b3ea177ed0f796b9e0"
+  },
+  {
+   "seq": 594,
+   "prev_hash": "36b8bff473db0c060f61b2df1724ccf1132acb5d6c1411b3ea177ed0f796b9e0",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-029-CLOSURE-FINANCE",
+    "protocole": "Aucune modification de REF-C, aucun nouveau backtest. Reconciliation et statistiques financieres calculees depuis les artefacts committes (paniers REF-C mars-septembre MA-023, syntheses MA-021/025, comparaison moteurs MA-028). Conversion monetaire: uniquement si des parametres de contrat fiables propres a REF-C existent dans les artefacts; a defaut, scenarios marques NON CALCULABLE avec registre des inconnues, aucune taille de lot inventee. Cloture du chantier TRADER_003 selon les conditions de reouverture documentees."
+   },
+   "entry_hash": "3dde0afd7da33a9ae88bc1a0651bcc1df3fb9796646bcf79488caef41a25e26a"
+  },
+  {
+   "seq": 595,
+   "prev_hash": "3dde0afd7da33a9ae88bc1a0651bcc1df3fb9796646bcf79488caef41a25e26a",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-029-CLOSURE-FINANCE",
+    "resultats": "Reconciliation REF-C confirmee (deux moteurs, +14057,5bp mars-septembre, 7/7 mois). Seuil d extinction des couts: 1,77bp/position (positif a 1,5bp). Depassement du stop confirme sur donnees primaires: pire realise -138,8bp (depassement 78,8bp). Conversion en FCFA/pourcentage de capital: NON CALCULABLE pour les six capitaux demandes — parametres de contrat propres a REF-C absents des artefacts, aucune taille de lot inventee, inconnues listees. Statut REF-C: B interessant mais insuffisamment caracterise, niveau 2 conserve. TRADER_003: CLOSED — NO NEW IDENTIFYING EVIDENCE. DNA V1 et registre des moteurs (MOTEUR-001) livres."
+   },
+   "entry_hash": "651119ea3ba1eb67b91058d119cb686c2f82fee208ad027e30fc8848eec28af2"
   }
  ]
 }
