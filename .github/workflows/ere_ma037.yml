@@ -22,4 +22,5 @@ jobs:
           git config user.email "arena@local"; git config user.name "ARENA"
           git add research/MA-EDGE-02/data docs/checkpoints/MA_037 || true
           git diff --cached --quiet || git commit -m "MA-037 seq610: collecte octobre et evaluation prospective"
-          git push origin arena/afe12737-xauusd-quant-research || true
+          git pull --rebase origin arena/afe12737-xauusd-quant-research || true
+          git push origin HEAD:arena/afe12737-xauusd-quant-research
