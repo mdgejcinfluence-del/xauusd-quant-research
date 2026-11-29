@@ -1,4 +1,95 @@
 {
+ "AB_CAP4_TEMPO60": {
+  "decouverte_jan_juin": {
+   "paniers": 4221,
+   "fermes": 4221,
+   "ouverts_latents": 0,
+   "net_usd_central": -77.64,
+   "net_usd_stress_slippage": -132.7,
+   "esperance_usd_par_panier": -0.0184,
+   "esperance_stress_usd": -0.0314,
+   "profit_factor": 0.742,
+   "taux_reussite_pct": 90.0,
+   "gain_moyen_usd": 0.059,
+   "perte_moyenne_usd": -0.712,
+   "pire_flottant_usd_ref": -3.36,
+   "volume_max_lots_ref": 0.04,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 12199.1
+  },
+  "validation_juil_sept": {
+   "paniers": 1597,
+   "fermes": 1597,
+   "ouverts_latents": 0,
+   "net_usd_central": -9.71,
+   "net_usd_stress_slippage": -28.56,
+   "esperance_usd_par_panier": -0.0061,
+   "esperance_stress_usd": -0.0179,
+   "profit_factor": 0.861,
+   "taux_reussite_pct": 88.2,
+   "gain_moyen_usd": 0.043,
+   "perte_moyenne_usd": -0.369,
+   "pire_flottant_usd_ref": -1.46,
+   "volume_max_lots_ref": 0.04,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 4538.0
+  },
+  "mars_sept_controle": {
+   "paniers": 4400,
+   "fermes": 4400,
+   "ouverts_latents": 0,
+   "net_usd_central": -59.88,
+   "net_usd_stress_slippage": -114.34,
+   "esperance_usd_par_panier": -0.0136,
+   "esperance_stress_usd": -0.026,
+   "profit_factor": 0.766,
+   "taux_reussite_pct": 89.3,
+   "gain_moyen_usd": 0.05,
+   "perte_moyenne_usd": -0.544,
+   "pire_flottant_usd_ref": -1.85,
+   "volume_max_lots_ref": 0.04,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 12024.9
+  },
+  "sizing_mars_sept_capital_10000fcfa": {
+   "fixe": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.47,
+    "rendement_pct": -102.8,
+    "equity_min_usd": -0.63,
+    "drawdown_max_usd_sur_balance": 19.94,
+    "marge_max_usd": 1.08,
+    "ruine_simulee_le": "2026-03-30 05:03:00"
+   },
+   "proportionnel": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.47,
+    "rendement_pct": -102.8,
+    "equity_min_usd": -0.63,
+    "drawdown_max_usd_sur_balance": 19.94,
+    "marge_max_usd": 1.08,
+    "ruine_simulee_le": "2026-03-30 05:03:00"
+   },
+   "proportionnel_plafonne": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.47,
+    "rendement_pct": -102.8,
+    "equity_min_usd": -0.63,
+    "drawdown_max_usd_sur_balance": 19.94,
+    "marge_max_usd": 1.08,
+    "ruine_simulee_le": "2026-03-30 05:03:00"
+   },
+   "risque2pct": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.47,
+    "rendement_pct": -102.8,
+    "equity_min_usd": -0.63,
+    "drawdown_max_usd_sur_balance": 19.94,
+    "marge_max_usd": 1.08,
+    "ruine_simulee_le": "2026-03-30 05:03:00"
+   }
+  }
+ },
  "A_CAP2": {
   "decouverte_jan_juin": {
    "paniers": 3708,
@@ -181,6 +272,97 @@
    }
   }
  },
+ "A_CAP4": {
+  "decouverte_jan_juin": {
+   "paniers": 4019,
+   "fermes": 4011,
+   "ouverts_latents": 8,
+   "net_usd_central": -65.97,
+   "net_usd_stress_slippage": -118.26,
+   "esperance_usd_par_panier": -0.0164,
+   "esperance_stress_usd": -0.0295,
+   "profit_factor": 0.779,
+   "taux_reussite_pct": 94.1,
+   "gain_moyen_usd": 0.062,
+   "perte_moyenne_usd": -1.264,
+   "pire_flottant_usd_ref": -3.36,
+   "volume_max_lots_ref": 0.04,
+   "latent_ouverts_usd": -3.03,
+   "pnl_bp_secondaire": 12294.0
+  },
+  "validation_juil_sept": {
+   "paniers": 1381,
+   "fermes": 1378,
+   "ouverts_latents": 3,
+   "net_usd_central": -6.42,
+   "net_usd_stress_slippage": -22.86,
+   "esperance_usd_par_panier": -0.0047,
+   "esperance_stress_usd": -0.0166,
+   "profit_factor": 0.907,
+   "taux_reussite_pct": 95.6,
+   "gain_moyen_usd": 0.047,
+   "perte_moyenne_usd": -1.145,
+   "pire_flottant_usd_ref": -2.45,
+   "volume_max_lots_ref": 0.04,
+   "latent_ouverts_usd": -0.67,
+   "pnl_bp_secondaire": 4158.1
+  },
+  "mars_sept_controle": {
+   "paniers": 4047,
+   "fermes": 4041,
+   "ouverts_latents": 6,
+   "net_usd_central": -50.77,
+   "net_usd_stress_slippage": -101.05,
+   "esperance_usd_par_panier": -0.0126,
+   "esperance_stress_usd": -0.025,
+   "profit_factor": 0.801,
+   "taux_reussite_pct": 94.7,
+   "gain_moyen_usd": 0.053,
+   "perte_moyenne_usd": -1.186,
+   "pire_flottant_usd_ref": -2.45,
+   "volume_max_lots_ref": 0.04,
+   "latent_ouverts_usd": -1.69,
+   "pnl_bp_secondaire": 11657.3
+  },
+  "sizing_mars_sept_capital_10000fcfa": {
+   "fixe": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.73,
+    "rendement_pct": -104.4,
+    "equity_min_usd": -0.72,
+    "drawdown_max_usd_sur_balance": 23.82,
+    "marge_max_usd": 1.08,
+    "ruine_simulee_le": "2026-03-31 01:13:00"
+   },
+   "proportionnel": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.21,
+    "rendement_pct": -101.3,
+    "equity_min_usd": -0.27,
+    "drawdown_max_usd_sur_balance": 26.39,
+    "marge_max_usd": 2.09,
+    "ruine_simulee_le": "2026-03-30 05:03:00"
+   },
+   "proportionnel_plafonne": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.21,
+    "rendement_pct": -101.3,
+    "equity_min_usd": -0.27,
+    "drawdown_max_usd_sur_balance": 26.39,
+    "marge_max_usd": 2.09,
+    "ruine_simulee_le": "2026-03-30 05:03:00"
+   },
+   "risque2pct": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.73,
+    "rendement_pct": -104.4,
+    "equity_min_usd": -0.72,
+    "drawdown_max_usd_sur_balance": 23.82,
+    "marge_max_usd": 1.08,
+    "ruine_simulee_le": "2026-03-31 01:13:00"
+   }
+  }
+ },
  "A_DECR": {
   "decouverte_jan_juin": {
    "paniers": 3840,
@@ -269,6 +451,97 @@
     "drawdown_max_usd_sur_balance": 22.63,
     "marge_max_usd": 0.81,
     "ruine_simulee_le": "2026-04-02 05:54:00"
+   }
+  }
+ },
+ "B_FERM5": {
+  "decouverte_jan_juin": {
+   "paniers": 4749,
+   "fermes": 4748,
+   "ouverts_latents": 1,
+   "net_usd_central": -84.57,
+   "net_usd_stress_slippage": -146.73,
+   "esperance_usd_par_panier": -0.0178,
+   "esperance_stress_usd": -0.0309,
+   "profit_factor": 0.738,
+   "taux_reussite_pct": 88.8,
+   "gain_moyen_usd": 0.056,
+   "perte_moyenne_usd": -0.607,
+   "pire_flottant_usd_ref": -1.78,
+   "volume_max_lots_ref": 0.04,
+   "latent_ouverts_usd": 0.04,
+   "pnl_bp_secondaire": 14154.4
+  },
+  "validation_juil_sept": {
+   "paniers": 1771,
+   "fermes": 1771,
+   "ouverts_latents": 0,
+   "net_usd_central": -21.65,
+   "net_usd_stress_slippage": -42.7,
+   "esperance_usd_par_panier": -0.0122,
+   "esperance_stress_usd": -0.0241,
+   "profit_factor": 0.756,
+   "taux_reussite_pct": 89.2,
+   "gain_moyen_usd": 0.042,
+   "perte_moyenne_usd": -0.462,
+   "pire_flottant_usd_ref": -1.01,
+   "volume_max_lots_ref": 0.04,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 4666.0
+  },
+  "mars_sept_controle": {
+   "paniers": 4937,
+   "fermes": 4937,
+   "ouverts_latents": 0,
+   "net_usd_central": -75.53,
+   "net_usd_stress_slippage": -137.07,
+   "esperance_usd_par_panier": -0.0153,
+   "esperance_stress_usd": -0.0278,
+   "profit_factor": 0.738,
+   "taux_reussite_pct": 88.9,
+   "gain_moyen_usd": 0.049,
+   "perte_moyenne_usd": -0.528,
+   "pire_flottant_usd_ref": -1.4,
+   "volume_max_lots_ref": 0.04,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 13444.7
+  },
+  "sizing_mars_sept_capital_10000fcfa": {
+   "fixe": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.43,
+    "rendement_pct": -102.6,
+    "equity_min_usd": -0.41,
+    "drawdown_max_usd_sur_balance": 17.23,
+    "marge_max_usd": 1.08,
+    "ruine_simulee_le": "2026-03-20 14:34:00"
+   },
+   "proportionnel": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.43,
+    "rendement_pct": -102.6,
+    "equity_min_usd": -0.41,
+    "drawdown_max_usd_sur_balance": 17.23,
+    "marge_max_usd": 1.08,
+    "ruine_simulee_le": "2026-03-20 14:34:00"
+   },
+   "proportionnel_plafonne": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.43,
+    "rendement_pct": -102.6,
+    "equity_min_usd": -0.41,
+    "drawdown_max_usd_sur_balance": 17.23,
+    "marge_max_usd": 1.08,
+    "ruine_simulee_le": "2026-03-20 14:34:00"
+   },
+   "risque2pct": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.43,
+    "rendement_pct": -102.6,
+    "equity_min_usd": -0.41,
+    "drawdown_max_usd_sur_balance": 17.23,
+    "marge_max_usd": 1.08,
+    "ruine_simulee_le": "2026-03-20 14:34:00"
    }
   }
  },
@@ -542,6 +815,188 @@
     "drawdown_max_usd_sur_balance": 24.79,
     "marge_max_usd": 1.35,
     "ruine_simulee_le": "2026-04-01 06:39:00"
+   }
+  }
+ },
+ "B_TEMPO30": {
+  "decouverte_jan_juin": {
+   "paniers": 4616,
+   "fermes": 4616,
+   "ouverts_latents": 0,
+   "net_usd_central": -87.31,
+   "net_usd_stress_slippage": -148.2,
+   "esperance_usd_par_panier": -0.0189,
+   "esperance_stress_usd": -0.0321,
+   "profit_factor": 0.718,
+   "taux_reussite_pct": 85.2,
+   "gain_moyen_usd": 0.057,
+   "perte_moyenne_usd": -0.454,
+   "pire_flottant_usd_ref": -4.0,
+   "volume_max_lots_ref": 0.05,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 14287.0
+  },
+  "validation_juil_sept": {
+   "paniers": 1805,
+   "fermes": 1805,
+   "ouverts_latents": 0,
+   "net_usd_central": -9.11,
+   "net_usd_stress_slippage": -29.95,
+   "esperance_usd_par_panier": -0.005,
+   "esperance_stress_usd": -0.0166,
+   "profit_factor": 0.864,
+   "taux_reussite_pct": 82.5,
+   "gain_moyen_usd": 0.039,
+   "perte_moyenne_usd": -0.213,
+   "pire_flottant_usd_ref": -1.51,
+   "volume_max_lots_ref": 0.05,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 5172.7
+  },
+  "mars_sept_controle": {
+   "paniers": 4881,
+   "fermes": 4881,
+   "ouverts_latents": 0,
+   "net_usd_central": -64.1,
+   "net_usd_stress_slippage": -124.62,
+   "esperance_usd_par_panier": -0.0131,
+   "esperance_stress_usd": -0.0255,
+   "profit_factor": 0.75,
+   "taux_reussite_pct": 84.2,
+   "gain_moyen_usd": 0.047,
+   "perte_moyenne_usd": -0.333,
+   "pire_flottant_usd_ref": -2.11,
+   "volume_max_lots_ref": 0.05,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 14142.8
+  },
+  "sizing_mars_sept_capital_10000fcfa": {
+   "fixe": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.1,
+    "rendement_pct": -100.6,
+    "equity_min_usd": -0.07,
+    "drawdown_max_usd_sur_balance": 17.71,
+    "marge_max_usd": 1.35,
+    "ruine_simulee_le": "2026-03-23 06:57:00"
+   },
+   "proportionnel": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.1,
+    "rendement_pct": -100.6,
+    "equity_min_usd": -0.07,
+    "drawdown_max_usd_sur_balance": 17.71,
+    "marge_max_usd": 1.35,
+    "ruine_simulee_le": "2026-03-23 06:57:00"
+   },
+   "proportionnel_plafonne": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.1,
+    "rendement_pct": -100.6,
+    "equity_min_usd": -0.07,
+    "drawdown_max_usd_sur_balance": 17.71,
+    "marge_max_usd": 1.35,
+    "ruine_simulee_le": "2026-03-23 06:57:00"
+   },
+   "risque2pct": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.1,
+    "rendement_pct": -100.6,
+    "equity_min_usd": -0.07,
+    "drawdown_max_usd_sur_balance": 17.71,
+    "marge_max_usd": 1.35,
+    "ruine_simulee_le": "2026-03-23 06:57:00"
+   }
+  }
+ },
+ "B_TEMPO60": {
+  "decouverte_jan_juin": {
+   "paniers": 4201,
+   "fermes": 4201,
+   "ouverts_latents": 0,
+   "net_usd_central": -77.18,
+   "net_usd_stress_slippage": -134.77,
+   "esperance_usd_par_panier": -0.0184,
+   "esperance_stress_usd": -0.0321,
+   "profit_factor": 0.752,
+   "taux_reussite_pct": 90.6,
+   "gain_moyen_usd": 0.062,
+   "perte_moyenne_usd": -0.786,
+   "pire_flottant_usd_ref": -4.0,
+   "volume_max_lots_ref": 0.05,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 14609.6
+  },
+  "validation_juil_sept": {
+   "paniers": 1602,
+   "fermes": 1602,
+   "ouverts_latents": 0,
+   "net_usd_central": -10.53,
+   "net_usd_stress_slippage": -30.27,
+   "esperance_usd_par_panier": -0.0066,
+   "esperance_stress_usd": -0.0189,
+   "profit_factor": 0.855,
+   "taux_reussite_pct": 88.8,
+   "gain_moyen_usd": 0.044,
+   "perte_moyenne_usd": -0.406,
+   "pire_flottant_usd_ref": -1.64,
+   "volume_max_lots_ref": 0.05,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 5139.1
+  },
+  "mars_sept_controle": {
+   "paniers": 4395,
+   "fermes": 4395,
+   "ouverts_latents": 0,
+   "net_usd_central": -63.1,
+   "net_usd_stress_slippage": -120.13,
+   "esperance_usd_par_panier": -0.0144,
+   "esperance_stress_usd": -0.0273,
+   "profit_factor": 0.764,
+   "taux_reussite_pct": 89.9,
+   "gain_moyen_usd": 0.052,
+   "perte_moyenne_usd": -0.602,
+   "pire_flottant_usd_ref": -2.11,
+   "volume_max_lots_ref": 0.05,
+   "latent_ouverts_usd": 0.0,
+   "pnl_bp_secondaire": 14155.6
+  },
+  "sizing_mars_sept_capital_10000fcfa": {
+   "fixe": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.53,
+    "rendement_pct": -103.2,
+    "equity_min_usd": -0.51,
+    "drawdown_max_usd_sur_balance": 23.48,
+    "marge_max_usd": 1.35,
+    "ruine_simulee_le": "2026-03-31 01:13:00"
+   },
+   "proportionnel": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.25,
+    "rendement_pct": -101.5,
+    "equity_min_usd": -0.23,
+    "drawdown_max_usd_sur_balance": 26.08,
+    "marge_max_usd": 2.6,
+    "ruine_simulee_le": "2026-03-30 13:30:00"
+   },
+   "proportionnel_plafonne": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.25,
+    "rendement_pct": -101.5,
+    "equity_min_usd": -0.23,
+    "drawdown_max_usd_sur_balance": 26.08,
+    "marge_max_usd": 2.6,
+    "ruine_simulee_le": "2026-03-30 13:30:00"
+   },
+   "risque2pct": {
+    "capital_initial_usd": 16.67,
+    "balance_finale_usd": -0.53,
+    "rendement_pct": -103.2,
+    "equity_min_usd": -0.51,
+    "drawdown_max_usd_sur_balance": 23.48,
+    "marge_max_usd": 1.35,
+    "ruine_simulee_le": "2026-03-31 01:13:00"
    }
   }
  },

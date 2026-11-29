@@ -1,0 +1,18 @@
+variante,famille,code,config_sha16,decouverte_esperance_usd,validation_esperance_usd,validation_profit_factor,mars_sept_net_usd,ruine_10000fcfa_le,decision
+AB_CAP4_TEMPO60,combinaison (phase2),ci_tools/ma039_baskets.py,f1d64972a493472f,-0.0184,-0.0061,0.861,-59.88,2026-03-30 05:03:00,REJETEE: esperance negative decouverte et validation
+A_CAP2,A exposition,ci_tools/ma039_baskets.py,0f371b48af378fc5,-0.0146,-0.0083,0.807,-46.16,2026-03-31 01:27:00,REJETEE: esperance negative decouverte et validation
+A_CAP3,A exposition,ci_tools/ma039_baskets.py,40749a6e16023776,-0.0184,-0.0045,0.901,-55.09,2026-03-23 07:53:00,REJETEE: esperance negative decouverte et validation
+A_CAP4,A exposition (phase2),ci_tools/ma039_baskets.py,3c40cb62acd1a8cd,-0.0164,-0.0047,0.907,-50.77,2026-03-30 05:03:00,REJETEE: esperance negative decouverte et validation
+A_DECR,A exposition,ci_tools/ma039_baskets.py,5cbf9e7205b94536,-0.0164,-0.0083,0.821,-52.68,2026-04-02 01:51:00,REJETEE: esperance negative decouverte et validation
+B_FERM5,B sortie (phase2),ci_tools/ma039_baskets.py,50895d58f862d8d3,-0.0178,-0.0122,0.756,-75.53,2026-03-20 14:34:00,REJETEE: esperance negative decouverte et validation
+B_STOP30,B sortie,ci_tools/ma039_baskets.py,2cf6163e06ca4529,-0.0172,-0.0111,0.791,-73.72,2026-03-26 05:48:00,REJETEE: esperance negative decouverte et validation
+B_STOP80,B sortie,ci_tools/ma039_baskets.py,3dd4f1d9465447f7,-0.0153,-0.0042,0.919,-31.81,2026-03-30 13:39:00,REJETEE: esperance negative decouverte et validation
+B_TEMPO120,B sortie,ci_tools/ma039_baskets.py,2477f8d6983acfa4,-0.0212,-0.0064,0.87,-66.74,2026-03-31 01:13:00,REJETEE: esperance negative decouverte et validation
+B_TEMPO30,B sortie (phase2),ci_tools/ma039_baskets.py,38e63c4bc14b5b4a,-0.0189,-0.005,0.864,-64.1,2026-03-23 06:57:00,REJETEE: esperance negative decouverte et validation
+B_TEMPO60,B sortie (phase2),ci_tools/ma039_baskets.py,aa9a9faea14288d0,-0.0184,-0.0066,0.855,-63.1,2026-03-30 13:30:00,REJETEE: esperance negative decouverte et validation
+D_MAX10J,D rythme,ci_tools/ma039_baskets.py,7ef6d0aeaaaef648,-0.0225,-0.0095,0.83,-35.85,2026-05-20 01:10:00,REJETEE: esperance negative decouverte et validation
+D_SUSP2STOPS,D rythme,ci_tools/ma039_baskets.py,7b1b1bcd5d4f4a60,-0.0173,-0.0096,0.829,-56.11,2026-04-28 11:01:00,REJETEE: esperance negative decouverte et validation
+REF-C,baseline,ci_tools/ma039_baskets.py,5cbcba91ca54f953,-0.0171,-0.0046,0.911,-50.55,2026-04-01 06:39:00,REJETEE: esperance negative decouverte et validation
+V01_STOP40,baseline B,ci_tools/ma039_baskets.py,479b673c73b908f5,-0.0172,-0.0042,0.914,-57.94,2026-03-30 05:03:00,REJETEE: esperance negative decouverte et validation
+V04_CAP8,baseline A,ci_tools/ma039_baskets.py,c40d73f012342e4e,-0.0137,-0.0111,0.821,-45.97,2026-04-02 05:54:00,REJETEE: esperance negative decouverte et validation
+V12_CAP8_STOP40,baseline A+B,ci_tools/ma039_baskets.py,2ec401837fb479d6,-0.0149,-0.004,0.924,-56.34,2026-03-25 03:06:00,REJETEE: esperance negative decouverte et validation

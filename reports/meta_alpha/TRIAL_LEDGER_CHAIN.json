@@ -7570,6 +7570,16 @@
     "protocole": "Rejeu CI memes partitions certifiees janv-sept 2026, memes metriques financieres (esperance USD lot 0,01, PF, stress 1,5bp). La validation juil-sept ayant deja ete lue pour la grille seq614, ces variantes sont EXPLORATOIRES: aucun parametre ne sera ajuste dessus, aucune qualification sans prospective independante (protocole MA-035/037). Criteres d echec inchanges: esperance nette negative en decouverte ou validation, ou ruine simulee a 10000 FCFA."
    },
    "entry_hash": "608b9cc85e16a1535828c0214456aedd786d64d161c7110ccbf60864ea6aff87"
+  },
+  {
+   "seq": 616,
+   "prev_hash": "608b9cc85e16a1535828c0214456aedd786d64d161c7110ccbf60864ea6aff87",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-039-ECONOMIC-ENGINE",
+    "resultats": "Reconciliation close: 4045=3854 profits+185 stops+6 ouverts identifies (latent -2,04 USD); -50,55253 USD confirmes par le calculateur independant n2; identite contrat reverifiee 374/374. Vraie esperance REF-C: -0,0125 USD/panier, PF 0,810. Diagnostic: profondeurs 1-4 +165,18 USD, profondeur 5 -215,74 USD; duree >15min negative. Baseline financiere REF-C/V01/V04/V12 et grille un facteur (familles A exposition, B sorties, D rythme, C sizing): les 17 variantes ont une esperance USD negative en decouverte, en validation ET en mars-septembre, centrale comme en stress 1,5bp. Phase 2 (seq615, exploratoire): cap4, fermetures temporelles 30/60, fermeture au 5e renforcement (la pire: recuperations abandonnees), combinaison: toutes negatives. Ruine simulee a 10000 FCFA pour 17/17 entre le 20 mars et le 20 mai 2026, tous dimensionnements. Conclusion 3 du mandat: aucun moteur economiquement qualifie trouve; aucune promotion; REF-C reste MOTEUR-001 technique a statut economique negatif. Tests 15/15."
+   },
+   "entry_hash": "5c1dd403424c4724d65fed2f404755dab2f395f53a56f6a9b72433dc4eac70b4"
   }
  ]
 }
