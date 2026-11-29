@@ -1,0 +1,22 @@
+{
+ "mission": "MA-021",
+ "conclusion": "A — BACKTEST CONTINU RECEVABLE",
+ "partitions": {
+  "presentes": 66,
+  "sha_conformes": 66,
+  "corpus_total": 348
+ },
+ "fenetre_2026": {
+  "ticks": 16315803,
+  "barres_m1": 54818,
+  "trou_max_sec": 176794.701,
+  "certifiee": true
+ },
+ "backtest_A_bp": 8302.9,
+ "backtest_B_bp": -1579.2,
+ "backtest_C_bp": 5526.2,
+ "backtest_D_bp": 8446.3,
+ "dd_flottant_A_bp": -523.7,
+ "moteur_I": "mecanisme etaye sur une fenetre certifiee; EDGE NON VALIDE (une fenetre, un regime, frequence non fidele au bot, pas de conversion en rendement de compte)",
+ "prochaine_action": "Meme V1 gele sur les periodes certifiees 2010-2019 pour la stabilite inter-regimes."
+}

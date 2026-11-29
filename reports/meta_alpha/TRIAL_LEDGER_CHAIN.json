@@ -7188,6 +7188,16 @@
     "protocole": "Audit physique des 6 datasets Kaggle xauusd-ho-b01..b06 (API authentifiee existante): listing pagine complet, comparaison noms/tailles au manifeste SOURCE_SHA256_66_PARTITIONS.json (66 fichiers, copie versee au checkpoint MA_021), puis telechargement unitaire, SHA-256, suppression immediate, pour les 66 partitions. Lecture PyArrow des partitions 341-343 (couverture 2026-01-05 a 2026-02-27): schema, lignes, bornes, couverture horaire. Si et seulement si la fenetre du backtest est continue (trous = fermetures de marche uniquement), reexecution du candidat V1 gele (seq572, scenarios A-D, memes scripts) sur les barres M1 du corpus certifie. Aucun parametre modifie."
    },
    "entry_hash": "92f51a4981865eeda6f7f6811c36488e2d124f01cc62d9480ddef1159e2c730b"
+  },
+  {
+   "seq": 578,
+   "prev_hash": "92f51a4981865eeda6f7f6811c36488e2d124f01cc62d9480ddef1159e2c730b",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-021-KAGGLE-RECOVERY",
+    "resultats": "Audit physique: 66/66 partitions presentes dans les 6 datasets xauusd-ho, 66/66 SHA-256 conformes au manifeste source, tailles egales. Corpus reuni: 348 partitions exploitables. Janv-fev 2026 certifie continu (16 315 803 ticks, trou max 49h = week-end). Backtest V1 gele reexecute sur corpus certifie: A 1110 paniers +8303bp (positif apres glissement severe), DD flottant mesure -524bp, 7 ouverts latents; B sans renforcement -1579bp (DD -1156bp); C plafonne +5526bp, DD -156bp; D sans filtre 3min +8446bp (filtre sans apport). Candidat ~28 paniers/jour contre ~3 pour le bot: geometrie reproduite, selectivite non. Moteur I: mecanisme etaye sur une fenetre certifiee, EDGE NON VALIDE. Conclusion A: backtest continu recevable."
+   },
+   "entry_hash": "3eb3a086dbb2c2549ca4b2dc9ada1cfe2590f394b2593963aaa70765677aeebe"
   }
  ]
 }

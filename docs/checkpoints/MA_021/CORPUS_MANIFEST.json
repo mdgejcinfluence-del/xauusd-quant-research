@@ -1,0 +1,7 @@
+{
+ "partitions_historiques_verifiees": 282,
+ "partitions_ho_verifiees_sha256": 66,
+ "total": 348,
+ "manifeste_source": "SOURCE_SHA256_66_PARTITIONS.json (copie au checkpoint)",
+ "verification": "SOURCE_SHA256_VERIFICATION.csv"
+}
