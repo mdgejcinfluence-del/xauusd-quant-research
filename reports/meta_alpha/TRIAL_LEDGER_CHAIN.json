@@ -7258,6 +7258,16 @@
     "resultats": "Attribution de REF-C sur mars-septembre certifies: REF-CAP (plafond seul) +8820bp, DD -704bp (queue NON reduite); REF-STOP (stop -60bp seul) +18155bp, DD -136bp, 112 stops — la protection de REF-C vient du stop, qui libere aussi l emplacement unique (3892 paniers contre 3008). Anatomie pre-entree des paniers REF-A dangereux (flottant <-100bp, n=40): volatilite 60min mediane 5,95 contre 4,30bp et retournement 3min +8,8 contre +3,4bp chez les normaux — le danger a des antecedents observables (descriptif, meme echantillon, non valide comme filtre). Selection du bot toujours NON IDENTIFIEE; references gelees intactes."
    },
    "entry_hash": "a7737a84a994ee524ab8211b9c007858371da7149a4acb9652fec8b9e2db5297"
+  },
+  {
+   "seq": 585,
+   "prev_hash": "a7737a84a994ee524ab8211b9c007858371da7149a4acb9652fec8b9e2db5297",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-025-STOP-VOLSEL",
+    "protocole": "References gelees intactes. Methode gelee avant ouverture de janvier-fevrier: (1) contrefactuels des paniers stoppes REF-STOP mars-septembre (excursion ulterieure et recuperation eventuelle du prix apres le stop, trajectoires hypothetiques separees des resultats realises); (2) regle SEL-VOL1: seuil de volatilite 60min egal au 75e percentile des vol60 des entrees REF-A de mars-septembre UNIQUEMENT, entree refusee si vol60 superieure au seuil, appliquee a la mecanique REF-A sans autre changement; (3) validation historique retrospective inversee sur janvier-fevrier 2026 certifies: REF-A, REF-STOP et SEL-VOL1 compares sur les memes barres; aucun recalage apres lecture. Partitions 341-348 SHA re-verifies."
+   },
+   "entry_hash": "c95e4a52f50dbe1b884afd73321cf997065232302ddb1946cbce086449e9cade"
   }
  ]
 }
