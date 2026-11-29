@@ -7248,6 +7248,16 @@
     "protocole": "Perimetre 2026 uniquement, references gelees intactes. Sur les memes barres certifiees mars-septembre 2026 (partitions 343-348, SHA re-verifies): variantes DIAGNOSTIQUES nouvelles REF-CAP (plafond 5 positions, aucun stop) et REF-STOP (stop panier -60bp, max 14 positions), comparees a REF-A et REF-C deja mesures; elles ne remplacent aucune reference. Pour chaque panier REF-A: caracteristiques pre-entree (repli signe 30min, retournement 3min, volatilite 60min, distance SMA60) calculees a la cloture d entree, passe uniquement; comparaison des groupes paniers dangereux (flottant < -100bp), normaux et tres remunerateurs, afin de tester si le danger est identifiable AVANT l entree."
    },
    "entry_hash": "99747b9d682284dcae49e1085dfe765c2ad14d53e6070143174d6d2869a204f6"
+  },
+  {
+   "seq": 584,
+   "prev_hash": "99747b9d682284dcae49e1085dfe765c2ad14d53e6070143174d6d2869a204f6",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-024-SELECTION-DIAG",
+    "resultats": "Attribution de REF-C sur mars-septembre certifies: REF-CAP (plafond seul) +8820bp, DD -704bp (queue NON reduite); REF-STOP (stop -60bp seul) +18155bp, DD -136bp, 112 stops — la protection de REF-C vient du stop, qui libere aussi l emplacement unique (3892 paniers contre 3008). Anatomie pre-entree des paniers REF-A dangereux (flottant <-100bp, n=40): volatilite 60min mediane 5,95 contre 4,30bp et retournement 3min +8,8 contre +3,4bp chez les normaux — le danger a des antecedents observables (descriptif, meme echantillon, non valide comme filtre). Selection du bot toujours NON IDENTIFIEE; references gelees intactes."
+   },
+   "entry_hash": "a7737a84a994ee524ab8211b9c007858371da7149a4acb9652fec8b9e2db5297"
   }
  ]
 }

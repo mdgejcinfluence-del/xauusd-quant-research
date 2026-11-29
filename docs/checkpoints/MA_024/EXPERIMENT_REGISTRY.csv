@@ -1,0 +1,6 @@
+id,experience,periode,statut,resultat_bp,dd_bp
+REF-A,reference gelee rejouee (MA-023),2026-03/09,REFERENCE,+15308,-663
+REF-C,reference gelee rejouee (MA-023),2026-03/09,REFERENCE,+14058,-136
+REF-CAP,plafond 5 seul (diagnostic),2026-03/09,DIAGNOSTIC,+8820,-704
+REF-STOP,stop -60bp seul (diagnostic),2026-03/09,DIAGNOSTIC,+18155,-136
+ANAT-DANGER,caracteristiques pre-entree des paniers dangereux,2026-03/09,DESCRIPTIF (a valider hors echantillon),vol60 et ret3 eleves,n=40
