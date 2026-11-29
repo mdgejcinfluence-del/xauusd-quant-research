@@ -1,0 +1,63 @@
+{
+ "episodes_detectes": 4,
+ "episodes": [
+  [
+   "2026-10-21 15:22:00",
+   "2026-11-20 03:45:00",
+   -252.9
+  ],
+  [
+   "2026-11-20 17:16:00",
+   "2026-11-23 09:54:00",
+   285.7
+  ],
+  [
+   "2026-11-25 15:14:00",
+   "2026-11-26 00:59:00",
+   330.9
+  ],
+  [
+   "2026-11-26 18:00:00",
+   "2026-11-27 09:55:00",
+   253.7
+  ]
+ ],
+ "moteurs": {
+  "REF-C": {
+   "paniers": 269,
+   "pnl": 1180.8,
+   "dd": -86.8,
+   "dangereux": 0,
+   "ouverts": 15,
+   "positions": 517,
+   "pnl_net_couts": 405.3,
+   "stops": 7,
+   "paniers_en_episode": 75,
+   "pnl_en_episode": 442.2
+  },
+  "V04": {
+   "paniers": 250,
+   "pnl": 1226.2,
+   "dd": -75.3,
+   "dangereux": 0,
+   "ouverts": 15,
+   "positions": 521,
+   "pnl_net_couts": 444.7,
+   "stops": 5,
+   "paniers_en_episode": 68,
+   "pnl_en_episode": 402.0
+  },
+  "V12": {
+   "paniers": 283,
+   "pnl": 1155.4,
+   "dd": -75.3,
+   "dangereux": 0,
+   "ouverts": 15,
+   "positions": 561,
+   "pnl_net_couts": 313.9,
+   "stops": 12,
+   "paniers_en_episode": 75,
+   "pnl_en_episode": 475.2
+  }
+ }
+}
