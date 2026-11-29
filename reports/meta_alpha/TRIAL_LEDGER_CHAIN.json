@@ -7388,6 +7388,26 @@
     "resultats": "Les +2300% annonces: REPORTED PERFORMANCE — NOT INDEPENDENTLY VERIFIED (aucune source avril-septembre). Fenetre verifiee du releve (30 sept-27 nov): depots 11150 USC, P/L +7323,59 USC = +65,7% brut, +51,6% net des frais hebdo — pas 2300%. Ecart explique en partie: bp a lot fixe (REF-C) contre rendement de compte; dimensionnement du trader proportionnel au capital (lot median 0,08 oct -> 0,18 nov apres depot), absent de REF-C; selectivite toujours non identifiee. Decision A+D+E: REF-C conserve MOTEUR-001, identification TRADER_003 closee sauf preuve nouvelle, recherche transferee aux nouveaux moteurs; variante REF-C rejetee."
    },
    "entry_hash": "f2ad0a2aa18c57d39bb70cc836231501bceb18b5616c369ded392c792929ecbc"
+  },
+  {
+   "seq": 598,
+   "prev_hash": "f2ad0a2aa18c57d39bb70cc836231501bceb18b5616c369ded392c792929ecbc",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-031-HFM-REOPENING",
+    "protocole": "Reouverture justifiee par preuve nouvelle: page HFM du fournisseur 99005018 (iroharo) fournie par le fondateur. Extraction directe du HTML, empreinte SHA-256, recomposition independante des gains mensuels avril-novembre; analyse des swaps depuis la colonne swap du releve certifie (30 sept-27 nov uniquement, aucune extrapolation a avril-aout); aucune modification de REF-C; aucun parametre broker invente; MA-030 conserve et revise explicitement, pas ecrase."
+   },
+   "entry_hash": "5a2a3d9fbb6df095e6934083b73da3ee5206ca1e74191d0257406319b003c827"
+  },
+  {
+   "seq": 599,
+   "prev_hash": "5a2a3d9fbb6df095e6934083b73da3ee5206ca1e74191d0257406319b003c827",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-031-HFM-REOPENING",
+    "resultats": "Preuve HFM verifiee: recomposition des mensuels avril-novembre = +2373,25% (YEAR affiche; ecart 0,09pt = arrondis). Identite comptable exacte: 110000 + 191632 - 201632 = 100000 JPY. MA-030 revise sur la verifiabilite, sans reecriture. Swaps: 0,00 sur 374/374 trades du releve (detentions <1 jour, moyenne 1,68h) — hypothese swaps REJETEE sur la fenetre observee, avril-aout non identifiable. Nouvel ecart mesure: duree moyenne fournisseur 2h24 contre ~20min REF-C. Dimensionnement proportionnel confirme a l echelle fournisseur (copie Proportional, levier 1:200). Decision CAS B: aucun REF-C-V2 gele, REF-C conservee niveau 2."
+   },
+   "entry_hash": "0ebea8dfbab48c22e122f8daf5884df611efbbf698abd15ba6dcd960271edd7a"
   }
  ]
 }

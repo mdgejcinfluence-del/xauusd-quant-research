@@ -1,0 +1,6 @@
+hypothese,test,resultat,confiance
+Composition mensuelle HFM,produit des facteurs mensuels,"+2 373,25% = YEAR affiche",ETABLI
+Swaps explicatifs,colonne swap du releve certifie,"0,00 sur 374 trades",REJETEE (fenetre observee)
+Dimensionnement proportionnel,HFM + lots du releve,"copie Proportional, bascule apres depots",FORTEMENT SOUTENU
+Selectivite = rendement,comparaison septembre,"fournisseur -1,16% vs REF-C positif",NON IDENTIFIABLE
+Duree de portage differente,durees moyennes affichees/mesurees,2h24 contre ~20min,"MESURE (ecart etabli, role a tester)"
