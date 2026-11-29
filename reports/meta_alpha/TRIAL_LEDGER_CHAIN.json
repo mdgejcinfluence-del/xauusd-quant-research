@@ -7488,6 +7488,26 @@
     "resultats": "Attribution: entrees identiques a 92% entre REF-C/V04/V12; paniers profonds perdants (V12 -6265bp, V04 -8815bp); sur 5105 ouvertures communes le stop -40 coute 3718bp de recuperations tout en reduisant la perte profonde de ~2550bp; total janvier-septembre V12 (+21698) inferieur a V04 (+23690): avantage concentre sur juillet-septembre, inverse sur janvier-juin. Avantage = architecture d exposition et decalage de trajectoire, avec un noyau reel de controle du risque. Dispositif prospectif gele (ci_tools/ma035_prospective.py, refuse les partitions pre-octobre) en attente de donnees certifiees. Promotion refusee; REF-C MOTEUR-001."
    },
    "entry_hash": "502deb52dee08b8c8d1bd18badd790ea1932ee1fd7c5d41dd8ae02eb3579994e"
+  },
+  {
+   "seq": 608,
+   "prev_hash": "502deb52dee08b8c8d1bd18badd790ea1932ee1fd7c5d41dd8ae02eb3579994e",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-036-PROSPECTIVE",
+    "protocole": "Configurations gelees REF-C (5/-60), V04 (8/-60), V12 (8/-40) sans aucune modification. Evaluation sur les 11 journees Dukascopy octobre-novembre 2026 presentes au depot: donnees posterieures aux fenetres de selection (janv-sept) et jamais utilisees pour choisir ces variantes (elles ont servi a l alignement des prix du trader, usage distinct declare). Qualification honnete: evaluation retrospective sur fenetre non utilisee pour la selection, couverture partielle — pas une validation prospective sur partitions certifiees. Censure des trous >10min conservee."
+   },
+   "entry_hash": "8419da3e82847632501acfef21547c7768b158daba52d7ebb90ddaf312391f00"
+  },
+  {
+   "seq": 609,
+   "prev_hash": "8419da3e82847632501acfef21547c7768b158daba52d7ebb90ddaf312391f00",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-036-PROSPECTIVE",
+    "resultats": "Evaluation sur 11 journees Dukascopy oct-nov (jamais utilisees pour selectionner les variantes, couverture partielle): REF-C +1027bp, V04 +1060bp, V12 +989bp (net apres slippage: V04 477, REF-C 445, V12 346) — moteurs indiscernables, zero panier dangereux partout, aucun episode de derive pour solliciter les mecanismes differenciants. Avantages de MA-033/034 non reproduits sur cette fenetre sans etre refutes. Aucune promotion; dispositif pret pour une couverture certifiee plus complete."
+   },
+   "entry_hash": "c4138e798a7cff11896baf9e90c2fbf8b28dd4ed7aeae680bb5db7fae0c450fb"
   }
  ]
 }
