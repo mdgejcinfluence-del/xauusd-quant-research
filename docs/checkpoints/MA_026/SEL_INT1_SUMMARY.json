@@ -1,0 +1,22 @@
+{
+ "seuil_vol60_bp": 5.926669950616576,
+ "seuil_ret3_signe_bp": 7.222589446081173,
+ "jan_fev": {
+  "paniers": 958,
+  "ouverts": 7,
+  "pnl_total_bp": 6616.692199755608,
+  "dd_flottant_min_bp": -507.1570963316341,
+  "dangereux_moins100": 13,
+  "positions_totales": 2162,
+  "entrees_refusees": 576
+ },
+ "mars_sept_descriptif": {
+  "paniers": 2959,
+  "ouverts": 37,
+  "pnl_total_bp": 15204.517033984135,
+  "dd_flottant_min_bp": -663.0480733762445,
+  "dangereux_moins100": 30,
+  "positions_totales": 6741,
+  "entrees_refusees": 841
+ }
+}
