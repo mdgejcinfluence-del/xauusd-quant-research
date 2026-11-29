@@ -1,0 +1,46 @@
+{
+ "REF-CAP": {
+  "paniers": 2660,
+  "fermes": 2593,
+  "ouverts": 67,
+  "pnl_total_bp": 8820.143651423625,
+  "dd_flottant_min_bp": -704.4582081795525,
+  "stops": 0,
+  "positions_totales": 5269
+ },
+ "REF-STOP": {
+  "paniers": 3892,
+  "fermes": 3886,
+  "ouverts": 6,
+  "pnl_total_bp": 18154.818404291735,
+  "dd_flottant_min_bp": -136.1696510037147,
+  "stops": 112,
+  "positions_totales": 8514
+ },
+ "groupes_REF_A": {
+  "dangereux_dd<-100": {
+   "n": 40,
+   "ret30_signe": -23.413155274735754,
+   "ret3_signe": 8.839759924715862,
+   "vol60_bp": 5.954820491107717,
+   "dist_sma60_signee": -15.115568925842538,
+   "n_positions": 14.0
+  },
+  "normaux": {
+   "n": 2955,
+   "ret30_signe": -21.138030651619566,
+   "ret3_signe": 3.3871204743962657,
+   "vol60_bp": 4.302600595052292,
+   "dist_sma60_signee": -12.837899063083968,
+   "n_positions": 1.0
+  },
+  "ouverts": {
+   "n": 41,
+   "ret30_signe": -20.475892298057463,
+   "ret3_signe": 4.5846559292983535,
+   "vol60_bp": 4.39120481914664,
+   "dist_sma60_signee": -11.074373886780231,
+   "n_positions": 14.0
+  }
+ }
+}
