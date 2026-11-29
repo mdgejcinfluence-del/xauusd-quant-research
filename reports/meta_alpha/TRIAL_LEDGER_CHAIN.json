@@ -7178,6 +7178,16 @@
     "resultats": "Anatomie contrastive des 28 entrees alignees contre 140 faux jumeaux apparies (5 par entree, meme fenetre, 10 variables T0 standardisees): 15/28 entrees ont un jumeau a moins d un ecart standardise sans aucune entree. Test apparie des trajectoires T-30..T0: duree en zone extreme 0,54, franchissements 0,50, temps depuis premier contact 0,37, repli minimal 0,50, meilleur retournement passe 0,39 — aucune signature de sequence/memoire/compteur; seule la force du retournement 3min A T0 ressort (0,79, circularite partielle signalee). Familles memoire, compteur, verrou de regime et trajectoire suffisante eliminees aux tests; etat interne COMPATIBLE mais NON DEMONTRE. Resultat C: limite d identification demontree et quantifiee. Moteur I: edge non valide, backtest 2026 inchange."
    },
    "entry_hash": "6f4c515606ac89aff914a65175afcc318fc0f83870a8a40651dc08fc922ef975"
+  },
+  {
+   "seq": 577,
+   "prev_hash": "6f4c515606ac89aff914a65175afcc318fc0f83870a8a40651dc08fc922ef975",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-021-KAGGLE-RECOVERY",
+    "protocole": "Audit physique des 6 datasets Kaggle xauusd-ho-b01..b06 (API authentifiee existante): listing pagine complet, comparaison noms/tailles au manifeste SOURCE_SHA256_66_PARTITIONS.json (66 fichiers, copie versee au checkpoint MA_021), puis telechargement unitaire, SHA-256, suppression immediate, pour les 66 partitions. Lecture PyArrow des partitions 341-343 (couverture 2026-01-05 a 2026-02-27): schema, lignes, bornes, couverture horaire. Si et seulement si la fenetre du backtest est continue (trous = fermetures de marche uniquement), reexecution du candidat V1 gele (seq572, scenarios A-D, memes scripts) sur les barres M1 du corpus certifie. Aucun parametre modifie."
+   },
+   "entry_hash": "92f51a4981865eeda6f7f6811c36488e2d124f01cc62d9480ddef1159e2c730b"
   }
  ]
 }
