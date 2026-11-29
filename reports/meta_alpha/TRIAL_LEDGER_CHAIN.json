@@ -7518,6 +7518,16 @@
     "protocole": "Moteurs geles. Definition d episode de derive fixee AVANT examen des resultats moteurs: fenetre glissante de 8h sur mid M1, deplacement signe >= 250bp en valeur absolue, retracement contraire maximal <= 90bp pendant la fenetre, couverture M1 >= 90% de la fenetre. Collecte sequentielle Dukascopy des jours manquants 9-31 octobre 2026 (bloc contigu choisi par le calendrier, pas par les prix), puis detection des episodes et comparaison des trois moteurs sur l ensemble des journees disponibles, episodes analyses separement. Aucune optimisation."
    },
    "entry_hash": "574b3a4faa8e599c11713f45e322ce9c4c424e2889cf12d84f13809fbb00b19e"
+  },
+  {
+   "seq": 611,
+   "prev_hash": "574b3a4faa8e599c11713f45e322ce9c4c424e2889cf12d84f13809fbb00b19e",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-037-PROSPECTIVE-CONT",
+    "resultats": "Collecte CI octobre reussie apres correction de la cause racine (permissions contents: write absente, 3 runs perdus documentes): 22 journees partielles au total. Moteurs toujours indiscernables: REF-C +1181bp, V04 +1226bp, V12 +1155bp; net V04 445 > REF-C 405 > V12 314; zero panier dangereux. Episodes de derive detectes par la definition gelee mais contamines par la concatenation de journees discontinues (premier episode artificiellement etendu sur les trous). Criteres de suffisance NON atteints (60 jours complets ou episode propre). REF-C MOTEUR-001, aucune promotion."
+   },
+   "entry_hash": "0061812492c8b6dddeaeb5d4cdfcda92321e4a5269129f566fc5434a1d2e5490"
   }
  ]
 }
