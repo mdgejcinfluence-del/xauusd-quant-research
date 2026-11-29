@@ -1,0 +1,13 @@
+id,mecanisme,decouverte_pnl_bp,decouverte_dd_bp,validation_pnl_bp,validation_dd_bp,validation_net_1.5bp_bp,decision
+V00_REF-C,un facteur vs REF-C,14580.5,-155.7,4951.2,-102.1,791.7,voir FINAL_RANKING
+V01_STOP40,un facteur vs REF-C,13719.4,-155.7,5485.8,-76.3,882.3,voir FINAL_RANKING
+V02_STOP80,un facteur vs REF-C,13564.5,-155.7,4491.0,-102.1,540.0,voir FINAL_RANKING
+V03_CAP3,un facteur vs REF-C,7569.5,-170.8,3174.1,-119.9,-346.4,voir FINAL_RANKING
+V04_CAP8,un facteur vs REF-C,17951.8,-155.7,5737.8,-102.1,1245.3,voir FINAL_RANKING
+V05_CIBLE5,un facteur vs REF-C,15120.5,-155.7,4766.9,-102.1,890.9,voir FINAL_RANKING
+V06_CIBLE7,un facteur vs REF-C,15855.6,-155.7,4198.7,-184.2,615.2,voir FINAL_RANKING
+V07_PAS5,un facteur vs REF-C,13405.5,-155.7,4848.7,-152.8,-45.8,voir FINAL_RANKING
+V08_PAS12,un facteur vs REF-C,14894.0,-155.7,4472.1,-95.5,1080.6,voir FINAL_RANKING
+V09_REPLI25,un facteur vs REF-C,10942.8,-155.7,2679.3,-101.2,339.3,voir FINAL_RANKING
+V10_REPLI40,un facteur vs REF-C,5950.2,-136.2,1183.4,-76.3,308.9,voir FINAL_RANKING
+V11_SANS_STOP,un facteur vs REF-C,8246.3,-1134.5,2713.1,-399.4,-337.9,voir FINAL_RANKING

@@ -7438,6 +7438,16 @@
     "protocole": "REF-C intacte. Grille gelee de 12 variantes a un facteur (stop -40/-80, plafond 3/8, cible 5/7bp, pas 5/12bp, seuil repli 25/40bp, sans stop) autour de REF-C, moteur rapide verifie contre la baseline (mars-septembre doit reproduire +14058bp). Decouverte: janvier-juin 2026; classement sur decouverte uniquement; validation chronologique juillet-septembre jamais utilisee pour choisir. Metriques: PnL, pire flottant, paniers dangereux, ouverts, apres slippage 1,5bp/position. Aucune promotion sans superiorite en validation; nombre total d experiences declare."
    },
    "entry_hash": "53299d9ffd5b372b85eaf566910e05f1f0a7dc410cc050cb28142e0ea4d2222d"
+  },
+  {
+   "seq": 603,
+   "prev_hash": "53299d9ffd5b372b85eaf566910e05f1f0a7dc410cc050cb28142e0ea4d2222d",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-033-OPTIMIZATION",
+    "resultats": "Campagne 12 variantes (moteur verifie, baseline REF-C reproduite a +14058bp): decouverte jan-juin, validation chronologique juil-sept. V04_CAP8: validation +5738bp (+16% vs REF-C +4951), meilleur net apres slippage, pire flottant egal -102bp mais exposition superieure. V01_STOP40: +5486bp, DD -76bp, 0 dangereux en validation. Selectivite par amplitude refutee (V09/V10 dominees), cible 7 fragile, pas 5 destructeur apres couts, sans stop effondre. Aucune promotion: pente du plafond possiblement liee au regime, capital de V04 non caracterise, pas de fenetre prospective. REF-C reste la reference; V04/V01 candidats en experimentation."
+   },
+   "entry_hash": "438f79a073b3bc4be7e08db361aa108dc688ecf0396452e99520fcfddfbc92e8"
   }
  ]
 }
