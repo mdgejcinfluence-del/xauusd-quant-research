@@ -13,11 +13,12 @@ jobs:
         with: { ref: arena/afe12737-xauusd-quant-research }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
-      - run: pip install -q pandas numpy pyarrow kaggle
+      - run: pip install -q pandas numpy pyarrow kaggle six
       - name: Rejeu REF-C avec prix des paniers
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
         run: python3 ci_tools/ma038_baskets.py
       - name: Commit (toujours)
         if: always()
