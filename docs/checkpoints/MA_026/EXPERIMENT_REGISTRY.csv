@@ -1,0 +1,3 @@
+id,experience,decouverte,validation,statut,resultat_validation_bp,dd_validation_bp
+SEL-INT1,"REF-A refuse si vol60>5,93 ET ret3 signe>7,22",2026-03/09,2026-01/02 retrospective inversee,"NON PROMUE: compromis meilleur que SEL-VOL1, reduction du danger faible hors echantillon",+6617,-507
+SEL-VOL1,"REF-A refuse si vol60>5,93",2026-03/09,2026-01/02,NON PROMUE (MA-025),+3573,-109

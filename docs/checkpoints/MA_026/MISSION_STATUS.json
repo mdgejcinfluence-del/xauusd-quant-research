@@ -1,0 +1,16 @@
+{
+ "mission": "MA-026",
+ "statut": "TERMINEE",
+ "phases": {
+  "0": "faite",
+  "1": "faite (synthese mesuree)",
+  "2": "faite",
+  "3": "faite",
+  "4": "limite d identification confirmee",
+  "5": "1 experience sur 3 consommee, SEL-INT1 non promue",
+  "6": "faite",
+  "7": "decision presentee au fondateur"
+ },
+ "references_intactes": true,
+ "main": "98bfd359"
+}
