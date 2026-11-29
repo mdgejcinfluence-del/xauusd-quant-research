@@ -1,0 +1,30 @@
+{
+ "entrees_totales": 28,
+ "test_apparie_trajectoires": {
+  "duree_zone_extreme_min": {
+   "n_paires": 28,
+   "part_entrees_plus_extremes": 0.5357142857142857
+  },
+  "meilleur_retournement_3min_10min_bp": {
+   "n_paires": 28,
+   "part_entrees_plus_extremes": 0.39285714285714285
+  },
+  "nb_franchissements_zone": {
+   "n_paires": 28,
+   "part_entrees_plus_extremes": 0.5
+  },
+  "repli_min_30min_bp": {
+   "n_paires": 28,
+   "part_entrees_plus_extremes": 0.5
+  },
+  "ret3_actuel_bp": {
+   "n_paires": 28,
+   "part_entrees_plus_extremes": 0.7857142857142857
+  },
+  "temps_depuis_premier_contact_min": {
+   "n_paires": 27,
+   "part_entrees_plus_extremes": 0.37037037037037035
+  }
+ },
+ "lecture": "part ~0,5 = la trajectoire ne distingue pas l entree de ses jumeaux T0; nettement >0,5 = signature de sequence"
+}

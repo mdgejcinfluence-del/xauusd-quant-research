@@ -1,0 +1,9 @@
+hypothese,preuves,contre_preuves,statut
+Memoire/rearmement (duree et contacts en zone extreme),composantes T0 reelles,"test apparie 0,37-0,54 sur jumeaux",NON DISCRIMINANT
+Compteur d occurrences (franchissements),rarete des activations,"test apparie 0,50",NON DISCRIMINANT
+Transition d etat par la trajectoire T-30..T0,sequence repli puis retournement observee,trajectoires des jumeaux identiques sauf T0,REJETEE comme suffisante
+Force instantanee du retournement 3min a T0,"0,79 au test apparie; MA-016/017/018",circularite partielle; insuffisante seule (precision ~2%),FORTEMENT SOUTENUE (composante)
+"Verrou de regime (volatilite, spread)",—,"discrimination ~0,5 (MA-017)",REJETE comme discriminant
+Flux de prix du broker different,"ecarts medians 0,1-0,6bp (MA-019)",amplitudes 10-30bp,REJETEE comme explication principale
+Etat interne non observable (parametre/compteur interne au programme),selectivite residuelle apres elimination des familles testees,aucune signature directe,"COMPATIBLE, NON DEMONTRE"
+Sous-familles d entrees (chute rapide vs derive lente),amplitudes differentes entre fenetres,n=28 insuffisant,PARTIELLEMENT IDENTIFIE

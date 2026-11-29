@@ -1,0 +1,17 @@
+{
+ "mission": "MA-020",
+ "resultat": "C — LIMITE D IDENTIFICATION DEMONTREE ET QUANTIFIEE",
+ "entrees_analysees": 28,
+ "jumeaux_apparies": 140,
+ "entrees_avec_jumeau_proche": 15,
+ "familles_eliminees": [
+  "memoire/rearmement (tests)",
+  "compteur de franchissements",
+  "verrou de regime",
+  "trajectoire comme condition suffisante",
+  "flux broker (MA-019)"
+ ],
+ "composante_forte": "force instantanee du retournement 3min a T0 (test apparie 0,79, circularite partielle signalee)",
+ "moteur_I": "limite confirmee; edge NON VALIDE; backtest 2026 NON CONCLUANT inchange",
+ "prochaine_action": "Aucune sur ce corpus (surapprentissage garanti). Reprise uniquement sur information nouvelle: parametres/journal de l EA, ticks natifs du broker, ou fenetre alignee massive supplementaire."
+}

@@ -7158,6 +7158,26 @@
     "resultats": "Backtest execute sur fragments Dukascopy 5-23 janv 2026 (82/456 heures livrees par le flux, 15 jours partiels; regles gelees seq572, censure sur trous seq573). Scenario A: 104 paniers, 89 fermes, +428,6bp cumules sur fragments (+125,6 apres glissement -1,5bp/position); B sans renforcement negatif (-165,7); C plafonne proche de A; D sans filtre 3min proche de A (filtre sans apport mesurable sur fragments). Fermes positifs par construction (sortie sur objectif): tautologie assumee. Queue tronquee par les trous: risque maximal non mesurable. Verdict Moteur I: candidat NON VALIDE, backtest NON CONCLUANT faute de periode 2026 continue certifiee. Aucun deploiement."
    },
    "entry_hash": "0ad615dea2936bba52ce6b04240c2a9cadf2440171f955e8835820c8cf60f9d0"
+  },
+  {
+   "seq": 575,
+   "prev_hash": "0ad615dea2936bba52ce6b04240c2a9cadf2440171f955e8835820c8cf60f9d0",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-020-FORENSIC-ENTRY",
+    "protocole": "Anatomie contrastive sur les 28 entrees alignees des deux fenetres (registres MA-017/018, criteres inchanges). Pour chaque entree: 5 faux jumeaux = plus proches voisins parmi les non-entrees de la meme fenetre, distance euclidienne sur les 10 variables T0 standardisees (mediane/IQR des non-entrees), exclusion +-30min autour de l entree. Puis variables de TRAJECTOIRE T-30 a T0 calculees pour l entree et ses jumeaux: duree en zone extreme RSI (extremite>10) sur 30min, nombre de franchissements, temps depuis le premier franchissement (60min), extremum du repli signe sur 30min, meilleur retournement 3min sur 10min, distance parcourue depuis l extreme 60min. Test apparie: part des entrees plus extremes que la mediane de leurs jumeaux, par variable; aucune regle complexe, pas de seuils optimises. Familles d entrees: description par amplitude de repli et volatilite, sans clustering force."
+   },
+   "entry_hash": "e8a8a050fc5f3fb940dd320e3320d7fcaf0c8babecc5487eba6692fe51518144"
+  },
+  {
+   "seq": 576,
+   "prev_hash": "e8a8a050fc5f3fb940dd320e3320d7fcaf0c8babecc5487eba6692fe51518144",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-020-FORENSIC-ENTRY",
+    "resultats": "Anatomie contrastive des 28 entrees alignees contre 140 faux jumeaux apparies (5 par entree, meme fenetre, 10 variables T0 standardisees): 15/28 entrees ont un jumeau a moins d un ecart standardise sans aucune entree. Test apparie des trajectoires T-30..T0: duree en zone extreme 0,54, franchissements 0,50, temps depuis premier contact 0,37, repli minimal 0,50, meilleur retournement passe 0,39 — aucune signature de sequence/memoire/compteur; seule la force du retournement 3min A T0 ressort (0,79, circularite partielle signalee). Familles memoire, compteur, verrou de regime et trajectoire suffisante eliminees aux tests; etat interne COMPATIBLE mais NON DEMONTRE. Resultat C: limite d identification demontree et quantifiee. Moteur I: edge non valide, backtest 2026 inchange."
+   },
+   "entry_hash": "6f4c515606ac89aff914a65175afcc318fc0f83870a8a40651dc08fc922ef975"
   }
  ]
 }
