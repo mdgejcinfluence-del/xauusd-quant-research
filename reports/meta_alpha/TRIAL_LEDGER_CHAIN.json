@@ -7338,6 +7338,16 @@
     "protocole": "REF-C inchangee. Second moteur independant ecrit sans importer la fonction de decision d origine (implementation vectorielle/etats explicites); comparaison decision par decision sur les memes barres certifiees mars-septembre 2026 (partitions 343-348, SHA re-verifies): horodatages, sens, nombre de positions, prix moyen implicite via PnL, liquidations, stops, ouverts. Toute divergence classee, aucune correction silencieuse. Analyses stop/plafond/couts/robustesse depuis les artefacts committes; capital et marge uniquement en scenarios hypothetiques etiquetes (parametres broker de REF-C indisponibles)."
    },
    "entry_hash": "5ba67d61f9ae632a000579406d68697dbde675633eb87ea67b747a8390ec740c"
+  },
+  {
+   "seq": 593,
+   "prev_hash": "5ba67d61f9ae632a000579406d68697dbde675633eb87ea67b747a8390ec740c",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-028-QUALIFICATION",
+    "resultats": "Second moteur independant (aucune fonction de decision partagee) compare decision par decision sur mars-septembre certifies: 4045/4045 paniers concordants, 0 divergence, PnL identique 14057,5bp, pire flottant identique -136,2bp. Ecart stop mesure: pire perte realisee -138,8bp malgre le seuil -60bp (franchissement entre clotures). Concentration faible (top-10 paniers = 3% du profit). Aucune fenetre 2026 vierge pour une validation independante nouvelle: non inventee. Capital/marge non modelisables faute de parametres. Qualification: NIVEAU 2 TECHNIQUEMENT QUALIFIEE; niveaux 3-4 non attribues; aucun trading reel autorise."
+   },
+   "entry_hash": "36b8bff473db0c060f61b2df1724ccf1132acb5d6c1411b3ea177ed0f796b9e0"
   }
  ]
 }
