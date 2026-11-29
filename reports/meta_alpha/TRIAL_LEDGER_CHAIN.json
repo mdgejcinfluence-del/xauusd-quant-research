@@ -7448,6 +7448,16 @@
     "resultats": "Campagne 12 variantes (moteur verifie, baseline REF-C reproduite a +14058bp): decouverte jan-juin, validation chronologique juil-sept. V04_CAP8: validation +5738bp (+16% vs REF-C +4951), meilleur net apres slippage, pire flottant egal -102bp mais exposition superieure. V01_STOP40: +5486bp, DD -76bp, 0 dangereux en validation. Selectivite par amplitude refutee (V09/V10 dominees), cible 7 fragile, pas 5 destructeur apres couts, sans stop effondre. Aucune promotion: pente du plafond possiblement liee au regime, capital de V04 non caracterise, pas de fenetre prospective. REF-C reste la reference; V04/V01 candidats en experimentation."
    },
    "entry_hash": "438f79a073b3bc4be7e08db361aa108dc688ecf0396452e99520fcfddfbc92e8"
+  },
+  {
+   "seq": 604,
+   "prev_hash": "438f79a073b3bc4be7e08db361aa108dc688ecf0396452e99520fcfddfbc92e8",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-034-COMBINED",
+    "protocole": "Definitions gelees: V12_COMBO = plafond 8 + stop -40bp; V13_V04_SUSPENSION = V04 + suspension des nouvelles entrees apres 2 paniers stoppes dans la meme journee UTC; V14_STOP_ADAPTATIF = plafond 5, stop -40bp si vol60 a l entree <= 5,93bp sinon -80bp. Memes barres certifiees, decouverte janvier-juin, validation juillet-septembre (deja utilisee en MA-033 pour evaluer, jamais pour choisir ces definitions). REF-C intacte."
+   },
+   "entry_hash": "69c4cc42db7fc922d7f73c56a1ca05825a8764c7d6afa66534f47a20ba2e6a5a"
   }
  ]
 }
