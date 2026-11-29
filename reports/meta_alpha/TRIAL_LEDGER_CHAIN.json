@@ -7428,6 +7428,16 @@
     "resultats": "Correction d unites: a paniers compares, duree mediane identique (7min) chez le trader et REF-C; l ecart de duree est dans la queue (moyennes 39 contre 20min), pas dans le panier typique — la comparaison 2h24 contre 20min de MA-031 melangeait trade et panier. Decomposition: l ecart d affichage est largement arithmetique (composition mensuelle verifiee x dimensionnement proportionnel); la selectivite reste un ecart mesure mais un mecanisme NON IDENTIFIABLE, les desseins appariés etant epuises depuis MA-020 (non repetes). Aucune variante creee; REF-C conservee niveau 2."
    },
    "entry_hash": "549ca38daef79a647453f1ea24b98290023118b9b29d87dba65a0e237a652e65"
+  },
+  {
+   "seq": 602,
+   "prev_hash": "549ca38daef79a647453f1ea24b98290023118b9b29d87dba65a0e237a652e65",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-033-OPTIMIZATION",
+    "protocole": "REF-C intacte. Grille gelee de 12 variantes a un facteur (stop -40/-80, plafond 3/8, cible 5/7bp, pas 5/12bp, seuil repli 25/40bp, sans stop) autour de REF-C, moteur rapide verifie contre la baseline (mars-septembre doit reproduire +14058bp). Decouverte: janvier-juin 2026; classement sur decouverte uniquement; validation chronologique juillet-septembre jamais utilisee pour choisir. Metriques: PnL, pire flottant, paniers dangereux, ouverts, apres slippage 1,5bp/position. Aucune promotion sans superiorite en validation; nombre total d experiences declare."
+   },
+   "entry_hash": "53299d9ffd5b372b85eaf566910e05f1f0a7dc410cc050cb28142e0ea4d2222d"
   }
  ]
 }
