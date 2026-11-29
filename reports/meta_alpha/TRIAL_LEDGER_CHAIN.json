@@ -7288,6 +7288,16 @@
     "note": "Livrables MA-025 ecrits apres correction dune cle JSON (recuperent_cible_sous_48h); les resultats seq586 sont inchanges et confirmes par VALIDATION_SUMMARY.json."
    },
    "entry_hash": "00210824d3b100aa3b71c460b102860c5acfd3f6acc1e951ae84ff4e9eb24e04"
+  },
+  {
+   "seq": 588,
+   "prev_hash": "00210824d3b100aa3b71c460b102860c5acfd3f6acc1e951ae84ff4e9eb24e04",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-026-PHASES",
+    "protocole": "Phase 0 audit des references (registre MA-025, empreintes). Phase 2 descriptive: matrice volatilite x retournement sur les 3008 paniers REF-A mars-septembre (echantillon de decouverte, aucune regle tiree des seuils optimaux). UNE experience controlee (Phase 5): SEL-INT1 = mecanique REF-A, entree refusee si vol60 superieure au Q75 mars-septembre ET retournement signe 3min superieur au Q75 mars-septembre (deux seuils calcules sur mars-septembre uniquement); validation historique retrospective inversee sur janvier-fevrier compares a REF-A/REF-STOP/SEL-VOL1 deja mesures; aucun recalage. Phases 1/3/4/6/7: synthese documentee des mesures existantes, aucune repetition des tests appariés MA-020."
+   },
+   "entry_hash": "a11eaa3c76b1bd54d1f629c1227794dae1127176c83b0348c7f60fb41b8f196b"
   }
  ]
 }
