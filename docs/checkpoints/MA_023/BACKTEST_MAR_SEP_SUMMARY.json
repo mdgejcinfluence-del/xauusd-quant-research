@@ -1,0 +1,126 @@
+{
+ "A": {
+  "scenario": "A",
+  "paniers": 3008,
+  "fermes": 2967,
+  "ouverts": 41,
+  "pnl_total_bp": 15307.673231874305,
+  "pnl_median_fermes_bp": 5.569249492063388,
+  "dd_flottant_min_bp": -663.0480733762445,
+  "positions_max": 14,
+  "duree_moyenne_min": 24.181327940680823
+ },
+ "A_mensuel": {
+  "2026-03": {
+   "paniers": 608,
+   "fermes": 604,
+   "pnl_bp": 3787.4245253721638,
+   "dd_min_bp": -663.0480733762445,
+   "positions": 1446
+  },
+  "2026-04": {
+   "paniers": 417,
+   "fermes": 412,
+   "pnl_bp": 2221.3569225292085,
+   "dd_min_bp": -288.4232981048762,
+   "positions": 914
+  },
+  "2026-05": {
+   "paniers": 407,
+   "fermes": 398,
+   "pnl_bp": 2007.9775077026661,
+   "dd_min_bp": -170.78735022341806,
+   "positions": 890
+  },
+  "2026-06": {
+   "paniers": 457,
+   "fermes": 451,
+   "pnl_bp": 2240.450939312608,
+   "dd_min_bp": -228.3894417545973,
+   "positions": 1088
+  },
+  "2026-07": {
+   "paniers": 422,
+   "fermes": 418,
+   "pnl_bp": 2413.053541865309,
+   "dd_min_bp": -100.48344620278593,
+   "positions": 928
+  },
+  "2026-08": {
+   "paniers": 324,
+   "fermes": 316,
+   "pnl_bp": 939.4651175844227,
+   "dd_min_bp": -341.55941697164627,
+   "positions": 785
+  },
+  "2026-09": {
+   "paniers": 373,
+   "fermes": 368,
+   "pnl_bp": 1697.9446775079252,
+   "dd_min_bp": -201.42339219849313,
+   "positions": 865
+  }
+ },
+ "C": {
+  "scenario": "C",
+  "paniers": 4045,
+  "fermes": 4039,
+  "ouverts": 6,
+  "pnl_total_bp": 14057.507923070705,
+  "pnl_median_fermes_bp": 5.558286742328722,
+  "dd_flottant_min_bp": -136.1696510037147,
+  "positions_max": 5,
+  "duree_moyenne_min": 20.0916068333746
+ },
+ "C_mensuel": {
+  "2026-03": {
+   "paniers": 950,
+   "fermes": 950,
+   "pnl_bp": 3786.5604408941113,
+   "dd_min_bp": -136.1696510037147,
+   "positions": 1882
+  },
+  "2026-04": {
+   "paniers": 554,
+   "fermes": 553,
+   "pnl_bp": 1694.1301905056905,
+   "dd_min_bp": -81.54204603457171,
+   "positions": 1077
+  },
+  "2026-05": {
+   "paniers": 538,
+   "fermes": 536,
+   "pnl_bp": 1913.2541563073835,
+   "dd_min_bp": -93.29602812950367,
+   "positions": 1007
+  },
+  "2026-06": {
+   "paniers": 597,
+   "fermes": 596,
+   "pnl_bp": 1712.373547844872,
+   "dd_min_bp": -75.48409467597716,
+   "positions": 1184
+  },
+  "2026-07": {
+   "paniers": 470,
+   "fermes": 470,
+   "pnl_bp": 1846.3758634299998,
+   "dd_min_bp": -72.56341803877132,
+   "positions": 920
+  },
+  "2026-08": {
+   "paniers": 470,
+   "fermes": 470,
+   "pnl_bp": 1562.7128659017162,
+   "dd_min_bp": -102.1324331217155,
+   "positions": 921
+  },
+  "2026-09": {
+   "paniers": 466,
+   "fermes": 464,
+   "pnl_bp": 1542.1008581869312,
+   "dd_min_bp": -76.33460576613072,
+   "positions": 932
+  }
+ }
+}
