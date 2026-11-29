@@ -7238,6 +7238,16 @@
     "resultats": "REF-A et REF-C inchanges sur mars-septembre 2026 certifies (6 partitions SHA re-verifies, 54,7M ticks): 7/7 mois positifs pour les deux. A: 3008 paniers +15308bp, DD -663bp, 41 ouverts (-4159bp latents inclus); C: 4045 paniers +14058bp, DD -136bp seulement — le plafonnement conserve 92% du profit avec une queue divisee par ~5 (avantage confirme sur deux fenetres independantes). Mecanisme de portage contrarien confirme sur 9 mois de 2026. Filtre reel du bot toujours NON IDENTIFIE; aucune variante nouvelle creee. Moteur I: mecanique rentable etablie sur 2026 certifie, edge du bot et rendement de compte NON VALIDES."
    },
    "entry_hash": "2e78608889beadd134df9e82ad5afc3122e0b7af750a9cc5d67d00282946b4c2"
+  },
+  {
+   "seq": 583,
+   "prev_hash": "2e78608889beadd134df9e82ad5afc3122e0b7af750a9cc5d67d00282946b4c2",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-024-SELECTION-DIAG",
+    "protocole": "Perimetre 2026 uniquement, references gelees intactes. Sur les memes barres certifiees mars-septembre 2026 (partitions 343-348, SHA re-verifies): variantes DIAGNOSTIQUES nouvelles REF-CAP (plafond 5 positions, aucun stop) et REF-STOP (stop panier -60bp, max 14 positions), comparees a REF-A et REF-C deja mesures; elles ne remplacent aucune reference. Pour chaque panier REF-A: caracteristiques pre-entree (repli signe 30min, retournement 3min, volatilite 60min, distance SMA60) calculees a la cloture d entree, passe uniquement; comparaison des groupes paniers dangereux (flottant < -100bp), normaux et tres remunerateurs, afin de tester si le danger est identifiable AVANT l entree."
+   },
+   "entry_hash": "99747b9d682284dcae49e1085dfe765c2ad14d53e6070143174d6d2869a204f6"
   }
  ]
 }
