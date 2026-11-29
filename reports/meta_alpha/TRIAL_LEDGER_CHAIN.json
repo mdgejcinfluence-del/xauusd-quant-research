@@ -7278,6 +7278,16 @@
     "resultats": "Validation retrospective inversee janvier-fevrier (seuil SEL-VOL1 5,93bp gele sur mars-septembre): REF-STOP +6776bp DD -156 (protection confirmee) contre REF-A +8338bp DD -524 — le surplus de profit de mars-septembre du stop ne se reproduit pas, son effet queue si. SEL-VOL1: +3573bp, paniers dangereux 2 contre 17 (signature volatilite reproduite pour la frequence) mais 43% du profit seulement et pire cas non borne en mars-septembre (-663bp): regle non promue. Contrefactuel: 77/112 paniers stoppes auraient revu leur cible sous 48h apres excursion mediane -205bp (hypothetique, jamais compte). Registre protege cree; selection du bot NON IDENTIFIEE."
    },
    "entry_hash": "622ed524d60c2ab15f851f1db27c7f0f4f7c832042a40b4fc7594b907de64150"
+  },
+  {
+   "seq": 587,
+   "prev_hash": "622ed524d60c2ab15f851f1db27c7f0f4f7c832042a40b4fc7594b907de64150",
+   "entry": {
+    "type": "RESULTS-COMPLEMENT",
+    "campaign": "MA-025",
+    "note": "Livrables MA-025 ecrits apres correction dune cle JSON (recuperent_cible_sous_48h); les resultats seq586 sont inchanges et confirmes par VALIDATION_SUMMARY.json."
+   },
+   "entry_hash": "00210824d3b100aa3b71c460b102860c5acfd3f6acc1e951ae84ff4e9eb24e04"
   }
  ]
 }

@@ -1,0 +1,5 @@
+id,experience,periode,statut,resultat_bp,dd_bp
+SEL-VOL1,"REF-A + refus si vol60>5,93bp (seuil Q75 mars-sept)",validation 2026-01/02,"VALIDATION HISTORIQUE INVERSEE: risque reduit, profit ampute",+3573,-109
+REF-STOP,stop -60bp seul,validation 2026-01/02,"PROTECTION CONFIRMEE, surplus de profit NON confirme",+6776,-156
+REF-A,reference rejouee,2026-01/02,REFERENCE,+8338,-524
+CONTREFACTUEL-STOP,trajectoires 48h des 112 paniers stoppes,2026-03/09,DESCRIPTIF,77/112 recuperent (hypothetique),excursion mediane -205bp
