@@ -2,3 +2,4 @@ ma037 2026-11-29T11:50:03Z
 ma037 relance 2026-11-29T13:19:40Z
 ma037 artefact 2026-11-29T14:20:35Z
 ma037 commit-pattern 2026-11-29T16:01:16Z
+ma037 permissions 2026-11-29T16:59:08Z
