@@ -7508,6 +7508,16 @@
     "resultats": "Evaluation sur 11 journees Dukascopy oct-nov (jamais utilisees pour selectionner les variantes, couverture partielle): REF-C +1027bp, V04 +1060bp, V12 +989bp (net apres slippage: V04 477, REF-C 445, V12 346) — moteurs indiscernables, zero panier dangereux partout, aucun episode de derive pour solliciter les mecanismes differenciants. Avantages de MA-033/034 non reproduits sur cette fenetre sans etre refutes. Aucune promotion; dispositif pret pour une couverture certifiee plus complete."
    },
    "entry_hash": "c4138e798a7cff11896baf9e90c2fbf8b28dd4ed7aeae680bb5db7fae0c450fb"
+  },
+  {
+   "seq": 610,
+   "prev_hash": "c4138e798a7cff11896baf9e90c2fbf8b28dd4ed7aeae680bb5db7fae0c450fb",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-037-PROSPECTIVE-CONT",
+    "protocole": "Moteurs geles. Definition d episode de derive fixee AVANT examen des resultats moteurs: fenetre glissante de 8h sur mid M1, deplacement signe >= 250bp en valeur absolue, retracement contraire maximal <= 90bp pendant la fenetre, couverture M1 >= 90% de la fenetre. Collecte sequentielle Dukascopy des jours manquants 9-31 octobre 2026 (bloc contigu choisi par le calendrier, pas par les prix), puis detection des episodes et comparaison des trois moteurs sur l ensemble des journees disponibles, episodes analyses separement. Aucune optimisation."
+   },
+   "entry_hash": "574b3a4faa8e599c11713f45e322ce9c4c424e2889cf12d84f13809fbb00b19e"
   }
  ]
 }

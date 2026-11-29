@@ -1,0 +1,25 @@
+name: MA-037 collecte octobre + evaluation prospective (seq610)
+on:
+  push:
+    paths: ['import_trigger/ere_ma037.txt']
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy pyarrow
+      - name: Collecte sequentielle Dukascopy 9-31 octobre 2026
+        run: python3 ci_tools/edge02_dukascopy.py collect "2026-10-09 00:00" "2026-10-31 23:00" || true
+      - name: Detection des derives et comparaison des trois moteurs
+        run: python3 ci_tools/ma037_eval.py
+      - name: Commit des resultats
+        run: |
+          git config user.email "arena@local"; git config user.name "ARENA"
+          git add research/MA-EDGE-02/data docs/checkpoints/MA_037 || true
+          git diff --cached --quiet || git commit -m "MA-037 seq610: collecte octobre et evaluation prospective"
+          git push origin arena/afe12737-xauusd-quant-research || true
