@@ -18,7 +18,8 @@ def sha256(p):
     return h.hexdigest()
 
 def simuler(bid, ask, temps, cap=5, stop=-60.0, cible=3.7, pas=7.8, seuil=15.0,
-            facteurs=None, duree_max_min=None, max_par_jour=None, susp_apres_stops=None):
+            facteurs=None, duree_max_min=None, max_par_jour=None, susp_apres_stops=None,
+            fermer_au_renforcement=None):
     n = len(bid); mid = (bid + ask) / 2.0
     ret30 = np.full(n, np.nan); ret3 = np.full(n, np.nan)
     ret30[30:] = (mid[30:] / mid[:-30] - 1) * 10000
@@ -52,6 +53,8 @@ def simuler(bid, ask, temps, cap=5, stop=-60.0, cible=3.7, pas=7.8, seuil=15.0,
                 etat = None; continue
             if duree_max_min is not None and (t - debut).total_seconds() >= duree_max_min * 60:
                 fermer(t, s, e, gain, 0, False, 'sortie_temporelle'); etat = None; continue
+            if fermer_au_renforcement is not None and len(e) >= fermer_au_renforcement and -s * (mid[i] / e[-1][0] - 1) * 10000 >= pas:
+                fermer(t, s, e, gain, 0, False, 'fermeture_au_renforcement'); etat = None; continue
             if len(e) < cap and -s * (mid[i] / e[-1][0] - 1) * 10000 >= pas:
                 f = facteurs[len(e)] if facteurs else 1.0
                 e.append((float(ask[i] if s > 0 else bid[i]), float(f)))
@@ -81,6 +84,9 @@ VARIANTES = [
     ('B_STOP30', {'stop': -30.0}), ('B_STOP80', {'stop': -80.0}),
     ('B_TEMPO120', {'duree_max_min': 120}),
     ('D_MAX10J', {'max_par_jour': 10}), ('D_SUSP2STOPS', {'susp_apres_stops': 2}),
+    ('A_CAP4', {'cap': 4}), ('B_FERM5', {'fermer_au_renforcement': 4}),
+    ('B_TEMPO30', {'duree_max_min': 30}), ('B_TEMPO60', {'duree_max_min': 60}),
+    ('AB_CAP4_TEMPO60', {'cap': 4, 'duree_max_min': 60}),
 ]
 
 def main():

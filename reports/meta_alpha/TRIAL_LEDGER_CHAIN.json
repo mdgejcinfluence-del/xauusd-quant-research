@@ -7559,6 +7559,17 @@
     "protocole": "Etape 0 obligatoire: reconciliation exhaustive des 4045 paniers MA-028/MA-038 (registre 1 ligne/panier, categories exclusives somme=4045, identification individuelle des 6 paniers ecart 3854+185=4039, ecart d arrondi 0,01 USD, second calculateur independant depuis les evenements). Aucune optimisation avant cloture de la reconciliation. Puis baseline financiere REF-C/V01/V04/V12 a prix enregistres (rejeu CI partitions certifiees, controle REF-C +14057,5bp), grille preenregistree a un facteur: famille A exposition (plafonds 2/3/8, renforcements decroissants ponderes), famille B sorties (stop -30/-40/-80, sortie temporelle conditionnelle), famille D rythme (plafond journalier, suspension apres stops), famille C dimensionnements appliques au replay financier (fixe, proportionnel, plafonne, risque par panier). Metrique principale: esperance nette USD par panier a lot unitaire documente, profit factor, drawdown/flottant en argent, ruine simulee sur capitaux 10k-500k FCFA (FX 600 hypothetique etiquete). Decouverte janv-juin, validation juil-sept sans re-ajustement. Stress slippage 1,5bp/position defini avant resultats. Branche de session Arena uniquement (pas de branche separee creable dans cette session), main intacte, MA-037 non touchee."
    },
    "entry_hash": "92a5484fc307988e9ee425549ffc785b31af6e286cd26b025476231276e772b8"
+  },
+  {
+   "seq": 615,
+   "prev_hash": "92a5484fc307988e9ee425549ffc785b31af6e286cd26b025476231276e772b8",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-039-PHASE2-DEPTH-EXIT",
+    "hypothese": "La decomposition de decouverte montre que les paniers REF-C fermes de profondeur 1-4 ont une esperance en USD positive et que la profondeur 5 concentre la perte (-215,74 USD sur mars-septembre, controle). Mecanismes a un facteur fondes sur une information connue au moment de la decision (profondeur courante et duree ecoulee, jamais le resultat futur): A_CAP4 (plafond 4), B_FERMETURE_RENFORCEMENT5 (liquidation executable au signal du 5e renforcement au lieu de l executer), B_TEMPO30 et B_TEMPO60 (sortie temporelle conditionnelle), A_CAP4_TEMPO60 en combinaison seulement apres lecture isolee.",
+    "protocole": "Rejeu CI memes partitions certifiees janv-sept 2026, memes metriques financieres (esperance USD lot 0,01, PF, stress 1,5bp). La validation juil-sept ayant deja ete lue pour la grille seq614, ces variantes sont EXPLORATOIRES: aucun parametre ne sera ajuste dessus, aucune qualification sans prospective independante (protocole MA-035/037). Criteres d echec inchanges: esperance nette negative en decouverte ou validation, ou ruine simulee a 10000 FCFA."
+   },
+   "entry_hash": "608b9cc85e16a1535828c0214456aedd786d64d161c7110ccbf60864ea6aff87"
   }
  ]
 }
