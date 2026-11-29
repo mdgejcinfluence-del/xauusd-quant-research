@@ -1,2 +1,3 @@
 run ma039
 run ma039 phase2
+run ma039 phase2 retry

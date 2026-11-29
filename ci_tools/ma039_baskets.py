@@ -126,4 +126,10 @@ def main():
     print('CONTROLE REF-C:', controles['controle_refc_ok'], flush=True)
 
 if __name__ == '__main__':
-    main()
+    import traceback
+    try:
+        main()
+    except Exception:
+        OUT.mkdir(parents=True, exist_ok=True)
+        (OUT / 'CI_ERROR_LOG.txt').write_text(traceback.format_exc())
+        raise
