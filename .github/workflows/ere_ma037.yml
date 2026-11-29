@@ -17,10 +17,12 @@ jobs:
         run: python3 ci_tools/edge02_dukascopy.py collect "2026-10-09 00:00" "2026-10-31 23:00" || true
       - name: Detection des derives et comparaison des trois moteurs
         run: python3 ci_tools/ma037_eval.py
-      - name: Commit des resultats
-        run: |
-          git config user.email "arena@local"; git config user.name "ARENA"
-          git add research/MA-EDGE-02/data docs/checkpoints/MA_037 || true
-          git diff --cached --quiet || git commit -m "MA-037 seq610: collecte octobre et evaluation prospective"
-          git pull --rebase origin arena/afe12737-xauusd-quant-research || true
-          git push origin HEAD:arena/afe12737-xauusd-quant-research
+      - name: Televersement des resultats et des donnees collectees
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ma037-resultats
+          path: |
+            docs/checkpoints/MA_037/
+            research/MA-EDGE-02/data/
+          retention-days: 7
