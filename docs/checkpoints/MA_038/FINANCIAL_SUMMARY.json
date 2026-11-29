@@ -1,0 +1,33 @@
+{
+ "principal_10000fcfa": {
+  "capital_initial_usd": 16.666666666666668,
+  "balance_finale_usd": -35.486453333334104,
+  "rendement_pct": -312.9187200000046,
+  "equity_min_usd": -38.26560291186553,
+  "drawdown_max_pct": 329.5936174711931,
+  "marge_max_usd": 3.88597875,
+  "latent_ouverts_usd": -2.0414500000001126,
+  "ruine_simulee_le": "2026-04-01 06:39:00"
+ },
+ "stress_10000fcfa": {
+  "capital_initial_usd": 16.666666666666668,
+  "balance_finale_usd": -88.104020512834,
+  "rendement_pct": -628.6241230770039,
+  "equity_min_usd": -88.71178331783408,
+  "drawdown_max_pct": 632.2706999070044,
+  "marge_max_usd": 2.5906525000000005,
+  "latent_ouverts_usd": -2.2408850575001127,
+  "ruine_simulee_le": "2026-03-23 06:57:00"
+ },
+ "fixe_10000fcfa": {
+  "capital_initial_usd": 16.666666666666668,
+  "balance_finale_usd": -33.88586333333402,
+  "rendement_pct": -303.3151800000041,
+  "equity_min_usd": -36.665012911865446,
+  "drawdown_max_pct": 319.99007747119265,
+  "marge_max_usd": 1.3490812500000002,
+  "latent_ouverts_usd": -2.0414500000001126,
+  "ruine_simulee_le": "2026-04-02 05:36:00"
+ },
+ "controle_calculateur2_lot_fixe_001_usd": -50.55253000000074
+}

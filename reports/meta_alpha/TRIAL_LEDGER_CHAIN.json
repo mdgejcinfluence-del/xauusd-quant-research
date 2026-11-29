@@ -7538,6 +7538,16 @@
     "protocole": "REF-C intacte. Reconstruction financiere mars-septembre 2026: rejeu du moteur gele avec enregistrement du prix moyen pondere de chaque panier (controle: total +14058bp a retrouver). Parametres: contract size 1 (documente au projet et verifie par l arithmetique du releve certifie: profit USC = ecart de prix x lots x 100), levier 1:200 (page HFM), lot minimal/pas 0,01 (hypothese etiquetee, increments observes de 0,01), taux FCFA/USD en scenarios hypothetiques dates et etiquetes (550/600/650). Dimensionnement proportionnel explicite: lot par position = equity/1000 arrondi au pas de 0,01, plancher 0,01. Aucune donnee inventee presentee comme verifiee."
    },
    "entry_hash": "71d77fe4d7c655f7e5d1607336b964fe8e9dfcecb18dffbcfd4ca3b760702566"
+  },
+  {
+   "seq": 613,
+   "prev_hash": "71d77fe4d7c655f7e5d1607336b964fe8e9dfcecb18dffbcfd4ca3b760702566",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-038-FINANCIAL-SIM",
+    "resultats": "DECOUVERTE MAJEURE: la conversion en argent inverse le signe de REF-C. A lot constant par position (contract size 1 verifie), les 3854 paniers gagnants rapportent +216,08 USD et les 185 paniers stoppes perdent -266,64 USD (4,85 positions en moyenne contre 1,81): realise -50,55 USD, retrouve exactement par le second calculateur. Avec 10000 FCFA (~16,67 USD hypothetique): ruine simulee le 2026-04-01, six mois sur sept negatifs en argent contre sept positifs en bp. Le dimensionnement proportionnel perd ~100% a toutes les echelles testees. Le stop cristallise la perte au volume maximal, la ou le trader sans stop sort au prix moyen. Statut economique de REF-C revise: esperance en argent negative sous sa forme actuelle; niveau technique 2 conserve. Aucune execution reelle envisageable."
+   },
+   "entry_hash": "1e8201b3f999a58fc3381621ee9f28064c96b1e7e7cca2fa8fdd4c4e5e951a12"
   }
  ]
 }
