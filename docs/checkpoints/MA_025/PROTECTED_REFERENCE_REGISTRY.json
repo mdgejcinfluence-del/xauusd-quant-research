@@ -1,0 +1,50 @@
+{
+ "registre": "MA-025 seq585",
+ "references": [
+  {
+   "id": "REF-A",
+   "params": "V1 renforce, max14, cible +3,7bp, pas 7,8bp",
+   "periode": "2026-03/09",
+   "pnl_bp": 15308,
+   "dd_bp": -663,
+   "artefact_sha16": "b4a835b30e6b2cc4"
+  },
+  {
+   "id": "REF-B",
+   "params": "V1 sans renforcements",
+   "periode": "2026-01/02",
+   "pnl_bp": -1579,
+   "dd_bp": -1156
+  },
+  {
+   "id": "REF-CAP",
+   "params": "plafond 5, aucun stop",
+   "periode": "2026-03/09",
+   "pnl_bp": 8820,
+   "dd_bp": -704
+  },
+  {
+   "id": "REF-STOP",
+   "params": "stop panier -60bp, max14",
+   "periode": "2026-03/09",
+   "pnl_bp": 18155,
+   "dd_bp": -136
+  },
+  {
+   "id": "REF-C",
+   "params": "plafond 5 + stop -60bp",
+   "periode": "2026-03/09",
+   "pnl_bp": 14058,
+   "dd_bp": -136
+  },
+  {
+   "id": "REF-D",
+   "params": "V1 sans filtre retournement 3min",
+   "periode": "2026-01/02",
+   "pnl_bp": 8446,
+   "dd_bp": -526
+  }
+ ],
+ "script_ma023_sha16": "b518b4d10eaee245",
+ "commit_reference": "8275375"
+}
