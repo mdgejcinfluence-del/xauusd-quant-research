@@ -1,0 +1,38 @@
+{
+ "A": {
+  "paniers_csv": 1110,
+  "paniers_rapportes": 1110,
+  "pnl_recalcule": 8302.9,
+  "pnl_rapporte": 8302.9,
+  "dd_recalcule": -523.7,
+  "dd_rapporte": -523.7,
+  "coherent": true
+ },
+ "B": {
+  "paniers_csv": 460,
+  "paniers_rapportes": 460,
+  "pnl_recalcule": -1579.2,
+  "pnl_rapporte": -1579.2,
+  "dd_recalcule": -1155.9,
+  "dd_rapporte": -1155.9,
+  "coherent": true
+ },
+ "C": {
+  "paniers_csv": 1318,
+  "paniers_rapportes": 1318,
+  "pnl_recalcule": 5526.2,
+  "pnl_rapporte": 5526.2,
+  "dd_recalcule": -155.7,
+  "dd_rapporte": -155.7,
+  "coherent": true
+ },
+ "D": {
+  "paniers_csv": 1291,
+  "paniers_rapportes": 1291,
+  "pnl_recalcule": 8446.3,
+  "pnl_rapporte": 8446.3,
+  "dd_recalcule": -526.1,
+  "dd_rapporte": -526.1,
+  "coherent": true
+ }
+}

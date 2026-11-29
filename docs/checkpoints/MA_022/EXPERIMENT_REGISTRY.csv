@@ -1,0 +1,7 @@
+id,experience,periode,statut,resultat_bp,dd_bp
+REF-A,V1 reference (MA-021),2026-01-05/02-27 certifie,REFERENCE GELEE,+8303,-524
+REF-B,V1 sans renforcement,idem,TEMOIN NEGATIF,-1579,-1156
+REF-C,"V1 plafonne (5 pos, stop -60bp)",idem,REFERENCE GELEE,+5526,-156
+REF-D,V1 sans filtre 3min,idem,TEMOIN,+8446,-526
+FRAG-2026,V1 sur fragments Dukascopy (seq572-574),2026-01 fragments,INVALIDE (couverture),ne pas citer,ne pas citer
+EXP-T3-2/3/4,"geometrie, declencheurs, adaptation (2015-2019 Kaggle)",hors perimetre MA-022 (rappel),CLOSES,voir MA-010 a 012,voir rapports
