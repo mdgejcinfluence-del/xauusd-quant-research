@@ -7548,6 +7548,17 @@
     "resultats": "DECOUVERTE MAJEURE: la conversion en argent inverse le signe de REF-C. A lot constant par position (contract size 1 verifie), les 3854 paniers gagnants rapportent +216,08 USD et les 185 paniers stoppes perdent -266,64 USD (4,85 positions en moyenne contre 1,81): realise -50,55 USD, retrouve exactement par le second calculateur. Avec 10000 FCFA (~16,67 USD hypothetique): ruine simulee le 2026-04-01, six mois sur sept negatifs en argent contre sept positifs en bp. Le dimensionnement proportionnel perd ~100% a toutes les echelles testees. Le stop cristallise la perte au volume maximal, la ou le trader sans stop sort au prix moyen. Statut economique de REF-C revise: esperance en argent negative sous sa forme actuelle; niveau technique 2 conserve. Aucune execution reelle envisageable."
    },
    "entry_hash": "1e8201b3f999a58fc3381621ee9f28064c96b1e7e7cca2fa8fdd4c4e5e951a12"
+  },
+  {
+   "seq": 614,
+   "prev_hash": "1e8201b3f999a58fc3381621ee9f28064c96b1e7e7cca2fa8fdd4c4e5e951a12",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-039-ECONOMIC-ENGINE",
+    "question": "Construire et qualifier un moteur a esperance financiere nette positive apres couts, exposition maitrisee, risque de ruine controle (XAUUSD 2026, simulation uniquement). REF-C gele MOTEUR-001, aucun statut modifie sans les 14 criteres de promotion.",
+    "protocole": "Etape 0 obligatoire: reconciliation exhaustive des 4045 paniers MA-028/MA-038 (registre 1 ligne/panier, categories exclusives somme=4045, identification individuelle des 6 paniers ecart 3854+185=4039, ecart d arrondi 0,01 USD, second calculateur independant depuis les evenements). Aucune optimisation avant cloture de la reconciliation. Puis baseline financiere REF-C/V01/V04/V12 a prix enregistres (rejeu CI partitions certifiees, controle REF-C +14057,5bp), grille preenregistree a un facteur: famille A exposition (plafonds 2/3/8, renforcements decroissants ponderes), famille B sorties (stop -30/-40/-80, sortie temporelle conditionnelle), famille D rythme (plafond journalier, suspension apres stops), famille C dimensionnements appliques au replay financier (fixe, proportionnel, plafonne, risque par panier). Metrique principale: esperance nette USD par panier a lot unitaire documente, profit factor, drawdown/flottant en argent, ruine simulee sur capitaux 10k-500k FCFA (FX 600 hypothetique etiquete). Decouverte janv-juin, validation juil-sept sans re-ajustement. Stress slippage 1,5bp/position defini avant resultats. Branche de session Arena uniquement (pas de branche separee creable dans cette session), main intacte, MA-037 non touchee."
+   },
+   "entry_hash": "92a5484fc307988e9ee425549ffc785b31af6e286cd26b025476231276e772b8"
   }
  ]
 }

@@ -1,0 +1,25 @@
+{
+ "population_totale": 4045,
+ "categories": {
+  "1_cloture_avec_profit": 3854,
+  "2_cloture_avec_perte_stop": 185,
+  "4_ouvert_ou_censure": 6
+ },
+ "somme_categories": 4045,
+ "gagnants_n": 3854,
+ "gagnants_usd_non_arrondi": 216.08391999999967,
+ "perdants_n": 185,
+ "perdants_usd_non_arrondi": -266.6364500000004,
+ "total_realise_usd_non_arrondi": -50.55253000000075,
+ "latent_ouverts_usd_non_realise": -2.0414500000001126,
+ "arrondi_affichage": "gagnants +216,08 et perdants -266,64 (arrondis a 2 decimales) somment a -50,56 alors que le total non arrondi -50,5525 s arrondit a -50,55: ecart de 0,01 = pur artefact d arrondi des composantes, aucune difference comptable",
+ "six_paniers": [
+  "REF-C-2026-1240",
+  "REF-C-2026-1561",
+  "REF-C-2026-2011",
+  "REF-C-2026-2439",
+  "REF-C-2026-3700",
+  "REF-C-2026-3830"
+ ],
+ "explication_six": "6 paniers OUVERTS/CENSURES (ouvert=1, fin absente, 5 positions chacun, pnl latent non realise -2,04 USD): 4045 = 3854 gagnants + 185 stoppes + 6 ouverts. MA-038 les avait exclus du realise sans les compter dans son texte (3854+185=4039 fermes)."
+}
