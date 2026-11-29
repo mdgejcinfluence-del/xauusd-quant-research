@@ -1,0 +1,63 @@
+{
+ "REF-C": {
+  "paniers_jan_sept": 5379,
+  "paniers_mars_sept": 4045,
+  "pnl_bp_mars_sept": 14057.5
+ },
+ "V01_STOP40": {
+  "paniers_jan_sept": 5939,
+  "paniers_mars_sept": 4459,
+  "pnl_bp_mars_sept": 14321.5
+ },
+ "V04_CAP8": {
+  "paniers_jan_sept": 5255,
+  "paniers_mars_sept": 3943,
+  "pnl_bp_mars_sept": 17333.2
+ },
+ "V12_CAP8_STOP40": {
+  "paniers_jan_sept": 5769,
+  "paniers_mars_sept": 4328,
+  "pnl_bp_mars_sept": 16216.6
+ },
+ "A_CAP2": {
+  "paniers_jan_sept": 4993,
+  "paniers_mars_sept": 3728,
+  "pnl_bp_mars_sept": 1600.7
+ },
+ "A_CAP3": {
+  "paniers_jan_sept": 5345,
+  "paniers_mars_sept": 4004,
+  "pnl_bp_mars_sept": 7594.5
+ },
+ "A_DECR": {
+  "paniers_jan_sept": 5143,
+  "paniers_mars_sept": 3852,
+  "pnl_bp_mars_sept": 7985.7
+ },
+ "B_STOP30": {
+  "paniers_jan_sept": 6316,
+  "paniers_mars_sept": 4744,
+  "pnl_bp_mars_sept": 12853.4
+ },
+ "B_STOP80": {
+  "paniers_jan_sept": 4934,
+  "paniers_mars_sept": 3675,
+  "pnl_bp_mars_sept": 12993.7
+ },
+ "B_TEMPO120": {
+  "paniers_jan_sept": 5563,
+  "paniers_mars_sept": 4200,
+  "pnl_bp_mars_sept": 13927.4
+ },
+ "D_MAX10J": {
+  "paniers_jan_sept": 1917,
+  "paniers_mars_sept": 1513,
+  "pnl_bp_mars_sept": 3866.4
+ },
+ "D_SUSP2STOPS": {
+  "paniers_jan_sept": 4095,
+  "paniers_mars_sept": 3214,
+  "pnl_bp_mars_sept": 9807.9
+ },
+ "controle_refc_ok": true
+}
