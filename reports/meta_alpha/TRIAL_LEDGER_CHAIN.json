@@ -7368,6 +7368,26 @@
     "resultats": "Reconciliation REF-C confirmee (deux moteurs, +14057,5bp mars-septembre, 7/7 mois). Seuil d extinction des couts: 1,77bp/position (positif a 1,5bp). Depassement du stop confirme sur donnees primaires: pire realise -138,8bp (depassement 78,8bp). Conversion en FCFA/pourcentage de capital: NON CALCULABLE pour les six capitaux demandes — parametres de contrat propres a REF-C absents des artefacts, aucune taille de lot inventee, inconnues listees. Statut REF-C: B interessant mais insuffisamment caracterise, niveau 2 conserve. TRADER_003: CLOSED — NO NEW IDENTIFYING EVIDENCE. DNA V1 et registre des moteurs (MOTEUR-001) livres."
    },
    "entry_hash": "651119ea3ba1eb67b91058d119cb686c2f82fee208ad027e30fc8848eec28af2"
+  },
+  {
+   "seq": 596,
+   "prev_hash": "651119ea3ba1eb67b91058d119cb686c2f82fee208ad027e30fc8848eec28af2",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-030-FINAL-GAP",
+    "protocole": "Reconstruction depuis les donnees primaires certifiees (trades_certified.csv, BALANCE_HISTORY.csv): performance reelle verifiable du trader sur la fenetre du releve, dimensionnement et rotation mesures; decomposition de l ecart avec REF-C en composantes quantifiees ou declarees non identifiables. Aucun nouveau backtest, REF-C gele, aucune variante promue; le chiffre de +2300% annonce est traite comme REPORTED PERFORMANCE — NOT INDEPENDENTLY VERIFIED tant qu aucune source primaire ne le couvre."
+   },
+   "entry_hash": "67b6d104ec09fb019a04fe0f668b29b43619311cf15957d147ccc433290bb307"
+  },
+  {
+   "seq": 597,
+   "prev_hash": "67b6d104ec09fb019a04fe0f668b29b43619311cf15957d147ccc433290bb307",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-030-FINAL-GAP",
+    "resultats": "Les +2300% annonces: REPORTED PERFORMANCE — NOT INDEPENDENTLY VERIFIED (aucune source avril-septembre). Fenetre verifiee du releve (30 sept-27 nov): depots 11150 USC, P/L +7323,59 USC = +65,7% brut, +51,6% net des frais hebdo — pas 2300%. Ecart explique en partie: bp a lot fixe (REF-C) contre rendement de compte; dimensionnement du trader proportionnel au capital (lot median 0,08 oct -> 0,18 nov apres depot), absent de REF-C; selectivite toujours non identifiee. Decision A+D+E: REF-C conserve MOTEUR-001, identification TRADER_003 closee sauf preuve nouvelle, recherche transferee aux nouveaux moteurs; variante REF-C rejetee."
+   },
+   "entry_hash": "f2ad0a2aa18c57d39bb70cc836231501bceb18b5616c369ded392c792929ecbc"
   }
  ]
 }

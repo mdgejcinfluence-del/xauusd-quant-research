@@ -1,0 +1,5 @@
+hypothese,mecanisme,effet_attendu,preuve,statut
+H1 mecanisme insuffisant,REF-C capture une partie du mecanisme,ecart residuel,selection non reproduite,PARTIELLEMENT SOUTENUE
+H2 exploitation insuffisante,pas de dimensionnement ni de composition,bp sans rendement compose,lots du trader proportionnels au capital,FORTEMENT SOUTENUE
+H3 2300% non comparable,conventions/periode/flux differents,ecart comptable,aucune source avril-septembre,NON IDENTIFIABLE (REPORTED)
+H4 filtre volatilite = filtre du trader,selection par le risque,moins de paniers dangereux,aucune preuve directe,REJETEE comme affirmation (MA-025)

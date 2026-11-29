@@ -1,0 +1,10 @@
+information,source_primaire,verifiee,qualite,categorie
+Performance +2300% (avril-2026),annonce du fondateur,NON,aucune source primaire couvrant avril-septembre,NON IDENTIFIABLE
+"P/L ferme +7 323,59 USC (30 sept-27 nov)","releve MT4 certifie, trades_certified.csv",OUI,elevee (SHA source),OBSERVATION/MESURE
+Depots 11 150 USC et frais hebdo -1 569 USC,BALANCE_HISTORY.csv (MA-018),OUI,elevee,OBSERVATION
+"Dimensionnement: lot median 0,08 (oct) -> 0,18 (nov)",trades_certified.csv,OUI,elevee,MESURE
+"Geometrie 7,8bp / liquidation +3,7bp / panier unique",releve + alignement ticks (MA-010 a 019),OUI,elevee,MESURE
+Condition fine de selection du trader,tests appariés MA-017/018/020,NON,limite atteinte,NON IDENTIFIABLE
+REF-C +14 058bp mars-septembre,"artefacts MA-023, deux moteurs MA-028",OUI,elevee (simulation),SIMULATION
+Rendement de capital de REF-C,parametres de contrat absents,NON,—,NON IDENTIFIABLE
+Frais reels d execution de REF-C,aucune observation broker,NON,—,NON IDENTIFIABLE
