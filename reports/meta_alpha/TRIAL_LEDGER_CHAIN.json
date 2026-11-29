@@ -7458,6 +7458,16 @@
     "protocole": "Definitions gelees: V12_COMBO = plafond 8 + stop -40bp; V13_V04_SUSPENSION = V04 + suspension des nouvelles entrees apres 2 paniers stoppes dans la meme journee UTC; V14_STOP_ADAPTATIF = plafond 5, stop -40bp si vol60 a l entree <= 5,93bp sinon -80bp. Memes barres certifiees, decouverte janvier-juin, validation juillet-septembre (deja utilisee en MA-033 pour evaluer, jamais pour choisir ces definitions). REF-C intacte."
    },
    "entry_hash": "69c4cc42db7fc922d7f73c56a1ca05825a8764c7d6afa66534f47a20ba2e6a5a"
+  },
+  {
+   "seq": 605,
+   "prev_hash": "69c4cc42db7fc922d7f73c56a1ca05825a8764c7d6afa66534f47a20ba2e6a5a",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-034-COMBINED",
+    "resultats": "V12 (plafond 8 + stop -40) meilleur candidat en validation juil-sept: +6009bp, DD -76bp, 0 dangereux, meilleur net apres couts; decouverte intermediaire (+15690). Anatomie V04: ses 391 paniers profonds (>5 pos) perdent -8815bp cumules — l avantage vient du decalage de trajectoire, pas des recuperations profondes. V01: avantage de risque stable, rendement instable. Promotion refusee (pas de fenetre prospective, capital non caracterise, 15 variantes cumulees = biais de selection croissant). REF-C reste MOTEUR-001; V12 candidat principal en experimentation."
+   },
+   "entry_hash": "7585036015491ef409098c2e88116668fe2d1da6b7871eae13ca91f2ef2f2836"
   }
  ]
 }
