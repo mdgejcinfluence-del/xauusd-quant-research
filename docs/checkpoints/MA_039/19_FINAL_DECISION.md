@@ -7,8 +7,7 @@ ouverts identifies individuellement, 0 a zero).
 de centime.
 4. Concentration des pertes: profondeur 5 (-215,74 USD contre
 +165,18 USD pour les profondeurs 1-4), duree >15min, derives sans
-retour; les 185 stops portent 25,8% ... (les 1% pires paniers
-portent 25,8% des pertes).
+retour; les 1% de paniers fermes les plus deficitaires portent 25,8% des pertes totales.
 5. Famille qui ameliore reellement: AUCUNE au sens du signe. Le
 stop large et le plafond 8 ameliorent le PF, sans esperance
 positive.
