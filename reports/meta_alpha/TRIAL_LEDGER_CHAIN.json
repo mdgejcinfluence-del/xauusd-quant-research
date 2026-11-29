@@ -7408,6 +7408,26 @@
     "resultats": "Preuve HFM verifiee: recomposition des mensuels avril-novembre = +2373,25% (YEAR affiche; ecart 0,09pt = arrondis). Identite comptable exacte: 110000 + 191632 - 201632 = 100000 JPY. MA-030 revise sur la verifiabilite, sans reecriture. Swaps: 0,00 sur 374/374 trades du releve (detentions <1 jour, moyenne 1,68h) — hypothese swaps REJETEE sur la fenetre observee, avril-aout non identifiable. Nouvel ecart mesure: duree moyenne fournisseur 2h24 contre ~20min REF-C. Dimensionnement proportionnel confirme a l echelle fournisseur (copie Proportional, levier 1:200). Decision CAS B: aucun REF-C-V2 gele, REF-C conservee niveau 2."
    },
    "entry_hash": "0ebea8dfbab48c22e122f8daf5884df611efbbf698abd15ba6dcd960271edd7a"
+  },
+  {
+   "seq": 600,
+   "prev_hash": "0ebea8dfbab48c22e122f8daf5884df611efbbf698abd15ba6dcd960271edd7a",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-032-MISSING-MECHANISMS",
+    "protocole": "Aucune modification de REF-C, aucun nouveau backtest de marche, aucune repetition des tests appariés MA-017/018/020 (epuises). Mesures nouvelles sur unites homogenes depuis les donnees primaires certifiees et les artefacts committes: reconciliation des unites trade/panier/episode, durees comparees a unites egales, decomposition de l ecart (composition, dimensionnement, frequence, duree, resultat par heure d exposition). Experiences controlees limitees a des contrefactuels calcules sur artefacts existants, sans grille de parametres."
+   },
+   "entry_hash": "0a433c271c4cad38e8977de36e23fef35c7d393f4732ddec2257746d6a185649"
+  },
+  {
+   "seq": 601,
+   "prev_hash": "0a433c271c4cad38e8977de36e23fef35c7d393f4732ddec2257746d6a185649",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-032-MISSING-MECHANISMS",
+    "resultats": "Correction d unites: a paniers compares, duree mediane identique (7min) chez le trader et REF-C; l ecart de duree est dans la queue (moyennes 39 contre 20min), pas dans le panier typique — la comparaison 2h24 contre 20min de MA-031 melangeait trade et panier. Decomposition: l ecart d affichage est largement arithmetique (composition mensuelle verifiee x dimensionnement proportionnel); la selectivite reste un ecart mesure mais un mecanisme NON IDENTIFIABLE, les desseins appariés etant epuises depuis MA-020 (non repetes). Aucune variante creee; REF-C conservee niveau 2."
+   },
+   "entry_hash": "549ca38daef79a647453f1ea24b98290023118b9b29d87dba65a0e237a652e65"
   }
  ]
 }
