@@ -1,0 +1,6 @@
+id,objectif,verdict
+GT-01,entree + liquidation a la cible,PASS
+GT-02,plafond 5 + stop -60bp,PASS
+GT-03,aucune entree hors fenetre serveur,PASS
+GT-04,"panier ouvert censure, latent non compte",PASS
+GT-05,aucune entree sans repli,PASS

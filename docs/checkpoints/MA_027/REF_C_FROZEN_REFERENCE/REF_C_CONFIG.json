@@ -1,0 +1,26 @@
+{
+ "id": "REF-C",
+ "statut": "REFERENCE STRATEGIQUE PRINCIPALE META ALPHA (MA-027)",
+ "base": "REF-A (mecanique V1)",
+ "parametres": {
+  "fenetre_serveur": "04h-19h (UTC+3 du 29 mars au 25 oct 2026, UTC+2 sinon)",
+  "entree": "ACHAT si ret30<=-15bp et ret3>=0bp; VENTE symetrique (mid M1)",
+  "renforcement": "tous les 7,8bp adverses depuis le dernier prix d entree (mid), lot constant unitaire",
+  "plafond_positions": 5,
+  "cible_liquidation": "+3,7bp vs prix moyen (moyenne simple, lots egaux) sur Bid/Ask executable",
+  "stop_panier": "flottant (mid vs prix moyen) <= -60bp, evalue a chaque barre M1 avant renforcement",
+  "panier_unique": true,
+  "censure": "trou >10min ou fin de serie: panier ouvert, latent jamais compte comme gain",
+  "couts": "0 dans le moteur; slippage teste separement (0/0,5/1,5bp par position)"
+ },
+ "resultats_historiques": {
+  "2026-03/09": {
+   "paniers": 4045,
+   "pnl_bp": 14058,
+   "pire_flottant_bp": -136
+  },
+  "2026-01/02": "non rejoue en MA-021 pour C mensuel detaille; total janv-fev +5526bp (MA-021, fenetre fragments certifies)"
+ },
+ "moteur": "ci_tools/ma023_backtest.py simulate(bars,'C')",
+ "empreinte_script": "b518b4d10eaee245bac7bbf38124fa2401cb707c876bcd417dcdc65467efab99"
+}

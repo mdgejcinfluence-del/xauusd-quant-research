@@ -1,0 +1,32 @@
+[
+ {
+  "cas": "GT-01 entree + liquidation cible",
+  "attendu": "1 panier ferme, pnl >= +3,7bp",
+  "obtenu": "1 panier(s), pnl=4.7bp, ouvert=0",
+  "verdict": "PASS"
+ },
+ {
+  "cas": "GT-02 plafond 5 + stop -60bp",
+  "attendu": "panier stoppe, positions <= 5, stop=True",
+  "obtenu": "2 panier(s), positions=5, stop=True, pnl=-61.7bp",
+  "verdict": "PASS"
+ },
+ {
+  "cas": "GT-03 hors fenetre 04h-19h serveur",
+  "attendu": "0 panier",
+  "obtenu": "0 panier(s)",
+  "verdict": "PASS"
+ },
+ {
+  "cas": "GT-04 panier ouvert en fin de serie",
+  "attendu": "1 panier ouvert=1",
+  "obtenu": "1 panier(s), ouvert=1, pnl latent=-1.0bp",
+  "verdict": "PASS"
+ },
+ {
+  "cas": "GT-05 pas de repli, pas d entree",
+  "attendu": "0 panier",
+  "obtenu": "0 panier(s)",
+  "verdict": "PASS"
+ }
+]

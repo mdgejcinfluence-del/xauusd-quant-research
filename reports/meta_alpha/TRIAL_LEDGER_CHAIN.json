@@ -7308,6 +7308,26 @@
     "resultats": "Phase 2: le danger se concentre dans la cellule volatilite haute x retournement fort (3,4% de paniers dangereux contre ~0,5% en regime calme, mars-septembre). SEL-INT1 (seuils Q75 geles seq588) validee en retrospectif inverse sur janvier-fevrier: +6617bp (79% de REF-A), DD -507bp, dangereux 13 contre 17 — meilleure conservation du profit que SEL-VOL1 (43%) mais reduction du danger faible hors echantillon: NON PROMUE. Limite d identification de la selection du bot confirmee sans repetition des tests MA-020. Decision strategique en trois options presentee au fondateur, aucun choix impose, aucun deploiement recommande."
    },
    "entry_hash": "df13e05259511d91c911bc8601649f87f3ef688b934bd753a1bf0eb922ae9300"
+  },
+  {
+   "seq": 590,
+   "prev_hash": "df13e05259511d91c911bc8601649f87f3ef688b934bd753a1bf0eb922ae9300",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-027-REFC-CONSOLIDATION",
+    "protocole": "Aucune nouvelle recherche de rentabilite, aucun parametre modifie. Formalisation de REF-C depuis le code source (ci_tools/ma023_backtest.py, scenario C); reproduction par artefacts committes; tests de reference (golden tests) sur series M1 synthetiques construites pour exercer entree/renforcement/plafond 5/cible/stop -60/censure — ces series sont des cas de test unitaires, pas des donnees de marche ni un backtest. Registre de protection mis a jour de maniere additive (SEL-INT1 ajoutee)."
+   },
+   "entry_hash": "b3079d47c45d87e3610296f85a2ad786998950d428088777603499ca1ad1b631"
+  },
+  {
+   "seq": 591,
+   "prev_hash": "b3079d47c45d87e3610296f85a2ad786998950d428088777603499ca1ad1b631",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-027-REFC-CONSOLIDATION",
+    "resultats": "REF-C devient la reference strategique officielle: specification maitre ecrite depuis le code source (entree ret30/ret3 fenetre serveur saisonniere, renforcement 7,8bp, prix moyen simple a lots egaux, cible +3,7bp executable, stop -60bp sur mid vs prix moyen evalue avant renforcement, plafond 5, censure des ouverts). Golden tests synthetiques 5/5 PASS. Reference gelee avec configuration et empreintes; registre protege additif. Classification honnete: DOCUMENTEE et REPRODUITE au niveau artefacts et regles, second moteur independant non encore construit, NON QUALIFIEE POUR LE TRADING REEL."
+   },
+   "entry_hash": "4e7a9cc81073439d24463a372f098aefa84d3bbd3223a2b65bf1bead5c5078ae"
   }
  ]
 }

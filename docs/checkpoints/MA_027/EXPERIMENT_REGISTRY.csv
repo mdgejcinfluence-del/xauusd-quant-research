@@ -1,0 +1,5 @@
+id,type,statut,note
+REF-C,reference strategique,GELEE (MA-027),specification maitre + golden tests 5/5
+MA027-GT,tests synthetiques,EXECUTES,"5/5 PASS, aucune donnee de marche"
+SEL-VOL1,experience,NON PROMUE,conservee (MA-025)
+SEL-INT1,experience,NON PROMUE,conservee (MA-026)

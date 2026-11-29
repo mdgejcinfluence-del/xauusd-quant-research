@@ -1,0 +1,13 @@
+{
+ "ci_tools/ma023_backtest.py": "b518b4d10eaee245bac7bbf38124fa2401cb707c876bcd417dcdc65467efab99",
+ "ci_tools/ma024_diag.py": "99a2fddad65319a0b69e610b167b014beb5bcf85ae9ecb6a12149d9829e2dbe3",
+ "ci_tools/ma025_validate.py": "66d78159476390bbefd09824286d24207b63a77611d32f414a22d21b9e4af764",
+ "ci_tools/ma026_int.py": "b03c1529bf20cf9f2cbcc771dbd5873e1b786f5917175e17baf292b76f007599",
+ "ci_tools/ma027_golden_tests.py": "3e1038f14737af51d21147a4f1e7d105d65d3525f5ab70c4bdccfe9c616f5063",
+ "docs/checkpoints/MA_023/PANIERS_REF_C_MAR_SEP.csv": "63c03eb3fb485e1cfee5acda629595d3f78bf19134ff7240352a025743e4b3ed",
+ "docs/checkpoints/MA_023/PANIERS_REF_A_MAR_SEP.csv": "b4a835b30e6b2cc4cb9a2ced7d39e6d648419da1ed0b150b8a8d83f752357932",
+ "docs/checkpoints/MA_023/BACKTEST_MAR_SEP_SUMMARY.json": "f0348a6c9decf600f8dc2915db93d4dda83ac5c34abac66c98a5cff2e7123ad3",
+ "docs/checkpoints/MA_024/DIAGNOSTIC_SUMMARY.json": "0e8727c5f16d9efec78f6ede1d0d2a299adf3c4e7f757821112698c78222ffe2",
+ "docs/checkpoints/MA_025/PROTECTED_REFERENCE_REGISTRY.json": "749da48091440681aa1de0a90620ed0609382fade46fcb096817101ab15f360d",
+ "docs/checkpoints/MA_021/SOURCE_SHA256_66_PARTITIONS.json": "5191e301070fb8f10c5ce7c0b1d407b900246947cd5bbd06cf6a45e5d9b1265d"
+}
