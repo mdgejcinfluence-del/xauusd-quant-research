@@ -1,0 +1,350 @@
+{
+ "V00_REF-C": {
+  "decouverte_jan_juin": {
+   "paniers": 3973,
+   "pnl": 14580.5,
+   "dd": -155.7,
+   "dangereux": 9,
+   "ouverts": 6,
+   "positions": 7786,
+   "pnl_net_couts": 2901.5
+  },
+  "validation_juil_sept": {
+   "paniers": 1406,
+   "pnl": 4951.2,
+   "dd": -102.1,
+   "dangereux": 1,
+   "ouverts": 2,
+   "positions": 2773,
+   "pnl_net_couts": 791.7
+  },
+  "controle_mars_sept": {
+   "paniers": 4045,
+   "pnl": 14057.5,
+   "dd": -136.2,
+   "dangereux": 3,
+   "ouverts": 6,
+   "positions": 7923,
+   "pnl_net_couts": 2173.0
+  }
+ },
+ "V01_STOP40": {
+  "decouverte_jan_juin": {
+   "paniers": 4365,
+   "pnl": 13719.4,
+   "dd": -155.7,
+   "dangereux": 2,
+   "ouverts": 3,
+   "positions": 8391,
+   "pnl_net_couts": 1132.9
+  },
+  "validation_juil_sept": {
+   "paniers": 1574,
+   "pnl": 5485.8,
+   "dd": -76.3,
+   "dangereux": 0,
+   "ouverts": 1,
+   "positions": 3069,
+   "pnl_net_couts": 882.3
+  },
+  "controle_mars_sept": {
+   "paniers": 4459,
+   "pnl": 14321.5,
+   "dd": -136.2,
+   "dangereux": 1,
+   "ouverts": 2,
+   "positions": 8642,
+   "pnl_net_couts": 1358.5
+  }
+ },
+ "V02_STOP80": {
+  "decouverte_jan_juin": {
+   "paniers": 3606,
+   "pnl": 13564.5,
+   "dd": -155.7,
+   "dangereux": 27,
+   "ouverts": 12,
+   "positions": 7140,
+   "pnl_net_couts": 2854.5
+  },
+  "validation_juil_sept": {
+   "paniers": 1328,
+   "pnl": 4491.0,
+   "dd": -102.1,
+   "dangereux": 1,
+   "ouverts": 7,
+   "positions": 2634,
+   "pnl_net_couts": 540.0
+  },
+  "controle_mars_sept": {
+   "paniers": 3675,
+   "pnl": 12993.7,
+   "dd": -136.2,
+   "dangereux": 16,
+   "ouverts": 16,
+   "positions": 7261,
+   "pnl_net_couts": 2102.2
+  }
+ },
+ "V03_CAP3": {
+  "decouverte_jan_juin": {
+   "paniers": 3962,
+   "pnl": 7569.5,
+   "dd": -170.8,
+   "dangereux": 7,
+   "ouverts": 10,
+   "positions": 6726,
+   "pnl_net_couts": -2519.5
+  },
+  "validation_juil_sept": {
+   "paniers": 1383,
+   "pnl": 3174.1,
+   "dd": -119.9,
+   "dangereux": 1,
+   "ouverts": 5,
+   "positions": 2347,
+   "pnl_net_couts": -346.4
+  },
+  "controle_mars_sept": {
+   "paniers": 4004,
+   "pnl": 7594.5,
+   "dd": -136.2,
+   "dangereux": 4,
+   "ouverts": 9,
+   "positions": 6792,
+   "pnl_net_couts": -2593.5
+  }
+ },
+ "V04_CAP8": {
+  "decouverte_jan_juin": {
+   "paniers": 3861,
+   "pnl": 17951.8,
+   "dd": -155.7,
+   "dangereux": 8,
+   "ouverts": 4,
+   "positions": 8209,
+   "pnl_net_couts": 5638.3
+  },
+  "validation_juil_sept": {
+   "paniers": 1394,
+   "pnl": 5737.8,
+   "dd": -102.1,
+   "dangereux": 1,
+   "ouverts": 2,
+   "positions": 2995,
+   "pnl_net_couts": 1245.3
+  },
+  "controle_mars_sept": {
+   "paniers": 3943,
+   "pnl": 17333.2,
+   "dd": -136.2,
+   "dangereux": 3,
+   "ouverts": 4,
+   "positions": 8418,
+   "pnl_net_couts": 4706.2
+  }
+ },
+ "V05_CIBLE5": {
+  "decouverte_jan_juin": {
+   "paniers": 3569,
+   "pnl": 15120.5,
+   "dd": -155.7,
+   "dangereux": 11,
+   "ouverts": 6,
+   "positions": 7375,
+   "pnl_net_couts": 4058.0
+  },
+  "validation_juil_sept": {
+   "paniers": 1228,
+   "pnl": 4766.9,
+   "dd": -102.1,
+   "dangereux": 1,
+   "ouverts": 2,
+   "positions": 2584,
+   "pnl_net_couts": 890.9
+  },
+  "controle_mars_sept": {
+   "paniers": 3595,
+   "pnl": 14329.6,
+   "dd": -136.2,
+   "dangereux": 4,
+   "ouverts": 6,
+   "positions": 7466,
+   "pnl_net_couts": 3130.6
+  }
+ },
+ "V06_CIBLE7": {
+  "decouverte_jan_juin": {
+   "paniers": 3122,
+   "pnl": 15855.6,
+   "dd": -155.7,
+   "dangereux": 10,
+   "ouverts": 10,
+   "positions": 6818,
+   "pnl_net_couts": 5628.6
+  },
+  "validation_juil_sept": {
+   "paniers": 1029,
+   "pnl": 4198.7,
+   "dd": -184.2,
+   "dangereux": 3,
+   "ouverts": 2,
+   "positions": 2389,
+   "pnl_net_couts": 615.2
+  },
+  "controle_mars_sept": {
+   "paniers": 3060,
+   "pnl": 14016.1,
+   "dd": -184.2,
+   "dangereux": 6,
+   "ouverts": 8,
+   "positions": 6830,
+   "pnl_net_couts": 3771.1
+  }
+ },
+ "V07_PAS5": {
+  "decouverte_jan_juin": {
+   "paniers": 4073,
+   "pnl": 13405.5,
+   "dd": -155.7,
+   "dangereux": 8,
+   "ouverts": 7,
+   "positions": 8896,
+   "pnl_net_couts": 61.5
+  },
+  "validation_juil_sept": {
+   "paniers": 1451,
+   "pnl": 4848.7,
+   "dd": -152.8,
+   "dangereux": 1,
+   "ouverts": 4,
+   "positions": 3263,
+   "pnl_net_couts": -45.8
+  },
+  "controle_mars_sept": {
+   "paniers": 4166,
+   "pnl": 13048.6,
+   "dd": -152.8,
+   "dangereux": 4,
+   "ouverts": 7,
+   "positions": 9209,
+   "pnl_net_couts": -764.9
+  }
+ },
+ "V08_PAS12": {
+  "decouverte_jan_juin": {
+   "paniers": 3756,
+   "pnl": 14894.0,
+   "dd": -155.7,
+   "dangereux": 8,
+   "ouverts": 6,
+   "positions": 6548,
+   "pnl_net_couts": 5072.0
+  },
+  "validation_juil_sept": {
+   "paniers": 1298,
+   "pnl": 4472.1,
+   "dd": -95.5,
+   "dangereux": 0,
+   "ouverts": 1,
+   "positions": 2261,
+   "pnl_net_couts": 1080.6
+  },
+  "controle_mars_sept": {
+   "paniers": 3769,
+   "pnl": 14122.7,
+   "dd": -136.2,
+   "dangereux": 2,
+   "ouverts": 6,
+   "positions": 6572,
+   "pnl_net_couts": 4264.7
+  }
+ },
+ "V09_REPLI25": {
+  "decouverte_jan_juin": {
+   "paniers": 2652,
+   "pnl": 10942.8,
+   "dd": -155.7,
+   "dangereux": 9,
+   "ouverts": 4,
+   "positions": 5126,
+   "pnl_net_couts": 3253.8
+  },
+  "validation_juil_sept": {
+   "paniers": 788,
+   "pnl": 2679.3,
+   "dd": -101.2,
+   "dangereux": 1,
+   "ouverts": 0,
+   "positions": 1560,
+   "pnl_net_couts": 339.3
+  },
+  "controle_mars_sept": {
+   "paniers": 2501,
+   "pnl": 9671.5,
+   "dd": -136.2,
+   "dangereux": 3,
+   "ouverts": 3,
+   "positions": 4864,
+   "pnl_net_couts": 2375.5
+  }
+ },
+ "V10_REPLI40": {
+  "decouverte_jan_juin": {
+   "paniers": 1386,
+   "pnl": 5950.2,
+   "dd": -136.2,
+   "dangereux": 7,
+   "ouverts": 2,
+   "positions": 2644,
+   "pnl_net_couts": 1984.2
+  },
+  "validation_juil_sept": {
+   "paniers": 294,
+   "pnl": 1183.4,
+   "dd": -76.3,
+   "dangereux": 0,
+   "ouverts": 0,
+   "positions": 583,
+   "pnl_net_couts": 308.9
+  },
+  "controle_mars_sept": {
+   "paniers": 1162,
+   "pnl": 5051.6,
+   "dd": -136.2,
+   "dangereux": 2,
+   "ouverts": 2,
+   "positions": 2211,
+   "pnl_net_couts": 1735.1
+  }
+ },
+ "V11_SANS_STOP": {
+  "decouverte_jan_juin": {
+   "paniers": 2442,
+   "pnl": 8246.3,
+   "dd": -1134.5,
+   "dangereux": 63,
+   "ouverts": 55,
+   "positions": 4776,
+   "pnl_net_couts": 1082.3
+  },
+  "validation_juil_sept": {
+   "paniers": 1022,
+   "pnl": 2713.1,
+   "dd": -399.4,
+   "dangereux": 25,
+   "ouverts": 30,
+   "positions": 2034,
+   "pnl_net_couts": -337.9
+  },
+  "controle_mars_sept": {
+   "paniers": 2660,
+   "pnl": 8820.1,
+   "dd": -704.5,
+   "dangereux": 69,
+   "ouverts": 67,
+   "positions": 5269,
+   "pnl_net_couts": 916.6
+  }
+ }
+}
