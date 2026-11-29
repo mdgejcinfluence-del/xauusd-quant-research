@@ -7328,6 +7328,16 @@
     "resultats": "REF-C devient la reference strategique officielle: specification maitre ecrite depuis le code source (entree ret30/ret3 fenetre serveur saisonniere, renforcement 7,8bp, prix moyen simple a lots egaux, cible +3,7bp executable, stop -60bp sur mid vs prix moyen evalue avant renforcement, plafond 5, censure des ouverts). Golden tests synthetiques 5/5 PASS. Reference gelee avec configuration et empreintes; registre protege additif. Classification honnete: DOCUMENTEE et REPRODUITE au niveau artefacts et regles, second moteur independant non encore construit, NON QUALIFIEE POUR LE TRADING REEL."
    },
    "entry_hash": "4e7a9cc81073439d24463a372f098aefa84d3bbd3223a2b65bf1bead5c5078ae"
+  },
+  {
+   "seq": 592,
+   "prev_hash": "4e7a9cc81073439d24463a372f098aefa84d3bbd3223a2b65bf1bead5c5078ae",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-028-QUALIFICATION",
+    "protocole": "REF-C inchangee. Second moteur independant ecrit sans importer la fonction de decision d origine (implementation vectorielle/etats explicites); comparaison decision par decision sur les memes barres certifiees mars-septembre 2026 (partitions 343-348, SHA re-verifies): horodatages, sens, nombre de positions, prix moyen implicite via PnL, liquidations, stops, ouverts. Toute divergence classee, aucune correction silencieuse. Analyses stop/plafond/couts/robustesse depuis les artefacts committes; capital et marge uniquement en scenarios hypothetiques etiquetes (parametres broker de REF-C indisponibles)."
+   },
+   "entry_hash": "5ba67d61f9ae632a000579406d68697dbde675633eb87ea67b747a8390ec740c"
   }
  ]
 }
