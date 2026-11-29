@@ -7228,6 +7228,16 @@
     "protocole": "REF-A et REF-C strictement inchanges (seq572/MA-021) sur le corpus certifie mars-septembre 2026 (partitions 343-348, SHA-256 reverifies contre le manifeste MA-021 avant lecture). Application du fuseau saisonnier etabli (seq557/568): fenetre serveur 04h-19h = 02h-17h UTC hors ete, 01h-16h UTC du 29 mars au 30 septembre; regles, pas 7,8bp, cible +3,7bp, scenarios identiques. Resultats mensuels separes par mois de debut du panier, jamais melanges a janvier-fevrier. Censure sur trous >10min conservee. Aucune optimisation."
    },
    "entry_hash": "8837a2f3440c202ada8a6e793b23315bfec9392ce8047cc4e0ef97ec5192a031"
+  },
+  {
+   "seq": 582,
+   "prev_hash": "8837a2f3440c202ada8a6e793b23315bfec9392ce8047cc4e0ef97ec5192a031",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-023-MAR-SEP",
+    "resultats": "REF-A et REF-C inchanges sur mars-septembre 2026 certifies (6 partitions SHA re-verifies, 54,7M ticks): 7/7 mois positifs pour les deux. A: 3008 paniers +15308bp, DD -663bp, 41 ouverts (-4159bp latents inclus); C: 4045 paniers +14058bp, DD -136bp seulement — le plafonnement conserve 92% du profit avec une queue divisee par ~5 (avantage confirme sur deux fenetres independantes). Mecanisme de portage contrarien confirme sur 9 mois de 2026. Filtre reel du bot toujours NON IDENTIFIE; aucune variante nouvelle creee. Moteur I: mecanique rentable etablie sur 2026 certifie, edge du bot et rendement de compte NON VALIDES."
+   },
+   "entry_hash": "2e78608889beadd134df9e82ad5afc3122e0b7af750a9cc5d67d00282946b4c2"
   }
  ]
 }

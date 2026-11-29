@@ -1,0 +1,7 @@
+id,experience,periode,statut,resultat_bp,dd_bp
+REF-A,V1 reference,2026-03/09 certifie,REFERENCE GELEE REJOUEE,+15308,-663
+REF-C,V1 plafonne,2026-03/09 certifie,REFERENCE GELEE REJOUEE,+14058,-136
+REF-A,V1 reference (rappel),2026-01/02 certifie,REFERENCE (MA-021),+8303,-524
+REF-C,V1 plafonne (rappel),2026-01/02 certifie,REFERENCE (MA-021),+5526,-156
+REF-B,sans renforcement (rappel),2026-01/02,TEMOIN NEGATIF,-1579,-1156
+REF-D,sans filtre 3min (rappel),2026-01/02,TEMOIN,+8446,-526
