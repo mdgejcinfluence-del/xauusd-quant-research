@@ -7468,6 +7468,26 @@
     "resultats": "V12 (plafond 8 + stop -40) meilleur candidat en validation juil-sept: +6009bp, DD -76bp, 0 dangereux, meilleur net apres couts; decouverte intermediaire (+15690). Anatomie V04: ses 391 paniers profonds (>5 pos) perdent -8815bp cumules — l avantage vient du decalage de trajectoire, pas des recuperations profondes. V01: avantage de risque stable, rendement instable. Promotion refusee (pas de fenetre prospective, capital non caracterise, 15 variantes cumulees = biais de selection croissant). REF-C reste MOTEUR-001; V12 candidat principal en experimentation."
    },
    "entry_hash": "7585036015491ef409098c2e88116668fe2d1da6b7871eae13ca91f2ef2f2836"
+  },
+  {
+   "seq": 606,
+   "prev_hash": "7585036015491ef409098c2e88116668fe2d1da6b7871eae13ca91f2ef2f2836",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-035-V12-DIAGNOSTIC",
+    "protocole": "Mission diagnostique, aucune nouvelle variante, aucune optimisation. Attribution calculee depuis les paniers bruts committes MA-033/MA-034 (appariement par horodatage d ouverture entre REF-C, V04 et V12). Construction du dispositif de validation prospective (script gele, parametres V12 figes: plafond 8, stop -40bp) sans execution sur les fenetres deja utilisees comme validation."
+   },
+   "entry_hash": "f84d5082ee68e1e4e0679a191327574aa05a1b83d926600294867eeabfc052ea"
+  },
+  {
+   "seq": 607,
+   "prev_hash": "f84d5082ee68e1e4e0679a191327574aa05a1b83d926600294867eeabfc052ea",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-035-V12-DIAGNOSTIC",
+    "resultats": "Attribution: entrees identiques a 92% entre REF-C/V04/V12; paniers profonds perdants (V12 -6265bp, V04 -8815bp); sur 5105 ouvertures communes le stop -40 coute 3718bp de recuperations tout en reduisant la perte profonde de ~2550bp; total janvier-septembre V12 (+21698) inferieur a V04 (+23690): avantage concentre sur juillet-septembre, inverse sur janvier-juin. Avantage = architecture d exposition et decalage de trajectoire, avec un noyau reel de controle du risque. Dispositif prospectif gele (ci_tools/ma035_prospective.py, refuse les partitions pre-octobre) en attente de donnees certifiees. Promotion refusee; REF-C MOTEUR-001."
+   },
+   "entry_hash": "502deb52dee08b8c8d1bd18badd790ea1932ee1fd7c5d41dd8ae02eb3579994e"
   }
  ]
 }
