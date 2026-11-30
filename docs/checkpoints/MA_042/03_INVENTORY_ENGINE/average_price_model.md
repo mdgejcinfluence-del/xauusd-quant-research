@@ -1,0 +1,1 @@
+Prix moyen pondere par les volumes reels (jamais arithmetique quand les volumes different; ici facteurs egaux donc egal a l arithmetique de REF-C — controle: INV-A reproduit -50,55 USD au centime). P&L ferme = somme par position de sens*(prix executable de sortie - prix d entree)*lot.

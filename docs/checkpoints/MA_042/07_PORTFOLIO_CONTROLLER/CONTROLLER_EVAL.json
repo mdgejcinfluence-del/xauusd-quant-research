@@ -1,0 +1,110 @@
+{
+ "INV-0_SINGLE": {
+  "brut<=0.05": {
+   "acceptes": 3344,
+   "refuses": 0,
+   "net_usd_mars_sept": -37.23
+  },
+  "brut<=0.08": {
+   "acceptes": 3344,
+   "refuses": 0,
+   "net_usd_mars_sept": -37.23
+  }
+ },
+ "INV-A_DCA_FIXE": {
+  "brut<=0.05": {
+   "acceptes": 4045,
+   "refuses": 0,
+   "net_usd_mars_sept": -50.55
+  },
+  "brut<=0.08": {
+   "acceptes": 4045,
+   "refuses": 0,
+   "net_usd_mars_sept": -50.55
+  }
+ },
+ "INV-B_STOP_USD": {
+  "brut<=0.05": {
+   "acceptes": 4687,
+   "refuses": 0,
+   "net_usd_mars_sept": -73.72
+  },
+  "brut<=0.08": {
+   "acceptes": 4687,
+   "refuses": 0,
+   "net_usd_mars_sept": -73.72
+  }
+ },
+ "INV-C_PAS_VOL": {
+  "brut<=0.05": {
+   "acceptes": 3959,
+   "refuses": 0,
+   "net_usd_mars_sept": -43.95
+  },
+  "brut<=0.08": {
+   "acceptes": 3959,
+   "refuses": 0,
+   "net_usd_mars_sept": -43.95
+  }
+ },
+ "INV-D_COND_STAB": {
+  "brut<=0.05": {
+   "acceptes": 3648,
+   "refuses": 0,
+   "net_usd_mars_sept": -52.21
+  },
+  "brut<=0.08": {
+   "acceptes": 3648,
+   "refuses": 0,
+   "net_usd_mars_sept": -52.21
+  }
+ },
+ "INV-E_PARTIEL": {
+  "brut<=0.05": {
+   "acceptes": 3872,
+   "refuses": 0,
+   "net_usd_mars_sept": -47.22
+  },
+  "brut<=0.08": {
+   "acceptes": 3872,
+   "refuses": 0,
+   "net_usd_mars_sept": -47.22
+  }
+ },
+ "INV-F_SUR_SIGNAL": {
+  "brut<=0.05": {
+   "acceptes": 3577,
+   "refuses": 0,
+   "net_usd_mars_sept": -44.63
+  },
+  "brut<=0.08": {
+   "acceptes": 3577,
+   "refuses": 0,
+   "net_usd_mars_sept": -44.63
+  }
+ },
+ "INV-X1_TEMPO240": {
+  "brut<=0.05": {
+   "acceptes": 4104,
+   "refuses": 0,
+   "net_usd_mars_sept": -47.53
+  },
+  "brut<=0.08": {
+   "acceptes": 4104,
+   "refuses": 0,
+   "net_usd_mars_sept": -47.53
+  }
+ },
+ "INV-X2_CIBLE_VOL": {
+  "brut<=0.05": {
+   "acceptes": 3733,
+   "refuses": 0,
+   "net_usd_mars_sept": -48.26
+  },
+  "brut<=0.08": {
+   "acceptes": 3733,
+   "refuses": 0,
+   "net_usd_mars_sept": -48.26
+  }
+ }
+}

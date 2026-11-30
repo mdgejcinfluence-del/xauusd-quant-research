@@ -1,0 +1,10 @@
+variante,famille,code,decouverte_esperance_usd,validation_esperance_usd,validation_PF,mars_sept_net_usd,pire_latent_usd,verdict
+INV-0_SINGLE,reference directionnelle,ci_tools/ma042_inventory.py,-0.0102,-0.0117,0.67,-37.23,-0.6,REJETEE: esperance negative decouverte et validation
+INV-A_DCA_FIXE,A volume fixe,ci_tools/ma042_inventory.py,-0.0171,-0.0046,0.911,-50.55,-2.2,REJETEE: esperance negative decouverte et validation
+INV-B_STOP_USD,B budget de risque (stop monetaire),ci_tools/ma042_inventory.py,-0.0194,-0.0086,0.832,-73.72,-1.55,REJETEE: esperance negative decouverte et validation
+INV-C_PAS_VOL,C volatilite,ci_tools/ma042_inventory.py,-0.0137,-0.0046,0.909,-43.95,-2.5,REJETEE: esperance negative decouverte et validation
+INV-D_COND_STAB,D conditionnel,ci_tools/ma042_inventory.py,-0.0138,-0.0137,0.743,-52.21,-2.39,REJETEE: esperance negative decouverte et validation
+INV-E_PARTIEL,E liquidation partielle,ci_tools/ma042_inventory.py,-0.0166,-0.0047,0.909,-47.22,-2.2,REJETEE: esperance negative decouverte et validation
+INV-F_SUR_SIGNAL,F sans automatique,ci_tools/ma042_inventory.py,-0.0123,-0.0134,0.736,-44.63,-2.3,REJETEE: esperance negative decouverte et validation
+INV-X1_TEMPO240,sortie temporelle,ci_tools/ma042_inventory.py,-0.0168,-0.002,0.959,-47.53,-2.11,REJETEE: esperance negative decouverte et validation
+INV-X2_CIBLE_VOL,sortie volatilite,ci_tools/ma042_inventory.py,-0.0161,-0.004,0.928,-48.26,-2.2,REJETEE: esperance negative decouverte et validation

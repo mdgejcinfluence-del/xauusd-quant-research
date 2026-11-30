@@ -1,0 +1,1 @@
+INV-C: pas = max(7,8; 1,5 x vol60 courant): ameliore la decouverte (-0,0137 vs -0,0171) sans changer la validation (-0,0046): pas d avantage retenu.

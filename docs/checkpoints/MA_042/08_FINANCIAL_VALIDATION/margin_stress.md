@@ -1,0 +1,1 @@
+Marge au levier documente 1:200: volume maximal 0,05-0,08 lot au lot unitaire -> marge de quelques USD a prix ~4 000-5 300: la marge n est liee ni au signe ni a la ruine dans ces replays; la contrainte est le latent et le realise, comme en MA-038/039. Stop-out exact inconnu (non fabrique).

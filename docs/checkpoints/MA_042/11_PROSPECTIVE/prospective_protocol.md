@@ -1,0 +1,1 @@
+Aucun candidat MA-042 n est inscrit en prospective: aucun n a franchi le seuil minimal (esperance positive en validation). Le protocole MA-035/037 reste ouvert pour une mecanique d entree economiquement distincte, sous controleur global, avec preenregistrement avant toute observation.

@@ -1,0 +1,1 @@
+Hypothese de prime de liquidite: NON IDENTIFIABLE avec nos sources (aucune donnee de carnet ni de flux d ordres; les prix publics ne prouvent pas une remuneration de fourniture de liquidite). Les resultats sont compatibles avec une simple exposition contrarieenne dont la queue n est pas remuneree: pas de prime mesuree.

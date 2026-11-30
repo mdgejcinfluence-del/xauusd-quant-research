@@ -1,0 +1,1 @@
+Regimes mesures par evenements de prix (ret30 ±15bp) et horizons 15-240 min — definition ex ante, sans classification par le resultat futur. Les regimes de tendance prolongee sont representes par la queue de continuation (-60bp atteints: jusqu a 17,8% a 240 min).

@@ -1,0 +1,1 @@
+ci_tools/ma042_tests.py: 9/9 PASS (prix moyen pondere, plafonds, INV-0 a une position, chronologie, censure jamais realisee, volume jamais croissant).

@@ -7655,6 +7655,16 @@
     "protocole": "Entree REF-C inchangee pour isoler la contribution de la gestion d inventaire (comparaison a entree egale). Grille limitee preenregistree: INV-0 position unique sans renforcement; INV-A DCA volume fixe (= mecanique REF-C, controle obligatoire 4045 paniers/+14057,5bp mars-sept); INV-B stop monetaire par inventaire au lieu du stop en bp; INV-C pas de renforcement proportionnel a la volatilite (max(7,8; 1,5xvol60)); INV-D renforcement conditionne a une stabilisation (ret3 favorable); INV-E liquidation partielle (moitie ancienne a la cible, repetition autorisee); INV-F renforcement seulement sur nouveau signal d entree; INV-X1 sortie temporelle 240 min; INV-X2 cible adaptee a la volatilite d entree. Anti-martingale verifie par tests: lot unitaire constant ou decroissant, plafond de positions fixe avant ouverture, aucun doublement apres perte. Metriques en USD (lot unitaire 0,01, contrat 1), latent, exposition, duree; decouverte janv-juin, validation juil-sept sans re-ajustement; stress slippage 1,5bp/position. Aucune promotion sans prospective."
    },
    "entry_hash": "7442d9781fe1ab17bc88862f78fcba55581360a3908353173c1cc55e39bc5033"
+  },
+  {
+   "seq": 624,
+   "prev_hash": "7442d9781fe1ab17bc88862f78fcba55581360a3908353173c1cc55e39bc5033",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-042-INVENTORY-DCA",
+    "resultats": "Moteur d inventaire independant (prix moyen pondere, P&L par position); controle INV-A = -50,55 USD identique a REF-C. Mesure directe: apres un mouvement adverse de 15bp/30min, le retour moyen futur dans le sens contrarie est negatif a tous les horizons (15-240min) et 16-18% des trajectoires atteignent -60bp a 4h: pas de prime de retour inconditionnelle exploitable sur XAUUSD 2026. Neuf variantes sans martingale (position unique, DCA fixe, stop monetaire, pas volatilite, renforcement conditionnel et sur signal, liquidation partielle, sorties temporelle et cible-volatilite): esperance USD negative en decouverte ET validation pour toutes; l accumulation detruit de la valeur vs entree unique (-50,55 vs -37,23). Partielle et temporelle lissent sans inverser. Controleur: borne sans creer d esperance. Aucun candidat en prospective; verdict negatif documente. La discipline DCA sans martingale est coherente comme gestion d exposition mais ne contient pas d avantage sur nos entrees."
+   },
+   "entry_hash": "a33140952a2fc898efa713a94fe142309d761a04b3d7d21629fb707454c6f915"
   }
  ]
 }

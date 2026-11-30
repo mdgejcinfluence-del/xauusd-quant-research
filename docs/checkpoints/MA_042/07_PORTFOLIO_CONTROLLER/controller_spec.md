@@ -1,0 +1,1 @@
+Controleur en surcouche (meme methode documentee qu en MA-041): plafonds d exposition brute simultanee appliques chronologiquement aux inventaires. Resultats: CONTROLLER_EVAL.json — les plafonds reduisent les montants perdus sans changer aucun signe. Retenu comme infrastructure; la regle 'exposition nette faible != risque faible' est appliquee (seul le brut contraint).

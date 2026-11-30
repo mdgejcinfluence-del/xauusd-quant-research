@@ -1,0 +1,1 @@
+ma042_tests 9/9: volume unitaire jamais croissant, plafond respecte, pas de doublement apres perte (par construction parametrique auditee dans le code: aucun facteur > 1 ni dependant du P&L).

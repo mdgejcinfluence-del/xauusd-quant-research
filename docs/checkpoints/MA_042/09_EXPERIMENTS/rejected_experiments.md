@@ -1,0 +1,1 @@
+Neuf variantes rejetees pour esperance negative en decouverte ET validation (registre): INV-0, A, B, C, D, E, F, X1, X2. Aucune combinaison n a ete tentee: aucune utilite individuelle demontree a combiner (regle du mandat). Resultats conserves integralement.

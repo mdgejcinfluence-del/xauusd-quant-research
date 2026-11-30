@@ -1,0 +1,1 @@
+Cadre: esperance financiere nette en USD par inventaire (lot unitaire 0,01, contrat 1) comme metrique; le taux de reussite et le prix moyen sont des descripteurs, jamais des criteres. Comparaison a entree egale (signal REF-C) pour attribuer les differences a la gestion d inventaire seule.

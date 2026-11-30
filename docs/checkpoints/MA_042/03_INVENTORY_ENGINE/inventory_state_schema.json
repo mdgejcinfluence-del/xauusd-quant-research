@@ -1,0 +1,12 @@
+{
+ "inventaire": {
+  "direction": "int (+1/-1)",
+  "positions": "[{prix, facteur}]",
+  "prix_moyen_pondere": "sum(Pi*Li)/sum(Li)",
+  "latent_usd": "sum(sens*(mid-Pi)*lot_i)",
+  "realise_usd": "float",
+  "dd_latent_usd": "float",
+  "debut": "timestamp",
+  "budget": "plafond positions et stop definis avant ouverture"
+ }
+}

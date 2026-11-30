@@ -1,0 +1,1 @@
+INV-A: facteur 1,0 constant, cap 5, pas 7,8bp, cible +3,7bp du prix moyen, stop -60bp. Esperance negative partout; sert aussi de controle moteur (= REF-C).

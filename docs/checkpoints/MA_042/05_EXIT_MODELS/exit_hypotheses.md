@@ -1,0 +1,1 @@
+Sorties testees a entree et renforcements egaux: cible fixe +3,7bp (reference), cible volatilite (INV-X2), temporelle 240 min (INV-X1), partielle repete sur la moitie ancienne (INV-E). Liquidation par ancienneté et par regime: non testees, car aucune sortie testee ne montre de signal a combiner (regle anti-combinaison aveugle).

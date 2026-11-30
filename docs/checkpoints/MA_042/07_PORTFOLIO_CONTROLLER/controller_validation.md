@@ -1,0 +1,1 @@
+Validation: monotonie des refus et conservation des paniers acceptes; aucune politique ne transforme une esperance negative en positive — le controleur protege le capital d une strategie, il ne la rend pas rentable.

@@ -1,0 +1,1 @@
+Selection d entree du systeme observe (toujours); comportement d un inventaire DCA dans des regimes identifies ex ante (compression/stabilisation mesurees tick par tick, non testes ici); couts de portage longs reels (swaps broker inconnus); donnees de flux/carnet pour la prime de liquidite.

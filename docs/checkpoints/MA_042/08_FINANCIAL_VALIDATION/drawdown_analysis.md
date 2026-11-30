@@ -1,0 +1,1 @@
+Pires latents par inventaire au lot unitaire: -0,60 (INV-0) a -2,50 USD (INV-C): meme a exposition bornee, un inventaire DCA immobilise et perd plusieurs fois l esperance d un panier simple avant de decider. Durees maximales et medianes par variante: FINANCIAL_EVALUATION.json.

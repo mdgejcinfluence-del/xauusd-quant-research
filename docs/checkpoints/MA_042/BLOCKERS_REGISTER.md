@@ -1,0 +1,1 @@
+B1 swaps/portage long broker inconnus (les inventaires longs y seraient sensibles). B2 pas de donnees de carnet/flux: prime de liquidite non identifiable. B3 selection de l observe toujours fermee. Aucun blocage n a empeche les tests principaux.

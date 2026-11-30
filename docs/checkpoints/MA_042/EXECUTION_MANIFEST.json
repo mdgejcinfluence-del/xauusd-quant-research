@@ -1,0 +1,11 @@
+{
+ "mission": "MA-042",
+ "registre": "seq623 7442d978",
+ "scripts": [
+  "ci_tools/ma042_inventory.py",
+  "ci_tools/ma042_evaluate.py",
+  "ci_tools/ma042_tests.py"
+ ],
+ "controle": "INV-A mars-sept = -50,55 USD (= REF-C MA-039)",
+ "tests": "9/9 PASS"
+}

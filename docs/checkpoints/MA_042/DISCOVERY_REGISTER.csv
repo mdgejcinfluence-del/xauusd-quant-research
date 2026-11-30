@@ -1,0 +1,4 @@
+id,importance,decouverte,preuve,statut
+D-042-01,CRITIQUE,"Apres un mouvement adverse de 15bp/30min, le retour moyen futur dans le sens contrarie est negatif a tous les horizons (15-240 min); la queue de continuation atteint -60bp dans 16-18% des cas a 4 h.",mean_reversion_events.csv (CI),ETABLI
+D-042-02,MAJEURE,"L accumulation DCA detruit de la valeur par rapport a l entree unique sur le meme signal (-50,55 vs -37,23 USD mars-sept).",grille inventaire,ETABLI
+D-042-03,IMPORTANTE,Liquidation partielle et sortie temporelle ameliorent les montants sans changer le signe.,INV-E/INV-X1,ETABLI

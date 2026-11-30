@@ -1,0 +1,1 @@
+INV-X2 (cible = max(3,7; 0,8xvol60 a l entree)): -48,26 USD mars-sept, validation -0,0040: insuffisant. INV-X1 (sortie 240 min): meilleur PF de validation de la grille (0,959) mais esperance toujours negative (-0,0020) et decouverte mauvaise: rejete selon le protocole.

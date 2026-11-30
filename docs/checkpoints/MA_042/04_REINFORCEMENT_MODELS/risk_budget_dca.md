@@ -1,0 +1,1 @@
+INV-B: stop monetaire d inventaire -0,60 USD au lot unitaire (au lieu du stop en bp): pire en validation (-0,0086): le stop monetaire se declenche dans des paniers peu profonds mais chers et laisse les memes queues relatives.

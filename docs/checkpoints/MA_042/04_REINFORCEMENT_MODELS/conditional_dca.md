@@ -1,0 +1,1 @@
+INV-D: renforcement seulement si ret3 favorable (stabilisation): negatif partout, validation la plus mauvaise des DCA (-0,0137): la stabilisation retarde les renforcements utiles autant que les nuisibles. INV-F (renforcement sur nouveau signal seulement): meme verdict.

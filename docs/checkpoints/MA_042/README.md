@@ -1,0 +1,2 @@
+# MA-042 — Gestion d inventaire DCA sans martingale sur XAUUSD
+Verdict: 12_FINAL_SYNTHESIS/final_verdict.md. Moteur independant ci_tools/ma042_inventory.py (prix moyen pondere, P&L par position), controle INV-A = -50,55 USD identique a REF-C/MA-039. REF-C gele, MA-037 et main intactes.

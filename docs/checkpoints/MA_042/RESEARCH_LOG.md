@@ -1,0 +1,1 @@
+seq623 preenregistrement; moteur independant, controle REF-C reproduit au centime; grille de 9 variantes negative de facon stable; aucun parametre ajuste apres validation; aucune combinaison tentee sans utilite individuelle.

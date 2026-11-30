@@ -1,0 +1,1 @@
+INV-E: a chaque atteinte de la cible, cloture de la moitie la plus ancienne des positions, le reste continue. Net mars-sept -47,22 USD (vs -50,55): la reduction partielle ameliore legerement le montant sans changer le signe ni le profil (PF validation 0,909): elle lisse, elle ne cree pas d esperance.

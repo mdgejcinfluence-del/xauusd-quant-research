@@ -1,0 +1,1 @@
+DCA a volume fixe, stop monetaire, pas volatilite, renforcement conditionnel et sur signal, liquidation partielle, sorties temporelle et a cible volatilite, position unique: esperances negatives sur les deux fenetres, archivees dans 09_EXPERIMENTS.

@@ -1,0 +1,1 @@
+Aucune validation en cours pour MA-042. REF-C reste le seul moteur suivi (MA-037), sans modification.

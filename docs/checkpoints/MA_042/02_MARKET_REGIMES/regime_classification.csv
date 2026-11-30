@@ -1,0 +1,9 @@
+evenement,horizon_min,n,retour_moyen_bp,mediane_bp,pct_retour_positif,pct_retour_au_moins_3.7bp,pct_continuation_-60bp
+apres_baisse_-15bp,15,51515,-0.24,1.01,52.8,42.6,2.32
+apres_hausse_+15bp,15,53011,-0.2,0.34,51.0,40.2,1.33
+apres_baisse_-15bp,30,51515,-0.38,1.13,52.2,44.9,4.39
+apres_hausse_+15bp,30,53011,-0.4,0.24,50.5,42.6,3.14
+apres_baisse_-15bp,60,51515,-0.57,1.16,51.6,46.4,6.65
+apres_hausse_+15bp,60,53011,-0.93,-0.28,49.6,44.2,5.9
+apres_baisse_-15bp,240,51515,-1.02,-0.21,49.9,47.4,16.47
+apres_hausse_+15bp,240,53011,-0.82,-0.21,49.9,47.1,17.76

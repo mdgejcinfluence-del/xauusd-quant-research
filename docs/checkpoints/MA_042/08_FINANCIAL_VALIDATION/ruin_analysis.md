@@ -1,0 +1,1 @@
+Toutes les variantes ayant une esperance negative sur les deux fenetres, la ruine simulee a petit capital suit le resultat MA-039 (composition d une esperance negative); aucun capital minimal n est definissable pour cette famille sur ce signal d entree.
