@@ -1,0 +1,19 @@
+nom,famille,formule,inputs,lookback,calculable_live,risque_fuite,categorie_cout
+mid_return_5s,momentum,mid(t)-mid(t-5s),mid tick,5s,oui,faible si ticks strictement <= t,faible
+mid_return_30s,momentum,mid(t)-mid(t-30s),mid tick,30s,oui,faible,faible
+mid_return_180s,momentum,mid(t)-mid(t-180s),mid tick,180s,oui,faible,faible
+bounce_from_low_5m,price structure,mid(t)-min(mid 5m),mid tick,5m,oui,faible (extremes passes uniquement),moyen
+drop_from_high_5m,price structure,max(mid 5m)-mid(t),mid tick,5m,oui,faible,moyen
+distance_to_ema20_m1,price structure,mid - EMA20 M1 precedente,bougies M1 cloturees,20m,oui,nul si EMA sur bougies cloturees seulement,faible
+zscore_20_m1,price structure,(close-EMA20)/sigma60 M1,bougies M1 cloturees,60m,oui,nul (convention MA-045),faible
+range_5m,volatility,max-min mid 5m,mid tick,5m,oui,faible,moyen
+range_15m,volatility,max-min mid 15m,mid tick,15m,oui,faible,moyen
+realized_vol_60s,volatility,ecart-type des rendements 1s,mid 1s,60s,oui,faible,moyen
+spread_usd,tick microstructure,ask-bid apres ffill,bid/ask ffill,instantane,oui,nul (ffill passe),faible — pouvoir discriminant quasi nul (constant 0,34)
+quote_update_rate_60s,tick microstructure,nombre de ticks 60s,ticks,60s,oui,faible,moyen
+second_of_minute,time/session,seconde du timestamp evenement,horloge serveur,0,oui,nul,faible
+hour_server,time/session,heure serveur,horloge,0,oui,nul,faible
+previous_m1_close_location,multi-horizon,(close-low)/(high-low) bougie precedente,M1 cloturee,1m,oui,nul,faible
+previous_m1_range,multi-horizon,high-low bougie precedente,M1 cloturee,1m,oui,nul,faible
+vol_regime_quantile,interactions simples,rang quantile dev du range15,range15 + reference dev,15m,oui,MOYEN: quantiles calcules sur dev uniquement et figes,moyen
+side_x_regime,interactions simples,sens x regime de volatilite,side+range15,instantane,oui,faible,faible

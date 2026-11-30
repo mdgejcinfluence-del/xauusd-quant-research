@@ -7869,6 +7869,26 @@
     "resultats": "Continuation apres excursion rejetee: C1 PF dev/valid 0,64/0,65, C2 0,595/0,773 (moins mauvais), C3 0,67/0,65, C4 0,67/0,65; expectancy negative des le developpement sur toute la grille bornee. Couche B non executee. Correction archivee: la continuation perdait moins que le retournement (MA-050), elle ne gagne pas. Avec MA-050, les deux directions immediates apres excursion sont testees et rejetees sur les memes donnees/protocole/execution. CONCLUSION CAS C: aucun edge directionnel immediat simple apres excursion sur XAUUSDc sept-nov 2026 aux horizons 1-15 min apres couts reels. Tests 6/6."
    },
    "entry_hash": "dc96e4ab36476304d2c529645a19b926e55917a8f3d532dd5f5069f760d330b1"
+  },
+  {
+   "seq": 645,
+   "prev_hash": "dc96e4ab36476304d2c529645a19b926e55917a8f3d532dd5f5069f760d330b1",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-052-INSTITUTIONAL-ARCHITECTURE-REVIEW",
+    "objet": "Revue critique et architecture: Event Universe, Triple-Barrier executable bid/ask, Meta-Labeling, Purged CV/Embargo, PBO/DSR. Aucun entrainement de modele, aucun backtest massif, aucune optimisation. Novembre 2026 declare non vierge (consomme par MA-048/050/051): validation independante = prospective decembre 2026+ ou nouvelles donnees HFM. Livrables documentaires MA_052 + inventaire outille. Note: sandbox reinitialise puis restaure depuis origin (MA-051 b0cfea2) avant enregistrement."
+   },
+   "entry_hash": "421c9cbb19fe33dee1492cc5f0aad15ba14a7762b312bb7e2d9925a03f466e1b"
+  },
+  {
+   "seq": 646,
+   "prev_hash": "421c9cbb19fe33dee1492cc5f0aad15ba14a7762b312bb7e2d9925a03f466e1b",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-052-INSTITUTIONAL-ARCHITECTURE-REVIEW",
+    "resultats": "Verdict Cas B conditionnel: architecture applicable apres composants manquants (Triple-Barrier complet, Purged CV intervalles, PBO/DSR, feature store, meta-labeling: tous absents, grep verifie), mais aucune validation independante disponible (novembre consomme par MA-048/050/051; prospective decembre 2026+ requise). Actifs: registre chaine 645 entrees (N d essais comptable), etiqueteur bid/ask, generateurs rejouables, 296 configurations MA-050/051 archivees. Risque central: primaires a expectancy negative partout, le meta-labeling devra prouver une poche reelle contre la decouverte fortuite. Plan MA-053 limite au squelette + collecte scellee, criteres figes seq646. Aucun modele entraine, aucun backtest lance."
+   },
+   "entry_hash": "858cfad8165754f0e48c7c4c04c5429f14256c8dd062a9a8f06419b5f22e0e43"
   }
  ]
 }

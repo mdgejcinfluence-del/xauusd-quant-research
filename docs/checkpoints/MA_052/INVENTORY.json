@@ -1,0 +1,54 @@
+{
+ "scripts_ci_tools": 323,
+ "workflows": 102,
+ "checkpoints": [
+  "MA_021",
+  "MA_022",
+  "MA_023",
+  "MA_024",
+  "MA_025",
+  "MA_026",
+  "MA_027",
+  "MA_028",
+  "MA_029",
+  "MA_030",
+  "MA_031",
+  "MA_032",
+  "MA_033",
+  "MA_034",
+  "MA_035",
+  "MA_036",
+  "MA_037",
+  "MA_038",
+  "MA_039",
+  "MA_040",
+  "MA_041",
+  "MA_042",
+  "MA_043",
+  "MA_044",
+  "MA_045",
+  "MA_046",
+  "MA_047",
+  "MA_048",
+  "MA_050",
+  "MA_051",
+  "MA_052"
+ ],
+ "purged_ou_embargo_mentionnes": [
+  "f5_f7_local.py",
+  "gen_p3_002.py",
+  "p4_001.py",
+  "phase12b_engine.py",
+  "ma052_inventory_existing_components.py"
+ ],
+ "implementations_PBO_DSR": [
+  "ma052_inventory_existing_components.py",
+  "ma052_inventory_existing_components.py"
+ ],
+ "meta_labeling": [
+  "ma052_inventory_existing_components.py",
+  "ma052_inventory_existing_components.py"
+ ],
+ "configurations_MA050": 96,
+ "configurations_MA051": 200
+}
