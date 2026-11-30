@@ -7969,6 +7969,16 @@
     "resultats": "Hypothese intermarche intestable: audit programme des 28 series exogenes exposees (pack certifie PIT, available_at_utc) — toutes journalieres, toutes arretees <= 2020-01-19; couverture des 330 cycles MA-055 (oct-nov 2026): 0/28. Packs OOS/HOLDOUT scelles non ouverts (gouvernance) et de toute facon journaliers. Aucune valeur inventee, aucun modele entraine sur colonnes vides (refus documente). CONCLUSION Cas C: donnees insuffisantes; plan d acquisition (DXY/USDJPY/SPX M1 meme fournisseur que le corpus XAU sur les memes fenetres; calendrier macro officiel 2026; yields intraday sans source gratuite propre notes). Tests 6/6."
    },
    "entry_hash": "5e863295a6b4539400e46c85c9f2580bc9b9c13403c8e8e05b66923cba1042ce"
+  },
+  {
+   "seq": 655,
+   "prev_hash": "5e863295a6b4539400e46c85c9f2580bc9b9c13403c8e8e05b66923cba1042ce",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-057-SIGNAL-TO-TRADE",
+    "objet": "Aucun nouveau signal: signaux rejetes MA-050 S1 (retournement) et MA-051 C1 (continuation) regeneres, ticks HFM sept-nov 2026, grille 1s bid/ask. Atlas post-signal (MFE/MAE executables, temps, proba TP avant SL) puis transformations predeclarees et bornees: entree limite (amelioration 0,25/0,50/0,80 USD, fill <=180 s, non-rempli = 0), delai 30/120 s, confirmation +0,25 <=120 s, retest (pullback 0,50 puis reprise 0,25 <=180 s); payoff de reference TP 1,2 / SL 1,8 / timeout 900 s, variantes payoff bornees ensuite; filtres no-trade simples (spread, range) contre random meme frequence; rescue leger (1 ajout max) seulement si une transformation atteint expectancy dev > -0,05. Dev sept-oct, validation novembre (non vierge, documente). Passage: PF>=1,15, expectancy>0, bat immediat et random, survit slippage 0,05."
+   },
+   "entry_hash": "554951762571ef30f56884425ebcfd3acf5910aa5819d3a09348526ad5919ec2"
   }
  ]
 }
