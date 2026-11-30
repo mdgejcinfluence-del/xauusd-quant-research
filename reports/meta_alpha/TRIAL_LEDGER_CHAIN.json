@@ -7989,6 +7989,16 @@
     "resultats": "Atlas post-signal (5 569 evenements S1/C1): PnL executable median a 15 min negatif partout (S1 -0,94/-1,22; C1 -0,38/-0,57). Transformations bornees toutes negatives dev ET validation: limite 0,80 ameliore S1 -1,08 -> -0,55 (fill 84%), delai 120 s meilleur relatif (-0,37), confirmation et retest negatifs, 4 payoffs negatifs, filtres no-trade au niveau du random, slippage 0,05 degrade. Rescue: win rate 27->45% mais pire trade -13,05 (Cas D). CONCLUSION Cas C (+D rescue): les signaux sont mauvais a la source; la couche transformation aggrave sans expliquer. Tests 6/6, CI run 46513448821 success apres 3 corrections documentees (git add MA_057, Timestamp, metriques)."
    },
    "entry_hash": "0769a60d147ce9d428203d985abfa0de36fa9a0000cc47f3c8ef834fc2c8ba85"
+  },
+  {
+   "seq": 657,
+   "prev_hash": "0769a60d147ce9d428203d985abfa0de36fa9a0000cc47f3c8ef834fc2c8ba85",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-058-COUNTERFACTUAL-REPLAY",
+    "objet": "Experience A prioritaire: les 374 entrees historiques du statement TRADER_003 (compte SUIVEUR en copie proportionnelle, jamais presente comme maitre) sont imposees aux moteurs figes M0 (TP/SL/timeout preenregistre, sans ajout) et M1 (inventaire MA-043/MA-054, grille 3,0, max 10, hard stop 35, age 24h) sur ticks HFM sept-nov 2026 (CI, dataset MA-048). Le replay est aveugle: aucun acces a close_time/close_price/profit pendant la simulation; la comparaison et l attribution sont post-hoc. PnL normalise par position au lot 0,01 (les volumes du copieur ne sont pas le sizing source). Positions non alignables marquees NON_VERIFIABLE. Experience B: faisabilite seulement. Sandbox reinitialise avant la mission: restauration depuis origin arretee a MA-057 seq655, aucune perte. Branche de session Arena."
+   },
+   "entry_hash": "c41fa79e460d4346756cc83327eb3641a1f1f8cb6946dea9f938dfcefb79a09d"
   }
  ]
 }
