@@ -1,0 +1,21 @@
+demarrage MA-057
+kaggle user: shalom5123
+parquets: 48
+=== ma050_build_signal_events
+grille 1s: 3877002
+{'S3': 13992, 'S1': 3198, 'S2': 3198}
+
+
+=== ma051_build_continuation_events
+grille 1s: 3877002
+{'C3': 8197, 'C4': 4108, 'C1': 2372, 'C2': 2274}
+
+
+=== ma057_build_post_signal_atlas
+
+Traceback (most recent call last):
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma057_build_post_signal_atlas.py", line 13, in <module>
+    px = M.entree(i, s); periode = 'dev' if e.time < '2026-11-01' else 'valid'
+                                            ^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'Timestamp' and 'str'
+
