@@ -7749,6 +7749,16 @@
     "resultats": "Prix evenementiel: extension 59,6% contre 58,0% previous-bar, retournement 85,6% contre 81,9%: gain marginal. 31/70 manquees mieux decrites (A12+B9+C19 selon classes), mais la majorite n a pas la sur-extension requise meme au prix d entree: l hypothese du mauvais instant de mesure n explique qu une minorite. Machine d etat de swing (4 parametrisations): recall 0,52-0,68, faux signaux non reduits (-16% a +19% vs -64,3% pour MA-045), ratio ~8: REJETEE, configuration MA-045 conservee. Flux T3: pas de re-entry rapide (13,6% <15min). Seconde mediane d entree 4s (decision sur cloture M1). Conclusion B/C: composantes etablies, selectivite complete non identifiable en M1 OHLC; ticks bid/ask HFM ou logs EA requis. Recherche du trigger arretee proprement comme prevu."
    },
    "entry_hash": "2ccc620011ae962711b098175cf00eb28bc49adc7ab6ad6d1ee608957ab2374b"
+  },
+  {
+   "seq": 633,
+   "prev_hash": "2ccc620011ae962711b098175cf00eb28bc49adc7ab6ad6d1ee608957ab2374b",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-047-FINAL-DOSSIER",
+    "resultats": "Dossier final gele: matrice de preuves (17 composants, statuts observed/validated/partially_confirmed/estimated/rejected/not_identifiable), fiche strategie XAUUSDc Inventory DCA Mean-Reversion, pseudo-code final (valide/approximatif/inconnu), configuration de reference (MA-043 mecanique + MA-045 trigger partiellement confirme, v2 MA-046 rejetee), rapport final en 13 sections, liste des donnees requises. Aucune recherche nouvelle, aucune modification de MA-043 a MA-046, aucune rentabilite annoncee, aucun trading reel. La reconstruction iroharo est close au maximum identifiable avec les donnees actuelles."
+   },
+   "entry_hash": "00ece7e8bc13acd558d68adaadb9143e1e76423466c831ccb6a9befbf1df274f"
   }
  ]
 }

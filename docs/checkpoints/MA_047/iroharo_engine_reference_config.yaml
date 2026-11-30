@@ -1,0 +1,12 @@
+# iroharo_engine_reference_config — reference gelee MA-047 (seq633)
+statut: experimental_partial_reconstruction
+not_live_trading: true
+not_full_exact_strategy: true
+mecanique: configs/iroharo_inventory_dca_v1.yaml   # MA-043, validee, gelee
+trigger_reference: docs/checkpoints/MA_045/iroharo_engine_hfm_m1_v1_frozen.yaml  # MA-045, partiellement confirme
+candidat_rejete: docs/checkpoints/MA_046/iroharo_engine_hfm_m1_v2_candidate_rejected.yaml  # machine d'etat de swing rejetee
+trigger:
+  principe: "sur-extension vs EMA20 + retournement 3m engage (bougie cloturee ou prix evenementiel, MA-045/046)"
+  recall_validation_novembre_MA045: 0.725
+  selectivite_complete: non_identifiable_en_M1_OHLC
+verrous: "aucune modification sans nouvelle mission explicite; ne pas re-optimiser sur M1"
