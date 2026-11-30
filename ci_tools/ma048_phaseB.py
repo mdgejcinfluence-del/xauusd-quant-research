@@ -10,10 +10,10 @@ def log(*a):
 try:
     from kaggle.api.kaggle_api_extended import KaggleApi
     api = KaggleApi(); api.authenticate(); u = api.config_values.get('username'); log('kaggle user:', u)
-    lf = api.dataset_list_files(f'{u}/ma048-hfm-ticks-normalized')
+    lf = api.dataset_list_files(f'{u}/ma048-hfm-ticks-v2')
     log('fichiers dataset distants:', [(f.name, getattr(f, 'total_bytes', None)) for f in lf.files][:60])
     pathlib.Path('/tmp/ma048ds').mkdir(exist_ok=True)
-    api.dataset_download_files(f'{u}/ma048-hfm-ticks-normalized', path='/tmp/ma048ds', unzip=True, quiet=False)
+    api.dataset_download_files(f'{u}/ma048-hfm-ticks-v2', path='/tmp/ma048ds', unzip=True, quiet=False)
     for z in pathlib.Path('/tmp/ma048ds').glob('*.zip'):
         import zipfile; zipfile.ZipFile(z).extractall('/tmp/ma048ds'); log('zip extrait:', z.name)
     log('fichiers dataset:', [f.name for f in sorted(pathlib.Path('/tmp/ma048ds').glob('*'))][:6], 'parquets:', len(list(pathlib.Path('/tmp/ma048ds').glob('hfm_ticks_*.parquet'))))

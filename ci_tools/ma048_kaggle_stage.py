@@ -13,7 +13,7 @@ except Exception:
     log(traceback.format_exc()); raise
 FID = '161w3z9fN1FY4qwmfqNjcF4ICofLaH_6x'
 TAILLE = 950768533; MD5 = '55e3293f69f400e4ec48bb95623ba4bc'
-SLUG = 'ma048-hfm-tick-stage'; DS_SLUG = 'ma048-hfm-ticks-normalized'
+SLUG = 'ma048-hfm-tick-stage'; DS_SLUG = 'ma048-hfm-ticks-v2'
 WORK = pathlib.Path('/tmp/ma048_kernel'); WORK.mkdir(parents=True, exist_ok=True)
 
 NOTEBOOK_CODE = r'''
@@ -121,10 +121,10 @@ def main():
             (dossier / f.name).write_bytes(f.read_bytes())
     (dossier / 'dataset-metadata.json').write_text(json.dumps({'title': 'MA048 HFM ticks normalized',
         'id': f'{username}/{DS_SLUG}', 'licenses': [{'name': 'CC0-1.0'}]}))
-    try:
-        api.dataset_create_new(str(dossier), public=False, quiet=False)
-    except Exception as e:
-        log('creation dataset:', e, '-> nouvelle version'); log(api.dataset_create_version(str(dossier), 'MA-048 staging', quiet=False))
+    log('creation dataset:', api.dataset_create_new(str(dossier), public=False, quiet=False))
+    lf = api.dataset_list_files(f'{username}/{DS_SLUG}')
+    log('fichiers dataset apres creation:', [(f.name, getattr(f, 'total_bytes', None)) for f in lf.files][:60])
+    assert len([f for f in lf.files if f.name.endswith('.parquet')]) >= 40, 'dataset Kaggle incomplet apres creation'
     pathlib.Path('docs/checkpoints/MA_048').mkdir(parents=True, exist_ok=True)
     pathlib.Path('docs/checkpoints/MA_048/VALIDATION_KERNEL.json').write_text(json.dumps(stats, indent=1, default=str))
     tete = [f for f in fichiers if f.name == 'head_sample.txt']
