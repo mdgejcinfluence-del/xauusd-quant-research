@@ -1,0 +1,5 @@
+ticket,flow_id,side,ecart_usd_vs_precedente,motif
+1838576805,T3,buy,-1.86,renforcement_non_adverse (prix favorable ou egal)
+1839225660,T3,sell,-1.46,renforcement_non_adverse (prix favorable ou egal)
+1839228077,T3,sell,-3.49,renforcement_non_adverse (prix favorable ou egal)
+1839433366,T3,sell,-1.68,renforcement_non_adverse (prix favorable ou egal)

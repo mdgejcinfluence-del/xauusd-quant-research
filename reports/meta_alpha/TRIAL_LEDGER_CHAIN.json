@@ -7665,6 +7665,17 @@
     "resultats": "Moteur d inventaire independant (prix moyen pondere, P&L par position); controle INV-A = -50,55 USD identique a REF-C. Mesure directe: apres un mouvement adverse de 15bp/30min, le retour moyen futur dans le sens contrarie est negatif a tous les horizons (15-240min) et 16-18% des trajectoires atteignent -60bp a 4h: pas de prime de retour inconditionnelle exploitable sur XAUUSD 2026. Neuf variantes sans martingale (position unique, DCA fixe, stop monetaire, pas volatilite, renforcement conditionnel et sur signal, liquidation partielle, sorties temporelle et cible-volatilite): esperance USD negative en decouverte ET validation pour toutes; l accumulation detruit de la valeur vs entree unique (-50,55 vs -37,23). Partielle et temporelle lissent sans inverser. Controleur: borne sans creer d esperance. Aucun candidat en prospective; verdict negatif documente. La discipline DCA sans martingale est coherente comme gestion d exposition mais ne contient pas d avantage sur nos entrees."
    },
    "entry_hash": "a33140952a2fc898efa713a94fe142309d761a04b3d7d21629fb707454c6f915"
+  },
+  {
+   "seq": 625,
+   "prev_hash": "a33140952a2fc898efa713a94fe142309d761a04b3d7d21629fb707454c6f915",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-043-IROHARO-INVENTORY-DCA",
+    "objet": "Implementation deterministe du moteur XAUUSDC Inventory DCA Liquidity Provider reconstruit (grille ~3 USD, prix moyen pondere, liquidation groupee a faible edge, objectif reduit sur panier profond, flux separes), en deux modes: A replay structurel sur les paniers reels du releve, B simulation offline sur proxy Dukascopy avec le signal operationnel ESTIME de la mission (EMA20, z-score, impulsion), sans pretention de reproduire le signal exact d iroharo.",
+    "protocole": "Branche de session Arena comme branche dediee (creation d une branche separee impossible dans cette session), main/REF-C/MA-037 intacts. Paniers reels: cle (XAUUSDc, T, side), aucune fusion inter-flux, exceptions documentees; controles 374/172/202/7323,59. Mode B limite aux donnees disponibles (corpus certifie jusqu au 30 sept. 2026; statement a partir du 30 sept.: recouvrement quasi nul, declare). Protections experimentales du mandat (pas de trading reel, plafonds, stop adverse 35 USD, age 24h) etiquetees comme non originales. Resultats normalises par lot; aucune rentabilite annoncee sans preuve; MA-042 conserve et cite (conditions differentes: entree et grille differentes, donc non retestees a l identique)."
+   },
+   "entry_hash": "50223774acb204d0a4e9296079f76f20b853cbcc7f5e83c668ca3495682692db"
   }
  ]
 }

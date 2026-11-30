@@ -1,0 +1,44 @@
+# XAUUSDC Inventory DCA Liquidity Provider — configuration v1 (MA-043, seq625)
+# Statuts: OBSERVE / DEDUIT (releve HFM, MA-040/043) / ESTIME (mission) / IMPERATIF
+version: 1
+symbol: XAUUSDc            # OBSERVE
+market_data_symbol: XAUUSD # proxy Dukascopy, jamais presente comme HFM
+base_timeframe_seconds: 60
+# Signal initial (ESTIME — regle operationnelle de la mission, pas celle d iroharo)
+entry_reference_lookback_minutes: 20
+entry_vol_lookback_minutes: 60
+entry_deviation_usd: 2.5
+entry_zscore_threshold: 1.6
+entry_impulse_lookback_minutes: 3
+entry_impulse_min_usd: 1.2
+# Grille DCA (DEDUIT; medians reconstruits MA-043: 3,06/3,02 USD, 5,0 min, max 10)
+grid_step_buy_usd: 3.28
+grid_step_sell_usd: 3.13
+min_minutes_between_adds: 5
+max_positions_per_basket: 10
+lot_mode: fixed_within_basket
+base_lot: 0.01             # lot de simulation; resultats aussi normalises par lot
+martingale_multiplier: 1.0
+# Objectifs de sortie (DEDUIT; edges reconstruits: 1,64 / 1,44 / 0,32 USD)
+tp_single_usd: 1.7
+tp_basket_2_3_usd: 1.5
+tp_basket_4_plus_usd: 0.35
+deep_basket_threshold: 4
+strong_return_trail_enabled: false  # desactive en v1: non demontre, a tester en variante
+strong_return_extra_usd: 1.5
+trailing_retrace_usd: 0.6
+# Session serveur (ESTIME; UTC+3 sur la periode simulee)
+session_start_server_time: "04:00"
+session_end_server_time: "20:00"
+allow_overnight_holding: true
+allow_opposite_flows: true
+flow_mode: single_simulated_flow_per_side  # semantique T inconnue: aucun flux simule par code T
+# Protections EXPERIMENTALES (non originales, IMPERATIF de securite)
+no_live_trading: true
+max_total_open_positions: 24
+max_positions_per_side_all_flows: 16
+max_adverse_move_usd_per_basket: 35.0
+max_basket_age_hours: 24
+max_equity_drawdown_pct: 10.0
+hard_equity_drawdown_pct: 15.0
+spread_guard_usd: 1.0
