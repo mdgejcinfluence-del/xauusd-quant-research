@@ -1,0 +1,4 @@
+import KaggleApi OK
+authenticate OK
+username: shalom5123
+kernels_push: {"ref": "/code/shalom5123/ma048-hfm-tick-stage", "url": "https://www.kaggle.com/code/shalom5123/ma048-hfm-tick-stage", "versionNumber": 1, "error": null, "invalidTags": [], "invalidDatasetSources": [], "invalidCompetitionSources": [], "invalidKernelSources": [], "invalidModelSources": [], "kernelId": 148547501}

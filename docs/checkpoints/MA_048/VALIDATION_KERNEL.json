@@ -1,0 +1,13 @@
+{
+ "lignes": 0,
+ "bid_vide": 0,
+ "ask_vide": 0,
+ "valides_apres_ffill": 0,
+ "debut": "NaT",
+ "fin": "NaT",
+ "jours": 0,
+ "spread_percentiles": {},
+ "spread_median_echantillon": null,
+ "taille_csv": 950768533,
+ "md5_csv": "55e3293f69f400e4ec48bb95623ba4bc"
+}
