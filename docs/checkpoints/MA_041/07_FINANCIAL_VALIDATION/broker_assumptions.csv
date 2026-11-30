@@ -1,0 +1,7 @@
+parametre,statut
+contract size 1,verifie (identite releve)
+lot min/pas 0,01,hypothetique
+levier 1:200,source HFM
+stop-out,INCONNU
+base du ratio de copie,INCONNUE
+FX FCFA/USD,hypothetique (~600; fourchette implicite 583-614 dans la reconciliation probable)

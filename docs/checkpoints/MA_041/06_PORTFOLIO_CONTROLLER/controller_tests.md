@@ -1,0 +1,1 @@
+Controle en surcouche rejoue (CONTROLLER_OVERLAY.json): monotonie verifiee (plus le plafond est bas, plus les refus augmentent), aucun refus ne transforme le signe. Tests unitaires du noyau financier: herites de MA-039 (15/15) et MA-041 (6/6).

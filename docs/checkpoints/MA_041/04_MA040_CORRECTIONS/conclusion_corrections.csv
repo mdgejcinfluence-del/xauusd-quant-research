@@ -1,0 +1,9 @@
+conclusion MA-040,statut MA-041,nouvelle interpretation
+"Correlation solde-lots 0,994 = sizing du trader",CORRIGEE,fait de niveau C attendu de la copie proportionnelle au capital suiveur; niveau A non identifiable
+"Paliers de lots 0,06-0,19",CORRIGEE,paliers du suiveur suivant ses credits et ses profits; source inconnue
+Saut de lot apres le credit du 1er nov.,CORRIGEE,credit du suiveur (vraisemblablement +30 000 FCFA declares): explication suiveur suffisante
+Volumes T1/T3/T4 comme choix du trader,CORRIGEE,"volumes copies; seuls prix, temps, directions et sequences sont transferables"
+Architecture multi-flux et concurrence BUY/SELL,CONFIRMEE,independante des volumes
+Semantique T et o non identifiee,CONFIRMEE,aucune source nouvelle
+Esperance negative architecture B et REF-C,CONFIRMEE dans son perimetre,"simulations sur nos entrees, sans rapport avec la copie"
+Selection des entrees = piste majeure,CONFIRMEE,testee en phase 7: aucun filtre positif coherent (05)

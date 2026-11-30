@@ -1,0 +1,7 @@
+id,filtre,type,resultat,verdict
+SEL-VOL60,vol60 > mediane decouverte,un facteur,negatif des deux cotes et periodes,REJETEE
+SEL-REPLI,ret30_abs > mediane,un facteur,negatif partout,REJETEE
+SEL-RETOURNEMENT,ret3_abs > mediane,un facteur,negatif partout,REJETEE
+SEL-SPREAD,spread <= mediane,un facteur,"positif en validation seulement (+0,0030), negatif en decouverte (-0,0045): incoherent",REJETEE
+SEL-HEURE,heure > 12 serveur,un facteur,"positif en validation seulement (+0,0019), negatif en decouverte: incoherent",REJETEE
+SEL-DIRECTION,SELL seulement,un facteur,"asymetrie de decouverte (-0,0026 vs -0,0295) disparue en validation (-0,0046/-0,0045)",REJETEE

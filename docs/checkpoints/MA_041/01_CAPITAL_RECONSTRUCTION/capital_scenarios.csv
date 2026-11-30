@@ -1,0 +1,5 @@
+scenario_fcfa,statut,usage
+7000,minimum exige par le trader (declare),seuil d acces a la copie — aucun depot de ce montant dans le releve
+10300,premier financement (declare),correspond vraisemblablement a IDTR/F 1 680 USC
+35000,niveau de capital atteint (declare),correspond vraisemblablement a IDTR cumules 5 880 USC
+65000,total apres +30 000 (declare),correspond vraisemblablement a IDTR cumules 11 150 USC

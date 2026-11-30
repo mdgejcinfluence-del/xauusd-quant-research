@@ -1,0 +1,1 @@
+B1 ratio/base de copie et lots source: documentation du programme de copie absente. B2 semantique T/o/IWPF: aucune source. B3 ticks du 28 octobre et post-novembre absents. B4 parametres broker (stop-out, couverture): inconnus. Aucun blocage n a arrete la mission: chaque phase a produit le meilleur resultat partiel documente.

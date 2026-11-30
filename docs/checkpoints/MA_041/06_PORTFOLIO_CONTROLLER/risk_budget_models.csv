@@ -1,0 +1,8 @@
+modele,verdict
+A independant par flux,reference mesuree (negative)
+B budget par flux,non liant sur ces trajectoires
+C budget global brut,borne l exposition sans creer d esperance
+D brut + direction,meme verdict
+E latent maximal,specifie non teste (flottant intra-panier approxime)
+F marge libre,specifie non teste (stop-out inconnu)
+G combine,recommande comme infrastructure future

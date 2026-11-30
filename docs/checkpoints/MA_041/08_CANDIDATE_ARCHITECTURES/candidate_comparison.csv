@@ -1,0 +1,7 @@
+candidat,esperance,qualification
+REF-C,negative ou non mesuree,conservee comme reference (gel)
+V04/V12,negative ou non mesuree,rejetees economiquement (MA-039)
+Architecture B double flux,negative ou non mesuree,rejetee
+B + controleur global,negative ou non mesuree,a approfondir comme couche de risque seulement
+Filtres de selection simples,negative ou non mesuree,rejetes
+Hypothese d entree nouvelle,negative ou non mesuree,seule piste ouverte (protocole MA-035/037)

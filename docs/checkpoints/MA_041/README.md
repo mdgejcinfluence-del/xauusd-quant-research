@@ -1,0 +1,2 @@
+# MA-041 — Copy trading proportionnel, normalisation, selection, synthese finale
+Verdict: 09_FINAL_SYNTHESIS/final_verdict.md. Niveaux A (source) / B (copie) / C (suiveur) separes dans tout le checkpoint. REF-C gele, MA-037 intacte, main intacte.

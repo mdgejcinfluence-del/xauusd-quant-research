@@ -1,0 +1,1 @@
+Aucune architecture simulee (REF-C, variantes MA-039, B, B+controleur) n a une esperance positive: le capital minimal reste non definissable et la ruine simulee a 10 000 FCFA demeure le resultat pour la famille REF-C (MA-039). Pour le compte suiveur observe: aucune ruine sur sa fenetre (capital croissant, fenetre favorable); ne rien en deduire pour le source ni pour l avenir.

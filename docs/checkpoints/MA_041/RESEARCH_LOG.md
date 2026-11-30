@@ -1,0 +1,1 @@
+seq620 preenregistrement (declaration utilisateur integree); seq621 recherche d entrees (CI: echec de serialisation JSON corrige, paniers livres des le premier run et controle verifie localement 4 045/+14 057,5). Controleur teste en surcouche documentee. Aucun fichier REF-C/MA-037 modifie.

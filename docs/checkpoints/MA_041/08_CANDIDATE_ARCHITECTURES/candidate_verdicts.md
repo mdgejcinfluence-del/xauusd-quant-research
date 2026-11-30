@@ -1,0 +1,1 @@
+Aucun candidat n est economiquement qualifiable (voir candidate_register.csv). Le seul objet conserve en positif est le controleur global, au titre d infrastructure de risque. La seule piste de recherche restante est une mecanique d entree economiquement distincte, a juger en prospective.

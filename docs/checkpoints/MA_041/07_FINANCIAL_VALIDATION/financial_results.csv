@@ -1,0 +1,6 @@
+objet,resultat,risque,source
+REF-C (suiveur simule),"-0,0125 USD/panier",ruine simulee 10 000 FCFA,MA-039
+Architecture B,"-0,0110 mars-sept",idem,MA-040
+"B + controleur brut 0,08","net -41,39 USD mars-sept (4467->4429 paniers)","borne l exposition, signe inchange",MA-041
+Filtres de selection (6),aucun positif coherent,-,MA-041
+Compte suiveur observe (releve),"+19,58 USC/position (fenetre favorable)","aucune ruine observee, non generalisable",MA-040/041

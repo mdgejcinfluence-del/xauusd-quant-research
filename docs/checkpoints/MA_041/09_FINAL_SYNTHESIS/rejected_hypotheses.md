@@ -1,0 +1,1 @@
+Voir 04_MA040_CORRECTIONS/conclusion_corrections.csv et 05_ENTRY_RESEARCH/experiment_register.csv: lectures 'sizing source' des volumes, filtres vol/repli/retournement/spread/heure/direction, architectures A et B comme sources d esperance.

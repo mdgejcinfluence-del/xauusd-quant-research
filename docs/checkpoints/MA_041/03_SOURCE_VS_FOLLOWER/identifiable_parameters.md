@@ -1,0 +1,1 @@
+Identifiables: tout le niveau C; les signatures temporelles et de prix des flux; les performances par unite de lot et en bp (invariantes a un ratio de copie constant par position). Non identifiables: lots et capital source, ratio et sa base, rentabilite source, regles de selection (inchangé), semantique T/o (inchange).

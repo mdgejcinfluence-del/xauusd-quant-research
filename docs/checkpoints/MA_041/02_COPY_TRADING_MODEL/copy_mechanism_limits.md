@@ -1,0 +1,1 @@
+Arrondis au pas de 0,01 visibles; lot minimum et plafond de copie inconnus; aucun decalage temporel mesurable entre source et suiveur (la source n est pas observee). Le mecanisme HFM reel (base exacte, coefficient eventuel) exige la documentation du programme de copie ou les releves source: absents, declares NON IDENTIFIABLES.

@@ -7634,6 +7634,16 @@
     "protocole": "Rejeu CI memes partitions certifiees janv-sept 2026, moteur REF-C inchange (controle 4045 paniers mars-sept obligatoire), caracteristiques calculees uniquement avec des informations disponibles a la cloture de la barre d entree (aucun futur). Seuils = medianes de la DECOUVERTE (janv-juin) figees avant lecture de la validation (juil-sept). Metrique: esperance USD par panier (lot 0,01, methode MA-039), centrale et stress 1,5bp. Un filtre n est prometteur que si le signe est positif en decouverte ET validation; aucun ajustement apres lecture; les filtres deja rejetes en MA-033 (repli >=25/40bp) ne sont pas re-presentes comme decouvertes."
    },
    "entry_hash": "992d6af50fecb5cf0318cf32cddafe422926cdc733af141244f32d6580db70f6"
+  },
+  {
+   "seq": 622,
+   "prev_hash": "992d6af50fecb5cf0318cf32cddafe422926cdc733af141244f32d6580db70f6",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-041-COPY-TRADING",
+    "resultats": "Correction MA-040: les paliers de lots sont un fait du compte SUIVEUR (copie proportionnelle declaree par l utilisateur; lot/1000 USC de solde stable a 0,011 avant et apres le credit du 1er nov.): toute lecture en sizing du trader source est retiree (niveau A non identifiable: lots, capital, rentabilite et ratio de copie source inconnus, bornes seulement). Reconciliation probable: credits IDTR 1680/4200/5270 USC correspondent aux financements declares 10300/35000/+30000 FCFA (lecture en niveaux, total 65000 coherent, taux implicite 583-614 non verifie). Normalisation invariante au ratio: esperance bp/position T4 +22,9 > T3 +3,8 > T1 +2,7 (descriptif de fenetre). Phase selection: six filtres simples (volatilite, repli, retournement, spread, heure, direction), seuils figes sur la decouverte: aucun signe coherent entre decouverte et validation, tous rejetes. Controleur global en surcouche: borne l exposition brute (-49,21 a -41,39 USD a plafond 0,08) sans creer d esperance: retenu comme infrastructure, rejete comme edge. Verdict final du cycle: regle de selection du systeme observe NON IDENTIFIABLE avec les sources disponibles; aucune architecture economiquement qualifiable; seule piste ouverte = mecanique d entree nouvelle en prospective sous controleur. Tests 6/6."
+   },
+   "entry_hash": "14b7ee5ca62f42fb630cecf390d4af5471906c5786cec6fceefa1f721b62cc23"
   }
  ]
 }

@@ -1,0 +1,1 @@
+Hypotheses testees (seq621): volatilite 60 min, amplitude du repli 30 min, retournement 3 min, spread d entree, heure serveur — chacune en split a la mediane de decouverte, metrique esperance USD par panier REF-C (centrale et stress). Hypotheses deja rejetees (MA-020/033) non re-presentees.

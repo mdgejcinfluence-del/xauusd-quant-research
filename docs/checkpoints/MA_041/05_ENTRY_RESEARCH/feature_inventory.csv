@@ -1,0 +1,7 @@
+caracteristique,definition,disponibilite,statut
+vol60,volatilite a l entree,disponible a la decision,teste seq621
+ret30_abs,amplitude du repli,disponible,teste
+ret3_abs,retournement,disponible,teste
+spread_bp,cout d entree,disponible,teste
+heure_serveur,horaire,disponible,teste
+signe,asymetrie directionnelle,disponible,teste

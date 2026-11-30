@@ -1,0 +1,117 @@
+{
+ "vol60": {
+  "seuil_mediane_decouverte": 5.468861033812944,
+  "decouverte_bas": {
+   "n": 1983,
+   "esperance_usd": -0.009,
+   "stress": -0.0225
+  },
+  "decouverte_haut": {
+   "n": 1984,
+   "esperance_usd": -0.0251,
+   "stress": -0.0392
+  },
+  "validation_bas": {
+   "n": 1075,
+   "esperance_usd": -0.0016,
+   "stress": -0.0141
+  },
+  "validation_haut": {
+   "n": 329,
+   "esperance_usd": -0.0143,
+   "stress": -0.0274
+  }
+ },
+ "ret30_abs": {
+  "seuil_mediane_decouverte": 23.934622332402178,
+  "decouverte_bas": {
+   "n": 1982,
+   "esperance_usd": -0.0158,
+   "stress": -0.0297
+  },
+  "decouverte_haut": {
+   "n": 1985,
+   "esperance_usd": -0.0183,
+   "stress": -0.032
+  },
+  "validation_bas": {
+   "n": 886,
+   "esperance_usd": -0.0007,
+   "stress": -0.0132
+  },
+  "validation_haut": {
+   "n": 518,
+   "esperance_usd": -0.0112,
+   "stress": -0.024
+  }
+ },
+ "ret3_abs": {
+  "seuil_mediane_decouverte": 4.689232269808885,
+  "decouverte_bas": {
+   "n": 1982,
+   "esperance_usd": -0.0142,
+   "stress": -0.0278
+  },
+  "decouverte_haut": {
+   "n": 1985,
+   "esperance_usd": -0.0199,
+   "stress": -0.0339
+  },
+  "validation_bas": {
+   "n": 886,
+   "esperance_usd": -0.0018,
+   "stress": -0.0144
+  },
+  "validation_haut": {
+   "n": 518,
+   "esperance_usd": -0.0092,
+   "stress": -0.022
+  }
+ },
+ "spread_bp": {
+  "seuil_mediane_decouverte": 1.5726618470489477,
+  "decouverte_bas": {
+   "n": 1983,
+   "esperance_usd": -0.0045,
+   "stress": -0.018
+  },
+  "decouverte_haut": {
+   "n": 1984,
+   "esperance_usd": -0.0296,
+   "stress": -0.0437
+  },
+  "validation_bas": {
+   "n": 757,
+   "esperance_usd": 0.003,
+   "stress": -0.0096
+  },
+  "validation_haut": {
+   "n": 647,
+   "esperance_usd": -0.0134,
+   "stress": -0.026
+  }
+ },
+ "heure_serveur": {
+  "seuil_mediane_decouverte": 12.0,
+  "decouverte_bas": {
+   "n": 2018,
+   "esperance_usd": -0.0229,
+   "stress": -0.0366
+  },
+  "decouverte_haut": {
+   "n": 1949,
+   "esperance_usd": -0.011,
+   "stress": -0.025
+  },
+  "validation_bas": {
+   "n": 712,
+   "esperance_usd": -0.0109,
+   "stress": -0.0237
+  },
+  "validation_haut": {
+   "n": 692,
+   "esperance_usd": 0.0019,
+   "stress": -0.0105
+  }
+ }
+}

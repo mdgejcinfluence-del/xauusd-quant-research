@@ -1,0 +1,7 @@
+candidat,origine,type,verdict,motif
+REF-C,MOTEUR-001,reference technique,conservee comme reference (gel),esperance financiere negative etablie
+V04/V12,variantes,experimentales,rejetees economiquement (MA-039),archivees
+Architecture B double flux,MA-040,simulee,rejetee,esperance negative decouverte et validation
+B + controleur global,MA-041,infrastructure,a approfondir comme couche de risque seulement,ne cree pas d esperance
+Filtres de selection simples,MA-041,testes,rejetes,aucun signe coherent entre periodes
+Hypothese d entree nouvelle,a definir,prospective,seule piste ouverte (protocole MA-035/037),"exige une mecanique d entree distincte, pas un filtre REF-C"

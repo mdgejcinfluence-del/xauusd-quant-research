@@ -1,0 +1,5 @@
+id,importance,decouverte,preuve,statut
+D-041-01,MAJEURE,"Les paliers de lots sont un fait du compte suiveur compatible avec la seule copie proportionnelle (lot/1 000 USC de solde stable a 0,011, avant et apres le credit du 1er nov.)",ma041_follower.py,ETABLI niveau C
+D-041-02,IMPORTANTE,Correspondance probable credits IDTR (1 680/4 200/5 270 USC) avec les financements declares (10 300/35 000/+30 000 FCFA) au taux implicite 583-614,reconciliation arithmetique,PROBABLE
+D-041-03,MAJEURE,Aucun filtre d entree simple ne separe les paniers REF-C a esperance positive de facon coherente entre decouverte et validation,"CI seq621, seuils figes",ETABLI (sur ces variables)
+D-041-04,IMPORTANTE,Le classement des flux en bp par position (T4>T3>T1) survit a la normalisation par le ratio de copie,metriques normalisees,ETABLI descriptif fenetre
