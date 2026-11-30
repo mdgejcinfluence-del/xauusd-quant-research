@@ -124,12 +124,12 @@ def main():
     try:
         api.dataset_create_new(str(dossier), public=False, quiet=False)
     except Exception as e:
-        print('creation dataset:', e, '-> nouvelle version'); api.dataset_create_version(str(dossier), 'MA-048 staging', quiet=False)
+        log('creation dataset:', e, '-> nouvelle version'); log(api.dataset_create_version(str(dossier), 'MA-048 staging', quiet=False))
     pathlib.Path('docs/checkpoints/MA_048').mkdir(parents=True, exist_ok=True)
     pathlib.Path('docs/checkpoints/MA_048/VALIDATION_KERNEL.json').write_text(json.dumps(stats, indent=1, default=str))
     tete = [f for f in fichiers if f.name == 'head_sample.txt']
     if tete: pathlib.Path('docs/checkpoints/MA_048/HEAD_SAMPLE.txt').write_text(tete[0].read_text(errors='ignore')[:2000])
-    print('dataset prive pret:', f'{username}/{DS_SLUG}')
+    log('dataset prive pret:', f'{username}/{DS_SLUG}')
 
 if __name__ == '__main__':
     try: main()
