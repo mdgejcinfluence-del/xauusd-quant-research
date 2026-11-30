@@ -1,0 +1,2 @@
+# Stress slippage (S3, meilleur candidat dev, parametres figes)
+Validation: slippage 0 -> PF 0,678, expectancy -0,313; 0,05 -> PF 0,597, -0,413; 0,10 -> PF 0,527, -0,508 (6 119 trades). Le candidat est negatif avant tout stress; les couts aggravent lineairement. Commission 0 conforme au statement; une commission positive degraderait encore. Detail: STRESS.json.

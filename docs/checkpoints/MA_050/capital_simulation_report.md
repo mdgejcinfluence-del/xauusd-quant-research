@@ -1,0 +1,2 @@
+# Simulation de capital
+Esperances de validation par trade (lot 0,01): S1 -0,844; S2 -0,877; S3 -0,313 USD. A esperance negative, les capitaux 1 000 / 5 000 / 10 000 / 20 000 decroissent tous en esperance; presenter des courbes de croissance serait trompeur. Aucun tableau de rendement n'est produit (CAPITAL_SIM.json).

@@ -1,0 +1,2 @@
+# Couche B — non executee
+Aucun signal n'ayant passe la Couche A, le module Inventory DCA n'a pas ete branche, conformement au protocole (le DCA ne doit pas masquer un signal sans edge). INVENTORY_ENGINE.json consigne le statut non_execute_DCA_rejete. Les parametres herites prevus restent documentes dans inventory_engine_config.yaml pour une eventuelle mission future disposant d'un signal positif.

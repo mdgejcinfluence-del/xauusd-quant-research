@@ -1,0 +1,2 @@
+# Backtest HFM tick du signal seul
+Resultats complets: signal_only_results.csv (96 lignes: 3 familles x 32 configurations, metriques dev et validation cote a cote). Verdict par famille: SIGNAL_VERDICT.csv — aucun passe_couche_B (criteres: PF validation > 1,10, expectancy > 0, concentration <= 40%, trades >= 30). Execution bid/ask reelle partout; spread HFM reel inclus par construction.

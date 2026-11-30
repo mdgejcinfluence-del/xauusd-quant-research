@@ -1,0 +1,5 @@
+# MA-050 — aucun signal selectionne (rejet propre, seq642)
+statut: rejected_no_signal_passed_layer_A
+familles_testees: [S1_excursion_rejet_tick, S2_S1_plus_regime, S3_cloture_M1_extreme]
+raison: "toutes les configurations de la grille bornee sont a expectancy negative des le developpement; la validation confirme (PF 0,19-0,68)"
+no_live_trading: true

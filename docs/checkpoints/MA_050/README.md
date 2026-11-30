@@ -1,0 +1,2 @@
+# MA-050 — Pivot proprietaire: Conclusion Cas C
+Aucun signal proprietaire (S1 excursion+rejet, S2 +regime, S3 cloture M1 extreme) n'a d'edge, pas meme en developpement. Couche B DCA non executee conformement au protocole. MA-043 a MA-048 intacts; aucun trading reel; aucune rentabilite annoncee.

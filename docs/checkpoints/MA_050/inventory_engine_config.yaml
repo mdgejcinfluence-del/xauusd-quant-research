@@ -1,0 +1,5 @@
+# MA-050 Couche B — NON EXECUTEE (aucun signal n'a passe la Couche A)
+statut: not_executed_signal_rejected
+parametres_herites_prevus_si_besoin: {grid_step_usd: 3.0, min_minutes_between_adds: 5, max_positions_per_basket: 10, exit_edge_single: 1.6, exit_edge_2_3: 1.4, exit_edge_4_plus: 0.3, source: MA-043}
+raison: "le DCA ne doit pas masquer un signal sans edge (protocole MA-050 section 6)"
+no_live_trading: true

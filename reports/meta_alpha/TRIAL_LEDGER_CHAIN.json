@@ -7839,6 +7839,16 @@
     "objet": "Pivot proprietaire: chercher un signal d entree XAUUSDc propre (familles limitees: excursion+rejet tick, cloture M1 extreme + debut de minute, filtre regime volatilite), teste SEUL en execution bid/ask avant tout DCA. Split dev 2026-09-24..10-31 / validation 11-01..11-30, parametres choisis sur dev uniquement (grille TP/SL bornee du mandat), criteres de passage: PF validation > 1,10, expectancy > 0, concentration journaliere <= 40%. Couche B DCA (parametres herites MA-043, non optimises) seulement si un signal passe; sinon rejet propre Cas C/D. Aucun trading reel, aucune promesse. Branche de session Arena."
    },
    "entry_hash": "e5b7c71995bfc1c687197a92acc072e01f50244c35e3f81fd54f7547c9fb05f3"
+  },
+  {
+   "seq": 642,
+   "prev_hash": "e5b7c71995bfc1c687197a92acc072e01f50244c35e3f81fd54f7547c9fb05f3",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-050-PROPRIETARY-EDGE",
+    "resultats": "Couche A negative sur toute la grille bornee, des le developpement: S1 expectancy dev -0,867 (PF 0,193), S2 -0,835, S3 -0,245 (PF 0,716, win 67% mais asymetrie defavorable); validation PF 0,211/0,191/0,678. Aucun signal ne passe (criteres PF>1,10 etc.): Couche B DCA NON executee conformement au protocole. Stress slippage degrade lineairement un candidat deja negatif. CONCLUSION CAS C: la mecanique MA-043 reste une connaissance utile mais sans signal d entree positif elle ne doit pas etre utilisee; sur XAUUSDc sept-nov 2026, la continuation bat le retournement immediat aux horizons 1-15 min (coherent MA-042/048). Tests 7/7. Aucune rentabilite, aucun trading reel."
+   },
+   "entry_hash": "28620c9c08ac7052525dd2c1cfc17f29e66d38137c935457738dbcad2b831b1e"
   }
  ]
 }
