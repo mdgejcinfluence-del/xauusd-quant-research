@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: pip install -q pandas numpy pyarrow kaggle gdown
-      - name: Simulation Mode B MA_048 (aout-septembre)
+      - name: Staging Kaggle ticks HFM
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
@@ -24,7 +24,7 @@ jobs:
         if: always()
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/checkpoints/MA_043 || true
+          git add docs/checkpoints/MA_048 || true
           git diff --cached --quiet && exit 0
           git commit -m "MA-048A seq639: simulation Mode B"
           git pull --rebase origin arena/afe12737-xauusd-quant-research || true
