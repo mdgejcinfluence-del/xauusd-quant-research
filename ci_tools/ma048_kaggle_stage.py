@@ -33,6 +33,12 @@ assert taille == TAILLE and h.hexdigest() == MD5A, 'integrite du fichier telecha
 outdir = pathlib.Path('/kaggle/working/parquet_jours'); outdir.mkdir(exist_ok=True)
 writers = {}; stats = {'lignes': 0, 'bid_vide': 0, 'ask_vide': 0, 'valides_apres_ffill': 0, 'spread_echantillon': []}
 dernier_bid = dernier_ask = np.nan; tmin = tmax = None
+raw_head = src.read_text(errors='ignore')[:2000]
+pathlib.Path('/kaggle/working/head_sample.txt').write_text(raw_head)
+import re
+m = re.search(r'\d{4}\.\d{2}\.\d{2} \d{2}:\d{2}:\d{2}(\.\d+)?', raw_head)
+FMT = '%Y.%m.%d %H:%M:%S.%f' if (m and m.group(1)) else '%Y.%m.%d %H:%M:%S'
+print('format timestamp detecte:', FMT)
 lecteur = pd.read_csv(src, sep=None, engine='python', chunksize=1_000_000, dtype=str)
 for chunk in lecteur:
     cols = {c.lower().strip('<> '): c for c in chunk.columns}
@@ -40,7 +46,7 @@ for chunk in lecteur:
         for n in noms:
             if n in cols: return cols[n]
         return None
-    d = pd.DataFrame({'ts': pd.to_datetime(chunk[col('time', 'date')], format='%Y.%m.%d %H:%M:%S.%f', errors='coerce'),
+    d = pd.DataFrame({'ts': pd.to_datetime(chunk[col('time', 'date')], format=FMT, errors='coerce'),
                       'bid_raw': pd.to_numeric(chunk[col('bid')], errors='coerce'),
                       'ask_raw': pd.to_numeric(chunk[col('ask')], errors='coerce'),
                       'last_raw': pd.to_numeric(chunk[col('last')], errors='coerce') if col('last') else np.nan,
@@ -69,6 +75,7 @@ stats.update({'debut': str(tmin), 'fin': str(tmax), 'jours': len(writers),
               'spread_median_echantillon': float(np.median(ech)) if len(ech) else None,
               'taille_csv': taille, 'md5_csv': h.hexdigest()})
 pathlib.Path('/kaggle/working/validation.json').write_text(json.dumps(stats, indent=1, default=str))
+assert stats['lignes'] > 1000000, 'aucune ligne parsee: format inattendu, voir head_sample.txt'
 print(stats)
 '''
 
@@ -96,7 +103,7 @@ def main():
     stats = json.loads(val[0].read_text()); print(stats)
     dossier = pathlib.Path('/tmp/ma048_dataset'); dossier.mkdir(exist_ok=True)
     for f in fichiers:
-        if f.is_file() and (f.suffix == '.parquet' or f.name == 'validation.json'):
+        if f.is_file() and (f.suffix == '.parquet' or f.name in ('validation.json', 'head_sample.txt')):
             (dossier / f.name).write_bytes(f.read_bytes())
     (dossier / 'dataset-metadata.json').write_text(json.dumps({'title': 'MA048 HFM ticks normalized',
         'id': f'{username}/{DS_SLUG}', 'licenses': [{'name': 'CC0-1.0'}]}))
@@ -106,6 +113,8 @@ def main():
         print('creation dataset:', e, '-> nouvelle version'); api.dataset_create_version(str(dossier), 'MA-048 staging', quiet=False)
     pathlib.Path('docs/checkpoints/MA_048').mkdir(parents=True, exist_ok=True)
     pathlib.Path('docs/checkpoints/MA_048/VALIDATION_KERNEL.json').write_text(json.dumps(stats, indent=1, default=str))
+    tete = [f for f in fichiers if f.name == 'head_sample.txt']
+    if tete: pathlib.Path('docs/checkpoints/MA_048/HEAD_SAMPLE.txt').write_text(tete[0].read_text(errors='ignore')[:2000])
     print('dataset prive pret:', f'{username}/{DS_SLUG}')
 
 if __name__ == '__main__':
