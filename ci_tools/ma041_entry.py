@@ -52,7 +52,7 @@ def main():
     P.to_csv(OUT/'05_ENTRY_RESEARCH/PANIERS_REF_C_FEATURES.csv', index=False)
     ms = P[(P.debut >= '2026-03-01')]
     controle = {'paniers_mars_sept': int(len(ms)), 'pnl_bp': round(float(ms.pnl_bp.sum()), 1),
-                'controle_ok': len(ms) == 4045 and abs(ms.pnl_bp.sum() - 14057.5) < 1.0}
+                'controle_ok': bool(len(ms) == 4045 and abs(ms.pnl_bp.sum() - 14057.5) < 1.0)}
     (OUT/'05_ENTRY_RESEARCH/ENTRY_CONTROL.json').write_text(json.dumps(controle, indent=1))
     print(controle, flush=True)
 

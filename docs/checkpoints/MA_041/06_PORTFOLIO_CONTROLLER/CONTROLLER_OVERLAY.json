@@ -1,0 +1,27 @@
+{
+ "A_aucun_controle": {
+  "acceptes": 4467,
+  "refuses": 0,
+  "net_usd_acceptes": -49.21
+ },
+ "D_brut_max_0.08": {
+  "acceptes": 4429,
+  "refuses": 38,
+  "net_usd_acceptes": -41.39
+ },
+ "D_brut_max_0.05": {
+  "acceptes": 4236,
+  "refuses": 231,
+  "net_usd_acceptes": -45.43
+ },
+ "par_direction_0.05": {
+  "acceptes": 4467,
+  "refuses": 0,
+  "net_usd_acceptes": -49.21
+ },
+ "max_5_positions_simultanees_equiv": {
+  "acceptes": 4467,
+  "refuses": 0,
+  "net_usd_acceptes": -49.21
+ }
+}
