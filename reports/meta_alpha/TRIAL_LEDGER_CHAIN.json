@@ -7829,6 +7829,16 @@
     "resultats": "Ticks HFM exploites via Kaggle (21 142 571 ticks, ffill separe, spread median 0,34). Alignement: offset 0, 36 ms median, mais identite prix mediocre (ouvertures 0,18 USD median; XAUUSD exporte vs compte XAUUSDc). Trigger tick (rebond 0,5 USD/60s): recall 0,638, erreur 60s, mais 1 300 faux contre 506 pour MA-045 (ratio 7,96): selectivite non amelioree; aucune feature microstructure ne separe positifs/negatifs (spread constant, rebond plus fort chez les negatifs). Moteur bid/ask reel: dev +1,59 USD PF 1,225, VALIDATION -7,64 USD PF 0,527: aucun edge demontre. CONCLUSION CAS C: selectivite non identifiable meme avec ticks; logs EA/parametres internes requis. Tests 9/9. Aucune rentabilite annoncee, aucun trading reel."
    },
    "entry_hash": "dbcdec48fd25ab85807fa2d6466e68f7f3003dd80ff94fda9d8f9c798b2fc8eb"
+  },
+  {
+   "seq": 641,
+   "prev_hash": "dbcdec48fd25ab85807fa2d6466e68f7f3003dd80ff94fda9d8f9c798b2fc8eb",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-050-PROPRIETARY-EDGE",
+    "objet": "Pivot proprietaire: chercher un signal d entree XAUUSDc propre (familles limitees: excursion+rejet tick, cloture M1 extreme + debut de minute, filtre regime volatilite), teste SEUL en execution bid/ask avant tout DCA. Split dev 2026-09-24..10-31 / validation 11-01..11-30, parametres choisis sur dev uniquement (grille TP/SL bornee du mandat), criteres de passage: PF validation > 1,10, expectancy > 0, concentration journaliere <= 40%. Couche B DCA (parametres herites MA-043, non optimises) seulement si un signal passe; sinon rejet propre Cas C/D. Aucun trading reel, aucune promesse. Branche de session Arena."
+   },
+   "entry_hash": "e5b7c71995bfc1c687197a92acc072e01f50244c35e3f81fd54f7547c9fb05f3"
   }
  ]
 }
