@@ -37,7 +37,7 @@ raw_head = src.read_text(errors='ignore')[:2000]
 pathlib.Path('/kaggle/working/head_sample.txt').write_text(raw_head)
 import re
 m = re.search(r':\d{2}\.\d+', raw_head)
-FMT = '%Y.%m.%d %H:%M:%S.%f' if (m and m.group(1)) else '%Y.%m.%d %H:%M:%S'
+FMT = '%Y.%m.%d %H:%M:%S.%f' if m else '%Y.%m.%d %H:%M:%S'
 print('format timestamp detecte:', FMT)
 lecteur = pd.read_csv(src, sep=None, engine='python', chunksize=1_000_000, dtype=str)
 for chunk in lecteur:
