@@ -1,0 +1,2 @@
+# MA-045 — Finalisation du trigger iroharo sur HFM M1 reel
+Source principale: XAUUSDc1.csv (HFM M1, SHA-256 2402a4e8..., hors depot). Conclusion: Cas B — trigger partiellement confirme. MA-043/MA-044 geles, mecanique intacte, aucun trading reel.

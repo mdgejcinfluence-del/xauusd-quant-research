@@ -1,0 +1,1 @@
+Decalage optimal +0h (le fichier M1 est deja en heure serveur du releve): 97,6% des 748 prix testes (ouvertures et clotures) tombent dans [Low-0,20; High+0,20] de la bougie de leur minute; tous les autres decalages (-3h..+3h) donnent 5-13%. L'alignement temporel et prix statement/HFM M1 est donc verifie directement, la ou MA-043 mesurait 0,97 USD d'ecart median avec Dukascopy.

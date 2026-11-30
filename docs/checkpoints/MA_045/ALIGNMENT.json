@@ -1,0 +1,47 @@
+{
+ "par_decalage": {
+  "-3h": {
+   "prix_testes": 734,
+   "ouvertures_dedans": 25,
+   "clotures_dedans": 27,
+   "taux": 7.1
+  },
+  "-2h": {
+   "prix_testes": 746,
+   "ouvertures_dedans": 24,
+   "clotures_dedans": 15,
+   "taux": 5.2
+  },
+  "-1h": {
+   "prix_testes": 748,
+   "ouvertures_dedans": 37,
+   "clotures_dedans": 59,
+   "taux": 12.8
+  },
+  "+0h": {
+   "prix_testes": 748,
+   "ouvertures_dedans": 366,
+   "clotures_dedans": 364,
+   "taux": 97.6
+  },
+  "+1h": {
+   "prix_testes": 744,
+   "ouvertures_dedans": 25,
+   "clotures_dedans": 39,
+   "taux": 8.6
+  },
+  "+2h": {
+   "prix_testes": 748,
+   "ouvertures_dedans": 34,
+   "clotures_dedans": 35,
+   "taux": 9.2
+  },
+  "+3h": {
+   "prix_testes": 748,
+   "ouvertures_dedans": 26,
+   "clotures_dedans": 31,
+   "taux": 7.6
+  }
+ },
+ "meilleur": "+0h"
+}

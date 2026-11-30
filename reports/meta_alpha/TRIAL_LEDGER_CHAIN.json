@@ -7707,6 +7707,27 @@
     "resultats": "41 premieres entrees testables (proxy Dukascopy, jours partiels). Profil reel: sur-extension vs EMA20 (z median +-1,5) avec retournement 3m deja dans le sens du trade dans 73,2% des cas — inverse du trigger MA-043 (impulsion continue). Filtres sur le trigger de base (session, z severe, deviation, spread, volatilite): reduction des faux positifs proportionnelle au recall, aucun pouvoir discriminant; ralentissement: recall 0,024. Trigger candidat RETOURNEMENT (meme sur-extension + ret3 dans le sens du trade, cooldown 30 min): 119 signaux contre 247, recall 0,610 contre 0,683, faux positifs -55% (99 contre 220), erreur temporelle mediane 120s contre 480s. Produit iroharo_initial_trigger_v1.yaml comme CANDIDAT ESTIME NON CONFIRME; confirmation impossible sans ticks HFM sept-nov 2026 ou prospective figee. MA-043 gele intact."
    },
    "entry_hash": "8f3e3abf3a0a9d777a3d190642c7a56bda9d657f791eb7a5df51f555bcf24b07"
+  },
+  {
+   "seq": 629,
+   "prev_hash": "8f3e3abf3a0a9d777a3d190642c7a56bda9d657f791eb7a5df51f555bcf24b07",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-045-HFM-M1-TRIGGER",
+    "objet": "Finaliser le trigger initial iroharo avec XAUUSDc1.csv (HFM M1 reel, source principale desormais; Dukascopy secondaire). MA-043 et MA-044 geles, mecanique intacte, aucun parametre de mecanique touche, pas d optimisation du P/L.",
+    "protocole": "Validation du fichier M1, alignement statement/bougies par critere prix seul sur decalages discrets -3h..+3h. Features anti-look-ahead: derniere bougie entierement cloturee avant l entree. Trigger teste d abord aux parametres exacts MA-044 v1; split dev 23 sept-31 oct / validation 1-30 nov, seuils geles avant validation. Negatifs baseline (sur-extension+impulsion) et reversal sur HFM M1. Decision A/B/C selon les criteres du mandat. Simulation moteur complet fige sur M1 (bid/ask absents: proxy close declare, jamais presente comme tick). Branche de session Arena = branche dediee de la plateforme."
+   },
+   "entry_hash": "e5a567258ef7dcad6f4239374a987b3f7a212428ed928f3569bac60ec4e02578"
+  },
+  {
+   "seq": 630,
+   "prev_hash": "e5a567258ef7dcad6f4239374a987b3f7a212428ed928f3569bac60ec4e02578",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-045-HFM-M1-TRIGGER",
+    "resultats": "XAUUSDc1.csv valide (66124 bougies, OHLC 100% valides). Alignement statement/M1: decalage 0h, 97,6% des prix dans leur bougie (contre 0,97 USD d ecart median avec Dukascopy en MA-043). Pattern MA-044 confirme sur les 188 entrees completes: retournement 3m engage dans 81,9% des cas. Trigger v1 fige: recall validation novembre 0,725, erreur mediane 131s, faux positifs -64,3% vs baseline; mais developpement 0,536 (T3 octobre 40/81) et moteur complet a 3,46x trop de paniers. CONCLUSION B: trigger partiellement confirme - le retournement explique une part significative du signal, la selectivite complete reste non identifiee (66/70 manquees sans sur-extension requise). Aucun ajustement post-validation; configuration gelee livree avec statut partiel."
+   },
+   "entry_hash": "6f7550160cc9554da7eba1adc60bbc13d0cce0c1d34bacc67198bdec1600d400"
   }
  ]
 }

@@ -1,0 +1,20 @@
+# iroharo_engine_hfm_m1 — configuration MA-045 (seq629)
+# Statut global: PARTIELLEMENT CONFIRME (Cas B) — usage recherche uniquement
+version: 1
+mecanique: MA-043 gelee (configs/iroharo_inventory_dca_v1.yaml, inchangee)
+trigger_hfm_m1:
+  principe: "sur-extension vs EMA20 + retournement 3m deja engage (bougie cloturee, anti-look-ahead)"
+  zscore_20_seuil: 1.6        # MA-044 v1, ESTIME, confirme partiellement
+  deviation_ema20_min_usd: 2.5 # MA-044 v1, ESTIME
+  retournement_3m: "return_3m dans le sens du trade"  # DEDUIT HFM: 81,9% des vraies entrees
+  cooldown_min_par_sens: 30   # ESTIME
+  session: "04:00-20:00 heure fichier (= heure serveur, decalage 0 verifie)"
+  spread: "ABSENT du M1 — filtre bougie non substitue, limite declaree"
+performance_hfm_m1:
+  recall_validation_novembre: 0.725
+  recall_developpement: 0.536
+  false_positive_reduction_vs_baseline_pct: 64.3
+  median_time_error_validation_s: 131
+  basket_count_ratio_moteur_complet: 3.46
+protections: "experimentales MA-043, non originales"
+limites: "M1 OHLC sans bid/ask; recall T3 faible en octobre; confirmation tick toujours requise"

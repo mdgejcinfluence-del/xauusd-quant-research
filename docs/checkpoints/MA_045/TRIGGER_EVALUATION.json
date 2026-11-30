@@ -1,0 +1,51 @@
+{
+ "baseline_MA043": {
+  "developpement": {
+   "recall": 0.742,
+   "detectes": 72,
+   "reels": 97,
+   "faux_signaux": 755,
+   "erreur_mediane_s": 374.5
+  },
+  "validation": {
+   "recall": 0.791,
+   "detectes": 72,
+   "reels": 91,
+   "faux_signaux": 663,
+   "erreur_mediane_s": 475.0
+  },
+  "tout": {
+   "recall": 0.766,
+   "detectes": 144,
+   "reels": 188,
+   "faux_signaux": 1418,
+   "erreur_mediane_s": 426.0
+  },
+  "false_positive_reduction_pct": 0.0
+ },
+ "retournement_MA044v1": {
+  "developpement": {
+   "recall": 0.536,
+   "detectes": 52,
+   "reels": 97,
+   "faux_signaux": 270,
+   "erreur_mediane_s": 82.0
+  },
+  "validation": {
+   "recall": 0.725,
+   "detectes": 66,
+   "reels": 91,
+   "faux_signaux": 236,
+   "erreur_mediane_s": 131.0
+  },
+  "tout": {
+   "recall": 0.628,
+   "detectes": 118,
+   "reels": 188,
+   "faux_signaux": 506,
+   "erreur_mediane_s": 118.0
+  },
+  "false_positive_reduction_pct": 64.3
+ },
+ "faux_positifs_base_tout": 1418
+}

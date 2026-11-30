@@ -1,0 +1,1 @@
+Fichier valide: 66 124 lignes, 2026-09-23 07:38 a 2026-11-30 10:47, aucun doublon, ordre strictement croissant, OHLC valides 100%, volumes >= 0, 48 trous > 1h (week-ends/nuits, documentes). Ce sont des bougies M1 OHLC + tick volume, pas du tick bid/ask: le spread exact est absent et n'a ete remplace par aucun substitut silencieux.
