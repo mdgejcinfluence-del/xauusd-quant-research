@@ -7909,6 +7909,16 @@
     "resultats": "Squelette livre et teste: schema evenement + adaptateurs, Triple-Barrier complet bid/ask (MFE/MAE, intervalles), Feature Store point-in-time (test futur corrompu vert), Purged CV + embargo, registre d essais a hashs, squelettes PBO/DSR fonctionnels, protocole prospectif scelle + manifeste. 6 tests unitaires verts, dry-run deterministe TECHNICAL_DRY_RUN_ONLY. Conclusion Cas A borne (infrastructure) + Cas D (recherche): MA-054 possible sur les rails, mais aucune etude meta-labeling valide sans ticks decembre 2026+ scelles. Aucun modele entraine, aucune rentabilite annoncee."
    },
    "entry_hash": "2b80df25a90f7a6ea372a991ba998d0c75ee7455916c780620b37314c05a0d3c"
+  },
+  {
+   "seq": 649,
+   "prev_hash": "2b80df25a90f7a6ea372a991ba998d0c75ee7455916c780620b37314c05a0d3c",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-054-ENTRY-AGNOSTIC-INVENTORY",
+    "objet": "Tester Inventory Risk Premium + Entry-Agnostic Management Edge: politique d inventaire figee heritee MA-043 (grille 3,0; min 5 min; max 10; edges 1,6/1,4/0,3; hard stop adverse 35 USD et age max 24h experimentaux) appliquee a des univers d entrees S0 random clock (10 seeds), S1 cote randomise aux temps S4, S2 signaux inverses, S3 excursions, S4 signaux rejetes MA-050/051, S5 random apparie en session; baseline P5 sans ajout. Donnees: ticks HFM sept-nov 2026 uniquement (periodes protegees et 2010-2019 exclus); split dev sept-oct / validation novembre pour une politique non optimisee; criteres PF>=1,15, expectancy>0, survie slippage 0,05, superiorite vs random et no-add, sinon rejet (risque de ruine cache traque: max floating DD, tail loss, hard stops). Branche de session Arena."
+   },
+   "entry_hash": "2256c8d3b7b77c88160d2baa4786624e3f9d0659667645ac26e0e34b4dfbabc1"
   }
  ]
 }
