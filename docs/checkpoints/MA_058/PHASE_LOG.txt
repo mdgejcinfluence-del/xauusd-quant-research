@@ -1,0 +1,46 @@
+demarrage MA-058
+kaggle user: shalom5123
+parquets: 48
+=== ma050_build_signal_events
+grille 1s: 3877002
+{'S3': 13992, 'S1': 3198, 'S2': 3198}
+
+
+=== ma058_inventory_trader003_data
+positions statement: 374 | periode: 2026-09-30 16:26:28 -> 2026-11-27 19:03:00
+sens: {'sell': 202, 'buy': 172} | profit total (unites statement): 7323.59
+paniers MA-043: 188 | flux: {'T3': 169, 'T1': 16, 'T4': 2, 'T6': 1}
+SL/TP non nuls: 0 | commissions: 0.0 | swaps: 0.0
+
+
+=== ma058_normalize_trader003_entries
+positions normalisees: 374 | paniers: 188
+
+
+=== ma058_align_entries_to_market
+{'ALIGNEE': 372, 'APPROXIMATIVE': 2}
+ecart median (alignees): 0.03
+
+
+=== ma058_forced_entry_replay
+                  paniers  pnl_par_unite_med  profondeur_max  hard_stops
+moteur                                                                  
+M0_no_management      188              1.785               1           8
+M1_iroharo_like       188              1.740              10           1
+
+
+=== ma058_compare_trader_vs_engine
+M0_no_management
+{'TRADER_LOSS_ENGINE_WIN': 106, 'TRADER_WIN_ENGINE_BIGGER_WIN': 35, 'TRADER_WIN_ENGINE_SMALLER_WIN': 23, 'BOTH_WIN_SIMILAR': 14, 'TRADER_WIN_ENGINE_LOSS': 5, 'TRADER_LOSS_ENGINE_BIGGER_LOSS': 5}
+somme par unite trader: -41.14 | moteur: 21.9
+M1_iroharo_like
+{'TRADER_LOSS_ENGINE_WIN': 111, 'TRADER_WIN_ENGINE_BIGGER_WIN': 34, 'TRADER_WIN_ENGINE_SMALLER_WIN': 25, 'BOTH_WIN_SIMILAR': 17, 'TRADER_WIN_ENGINE_LOSS': 1}
+somme par unite trader: -41.14 | moteur: 286.19
+
+
+=== ma058_attribute_performance_gap
+M0_no_management {'engine_at_least_as_good': 150, 'engine_exit_too_early': 21, 'engine_exit_too_late': 9, 'engine_stop_too_tight': 4, 'engine_tolerated_too_much_drawdown': 4}
+M1_iroharo_like {'engine_at_least_as_good': 156, 'engine_exit_too_early': 29, 'engine_exit_too_late': 2, 'engine_stop_too_tight': 1}
+
+
+MA-058 PHASE TERMINEE
