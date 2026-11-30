@@ -7728,6 +7728,27 @@
     "resultats": "XAUUSDc1.csv valide (66124 bougies, OHLC 100% valides). Alignement statement/M1: decalage 0h, 97,6% des prix dans leur bougie (contre 0,97 USD d ecart median avec Dukascopy en MA-043). Pattern MA-044 confirme sur les 188 entrees completes: retournement 3m engage dans 81,9% des cas. Trigger v1 fige: recall validation novembre 0,725, erreur mediane 131s, faux positifs -64,3% vs baseline; mais developpement 0,536 (T3 octobre 40/81) et moteur complet a 3,46x trop de paniers. CONCLUSION B: trigger partiellement confirme - le retournement explique une part significative du signal, la selectivite complete reste non identifiee (66/70 manquees sans sur-extension requise). Aucun ajustement post-validation; configuration gelee livree avec statut partiel."
    },
    "entry_hash": "6f7550160cc9554da7eba1adc60bbc13d0cce0c1d34bacc67198bdec1600d400"
+  },
+  {
+   "seq": 631,
+   "prev_hash": "6f7550160cc9554da7eba1adc60bbc13d0cce0c1d34bacc67198bdec1600d400",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-046-EVENT-PRICE-STATEFUL",
+    "objet": "Tester si les entrees manquees de MA-045 deviennent explicables au prix exact d entree (snapshot evenementiel, contexte historique sans look-ahead) et si une machine d etat de swing (premier retournement apres excursion, verrouillage/reset par sens) reduit les faux signaux. MA-043 a MA-045 geles; mecanique intacte; aucun P/L optimise.",
+    "protocole": "Features event-price pour les 188 entrees; reclassification A-F des 70 manquees; profil intra-minute descriptif; audit d etat par flux T (delais depuis panier precedent du meme flux); trigger stateful sur M1 (prix courant approxime par le close de bougie, declare) avec grille sobre predefinie: reset z 0,4, cooldown 20/30/45, confirmation retournement ret3 ou remontee 1,0 USD depuis le creux. Succes indicatif: recall >=0,70, erreur mediane <=3 min, reduction FP >=70% vs baseline MA-045, ratio <=1,75. Sinon Cas B ou C documente. Branche de session Arena = branche dediee plateforme."
+   },
+   "entry_hash": "44a4d125de7aa336a3d12e9564970debf37149d3a21f8c8c937d34046a3d143a"
+  },
+  {
+   "seq": 632,
+   "prev_hash": "44a4d125de7aa336a3d12e9564970debf37149d3a21f8c8c937d34046a3d143a",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-046-EVENT-PRICE-STATEFUL",
+    "resultats": "Prix evenementiel: extension 59,6% contre 58,0% previous-bar, retournement 85,6% contre 81,9%: gain marginal. 31/70 manquees mieux decrites (A12+B9+C19 selon classes), mais la majorite n a pas la sur-extension requise meme au prix d entree: l hypothese du mauvais instant de mesure n explique qu une minorite. Machine d etat de swing (4 parametrisations): recall 0,52-0,68, faux signaux non reduits (-16% a +19% vs -64,3% pour MA-045), ratio ~8: REJETEE, configuration MA-045 conservee. Flux T3: pas de re-entry rapide (13,6% <15min). Seconde mediane d entree 4s (decision sur cloture M1). Conclusion B/C: composantes etablies, selectivite complete non identifiable en M1 OHLC; ticks bid/ask HFM ou logs EA requis. Recherche du trigger arretee proprement comme prevu."
+   },
+   "entry_hash": "2ccc620011ae962711b098175cf00eb28bc49adc7ab6ad6d1ee608957ab2374b"
   }
  ]
 }

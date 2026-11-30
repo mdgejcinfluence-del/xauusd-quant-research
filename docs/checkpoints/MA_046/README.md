@@ -1,0 +1,2 @@
+# MA-046 — Trigger evenementiel et machine d'etat de swing
+Conclusion: Cas B/C — le prix evenementiel explique une minorite des entrees manquees; la machine d'etat testee n'ameliore pas MA-045 (candidat v2 rejete, MA-045 conserve). MA-043 a MA-045 intacts.

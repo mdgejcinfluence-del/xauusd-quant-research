@@ -1,0 +1,6 @@
+# iroharo_engine_hfm_m1_v2 — CANDIDAT REJETE (MA-046, seq631)
+statut: REJETE comme amelioration de MA-045
+raison: "la machine d'etat de swing testee ne reduit pas les faux signaux (reduction 3% contre 64% pour le trigger MA-045) et le ratio signaux/reels reste a 7,9 contre un objectif <=1,75; le prix evenementiel n'explique que 31 des 70 entrees manquees (classes A+C)"
+conserve: "trigger MA-045 (iroharo_engine_hfm_m1_v1_frozen.yaml, partiellement confirme)"
+mecanique: MA-043 gelee, inchangee
+donnees_requises: "ticks bid/ask HFM XAUUSDc ou logs de signal/EA du compte maitre"

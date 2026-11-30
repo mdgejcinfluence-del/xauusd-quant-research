@@ -1,0 +1,7 @@
+trigger,signaux,real_entry_recall,false_signal_count,false_positive_reduction_vs_baseline_pct,median_time_error_s,signal_ratio_vs_reels,T3_recall,October_recall,missed_entry_count
+baseline_MA043_MA045,1578,0.766,1418,0.0,426.0,8.39,0.763,0.74,44
+retournement_MA044_MA045,603,0.628,506,64.3,118.0,3.21,0.609,0.531,70
+STATE_ret3_cd30,1483,0.66,1375,3.0,152.5,7.89,0.633,0.719,64
+STATE_usd1_cd30,1496,0.644,1390,2.0,259.0,7.96,0.627,0.719,67
+STATE_ret3_cd20,1755,0.681,1642,-15.8,153.5,9.34,0.669,0.719,60
+STATE_ret3_cd45,1228,0.516,1144,19.3,180.0,6.53,0.497,0.604,91
