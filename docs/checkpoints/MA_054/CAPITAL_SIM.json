@@ -1,0 +1,26 @@
+{
+ "capital_1000": {
+  "dd_max_usd_lot001": 19.44,
+  "dd_pct": 1.944,
+  "proxy_risque_perte_50pct_bootstrap_pct": 0.0,
+  "max_floating_dd_usd": -3.61
+ },
+ "capital_5000": {
+  "dd_max_usd_lot001": 19.44,
+  "dd_pct": 0.389,
+  "proxy_risque_perte_50pct_bootstrap_pct": 0.0,
+  "max_floating_dd_usd": -3.61
+ },
+ "capital_10000": {
+  "dd_max_usd_lot001": 19.44,
+  "dd_pct": 0.194,
+  "proxy_risque_perte_50pct_bootstrap_pct": 0.0,
+  "max_floating_dd_usd": -3.61
+ },
+ "capital_20000": {
+  "dd_max_usd_lot001": 19.44,
+  "dd_pct": 0.097,
+  "proxy_risque_perte_50pct_bootstrap_pct": 0.0,
+  "max_floating_dd_usd": -3.61
+ }
+}

@@ -1,0 +1,34 @@
+parquets: 48
+=== ma050_build_signal_events
+grille 1s: 3877002
+{'S3': 13992, 'S1': 3198, 'S2': 3198}
+
+
+=== ma051_build_continuation_events
+grille 1s: 3877002
+{'C3': 8197, 'C4': 4108, 'C1': 2372, 'C2': 2274}
+
+
+=== ma054_backtest_inventory_policy
+ -3.95, 'return_sur_max_dd': -1.16, 'hard_stops': 7, 'profonds_4plus': 66, 'profondeur_max': 10, 'duree_med_min': 4.5, 'univers': 'S0_random_6', 'politique': 'P1_iroharo_like', 'periode': 'valid', 'seeds_ignores': 3746}
+{'cycles': 829, 'net_usd_lot001': 9.78, 'cycle_expectancy': 0.012, 'profit_factor': 1.829, 'win_rate_pct': 98.8, 'pire_cycle_usd': -3.57, 'max_floating_dd_usd': -3.57, 'return_sur_max_dd': 2.74, 'hard_stops': 3, 'profonds_4plus': 71, 'profondeur_max': 10, 'duree_med_min': 6.5, 'univers': 'S0_random_7', 'politique': 'P1_iroharo_like', 'periode': 'dev', 'seeds_ignores': 3712}
+{'cycles': 709, 'net_usd_lot001': -3.76, 'cycle_expectancy': -0.005, 'profit_factor': 0.833, 'win_rate_pct': 98.4, 'pire_cycle_usd': -4.01, 'max_floating_dd_usd': -4.01, 'return_sur_max_dd': -0.94, 'hard_stops': 7, 'profonds_4plus': 70, 'profondeur_max': 10, 'duree_med_min': 5.6, 'univers': 'S0_random_7', 'politique': 'P1_iroharo_like', 'periode': 'valid', 'seeds_ignores': 3712}
+{'cycles': 725, 'net_usd_lot001': -4.69, 'cycle_expectancy': -0.006, 'profit_factor': 0.805, 'win_rate_pct': 98.1, 'pire_cycle_usd': -3.61, 'max_floating_dd_usd': -3.61, 'return_sur_max_dd': -1.3, 'hard_stops': 7, 'profonds_4plus': 69, 'profondeur_max': 10, 'duree_med_min': 7.4, 'univers': 'S0_random_8', 'politique': 'P1_iroharo_like', 'periode': 'dev', 'seeds_ignores': 3833}
+{'cycles': 716, 'net_usd_lot001': -2.13, 'cycle_expectancy': -0.003, 'profit_factor': 0.898, 'win_rate_pct': 98.5, 'pire_cycle_usd': -4.0, 'max_floating_dd_usd': -4.0, 'return_sur_max_dd': -0.53, 'hard_stops': 6, 'profonds_4plus': 77, 'profondeur_max': 10, 'duree_med_min': 5.9, 'univers': 'S0_random_8', 'politique': 'P1_iroharo_like', 'periode': 'valid', 'seeds_ignores': 3833}
+{'cycles': 795, 'net_usd_lot001': -9.68, 'cycle_expectancy': -0.012, 'profit_factor': 0.686, 'win_rate_pct': 98.0, 'pire_cycle_usd': -3.62, 'max_floating_dd_usd': -3.62, 'return_sur_max_dd': -2.67, 'hard_stops': 8, 'profonds_4plus': 91, 'profondeur_max': 10, 'duree_med_min': 7.0, 'univers': 'S0_random_9', 'politique': 'P1_iroharo_like', 'periode': 'dev', 'seeds_ignores': 3746}
+{'cycles': 754, 'net_usd_lot001': -0.94, 'cycle_expectancy': -0.001, 'profit_factor': 0.954, 'win_rate_pct': 98.5, 'pire_cycle_usd': -3.72, 'max_floating_dd_usd': -3.72, 'return_sur_max_dd': -0.25, 'hard_stops': 7, 'profonds_4plus': 68, 'profondeur_max': 10, 'duree_med_min': 5.1, 'univers': 'S0_random_9', 'politique': 'P1_iroharo_like', 'periode': 'valid', 'seeds_ignores': 3746}
+
+
+=== ma054_stress_inventory_policy
+sd': -3.61, 'return_sur_max_dd': -0.81, 'hard_stops': 9, 'profonds_4plus': 90, 'profondeur_max': 10, 'duree_med_min': 6.5}}
+slippage_0.05 {'dev': {'cycles': 903, 'net_usd_lot001': -4.77, 'cycle_expectancy': -0.005, 'profit_factor': 0.834, 'win_rate_pct': 98.8, 'pire_cycle_usd': -3.57, 'max_floating_dd_usd': -3.56, 'return_sur_max_dd': -1.34, 'hard_stops': 7, 'profonds_4plus': 101, 'profondeur_max': 10, 'duree_med_min': 7.8}, 'valid': {'cycles': 857, 'net_usd_lot001': -6.6, 'cycle_expectancy': -0.008, 'profit_factor': 0.771, 'win_rate_pct': 98.9, 'pire_cycle_usd': -3.62, 'max_floating_dd_usd': -3.61, 'return_sur_max_dd': -1.83, 'hard_stops': 9, 'profonds_4plus': 95, 'profondeur_max': 10, 'duree_med_min': 6.7}}
+slippage_0.10 {'dev': {'cycles': 856, 'net_usd_lot001': -6.7, 'cycle_expectancy': -0.008, 'profit_factor': 0.768, 'win_rate_pct': 98.7, 'pire_cycle_usd': -3.59, 'max_floating_dd_usd': -3.58, 'return_sur_max_dd': -1.87, 'hard_stops': 7, 'profonds_4plus': 103, 'profondeur_max': 10, 'duree_med_min': 8.7}, 'valid': {'cycles': 854, 'net_usd_lot001': -7.59, 'cycle_expectancy': -0.009, 'profit_factor': 0.737, 'win_rate_pct': 98.9, 'pire_cycle_usd': -3.63, 'max_floating_dd_usd': -3.62, 'return_sur_max_dd': -2.1, 'hard_stops': 9, 'profonds_4plus': 99, 'profondeur_max': 10, 'duree_med_min': 6.9}}
+spread_x1.25 {'dev': {'cycles': 887, 'net_usd_lot001': -5.6, 'cycle_expectancy': -0.006, 'profit_factor': 0.807, 'win_rate_pct': 98.8, 'pire_cycle_usd': -3.57, 'max_floating_dd_usd': -3.56, 'return_sur_max_dd': -1.57, 'hard_stops': 7, 'profonds_4plus': 98, 'profondeur_max': 10, 'duree_med_min': 7.8}, 'valid': {'cycles': 864, 'net_usd_lot001': -6.51, 'cycle_expectancy': -0.008, 'profit_factor': 0.775, 'win_rate_pct': 99.0, 'pire_cycle_usd': -3.61, 'max_floating_dd_usd': -3.61, 'return_sur_max_dd': -1.8, 'hard_stops': 9, 'profonds_4plus': 93, 'profondeur_max': 10, 'duree_med_min': 6.5}}
+spread_x1.50 {'dev': {'cycles': 868, 'net_usd_lot001': -6.01, 'cycle_expectancy': -0.007, 'profit_factor': 0.791, 'win_rate_pct': 98.7, 'pire_cycle_usd': -3.57, 'max_floating_dd_usd': -3.56, 'return_sur_max_dd': -1.69, 'hard_stops': 7, 'profonds_4plus': 101, 'profondeur_max': 10, 'duree_med_min': 8.2}, 'valid': {'cycles': 842, 'net_usd_lot001': -7.61, 'cycle_expectancy': -0.009, 'profit_factor': 0.737, 'win_rate_pct': 98.9, 'pire_cycle_usd': -3.62, 'max_floating_dd_usd': -3.61, 'return_sur_max_dd': -2.11, 'hard_stops': 9, 'profonds_4plus': 94, 'profondeur_max': 10, 'duree_med_min': 6.8}}
+
+
+=== ma054_capital_simulation
+{'capital_1000': {'dd_max_usd_lot001': 19.44, 'dd_pct': 1.944, 'proxy_risque_perte_50pct_bootstrap_pct': 0.0, 'max_floating_dd_usd': -3.61}, 'capital_5000': {'dd_max_usd_lot001': 19.44, 'dd_pct': 0.389, 'proxy_risque_perte_50pct_bootstrap_pct': 0.0, 'max_floating_dd_usd': -3.61}, 'capital_10000': {'dd_max_usd_lot001': 19.44, 'dd_pct': 0.194, 'proxy_risque_perte_50pct_bootstrap_pct': 0.0, 'max_floating_dd_usd': -3.61}, 'capital_20000': {'dd_max_usd_lot001': 19.44, 'dd_pct': 0.097, 'proxy_risque_perte_50pct_bootstrap_pct': 0.0, 'max_floating_dd_usd': -3.61}}
+
+
+MA-054 PHASE TERMINEE
