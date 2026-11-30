@@ -7759,6 +7759,26 @@
     "resultats": "Dossier final gele: matrice de preuves (17 composants, statuts observed/validated/partially_confirmed/estimated/rejected/not_identifiable), fiche strategie XAUUSDc Inventory DCA Mean-Reversion, pseudo-code final (valide/approximatif/inconnu), configuration de reference (MA-043 mecanique + MA-045 trigger partiellement confirme, v2 MA-046 rejetee), rapport final en 13 sections, liste des donnees requises. Aucune recherche nouvelle, aucune modification de MA-043 a MA-046, aucune rentabilite annoncee, aucun trading reel. La reconstruction iroharo est close au maximum identifiable avec les donnees actuelles."
    },
    "entry_hash": "00ece7e8bc13acd558d68adaadb9143e1e76423466c831ccb6a9befbf1df274f"
+  },
+  {
+   "seq": 634,
+   "prev_hash": "00ece7e8bc13acd558d68adaadb9143e1e76423466c831ccb6a9befbf1df274f",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-048-HFM-TICK-TRIGGER-ENGINE",
+    "objet": "Exploiter les ticks HFM bid/ask reels (Drive 161w3z9fN1FY4qwmfqNjcF4ICofLaH_6x, ~950 Mo) pour lever la limite M1: alignement statement au tick, features tick sans look-ahead (ffill Bid/Ask separe obligatoire, spread apres ffill seulement), identification sobre de la selectivite (regles explicables, pas de boite noire, pas d optimisation P/L), split dev 2026-09-24..10-31 / validation 11-01..11-30 gele, puis moteur experimental proprietaire (mecanique MA-043 gelee + trigger MA-048 si valide + protections experimentales, execution BUY@Ask/Bid, SELL@Bid/Ask, no_live_trading). MA-043 a MA-047 intacts; branche de session Arena; conclusion A/B/C."
+   },
+   "entry_hash": "aa1c7dc8485125ffc08061e27ca37f39004e21262611e4b3ff571edd7db68147"
+  },
+  {
+   "seq": 635,
+   "prev_hash": "aa1c7dc8485125ffc08061e27ca37f39004e21262611e4b3ff571edd7db68147",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-048-HFM-TICK-TRIGGER-ENGINE",
+    "resultats": "BLOCAGE D ACCES DONNEES documente seq636: le fichier tick Drive (950 768 533 octets, MD5 55e3293f69f400e4ec48bb95623ba4bc confirme par connecteur) depasse la limite de telechargement connecteur de 100 Mio et l acces reseau direct a drive.google.com est bloque par la liste blanche du sandbox (TLS refuse; seuls github/pypi/npm autorises). Scripts de telechargement et de normalisation streaming prets (ffill Bid/Ask separe teste sur echantillon synthetique: PASS). En attente de livraison du fichier en morceaux <= 100 Mio (upload direct ou Drive decouper) pour executer les etapes A a H."
+   },
+   "entry_hash": "7b3a25846c67b09f1d1a085e0ef94924549b39c4ddf5831a4a5c9d7a292d8672"
   }
  ]
 }
