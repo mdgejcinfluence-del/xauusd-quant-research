@@ -19,3 +19,44 @@ Traceback (most recent call last):
                                             ^^^^^^^^^^^^^^^^^^^^^
 TypeError: '<' not supported between instances of 'Timestamp' and 'str'
 
+demarrage MA-057
+kaggle user: shalom5123
+parquets: 48
+=== ma050_build_signal_events
+grille 1s: 3877002
+{'S3': 13992, 'S1': 3198, 'S2': 3198}
+
+
+=== ma051_build_continuation_events
+grille 1s: 3877002
+{'C3': 8197, 'C4': 4108, 'C1': 2372, 'C2': 2274}
+
+
+=== ma057_build_post_signal_atlas
+                           evenements  mfe_med  mfe_q75  mae_med  mae_q25  t_mfe_med  pnl_fin_med  spread_med
+famille periode horizon_s                                                                                    
+C1      dev     60               1320    0.310    0.993   -1.260   -1.930       23.0       -0.540        0.36
+                300              1320    1.280    2.693   -2.210   -3.630      138.0       -0.510        0.36
+                900              1320    2.590    4.980   -3.430   -5.875      410.5       -0.495        0.36
+        valid   60               1051    0.430    1.245   -1.360   -2.060       24.0       -0.570        0.36
+                300              1051    1.480    3.125   -2.440   -4.000      120.0       -0.380        0.36
+                900              1051    2.960    5.965   -4.050   -6.430      402.0       -0.470        0.36
+S1      dev     60               1800   -0.020    0.450   -1.680   -2.372       11.0       -1.020        0.34
+                300              1800    0.695    1.860   -2.650   -4.180      126.0       -0.940        0.34
+                900              1800    1.810    4.130   -3.900   -6.370      408.0       -0.950        0.34
+        valid   60               1398    0.020    0.570   -1.820   -2.760       11.0       -1.130        0.34
+                300              1398    0.840    2.268   -3.215   -4.960      113.0       -1.220        0.34
+                900              1398    2.355    4.777   -4.610   -7.518      429.0       -1.080        0.34
+
+
+=== ma057_test_limit_entries
+
+Traceback (most recent call last):
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma057_test_limit_entries.py", line 29, in <module>
+    m1 = metriques(d.rename(columns={'pnl_si_rempli': 'pnl'})[d.rempli].assign(pnl=d[d.rempli].pnl_si_rempli)) if d.rempli.any() else {}
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma057_engine.py", line 44, in metriques
+    return {'trades': int(len(df)), 'expectancy': round(float(p.mean()), 4),
+                                                        ^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'Series'
+
