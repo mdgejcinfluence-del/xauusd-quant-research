@@ -1,13 +1,23 @@
 #!/usr/bin/env python3
 """MA-048 phase B (CI): telecharge le dataset Kaggle normalise puis
-enchaine alignement, features/signaux, evaluation et moteur."""
-import os, pathlib, subprocess, sys
-from kaggle.api.kaggle_api_extended import KaggleApi
-api = KaggleApi(); api.authenticate(); u = api.config_values.get('username')
-pathlib.Path('/tmp/ma048ds').mkdir(exist_ok=True)
-api.dataset_download_files(f'{u}/ma048-hfm-ticks-normalized', path='/tmp/ma048ds', unzip=True, quiet=False)
-print('dataset telecharge:', sorted(p.name for p in pathlib.Path('/tmp/ma048ds').glob('*'))[:5])
+enchaine alignement, features/signaux, evaluation et moteur.
+Journalise chaque etape dans docs/checkpoints/MA_048/PHASEB_LOG.txt."""
+import pathlib, subprocess, sys
+LOGP = pathlib.Path('docs/checkpoints/MA_048/PHASEB_LOG.txt'); LOGP.parent.mkdir(parents=True, exist_ok=True)
+def log(*a):
+    with open(LOGP, 'a') as f: f.write(' '.join(str(x) for x in a) + '\n')
+    print(*a, flush=True)
+try:
+    from kaggle.api.kaggle_api_extended import KaggleApi
+    api = KaggleApi(); api.authenticate(); u = api.config_values.get('username'); log('kaggle user:', u)
+    pathlib.Path('/tmp/ma048ds').mkdir(exist_ok=True)
+    api.dataset_download_files(f'{u}/ma048-hfm-ticks-normalized', path='/tmp/ma048ds', unzip=True, quiet=False)
+    log('fichiers dataset:', len(list(pathlib.Path('/tmp/ma048ds').glob('*'))))
+except Exception:
+    import traceback; log(traceback.format_exc()); raise
 for script in ['ma048_align_statement_ticks', 'ma048_build_tick_features', 'ma048_evaluate_tick_trigger', 'ma048_run_tick_engine_backtest', 'ma048_proxy_robustness']:
-    print('===', script, flush=True)
-    r = subprocess.run([sys.executable, f'ci_tools/{script}.py'])
+    log('===', script)
+    r = subprocess.run([sys.executable, f'ci_tools/{script}.py'], capture_output=True, text=True)
+    log(r.stdout[-3000:]); log(r.stderr[-3000:])
     if r.returncode: sys.exit(f'echec {script}')
+log('PHASE B TERMINEE')
