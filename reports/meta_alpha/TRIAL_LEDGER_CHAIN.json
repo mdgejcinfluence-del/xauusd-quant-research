@@ -7849,6 +7849,16 @@
     "resultats": "Couche A negative sur toute la grille bornee, des le developpement: S1 expectancy dev -0,867 (PF 0,193), S2 -0,835, S3 -0,245 (PF 0,716, win 67% mais asymetrie defavorable); validation PF 0,211/0,191/0,678. Aucun signal ne passe (criteres PF>1,10 etc.): Couche B DCA NON executee conformement au protocole. Stress slippage degrade lineairement un candidat deja negatif. CONCLUSION CAS C: la mecanique MA-043 reste une connaissance utile mais sans signal d entree positif elle ne doit pas etre utilisee; sur XAUUSDc sept-nov 2026, la continuation bat le retournement immediat aux horizons 1-15 min (coherent MA-042/048). Tests 7/7. Aucune rentabilite, aucun trading reel."
    },
    "entry_hash": "28620c9c08ac7052525dd2c1cfc17f29e66d38137c935457738dbcad2b831b1e"
+  },
+  {
+   "seq": 643,
+   "prev_hash": "28620c9c08ac7052525dd2c1cfc17f29e66d38137c935457738dbcad2b831b1e",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-051-CONTINUATION",
+    "objet": "Hypothese nouvelle issue de MA-050: continuation apres excursion sur XAUUSDc ticks HFM. Familles bornees C1 breakout acceptance, C2 pullback continuation, C3 cloture M1 extreme continuation, C4 expansion de volatilite. Signal seul en bid/ask reel, grille TP/SL/timeout bornee, choix sur dev sept-oct uniquement, validation novembre lue sans retouche, criteres PF>1,10 et expectancy>0 et concentration<=40%. Couche B directionnelle (single-shot/add-to-winners) seulement si passage; DCA MA-043 interdit comme masque. Note: sandbox reinitialise puis restaure depuis origin (MA-050 8837a46) avant cet enregistrement; aucun travail distant perdu."
+   },
+   "entry_hash": "055c4a3ea5267f3acee94f89cf1e00d5a7efa1c280db041f6fdce48fa0a4b6bf"
   }
  ]
 }
