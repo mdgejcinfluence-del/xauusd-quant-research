@@ -7789,6 +7789,16 @@
     "resultats": "Correction seq636: le test synthetique initial avait une colonne mal placee dans l echantillon fabrique (pas dans le script de normalisation). Test refait proprement: lignes Ask-only heritent du dernier Bid par ffill separe, spread calcule apres ffill, bid<=ask verifie: PASS. Le blocage d acces au fichier de 950 Mo reste entier."
    },
    "entry_hash": "308cb104907801a68916cdf26bb624c861faaa03907fe3d66d28774f80b25a51"
+  },
+  {
+   "seq": 637,
+   "prev_hash": "308cb104907801a68916cdf26bb624c861faaa03907fe3d66d28774f80b25a51",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-048-HFM-TICK-TRIGGER-ENGINE",
+    "resultats": "Test ffill definitivement PASS: 2 lignes valides apres ffill separe sur l echantillon synthetique, bid<=ask partout, spread final 0,30 USD. Les deux echecs precedents venaient de l echantillon de test fabrique (colonne decalee, puis comparaison sur ligne sans Ask connu), jamais du script de normalisation. Pret a executer des reception du fichier tick en morceaux <= 100 Mio."
+   },
+   "entry_hash": "a362e8b4dbac84bbe3c95501fd737b3d568bd52d1124853bd9faac87904919d9"
   }
  ]
 }
