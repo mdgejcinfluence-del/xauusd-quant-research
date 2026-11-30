@@ -1,1 +1,1 @@
-relance MA-057 seq654 (journal durci)
+relance2 MA-057 (fix git add MA_057)
