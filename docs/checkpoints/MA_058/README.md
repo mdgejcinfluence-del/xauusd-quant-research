@@ -1,0 +1,2 @@
+# MA-058 — Replay contrefactuel TRADER_003: Conclusion Cas A borne
+A entrees imposees, notre moteur d'inventaire fige exploite presque aussi bien les entrees que le trader (86% de son edge par unite, win rate superieur); le no-management n'en capte presque rien. La valeur est donc: entrees du trader + gestion par ajouts. La detection reste le maillon manquant. Aucun trading reel.
