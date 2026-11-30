@@ -1,0 +1,5 @@
+# MA-057 — aucun candidat signal-to-trade selectionne
+statut: rejected_no_exploitable_trade_construction
+meilleures_ameliorations_relatives: "delai 120 s (S1: -1,08 -> -0,37 USD dev) et limite 0,80 (S1: -> -0,55) — toujours negatives"
+raison: "toutes les constructions testees (immediat, limites, delais, confirmation, retest, 4 payoffs, filtres no-trade) ont une expectancy negative en dev et en validation; le rescue releve le win rate mais aggrave les queues (pire trade -13,05)"
+no_live_trading: true

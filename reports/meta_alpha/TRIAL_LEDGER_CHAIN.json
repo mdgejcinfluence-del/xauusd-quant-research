@@ -7979,6 +7979,16 @@
     "objet": "Aucun nouveau signal: signaux rejetes MA-050 S1 (retournement) et MA-051 C1 (continuation) regeneres, ticks HFM sept-nov 2026, grille 1s bid/ask. Atlas post-signal (MFE/MAE executables, temps, proba TP avant SL) puis transformations predeclarees et bornees: entree limite (amelioration 0,25/0,50/0,80 USD, fill <=180 s, non-rempli = 0), delai 30/120 s, confirmation +0,25 <=120 s, retest (pullback 0,50 puis reprise 0,25 <=180 s); payoff de reference TP 1,2 / SL 1,8 / timeout 900 s, variantes payoff bornees ensuite; filtres no-trade simples (spread, range) contre random meme frequence; rescue leger (1 ajout max) seulement si une transformation atteint expectancy dev > -0,05. Dev sept-oct, validation novembre (non vierge, documente). Passage: PF>=1,15, expectancy>0, bat immediat et random, survit slippage 0,05."
    },
    "entry_hash": "554951762571ef30f56884425ebcfd3acf5910aa5819d3a09348526ad5919ec2"
+  },
+  {
+   "seq": 656,
+   "prev_hash": "554951762571ef30f56884425ebcfd3acf5910aa5819d3a09348526ad5919ec2",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-057-SIGNAL-TO-TRADE",
+    "resultats": "Atlas post-signal (5 569 evenements S1/C1): PnL executable median a 15 min negatif partout (S1 -0,94/-1,22; C1 -0,38/-0,57). Transformations bornees toutes negatives dev ET validation: limite 0,80 ameliore S1 -1,08 -> -0,55 (fill 84%), delai 120 s meilleur relatif (-0,37), confirmation et retest negatifs, 4 payoffs negatifs, filtres no-trade au niveau du random, slippage 0,05 degrade. Rescue: win rate 27->45% mais pire trade -13,05 (Cas D). CONCLUSION Cas C (+D rescue): les signaux sont mauvais a la source; la couche transformation aggrave sans expliquer. Tests 6/6, CI run 46513448821 success apres 3 corrections documentees (git add MA_057, Timestamp, metriques)."
+   },
+   "entry_hash": "0769a60d147ce9d428203d985abfa0de36fa9a0000cc47f3c8ef834fc2c8ba85"
   }
  ]
 }

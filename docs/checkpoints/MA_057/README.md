@@ -1,0 +1,2 @@
+# MA-057 — Signal-to-trade: Conclusion Cas C (+ Cas D pour le rescue)
+Les signaux S1/C1 sont mauvais a la source, pas seulement mal executes: l'atlas montre un PnL median terminal negatif a tous les horizons; chaque transformation (limites, delais, confirmation, retest, payoffs, no-trade) ameliore ou non la perte sans jamais la rendre positive; le rescue cree de la convexite courte. Aucun trading reel.

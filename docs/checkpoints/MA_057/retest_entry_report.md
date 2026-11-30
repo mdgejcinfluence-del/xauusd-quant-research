@@ -1,0 +1,2 @@
+# Etape D: retest
+Pullback 0,50 puis reprise 0,25 (fills 82-93%): S1 -0,686/-0,764, C1 -0,386/-0,281 (dev/valid). Meilleur que l'immediat, pire que le simple delai de 120 s, toujours negatif. Le retest structure l'entree mais ne cree pas l'avantage directionnel absent.
