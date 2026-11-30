@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""MA-048 etape A (orchestration CI): pousse un notebook Kaggle qui
-telecharge le tick HFM depuis Drive (Internet Kaggle), le normalise
-(ffill Bid/Ask separe, spread apres ffill) en Parquet par jour, puis
-recupere les sorties et cree un dataset Kaggle prive reutilisable.
-Le fichier de 950 Mo ne transite jamais par le sandbox."""
-import json, os, pathlib, time
-from kaggle.api.kaggle_api_extended import KaggleApi
-
+"""MA-048 etape A (orchestration CI). Voir STAGE_LOG.txt pour le diagnostic."""
+import json, os, pathlib, time, traceback
+LOG = pathlib.Path('docs/checkpoints/MA_048/STAGE_LOG.txt')
+def log(*a):
+    LOG.parent.mkdir(parents=True, exist_ok=True)
+    with open(LOG, 'a') as f: f.write(' '.join(str(x) for x in a) + "\n")
+    print(*a, flush=True)
+try:
+    from kaggle.api.kaggle_api_extended import KaggleApi
+    log('import KaggleApi OK')
+except Exception:
+    log(traceback.format_exc()); raise
 FID = '161w3z9fN1FY4qwmfqNjcF4ICofLaH_6x'
 TAILLE = 950768533; MD5 = '55e3293f69f400e4ec48bb95623ba4bc'
 SLUG = 'ma048-hfm-tick-stage'; DS_SLUG = 'ma048-hfm-ticks-normalized'
@@ -69,15 +73,15 @@ print(stats)
 '''
 
 def main():
-    api = KaggleApi(); api.authenticate()
-    username = api.config_values.get('username')
+    api = KaggleApi(); api.authenticate(); log('authenticate OK')
+    username = api.config_values.get('username'); log('username:', username)
     nb = {'nbformat': 4, 'nbformat_minor': 5, 'metadata': {'kernelspec': {'display_name': 'Python 3', 'language': 'python', 'name': 'python3'}},
           'cells': [{'cell_type': 'code', 'execution_count': None, 'metadata': {}, 'outputs': [], 'source': NOTEBOOK_CODE.splitlines(True)}]}
     (WORK / 'ma048_stage.ipynb').write_text(json.dumps(nb))
     (WORK / 'kernel-metadata.json').write_text(json.dumps({'id': f'{username}/{SLUG}', 'title': 'MA048 HFM tick stage',
         'code_file': 'ma048_stage.ipynb', 'language': 'python', 'kernel_type': 'notebook', 'is_private': True,
         'enable_gpu': False, 'enable_internet': True, 'dataset_sources': [], 'competition_sources': [], 'kernel_sources': []}))
-    print(api.kernels_push(str(WORK)), flush=True)
+    log('kernels_push:', api.kernels_push(str(WORK)))
     slug = f'{username}/{SLUG}'
     for i in range(300):
         time.sleep(60); st = api.kernels_status(slug); etat = str(getattr(st, 'status', st))
@@ -106,8 +110,5 @@ def main():
 
 if __name__ == '__main__':
     try: main()
-    except Exception:
-        import traceback
-        pathlib.Path('docs/checkpoints/MA_048').mkdir(parents=True, exist_ok=True)
-        pathlib.Path('docs/checkpoints/MA_048/STAGE_ERROR.txt').write_text(traceback.format_exc())
-        print(traceback.format_exc(), flush=True); raise
+    except BaseException:
+        log(traceback.format_exc()); raise
