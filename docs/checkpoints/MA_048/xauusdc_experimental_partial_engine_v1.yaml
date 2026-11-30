@@ -1,0 +1,9 @@
+# XAUUSDc Tick Reversal Inventory DCA Engine v1 — experimental, partiel
+statut: partial_trigger_reconstruction
+mecanique: MA-043 gelee (configs/iroharo_inventory_dca_v1.yaml)
+trigger: iroharo_tick_trigger_partial.yaml (MA-048)
+execution: "BUY@Ask entree / Bid sortie; SELL@Bid entree / Ask sortie; spread reel inclus; commission 0 (statement); slippage stresse 0,05 dans ENGINE_RESULTS"
+backtest_hfm_tick: "718 paniers; developpement +1,59 USD lot 0,01 (PF 1,225); VALIDATION novembre -7,64 USD (PF 0,527): non robuste, aucun edge demontre"
+protections: "experimentales MA-043 (adverse_stop 35 USD/panier, age max 24 h), non originales"
+no_live_trading: true
+avertissement: "deux mois de ticks ne prouvent aucune robustesse long terme; aucune rentabilite annoncee"

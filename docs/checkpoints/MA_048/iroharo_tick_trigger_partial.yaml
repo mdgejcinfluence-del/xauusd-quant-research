@@ -1,0 +1,9 @@
+# iroharo_tick_trigger — statut PARTIEL (MA-048, seq640)
+statut: partial_trigger_reconstruction
+principe: "sur-extension M1 (MA-045) + premier rebond tick >= 0,5 USD depuis l'extreme 5 min dans les 60 s, spread <= 0,45 USD"
+resultats: "recall 0,638 (tol. 15 min) comparable a MA-045 mais 1 496 signaux contre 603: selectivite NON amelioree"
+parametres:
+  rebond_tick_usd: {valeur: 0.5, statut: estimated}
+  spread_max_usd: {valeur: 0.45, statut: estimated, note: "spread HFM quasi constant (median 0,34, p99 0,45): pouvoir discriminant nul mesure"}
+  selectivite_exacte: {statut: not_identifiable_with_current_data}
+no_live_trading: true

@@ -7819,6 +7819,16 @@
     "resultats": "ETAPE A REUSSIE via Kaggle: fichier Drive telecharge dans le notebook (MD5 verifie), 21 142 571 ticks du 2026-09-24 10:00:00.096 au 2026-11-30 11:03:03.871, 48 jours de Parquet, Bid vide 51 857 lignes et Ask vide 40 602 (ffill separe: 100% valides apres), spread median 0,34 USD (p99 0,45). Dataset Kaggle prive shalom5123/ma048-hfm-ticks-normalized. Format reel MT5: colonnes DATE et TIME separees, tabulations. Lancement etape B: alignement tick, features, trigger tick et moteur en CI sur le dataset."
    },
    "entry_hash": "3352a3703c77711352e2b369f5e332bd9ccd54c2895d73bfdd87b7a03e52aa88"
+  },
+  {
+   "seq": 640,
+   "prev_hash": "3352a3703c77711352e2b369f5e332bd9ccd54c2895d73bfdd87b7a03e52aa88",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-048-HFM-TICK-TRIGGER-ENGINE",
+    "resultats": "Ticks HFM exploites via Kaggle (21 142 571 ticks, ffill separe, spread median 0,34). Alignement: offset 0, 36 ms median, mais identite prix mediocre (ouvertures 0,18 USD median; XAUUSD exporte vs compte XAUUSDc). Trigger tick (rebond 0,5 USD/60s): recall 0,638, erreur 60s, mais 1 300 faux contre 506 pour MA-045 (ratio 7,96): selectivite non amelioree; aucune feature microstructure ne separe positifs/negatifs (spread constant, rebond plus fort chez les negatifs). Moteur bid/ask reel: dev +1,59 USD PF 1,225, VALIDATION -7,64 USD PF 0,527: aucun edge demontre. CONCLUSION CAS C: selectivite non identifiable meme avec ticks; logs EA/parametres internes requis. Tests 9/9. Aucune rentabilite annoncee, aucun trading reel."
+   },
+   "entry_hash": "dbcdec48fd25ab85807fa2d6466e68f7f3003dd80ff94fda9d8f9c798b2fc8eb"
   }
  ]
 }
