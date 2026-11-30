@@ -1,0 +1,4 @@
+periode,paniers,buy,sell,taille_moy,taille_max,profonds_4plus,net_usd_lot001,profit_factor,esperance_par_panier,dd_flottant_min_usd_lot001,duree_med_min,motifs
+tout,718,356,362,1.69,10,59,-6.05,0.74,-0.008,-3.54,3.6,"{'TARGET_EDGE': 711, 'HARD_RISK_STOP': 7}"
+developpement_sept_oct,354,174,180,1.75,10,31,1.59,1.225,0.004,-3.54,5.0,"{'TARGET_EDGE': 352, 'HARD_RISK_STOP': 2}"
+validation_nov,364,182,182,1.63,10,28,-7.64,0.527,-0.021,-3.53,3.0,"{'TARGET_EDGE': 359, 'HARD_RISK_STOP': 5}"

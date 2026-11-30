@@ -1,0 +1,23 @@
+{
+ "tick_rebond0.5_spread0.45_tol15min": {
+  "signaux": 1496,
+  "recall": 0.638,
+  "faux": 1300,
+  "erreur_mediane_s": 59.972,
+  "ratio_signaux_reels": 7.96
+ },
+ "tick_rebond0.5_spread0.45_tol60s": {
+  "signaux": 1496,
+  "recall": 0.33,
+  "faux": 1421,
+  "erreur_mediane_s": 1.845,
+  "ratio_signaux_reels": 7.96
+ },
+ "reference_MA045": {
+  "signaux": 603,
+  "recall": 0.628,
+  "faux": 506,
+  "erreur_mediane_s": 118,
+  "note": "trigger retournement M1 (TRIGGER_EVALUATION MA-045)"
+ }
+}

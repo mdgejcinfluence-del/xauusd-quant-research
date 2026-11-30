@@ -1,0 +1,16 @@
+{
+ "taux_par_offset_pct": {
+  "-3h": 0.0,
+  "-2h": 0.1,
+  "-1h": 0.4,
+  "+0h": 13.9,
+  "+1h": 0.7,
+  "+2h": 0.1,
+  "+3h": 0.4
+ },
+ "meilleur_offset": "+0h",
+ "delta_temps_ms_median": 36.0,
+ "delta_prix_median": 0.24000000000023647,
+ "part_prix_dans_0_05": 13.903743315508022,
+ "evenements": 748
+}

@@ -1,0 +1,4 @@
+variante,signaux,recall,faux,erreur_mediane_s,ratio_signaux_reels
+tick_rebond0.5_spread0.45_tol15min,1496,0.638,1300,59.972,7.96
+tick_rebond0.5_spread0.45_tol60s,1496,0.33,1421,1.845,7.96
+reference_MA045,603,0.628,506,118.0,

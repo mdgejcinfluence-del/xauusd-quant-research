@@ -1,0 +1,74 @@
+{
+ "tout": {
+  "periode": "tout",
+  "paniers": 718,
+  "buy": 356,
+  "sell": 362,
+  "taille_moy": 1.69,
+  "taille_max": 10,
+  "profonds_4plus": 59,
+  "net_usd_lot001": -6.05,
+  "profit_factor": 0.74,
+  "esperance_par_panier": -0.008,
+  "dd_flottant_min_usd_lot001": -3.54,
+  "duree_med_min": 3.6,
+  "motifs": {
+   "TARGET_EDGE": 711,
+   "HARD_RISK_STOP": 7
+  }
+ },
+ "developpement_sept_oct": {
+  "periode": "developpement_sept_oct",
+  "paniers": 354,
+  "buy": 174,
+  "sell": 180,
+  "taille_moy": 1.75,
+  "taille_max": 10,
+  "profonds_4plus": 31,
+  "net_usd_lot001": 1.59,
+  "profit_factor": 1.225,
+  "esperance_par_panier": 0.004,
+  "dd_flottant_min_usd_lot001": -3.54,
+  "duree_med_min": 5.0,
+  "motifs": {
+   "TARGET_EDGE": 352,
+   "HARD_RISK_STOP": 2
+  }
+ },
+ "validation_nov": {
+  "periode": "validation_nov",
+  "paniers": 364,
+  "buy": 182,
+  "sell": 182,
+  "taille_moy": 1.63,
+  "taille_max": 10,
+  "profonds_4plus": 28,
+  "net_usd_lot001": -7.64,
+  "profit_factor": 0.527,
+  "esperance_par_panier": -0.021,
+  "dd_flottant_min_usd_lot001": -3.53,
+  "duree_med_min": 3.0,
+  "motifs": {
+   "TARGET_EDGE": 359,
+   "HARD_RISK_STOP": 5
+  }
+ },
+ "stress_glissement_0.05": {
+  "periode": "stress",
+  "paniers": 707,
+  "buy": 347,
+  "sell": 360,
+  "taille_moy": 1.72,
+  "taille_max": 10,
+  "profonds_4plus": 60,
+  "net_usd_lot001": -6.04,
+  "profit_factor": 0.74,
+  "esperance_par_panier": -0.009,
+  "dd_flottant_min_usd_lot001": -3.53,
+  "duree_med_min": 3.9,
+  "motifs": {
+   "TARGET_EDGE": 700,
+   "HARD_RISK_STOP": 7
+  }
+ }
+}
