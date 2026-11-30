@@ -7676,6 +7676,16 @@
     "protocole": "Branche de session Arena comme branche dediee (creation d une branche separee impossible dans cette session), main/REF-C/MA-037 intacts. Paniers reels: cle (XAUUSDc, T, side), aucune fusion inter-flux, exceptions documentees; controles 374/172/202/7323,59. Mode B limite aux donnees disponibles (corpus certifie jusqu au 30 sept. 2026; statement a partir du 30 sept.: recouvrement quasi nul, declare). Protections experimentales du mandat (pas de trading reel, plafonds, stop adverse 35 USD, age 24h) etiquetees comme non originales. Resultats normalises par lot; aucune rentabilite annoncee sans preuve; MA-042 conserve et cite (conditions differentes: entree et grille differentes, donc non retestees a l identique)."
    },
    "entry_hash": "50223774acb204d0a4e9296079f76f20b853cbcc7f5e83c668ca3495682692db"
+  },
+  {
+   "seq": 626,
+   "prev_hash": "50223774acb204d0a4e9296079f76f20b853cbcc7f5e83c668ca3495682692db",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-043-IROHARO-INVENTORY-DCA",
+    "resultats": "Mode A: 188 paniers reels reconstruits sans fusion de flux, 374/374 positions assignees, 4 exceptions documentees; espacements medians 3,06 USD (BUY) / 3,02 (SELL) et 5,04 min, taille max 10; edges de sortie medians par profondeur 1,64 / 1,44 / 0,32 USD: la structure d objectifs de la mission est deduite des donnees. Moteur Inventory DCA implemente (config versionnee, signal initial ESTIME declare, protections experimentales, logs de decisions, no-live), tests 9/9. Mode B limite par les donnees: corpus jusqu au 30 sept. 2026, statement a partir du 30 sept. (recouvrement 1 journee): simulation septembre 677 paniers, structure proche de la reelle (taille moyenne 2,06 vs 1,99), esperance normalisee negative -1,02 USD/unite de lot; trailing inutile desactive; 1 entree simulee a 15 min de la premiere sequence reelle du 30 sept. Ecart de cotation proxy vs HFM: median 0,97 USD, p90 2,44: les ticks HFM exacts sont necessaires pour une reproduction fine. Aucune rentabilite annoncee; MA-042 conserve et non contredit."
+   },
+   "entry_hash": "a7d1bae7e8e93aaae63fd058cc5df1d20a03a64d5a53b7b3580e430d744245f9"
   }
  ]
 }

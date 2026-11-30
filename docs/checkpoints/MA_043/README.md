@@ -1,0 +1,2 @@
+# MA-043 — XAUUSDC Inventory DCA Liquidity Provider (reconstruction iroharo)
+Moteur: ci_tools/ma043_engine.py; config: configs/iroharo_inventory_dca_v1.yaml; Mode A: basket_reconstruction.csv (188 paniers reels); Mode B: PANIERS_SIM_*.csv (septembre 2026, proxy Dukascopy). Branche de session Arena = branche dediee (creation separee impossible dans cette session); main, REF-C, MA-037 intacts. Aucun trading reel.
