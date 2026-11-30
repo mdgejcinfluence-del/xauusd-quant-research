@@ -205,3 +205,7 @@ Traceback (most recent call last):
     raise SystemExit(f'kernel en echec: {etat}')
 SystemExit: kernel en echec: KernelWorkerStatus.ERROR
 
+import KaggleApi OK
+authenticate OK
+username: shalom5123
+kernels_push: {"ref": "/code/shalom5123/ma048-hfm-tick-stage", "url": "https://www.kaggle.com/code/shalom5123/ma048-hfm-tick-stage", "versionNumber": 5, "error": null, "invalidTags": [], "invalidDatasetSources": [], "invalidCompetitionSources": [], "invalidKernelSources": [], "invalidModelSources": [], "kernelId": 148547501}

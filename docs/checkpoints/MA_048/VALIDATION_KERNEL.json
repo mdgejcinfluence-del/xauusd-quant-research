@@ -1,13 +1,19 @@
 {
- "lignes": 0,
- "bid_vide": 0,
- "ask_vide": 0,
- "valides_apres_ffill": 0,
- "debut": "NaT",
- "fin": "NaT",
- "jours": 0,
- "spread_percentiles": {},
- "spread_median_echantillon": null,
+ "lignes": 21142571,
+ "bid_vide": 51857,
+ "ask_vide": 40602,
+ "valides_apres_ffill": 21142571,
+ "debut": "2026-09-24 10:00:00.096000",
+ "fin": "2026-11-30 11:03:03.871000",
+ "jours": 48,
+ "spread_percentiles": {
+  "p1": 0.339999999999236,
+  "p25": 0.3400000000001455,
+  "p50": 0.3400000000001455,
+  "p75": 0.36000000000012733,
+  "p99": 0.4499999999998181
+ },
+ "spread_median_echantillon": 0.3400000000001455,
  "taille_csv": 950768533,
  "md5_csv": "55e3293f69f400e4ec48bb95623ba4bc"
 }
