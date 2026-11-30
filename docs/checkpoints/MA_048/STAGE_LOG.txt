@@ -15,3 +15,104 @@ Traceback (most recent call last):
                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 SystemExit: kernel en echec: KernelWorkerStatus.ERROR
 
+import KaggleApi OK
+authenticate OK
+username: shalom5123
+kernels_push: {"ref": "/code/shalom5123/ma048-hfm-tick-stage", "url": "https://www.kaggle.com/code/shalom5123/ma048-hfm-tick-stage", "versionNumber": 3, "error": null, "invalidTags": [], "invalidDatasetSources": [], "invalidCompetitionSources": [], "invalidKernelSources": [], "invalidModelSources": [], "kernelId": 148547501}
+sortie kernel (echec): head_sample.txt
+<DATE>	<TIME>	<BID>	<ASK>	<LAST>	<VOLUME>	<FLAGS>
+2026.09.24	10:00:00.096	4276.30	4276.64			6
+2026.09.24	10:00:00.157	4276.51	4276.85			6
+2026.09.24	10:00:00.188	4276.56	4276.90			6
+2026.09.24	10:00:00.235	4276.59	4276.93			6
+2026.09.24	10:00:00.299	4276.62	4276.96			6
+2026.09.24	10:00:00.345	4276.83	4277.17			6
+2026.09.24	10:00:00.488	4277.01	4277.35			6
+2026.09.24	10:00:00.503	4276.95	4277.29			6
+2026.09.24	10:00:00.519	4276.90	4277.24			6
+2026.09.24	10:00:00.551	4276.88	4277.22			6
+2026.09.24	10:00:00.598	4276.90	4277.24			6
+2026.09.24	10:00:00.660	4276.91	4277.25			6
+2026.09.24	10:00:00.738	4277.02	4277.36			6
+2026.09.24	10:00:00.832	4277.00	4277.34			6
+2026.09.24	10:00:00.864	4277.01	4277.35			6
+2026.09.24	10:00:00.896	4276.97	4277.31			6
+2026.09.24	10:00:00.990	4277.00	4277.34			6
+2026.09.24	10:00:01.053	4276.99	4277.33			6
+2026.09.24	10:00:01.147	4276.96	4277.30			6
+2026.09.24	10:00:01.306	4276.98	4277.32			6
+2026.09.24	10:00:01.400	4276.99	4277.33			6
+2026.09.24	10:00:02.404	4277.01	4277.35			6
+2026.09.24	10:00:02.513	4277.09	4277.43			6
+2026.09.24	10:00:02.906	4277.13	4277.47			6
+2026.09.24	10:00:02.984	4277.30	4277.64			6
+2026.09.24	10:00:03.063	4277.27	4277.61			6
+2026.09.24	10:00:03.126	4277.18	4277.52			6
+2026.09.24	10:00:03.203	4277.34	4277.68			6
+2026.09.24	10:00:03.266	4277.42	4277.76			6
+2026.09.24	10:00:03.346	4277.50	4277.84			6
+2026.09.24	10:00:03.362	4277.66	4278.00			6
+2026.09.24	10:00:03.424	4277.71	4278.05			6
+2026.09.24	10:00:03.470	4277.73	4278.07			6
+2026.09.24	10:00:03.565	4277.57	4277.91			6
+2026.09.24	10:00:03.612	4277.52	4277.86			6
+2026.09.24	10:00:03.706	4277.42	4277.76			6
+2026.09.24	10:00:03.911	4277.40	4277.74			6
+2026.09.24	10:00:03.958	4277.29	4277.63			6
+2026.09.24	10:00:04.163	4277.23	4277.57			6
+2026.09.24	10:00:04.209	4277.20	4277.54			6
+2026.09.24	10:00:04.271	4277.21	4277.55			6
+2026.09.24	10:00:04.367	4277.19	4277.53			6
+2026.09.24	10:00:04.665	4277.17	4277.51			6
+2026.09.24	10:00:04.712	4277.22	4277.56			6
+2026.09.24	10:
+sortie kernel (echec): ma048-hfm-tick-stage.log
+time":221.994795928,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":221.994800083,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":221.994803907,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":221.994808589,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":221.994812432,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":221.994816339,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":221.994820287,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":221.994824473,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":221.994828358,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":221.994832287,"data":"/tmp/ipykernel_16/4049921947.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":221.994836682,"data":"     57               'taille_csv': taille, 'md5_csv': h.hexdigest()})\n"}
+,{"stream_name":"stderr","time":221.994840603,"data":"     58 pathlib.Path('/kaggle/working/validation.json').write_text(json.dumps(stats, indent=1, default=str))\n"}
+,{"stream_name":"stderr","time":221.994844617,"data":"---\u003e 59 assert stats['lignes'] \u003e 1000000, 'aucune ligne parsee: format inattendu, voir head_sample.txt'\n"}
+,{"stream_name":"stderr","time":221.994848912,"data":"     60 print(stats)\n"}
+,{"stream_name":"stderr","time":221.994852744,"data":"\n"}
+,{"stream_name":"stderr","time":221.99485626,"data":"AssertionError: aucune ligne parsee: format inattendu, voir head_sample.txt\n"}
+,{"stream_name":"stderr","time":221.994859812,"data":"\n"}
+,{"stream_name":"stderr","time":224.770280992,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":224.770318975,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":225.009761255,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":225.009789788,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":225.953322579,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":226.057699133,"data":"[NbConvertApp] Writing 8668 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":229.547429639,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":230.25201327,"data":"[NbConvertApp] Writing 304002 bytes to __results__.html\n"}
+]
+sortie kernel (echec): ticks.csv
+sortie kernel (echec): validation.json
+{
+ "lignes": 0,
+ "bid_vide": 0,
+ "ask_vide": 0,
+ "valides_apres_ffill": 0,
+ "debut": "NaT",
+ "fin": "NaT",
+ "jours": 0,
+ "spread_percentiles": {},
+ "spread_median_echantillon": null,
+ "taille_csv": 950768533,
+ "md5_csv": "55e3293f69f400e4ec48bb95623ba4bc"
+}
+Traceback (most recent call last):
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma048_kaggle_stage.py", line 131, in <module>
+    try: main()
+         ^^^^^^
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma048_kaggle_stage.py", line 107, in main
+    raise SystemExit(f'kernel en echec: {etat}')
+SystemExit: kernel en echec: KernelWorkerStatus.ERROR
+
