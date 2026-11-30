@@ -36,7 +36,7 @@ dernier_bid = dernier_ask = np.nan; tmin = tmax = None
 raw_head = src.read_text(errors='ignore')[:2000]
 pathlib.Path('/kaggle/working/head_sample.txt').write_text(raw_head)
 import re
-m = re.search(r'\d{4}\.\d{2}\.\d{2} \d{2}:\d{2}:\d{2}(\.\d+)?', raw_head)
+m = re.search(r':\d{2}\.\d+', raw_head)
 FMT = '%Y.%m.%d %H:%M:%S.%f' if (m and m.group(1)) else '%Y.%m.%d %H:%M:%S'
 print('format timestamp detecte:', FMT)
 lecteur = pd.read_csv(src, sep=None, engine='python', chunksize=1_000_000, dtype=str)
@@ -46,7 +46,9 @@ for chunk in lecteur:
         for n in noms:
             if n in cols: return cols[n]
         return None
-    d = pd.DataFrame({'ts': pd.to_datetime(chunk[col('time', 'date')], format=FMT, errors='coerce'),
+    _dc, _tc = col('date'), col('time')
+    _serie_ts = (chunk[_dc].astype(str) + ' ' + chunk[_tc].astype(str)) if (_dc and _tc) else chunk[col('time', 'date')]
+    d = pd.DataFrame({'ts': pd.to_datetime(_serie_ts, format=FMT, errors='coerce'),
                       'bid_raw': pd.to_numeric(chunk[col('bid')], errors='coerce'),
                       'ask_raw': pd.to_numeric(chunk[col('ask')], errors='coerce'),
                       'last_raw': pd.to_numeric(chunk[col('last')], errors='coerce') if col('last') else np.nan,
