@@ -26,7 +26,7 @@ sorties = []
 for mode, imp in [('immediat', 0.0), ('limite', 0.25), ('limite', 0.50), ('limite', 0.80)]:
     D = executer(mode, imp)
     for (fam, per), d in D.groupby(['famille', 'periode']):
-        m1 = metriques(d.rename(columns={'pnl_si_rempli': 'pnl'})[d.rempli].assign(pnl=d[d.rempli].pnl_si_rempli)) if d.rempli.any() else {}
+        m1 = metriques(pd.DataFrame({'pnl': d[d.rempli].pnl_si_rempli})) if d.rempli.any() else {}
         sorties.append({'construction': f'{mode}_{imp}', 'famille': fam, 'periode': per, 'signaux': len(d),
                         'fill_rate_pct': round(d.rempli.mean() * 100, 1),
                         'expectancy_par_signal': round(d.pnl.mean(), 4),
