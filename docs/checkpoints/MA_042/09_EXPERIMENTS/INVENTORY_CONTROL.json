@@ -1,0 +1,29 @@
+{
+ "INV-0_SINGLE": {
+  "paniers_jan_sept": 4525
+ },
+ "INV-A_DCA_FIXE": {
+  "paniers_jan_sept": 5379
+ },
+ "INV-B_STOP_USD": {
+  "paniers_jan_sept": 6250
+ },
+ "INV-C_PAS_VOL": {
+  "paniers_jan_sept": 5255
+ },
+ "INV-D_COND_STAB": {
+  "paniers_jan_sept": 4938
+ },
+ "INV-E_PARTIEL": {
+  "paniers_jan_sept": 5136
+ },
+ "INV-F_SUR_SIGNAL": {
+  "paniers_jan_sept": 4855
+ },
+ "INV-X1_TEMPO240": {
+  "paniers_jan_sept": 5440
+ },
+ "INV-X2_CIBLE_VOL": {
+  "paniers_jan_sept": 4911
+ }
+}
