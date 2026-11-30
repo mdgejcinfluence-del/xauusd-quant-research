@@ -1,0 +1,20 @@
+{
+ "positifs": {
+  "spread": 0.34,
+  "seconde": 4.0,
+  "ret_5s_sens": -0.02,
+  "ret_30s_sens": 0.14,
+  "ret_180s_sens": 0.59,
+  "rebond_depuis_extreme_5m": 2.27,
+  "updates_60s": 317.0
+ },
+ "negatifs": {
+  "spread": 0.34,
+  "seconde": 0.0,
+  "ret_5s_sens": 0.01,
+  "ret_30s_sens": 0.03,
+  "ret_180s_sens": 0.87,
+  "rebond_depuis_extreme_5m": 2.61,
+  "updates_60s": 409.5
+ }
+}

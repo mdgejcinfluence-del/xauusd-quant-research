@@ -1,0 +1,30 @@
+kaggle user: shalom5123
+fichiers dataset distants: [('head_sample.txt', 2000), ('hfm_ticks_2026-09-24.parquet', 4916216), ('hfm_ticks_2026-09-25.parquet', 6400759), ('hfm_ticks_2026-09-28.parquet', 7585060), ('hfm_ticks_2026-09-29.parquet', 5761197), ('hfm_ticks_2026-09-30.parquet', 6053135), ('hfm_ticks_2026-10-01.parquet', 6516048), ('hfm_ticks_2026-10-02.parquet', 7141131), ('hfm_ticks_2026-10-05.parquet', 5764607), ('hfm_ticks_2026-10-06.parquet', 5330378), ('hfm_ticks_2026-10-07.parquet', 5975743), ('hfm_ticks_2026-10-08.parquet', 6124913), ('hfm_ticks_2026-10-09.parquet', 4874219), ('hfm_ticks_2026-10-12.parquet', 4694212), ('hfm_ticks_2026-10-13.parquet', 5016773), ('hfm_ticks_2026-10-14.parquet', 5764686), ('hfm_ticks_2026-10-15.parquet', 5793901), ('hfm_ticks_2026-10-16.parquet', 5432496), ('hfm_ticks_2026-10-19.parquet', 5255759), ('hfm_ticks_2026-10-20.parquet', 5629255)]
+fichiers dataset: ['head_sample.txt', 'hfm_ticks_2026-09-24.parquet', 'hfm_ticks_2026-09-25.parquet', 'hfm_ticks_2026-09-28.parquet', 'hfm_ticks_2026-09-29.parquet', 'hfm_ticks_2026-09-30.parquet'] parquets: 48
+=== ma048_align_statement_ticks
+{'-3h': 0.0, '-2h': 0.1, '-1h': 0.4, '+0h': 13.9, '+1h': 0.7, '+2h': 0.1, '+3h': 0.4} +0h
+{'time_delta_ms': 36.0, 'price_delta': 0.24000000000023647}
+
+
+=== ma048_build_tick_features
+features tick: 188 / 188
+signaux tick: 1496 | negatifs: 1300
+{'positifs': {'spread': 0.34, 'seconde': 4.0, 'ret_5s_sens': -0.02, 'ret_30s_sens': 0.14, 'ret_180s_sens': 0.59, 'rebond_depuis_extreme_5m': 2.27, 'updates_60s': 317.0}, 'negatifs': {'spread': 0.34, 'seconde': 0.0, 'ret_5s_sens': 0.01, 'ret_30s_sens': 0.03, 'ret_180s_sens': 0.87, 'rebond_depuis_extreme_5m': 2.61, 'updates_60s': 409.5}}
+
+
+=== ma048_evaluate_tick_trigger
+{'tick_rebond0.5_spread0.45_tol15min': {'signaux': 1496, 'recall': 0.638, 'faux': 1300, 'erreur_mediane_s': 59.972, 'ratio_signaux_reels': 7.96}, 'tick_rebond0.5_spread0.45_tol60s': {'signaux': 1496, 'recall': 0.33, 'faux': 1421, 'erreur_mediane_s': 1.845, 'ratio_signaux_reels': 7.96}, 'reference_MA045': {'signaux': 603, 'recall': 0.628, 'faux': 506, 'erreur_mediane_s': 118, 'note': 'trigger retournement M1 (TRIGGER_EVALUATION MA-045)'}}
+
+
+=== ma048_run_tick_engine_backtest
+grille 1s: 3877002
+{'periode': 'tout', 'paniers': 718, 'buy': 356, 'sell': 362, 'taille_moy': 1.69, 'taille_max': 10, 'profonds_4plus': 59, 'net_usd_lot001': -6.05, 'profit_factor': 0.74, 'esperance_par_panier': -0.008, 'dd_flottant_min_usd_lot001': -3.54, 'duree_med_min': 3.6, 'motifs': {'TARGET_EDGE': 711, 'HARD_RISK_STOP': 7}}
+{'periode': 'developpement_sept_oct', 'paniers': 354, 'buy': 174, 'sell': 180, 'taille_moy': 1.75, 'taille_max': 10, 'profonds_4plus': 31, 'net_usd_lot001': 1.59, 'profit_factor': 1.225, 'esperance_par_panier': 0.004, 'dd_flottant_min_usd_lot001': -3.54, 'duree_med_min': 5.0, 'motifs': {'TARGET_EDGE': 352, 'HARD_RISK_STOP': 2}}
+{'periode': 'validation_nov', 'paniers': 364, 'buy': 182, 'sell': 182, 'taille_moy': 1.63, 'taille_max': 10, 'profonds_4plus': 28, 'net_usd_lot001': -7.64, 'profit_factor': 0.527, 'esperance_par_panier': -0.021, 'dd_flottant_min_usd_lot001': -3.53, 'duree_med_min': 3.0, 'motifs': {'TARGET_EDGE': 359, 'HARD_RISK_STOP': 5}}
+
+
+=== ma048_proxy_robustness
+rapport proxy ecrit
+
+
+PHASE B TERMINEE
