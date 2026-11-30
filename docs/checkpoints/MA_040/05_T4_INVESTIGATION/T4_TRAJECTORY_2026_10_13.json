@@ -1,0 +1,10 @@
+{
+ "convention": "heure serveur releve moins 3h = UTC (ete, MA-018), alignee: mid a l ouverture 4165,57 vs premier prix SELL 4165,10",
+ "mid_ouverture": 4165.57,
+ "mid_max": 4181.05,
+ "mid_min": 4164.48,
+ "mid_cloture": 4180.07,
+ "prix_moyen_pondere": 4180.36,
+ "excursion_adverse_max_bp": 1.6,
+ "lecture": "renforcements SELL a mesure que le prix monte (pas adverses -7 a -19 bp, intervalles 1 a 60 min: declenchement prix plausible, regle exacte non identifiable); sortie commune 16:04 serveur apres retour du prix vers le prix moyen pondere"
+}

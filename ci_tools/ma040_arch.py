@@ -84,6 +84,7 @@ def main():
     bars = pd.DataFrame({'bid': df.set_index('timestamp_utc').bid.resample('1min').last(),
                          'ask': df.set_index('timestamp_utc').ask.resample('1min').last()}).dropna()
     p = simuler_dual(bars.bid.to_numpy(), bars.ask.to_numpy(), bars.index)
+    (OUT / '11_ARCHITECTURES').mkdir(parents=True, exist_ok=True)
     pd.DataFrame(p).to_csv(OUT / '11_ARCHITECTURES/PANIERS_ARCH_B_DUAL.csv', index=False)
     ms = [x for x in p if '2026-03-01' <= x['debut'] < '2026-10-01']
     print('ARCH-B paniers jan-sept:', len(p), '| mars-sept:', len(ms), 'pnl_bp mars-sept:', round(sum(x['pnl_bp'] for x in ms), 1), flush=True)

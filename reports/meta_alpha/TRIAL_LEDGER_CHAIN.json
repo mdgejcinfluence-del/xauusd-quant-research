@@ -7580,6 +7580,28 @@
     "resultats": "Reconciliation close: 4045=3854 profits+185 stops+6 ouverts identifies (latent -2,04 USD); -50,55253 USD confirmes par le calculateur independant n2; identite contrat reverifiee 374/374. Vraie esperance REF-C: -0,0125 USD/panier, PF 0,810. Diagnostic: profondeurs 1-4 +165,18 USD, profondeur 5 -215,74 USD; duree >15min negative. Baseline financiere REF-C/V01/V04/V12 et grille un facteur (familles A exposition, B sorties, D rythme, C sizing): les 17 variantes ont une esperance USD negative en decouverte, en validation ET en mars-septembre, centrale comme en stress 1,5bp. Phase 2 (seq615, exploratoire): cap4, fermetures temporelles 30/60, fermeture au 5e renforcement (la pire: recuperations abandonnees), combinaison: toutes negatives. Ruine simulee a 10000 FCFA pour 17/17 entre le 20 mars et le 20 mai 2026, tous dimensionnements. Conclusion 3 du mandat: aucun moteur economiquement qualifie trouve; aucune promotion; REF-C reste MOTEUR-001 technique a statut economique negatif. Tests 15/15."
    },
    "entry_hash": "5c1dd403424c4724d65fed2f404755dab2f395f53a56f6a9b72433dc4eac70b4"
+  },
+  {
+   "seq": 617,
+   "prev_hash": "5c1dd403424c4724d65fed2f404755dab2f395f53a56f6a9b72433dc4eac70b4",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-040-STRUCTURAL-AUDIT",
+    "question": "Structure reelle du compte HFM: un moteur ou plusieurs flux simultanes? Signification des codes T=1/3/4/6 et des identifiants o=, sequences T=4, sizing/capital, regroupements multi-sequences, reconciliation MA-028/MA-038 (deja close en MA-039, a reverifier par reference), esperance financiere par position/sequence/flux/portefeuille, architectures A-F comparees a donnees et couts egales.",
+    "protocole": "Reconstruction independante depuis le HTML brut du releve (SHA-256 e72bd1ab..., identique au releve certifie TRADER_003: les metadonnees T etaient dans le HTML, absentes du CSV certifie). Timeline evenementielle exacte, chevauchements recalcules bornes incluses, groupes T compares avec controles periode/direction/volume. Aucune semantique inventee: codes non decodes = NON IDENTIFIES. Donnees 2026 uniquement, aucun backtest 2010-2019. REF-C gele, MA-037 non touchee, main intacte, branche de session. Corrrections des conclusions anterieures par table de reconciliation, sans reecrire les anciens rapports."
+   },
+   "entry_hash": "9fb8fd28a68ab595ca0dda530a237cb33ee22bb2ffeb5febef98180d6ac705bb"
+  },
+  {
+   "seq": 618,
+   "prev_hash": "9fb8fd28a68ab595ca0dda530a237cb33ee22bb2ffeb5febef98180d6ac705bb",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-040-ARCH-B-DUALFLUX",
+    "hypothese": "Architecture B: deux flux directionnels independants (un panier ACHAT et un panier VENTE simultanes, parametres REF-C par flux) contre architecture A (REF-C panier unique) deja mesuree en MA-039. Le releve montre des coexistences BUY/SELL reelles, mais leur fonction (independance ou couverture) n est pas identifiable; le test mesure seulement si la coexistence directionnelle ameliore l esperance en argent sur les memes donnees.",
+    "protocole": "Rejeu CI partitions certifiees janv-sept 2026, moteur derive de ma039_baskets avec etat par direction, prix/volumes enregistres, controle REF-C inchange (4045 paniers mars-sept). Metriques financieres identiques a MA-039 (esperance USD lot 0,01, PF, stress 1,5bp, decouverte/validation). Aucune promotion possible sur ces fenetres consommees; resultat exploratoire pour la prospective."
+   },
+   "entry_hash": "c3fa1874a63183b344a83f341a3809f010d6d69090ae700775d58ad26bfd0f72"
   }
  ]
 }
