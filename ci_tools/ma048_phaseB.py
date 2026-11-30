@@ -12,7 +12,9 @@ try:
     api = KaggleApi(); api.authenticate(); u = api.config_values.get('username'); log('kaggle user:', u)
     pathlib.Path('/tmp/ma048ds').mkdir(exist_ok=True)
     api.dataset_download_files(f'{u}/ma048-hfm-ticks-normalized', path='/tmp/ma048ds', unzip=True, quiet=False)
-    log('fichiers dataset:', len(list(pathlib.Path('/tmp/ma048ds').glob('*'))))
+    for z in pathlib.Path('/tmp/ma048ds').glob('*.zip'):
+        import zipfile; zipfile.ZipFile(z).extractall('/tmp/ma048ds'); log('zip extrait:', z.name)
+    log('fichiers dataset:', [f.name for f in sorted(pathlib.Path('/tmp/ma048ds').glob('*'))][:6], 'parquets:', len(list(pathlib.Path('/tmp/ma048ds').glob('hfm_ticks_*.parquet'))))
 except Exception:
     import traceback; log(traceback.format_exc()); raise
 for script in ['ma048_align_statement_ticks', 'ma048_build_tick_features', 'ma048_evaluate_tick_trigger', 'ma048_run_tick_engine_backtest', 'ma048_proxy_robustness']:

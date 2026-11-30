@@ -29,6 +29,7 @@ def plus_proche(ts, cote):
     return r.ts, float(r.bid if cote == 'bid' else r.ask)
 
 def main():
+    assert FICHIERS, 'aucun parquet journalier dans le dataset telecharge'
     T = pd.read_csv('docs/checkpoints/MA_040/02_HFM_RECONSTRUCTION/trade_ledger.csv', parse_dates=['open_time', 'close_time'])
     evts = []
     for _, r in T.iterrows():
