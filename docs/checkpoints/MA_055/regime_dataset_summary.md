@@ -1,0 +1,2 @@
+# Dataset de regime
+22 journees proxy Dukascopy (oct.-nov. 2026, deja collectees en MA-037, partielles pour certaines), 20 160 minutes de regime, 330 cycles de la sonde d'inventaire figee (seeds: excursions |distance EMA20| >= 3 USD). Labels: 306 FAVORABLE, 24 DANGEROUS, 0 NEUTRAL (les cycles ni gagnants ni dangereux sont rares avec ces seuils — limite documentee). Split: 12 jours de design, 9 jours de validation (22-23 oct. + 20-27 nov.).

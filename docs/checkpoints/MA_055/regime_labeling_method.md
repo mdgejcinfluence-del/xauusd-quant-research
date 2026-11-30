@@ -1,0 +1,2 @@
+# Etiquetage des regimes
+Pour chaque cycle de la sonde (prix executables du proxy, spread reel du proxy inclus): DANGEROUS si hard stop, ou drawdown flottant <= -3,0 USD (lot 0,01), ou profondeur >= 6; FAVORABLE si PnL > 0 sans hard stop et drawdown > -2,0; NEUTRAL sinon. Features de regime prises a la minute de depart du cycle, calculees sur le passe uniquement (expanding percentile intra-journee pour la volatilite).

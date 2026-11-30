@@ -1,0 +1,2 @@
+# Baseline d'activation aleatoire
+10 graines, meme taux d'activation que le filtre combine (32,1%): expectancy moyenne -0,026 USD/cycle, PF moyen 0,744, hard stops moyens 1,7 sur ~80 cycles. Les filtres trend/session ne battent pas cette baseline; le filtre volatilite la bat en validation mais pas en design — insuffisant pour conclure (voir activation_filter_backtest_report).

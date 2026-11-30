@@ -1,0 +1,6 @@
+# MA-055 — filtre retenu: AUCUN comme filtre valide; candidat risque partiel documente
+statut: partial_risk_filter_not_validated
+candidat_observe: "volatility_only: percentile de volatilite expansif dans [0,2 ; 0,9]"
+raison_du_non_retenu: "signe inverse entre design (PF 0,282) et validation proxy (PF 2,178): instable, dependant de la periode; les medianes de regime favorables/dangereux sont quasi identiques"
+sorties_autorisees_si_usage_futur: [ACTIVATE, DO_NOT_ACTIVATE, ABSTAIN]
+no_live_trading: true

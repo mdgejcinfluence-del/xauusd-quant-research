@@ -1,0 +1,7 @@
+filtre,cycles,activite_pct,net_usd_lot001,cycle_expectancy,profit_factor,win_rate_pct,pire_cycle_usd,max_floating_dd_usd,return_sur_max_dd,hard_stops,profonds_4plus,profondeur_max,duree_med_min
+always_on,249,100.0,-9.55,-0.038,0.485,97.2,-3.61,-3.61,-2.64,7.0,45.0,10.0,8.7
+trend_only,191,76.7,-8.55,-0.045,0.431,96.9,-3.61,-3.61,-2.37,6.0,36.0,10.0,8.1
+volatility_only,146,58.6,2.97,0.02,2.178,98.6,-1.79,-3.16,0.94,2.0,28.0,10.0,10.1
+session_only,120,48.2,-5.08,-0.042,0.474,96.7,-3.61,-3.61,-1.41,4.0,19.0,10.0,8.7
+combine,80,32.1,0.73,0.009,1.291,97.5,-1.79,-1.79,0.41,2.0,12.0,9.0,9.0
+random_meme_frequence,80,32.1,,-0.026,0.744,,,-3.51,,1.7,,,

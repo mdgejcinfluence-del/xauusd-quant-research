@@ -1,0 +1,2 @@
+# MA-055 — Carte des regimes d'activation: Conclusion Cas B/C
+Aucun filtre de regime stable: le filtre volatilite change de signe entre design et validation proxy; les regimes favorables et dangereux ont des medianes quasi identiques. Carte descriptive livree, filtre non valide. Aucun trading reel.

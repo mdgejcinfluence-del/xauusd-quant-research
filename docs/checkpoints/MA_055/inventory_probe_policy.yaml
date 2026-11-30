@@ -1,0 +1,9 @@
+# Politique sonde MA-055 (figee, heritee MA-043/MA-054 — sert a mesurer les regimes, pas a trader)
+grid_step_usd: 3.0
+min_minutes_between_adds: 5
+max_positions: 10
+exit_edge: {single: 1.6, deux_trois: 1.4, quatre_plus: 0.3}
+hard_stop_adverse_usd: 35.0   # experimental MA-043
+max_basket_age_h: 24          # experimental
+lot: 0.01
+no_live_trading: true

@@ -1,0 +1,7 @@
+filtre,regle
+always_on,aucun filtre
+trend_only,DO_NOT_ACTIVATE si efficiency60 > 0.31 (q75 design)
+volatility_only,"ACTIVATE si percentile vol expansif dans [0,2 ; 0,9]"
+session_only,ACTIVATE 07h-17h UTC proxy
+combine,trend_only ET volatility_only ET session_only
+random_meme_frequence,activation aleatoire au taux du filtre combine (10 graines)

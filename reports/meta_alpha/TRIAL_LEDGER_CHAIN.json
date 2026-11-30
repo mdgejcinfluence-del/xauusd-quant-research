@@ -7929,6 +7929,26 @@
     "resultats": "Gestion d inventaire entry-agnostic rejetee: P1 figee perd sur les vrais signaux S4 des le dev (PF 0,689; validation 0,886); les 10 graines aleatoires dispersent PF dev 0,485-2,062 et validation 0,657-1,741 (le hasard bat les univers nommes); S2 inverse regulier (1,46/1,33) mais expectancy 0,006 USD/cycle dans le bruit et residu de signal inverse. Profil convexite courte: 99% de cycles gagnants, queues -3,6 USD bornees par hard stop; stress negatifs des slippage 0. CONCLUSION CAS D (profil Cas C): ni Inventory Risk Premium ni Entry-Agnostic Management Edge apres couts reels sur sept-nov 2026. Tests 7/7."
    },
    "entry_hash": "6fa1669a4a609f3a221afb36535ad79b175f6b3adf9cac6e9e4ad56e45c8b27f"
+  },
+  {
+   "seq": 651,
+   "prev_hash": "6fa1669a4a609f3a221afb36535ad79b175f6b3adf9cac6e9e4ad56e45c8b27f",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-055-REGIME-ACTIVATION",
+    "objet": "Carte des regimes XAUUSD pour l inventaire: politique sonde figee P1 (MA-054, grille 3,0, max 10, hard stop 35) sur les 22 journees proxy Dukascopy oct-nov 2026 deja collectees (MA-037; periodes protegees et 2010-2019 exclues par les regles du programme), couts HFM calibres (spread 0,34, execution bid/ask du proxy bornee par le modele HFM). Features de regime calculees avant activation (trend/efficiency, mean-reversion, volatilite, session, cout/range); labels de cycles (hard stop, profondeur, floating DD, recovery); filtres candidats simples predeclares (trend-only, vol-only, session-only, combine, random meme frequence); split chronologique design/validation entre journees; HFM sept-nov en sanity check seulement (novembre non vierge). Le filtre dit ACTIVATE/DO_NOT_ACTIVATE/ABSTAIN, ne modifie pas la mecanique. Branche de session Arena."
+   },
+   "entry_hash": "a1c4bb4fb15940e54a23fcc3a4543f5ba2ea961e3ada1966bf0d8cec48dc4002"
+  },
+  {
+   "seq": 652,
+   "prev_hash": "a1c4bb4fb15940e54a23fcc3a4543f5ba2ea961e3ada1966bf0d8cec48dc4002",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-055-REGIME-ACTIVATION",
+    "resultats": "Carte des regimes construite (330 cycles sonde sur 22 jours proxy, 306 favorables / 24 dangereux) mais regimes quasi inseparables: medianes favorables/dangereux identiques (efficiency 0,114/0,101); l intuition tendance forte = danger non confirmee (4,2%). Filtre volatilite: validation proxy PF 2,178 et hard stops -51% MAIS design PF 0,282 (signe inverse, depend d une periode): rejete comme filtre valide, conserve comme filtre de risque partiel. Sanity HFM: aucune session systematiquement dangereuse. CONCLUSION Cas B tire vers C: pas de filtre d activation stable sur ces donnees; le hard stop reste la protection effective. Tests 6/6."
+   },
+   "entry_hash": "17db1fc4e55df076dcb18f1b0b1aac35ca244c00712851da310d74ac32ff0490"
   }
  ]
 }
