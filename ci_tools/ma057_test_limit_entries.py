@@ -11,7 +11,7 @@ def executer(mode, imp=0.0):
     for _, e in E.iterrows():
         s = 1 if e.side == 'buy' else -1; i = M.i_de(e.time)
         if i + 1081 >= len(M.bid): continue
-        periode = 'dev' if e.time < '2026-11-01' else 'valid'; px0 = M.entree(i, s)
+        periode = 'dev' if e.time < pd.Timestamp('2026-11-01') else 'valid'; px0 = M.entree(i, s)
         rempli, ie, px = True, i, px0
         if mode == 'limite':
             cible = px0 - s * imp; rempli = False

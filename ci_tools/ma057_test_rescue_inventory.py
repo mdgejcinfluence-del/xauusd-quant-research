@@ -24,7 +24,7 @@ lignes = []
 for _, e in E.iterrows():
     s = 1 if e.side == 'buy' else -1; i = M.i_de(e.time)
     if i + 1000 >= len(M.bid): continue
-    per = 'dev' if e.time < '2026-11-01' else 'valid'
+    per = 'dev' if e.time < pd.Timestamp('2026-11-01') else 'valid'
     r0 = simuler_trade(M, i, s, M.entree(i, s), **PAYOFF_REF); r1 = avec_rescue(i, s, M.entree(i, s))
     lignes.append({'famille': e.famille, 'periode': per, 'sans_rescue': r0[0] if r0 else np.nan, 'avec_rescue': r1[0]})
 D = pd.DataFrame(lignes).dropna(); sorties = []

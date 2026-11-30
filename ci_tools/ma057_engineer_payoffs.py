@@ -17,7 +17,7 @@ for nom, st in STRUCTURES.items():
             s = 1 if e.side == 'buy' else -1; i = M.i_de(e.time)
             if i + 1000 >= len(M.bid): continue
             r = simuler_trade(M, i, s, M.entree(i, s), slip=slip, **st)
-            lignes.append({'famille': e.famille, 'periode': 'dev' if e.time < '2026-11-01' else 'valid', 'pnl': r[0] if r else np.nan})
+            lignes.append({'famille': e.famille, 'periode': 'dev' if e.time < pd.Timestamp('2026-11-01') else 'valid', 'pnl': r[0] if r else np.nan})
         D = pd.DataFrame(lignes).dropna()
         for (fam, per), d in D.groupby(['famille', 'periode']):
             sorties.append({'structure': nom, 'slippage': slip, 'famille': fam, 'periode': per, **metriques(d)})

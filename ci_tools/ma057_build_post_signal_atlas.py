@@ -10,7 +10,7 @@ lignes = []
 for _, e in E.iterrows():
     s = 1 if e.side == 'buy' else -1; i = M.i_de(e.time)
     if i + 901 >= len(M.bid): continue
-    px = M.entree(i, s); periode = 'dev' if e.time < '2026-11-01' else 'valid'
+    px = M.entree(i, s); periode = 'dev' if e.time < pd.Timestamp('2026-11-01') else 'valid'
     for H in (60, 300, 900):
         sorties = M.bid[i:i + H + 1] if s > 0 else M.ask[i:i + H + 1]
         pnl = (sorties - px) * s

@@ -10,7 +10,7 @@ def executer(mode):
     for _, e in E.iterrows():
         s = 1 if e.side == 'buy' else -1; i = M.i_de(e.time)
         if i + 1200 >= len(M.bid): continue
-        periode = 'dev' if e.time < '2026-11-01' else 'valid'; ie = i
+        periode = 'dev' if e.time < pd.Timestamp('2026-11-01') else 'valid'; ie = i
         if mode.startswith('delai'): ie = i + int(mode.split('_')[1])
         elif mode == 'confirmation':
             base = M.sortie(i, s); ie = None

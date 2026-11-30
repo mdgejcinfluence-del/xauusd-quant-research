@@ -12,7 +12,7 @@ for _, e in E.iterrows():
     s = 1 if e.side == 'buy' else -1; i = M.i_de(e.time)
     if i + 1000 >= len(M.bid): continue
     r = simuler_trade(M, i, s, M.entree(i, s), **PAYOFF_REF)
-    lignes.append({'famille': e.famille, 'periode': 'dev' if e.time < '2026-11-01' else 'valid', 'pnl': r[0] if r else np.nan,
+    lignes.append({'famille': e.famille, 'periode': 'dev' if e.time < pd.Timestamp('2026-11-01') else 'valid', 'pnl': r[0] if r else np.nan,
                    'spread': M.spread[i], 'range15': float(range15.iloc[i]) if i < len(range15) else np.nan})
 D = pd.DataFrame(lignes).dropna()
 med_range_dev = D[D.periode == 'dev'].range15.median()

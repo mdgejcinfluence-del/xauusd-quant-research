@@ -10,7 +10,7 @@ lignes = []
 for _, e in E.iterrows():
     s = 1 if e.side == 'buy' else -1; i = M.i_de(e.time)
     if i + 1200 >= len(M.bid): continue
-    periode = 'dev' if e.time < '2026-11-01' else 'valid'; base = M.sortie(i, s)
+    periode = 'dev' if e.time < pd.Timestamp('2026-11-01') else 'valid'; base = M.sortie(i, s)
     extreme, ie = base, None; pb = False
     for j in range(i, i + 181):
         p = M.sortie(j, s); extreme = min(extreme, p) if s > 0 else max(extreme, p)
