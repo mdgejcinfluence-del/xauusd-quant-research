@@ -1,0 +1,11 @@
+feature_name,feature_family,formula,inputs,lookback,sampling_frequency,computed_at_or_before_event_ts,live_calculable,leakage_risk,implementation_function,version
+mid_return_5s,momentum,mid(t)-mid(t-5s),grille 1s bid/ask (ffill MA-048),5s,1s,True,True,faible: passe strict uniquement,f_mid_return,ma053-v1
+mid_return_30s,momentum,mid(t)-mid(t-30s),grille 1s bid/ask (ffill MA-048),30s,1s,True,True,faible: passe strict uniquement,f_mid_return,ma053-v1
+mid_return_180s,momentum,mid(t)-mid(t-180s),grille 1s bid/ask (ffill MA-048),180s,1s,True,True,faible: passe strict uniquement,f_mid_return,ma053-v1
+bounce_from_low_5m,price_structure,"mid(t)-min(mid,5m)",grille 1s bid/ask (ffill MA-048),5m,1s,True,True,faible: passe strict uniquement,f_bounce_low,ma053-v1
+drop_from_high_5m,price_structure,"max(mid,5m)-mid(t)",grille 1s bid/ask (ffill MA-048),5m,1s,True,True,faible: passe strict uniquement,f_drop_high,ma053-v1
+range_5m,volatility,"max-min(mid,5m)",grille 1s bid/ask (ffill MA-048),5m,1s,True,True,faible: passe strict uniquement,f_range,ma053-v1
+range_15m,volatility,"max-min(mid,15m)",grille 1s bid/ask (ffill MA-048),15m,1s,True,True,faible: passe strict uniquement,f_range,ma053-v1
+spread_usd,tick_microstructure,ask-bid apres ffill,grille 1s bid/ask (ffill MA-048),0,1s,True,True,faible: passe strict uniquement,f_spread,ma053-v1
+second_of_minute,time_session,seconde(ts),grille 1s bid/ask (ffill MA-048),0,1s,True,True,faible: passe strict uniquement,f_second,ma053-v1
+hour_server,time_session,heure(ts),grille 1s bid/ask (ffill MA-048),0,1s,True,True,faible: passe strict uniquement,f_hour,ma053-v1

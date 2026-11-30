@@ -7889,6 +7889,26 @@
     "resultats": "Verdict Cas B conditionnel: architecture applicable apres composants manquants (Triple-Barrier complet, Purged CV intervalles, PBO/DSR, feature store, meta-labeling: tous absents, grep verifie), mais aucune validation independante disponible (novembre consomme par MA-048/050/051; prospective decembre 2026+ requise). Actifs: registre chaine 645 entrees (N d essais comptable), etiqueteur bid/ask, generateurs rejouables, 296 configurations MA-050/051 archivees. Risque central: primaires a expectancy negative partout, le meta-labeling devra prouver une poche reelle contre la decouverte fortuite. Plan MA-053 limite au squelette + collecte scellee, criteres figes seq646. Aucun modele entraine, aucun backtest lance."
    },
    "entry_hash": "858cfad8165754f0e48c7c4c04c5429f14256c8dd062a9a8f06419b5f22e0e43"
+  },
+  {
+   "seq": 647,
+   "prev_hash": "858cfad8165754f0e48c7c4c04c5429f14256c8dd062a9a8f06419b5f22e0e43",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-053-INFRASTRUCTURE-SKELETON",
+    "objet": "Implementer le squelette institutionnel: schema d evenements standardise + adaptateurs MA-050/051, Triple-Barrier complet bid/ask (MFE/MAE, intervalles), Feature Store point-in-time (registre MA-052), Purged CV + embargo sur intervalles, registre d essais renforce relie au ledger, PBO/DSR minimaux, protocole prospectif scelle + manifeste. Dry-run technique uniquement (TECHNICAL_DRY_RUN_ONLY), aucun modele, aucune optimisation, aucune lecture economique des resultats. Tests unitaires obligatoires. Branche de session Arena."
+   },
+   "entry_hash": "937b2f46982650c65d1ee0f7cbbe228923de4faafb1a7337282a7bb153dbb3e0"
+  },
+  {
+   "seq": 648,
+   "prev_hash": "937b2f46982650c65d1ee0f7cbbe228923de4faafb1a7337282a7bb153dbb3e0",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-053-INFRASTRUCTURE-SKELETON",
+    "resultats": "Squelette livre et teste: schema evenement + adaptateurs, Triple-Barrier complet bid/ask (MFE/MAE, intervalles), Feature Store point-in-time (test futur corrompu vert), Purged CV + embargo, registre d essais a hashs, squelettes PBO/DSR fonctionnels, protocole prospectif scelle + manifeste. 6 tests unitaires verts, dry-run deterministe TECHNICAL_DRY_RUN_ONLY. Conclusion Cas A borne (infrastructure) + Cas D (recherche): MA-054 possible sur les rails, mais aucune etude meta-labeling valide sans ticks decembre 2026+ scelles. Aucun modele entraine, aucune rentabilite annoncee."
+   },
+   "entry_hash": "2b80df25a90f7a6ea372a991ba998d0c75ee7455916c780620b37314c05a0d3c"
   }
  ]
 }

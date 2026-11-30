@@ -1,0 +1,14 @@
+{
+  "prospective_dataset_id": "HFM-XAUUSDc-TICK-AAAA-MM",
+  "symbol": "XAUUSDc",
+  "broker_or_source": "HFM (export MT5, a documenter a la collecte)",
+  "period_start": null,
+  "period_end": null,
+  "file_list": [],
+  "file_hashes": {},
+  "created_at": null,
+  "sealed_at": null,
+  "access_policy": "non consulte avant gel du modele; toute consultation journalisee dans le registre chaine",
+  "allowed_use": "une evaluation principale apres gel, criteres MA_053 preenregistres",
+  "forbidden_use": "optimisation, selection de parametres, choix de seuil, relecture iterative"
+}

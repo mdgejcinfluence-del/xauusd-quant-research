@@ -1,0 +1,45 @@
+{
+ "marque": "TECHNICAL_DRY_RUN_ONLY",
+ "evenements": 4,
+ "features": 10,
+ "labels": {
+  "0": 3,
+  "-1": 1
+ },
+ "splits": [
+  {
+   "split_id": 0,
+   "train_start": "2026-09-24 09:10:00",
+   "train_end": "2026-09-24 09:55:00",
+   "test_start": "2026-09-24 08:10:00",
+   "test_end": "2026-09-24 08:52:28",
+   "n_train_before_purge": 2,
+   "n_train_after_purge": 2,
+   "n_test": 2,
+   "n_purged": 0,
+   "n_embargoed": 0
+  },
+  {
+   "split_id": 1,
+   "train_start": "2026-09-24 08:10:00",
+   "train_end": "2026-09-24 08:52:28",
+   "test_start": "2026-09-24 09:10:00",
+   "test_end": "2026-09-24 09:55:00",
+   "n_train_before_purge": 2,
+   "n_train_after_purge": 2,
+   "n_test": 2,
+   "n_purged": 0,
+   "n_embargoed": 0
+  }
+ ],
+ "dsr_squelette": {
+  "dsr": 1.3059475940454137e-161,
+  "sharpe_non_annuel": 1.6531798731948042,
+  "n_essais": 296,
+  "T": 100
+ },
+ "pbo_squelette": {
+  "pbo": 0.5,
+  "combinaisons": 20
+ }
+}

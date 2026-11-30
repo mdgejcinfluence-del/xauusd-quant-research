@@ -1,0 +1,2 @@
+# MA-053 — Squelette institutionnel META ALPHA
+Composants A-G implementes et testes (6 tests unitaires verts, dry-run technique reproductible TECHNICAL_DRY_RUN_ONLY). Aucun modele entraine, aucun signal selectionne, aucune rentabilite annoncee. Prets pour une eventuelle mission MA-054 — sous reserve de donnees prospectives scellees.
