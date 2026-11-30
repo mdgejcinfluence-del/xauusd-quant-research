@@ -2,3 +2,16 @@ import KaggleApi OK
 authenticate OK
 username: shalom5123
 kernels_push: {"ref": "/code/shalom5123/ma048-hfm-tick-stage", "url": "https://www.kaggle.com/code/shalom5123/ma048-hfm-tick-stage", "versionNumber": 1, "error": null, "invalidTags": [], "invalidDatasetSources": [], "invalidCompetitionSources": [], "invalidKernelSources": [], "invalidModelSources": [], "kernelId": 148547501}
+import KaggleApi OK
+authenticate OK
+username: shalom5123
+kernels_push: {"ref": "/code/shalom5123/ma048-hfm-tick-stage", "url": "https://www.kaggle.com/code/shalom5123/ma048-hfm-tick-stage", "versionNumber": 2, "error": null, "invalidTags": [], "invalidDatasetSources": [], "invalidCompetitionSources": [], "invalidKernelSources": [], "invalidModelSources": [], "kernelId": 148547501}
+Traceback (most recent call last):
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma048_kaggle_stage.py", line 121, in <module>
+    try: main()
+         ^^^^^^
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma048_kaggle_stage.py", line 97, in main
+    if 'error' in etat.lower() or 'cancel' in etat.lower(): raise SystemExit(f'kernel en echec: {etat}')
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: kernel en echec: KernelWorkerStatus.ERROR
+
