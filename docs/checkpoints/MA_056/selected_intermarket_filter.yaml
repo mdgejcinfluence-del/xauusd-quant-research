@@ -1,0 +1,5 @@
+# MA-056 — aucun filtre intermarche selectionne (donnees absentes)
+statut: blocked_no_aligned_exogenous_data
+couverture_cycles_2026: 0%
+raison: "les 28 series exogenes exposees du depot s'arretent en janvier 2020 (journalier); les packs 2020+ sont scelles et n'ont pas ete ouverts; aucune serie intraday DXY/yields/USDJPY/SPX sur oct-nov 2026"
+no_live_trading: true

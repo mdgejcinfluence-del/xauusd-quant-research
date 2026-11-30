@@ -1,0 +1,29 @@
+fichier,serie,horodatage_dispo,debut,fin,granularite,couvre_cycles_MA055_oct_nov_2026
+cftc_cot_gold_disagg.parquet,cftc_cot_gold_disagg,available_at_utc,2010-01-08 20:30:00+00:00,2020-01-17 20:30:00+00:00,evenementiel/hebdo,False
+comex_gc_ohlcv.parquet,comex_gc_ohlcv,available_at_utc,2000-08-30 22:00:00+00:00,2020-01-17 22:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+comex_si_ohlcv.parquet,comex_si_ohlcv,available_at_utc,2000-08-30 22:00:00+00:00,2020-01-17 22:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fomc_events.parquet,fomc_events,available_at_utc,2010-01-27 19:00:00+00:00,2019-12-11 19:00:00+00:00,evenementiel/hebdo,False
+fred_dfii10_officiel.parquet,fred_dfii10_officiel,available_at_utc,2003-01-03 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_dgs10_officiel.parquet,fred_dgs10_officiel,available_at_utc,2003-01-03 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_dgs2_officiel.parquet,fred_dgs2_officiel,available_at_utc,2003-01-03 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_dollar_broad.parquet,fred_dollar_broad,available_at_utc,1996-11-19 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_eurusd.parquet,fred_eurusd,available_at_utc,2003-12-02 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_gvz_officiel.parquet,fred_gvz_officiel,available_at_utc,2008-06-04 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_spx.parquet,fred_spx,available_at_utc,1996-11-20 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_taux.parquet,fred_taux,available_at_utc,1996-11-19 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_taux_10a.parquet,fred_taux_10a,available_at_utc,1996-11-19 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_taux_court_3m_proxy.parquet,fred_taux_court_3m_proxy,available_at_utc,1996-11-19 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_usdjpy.parquet,fred_usdjpy,available_at_utc,1996-11-19 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_vix.parquet,fred_vix,available_at_utc,1996-11-19 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+fred_wti.parquet,fred_wti,available_at_utc,2000-08-24 00:00:00+00:00,2020-01-18 00:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_cpiaucns_pit.parquet,macro_cpiaucns_pit,available_at_utc,2009-02-20 13:30:00+00:00,2020-01-14 13:30:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_cpiaucsl_pit.parquet,macro_cpiaucsl_pit,available_at_utc,2009-02-20 13:30:00+00:00,2020-01-14 13:30:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_dfedtarl_pit.parquet,macro_dfedtarl_pit,available_at_utc,2009-01-02 19:00:00+00:00,2020-01-17 19:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_dfedtaru_pit.parquet,macro_dfedtaru_pit,available_at_utc,2009-01-01 19:00:00+00:00,2020-01-19 19:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_fedfunds_pit.parquet,macro_fedfunds_pit,available_at_utc,2009-02-02 19:00:00+00:00,2020-01-02 19:00:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_gdp_pit.parquet,macro_gdp_pit,available_at_utc,2009-04-29 12:30:00+00:00,2020-01-01 13:30:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_icsa_pit.parquet,macro_icsa_pit,available_at_utc,2009-05-28 12:30:00+00:00,2020-01-16 13:30:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_payems_pit.parquet,macro_payems_pit,available_at_utc,2009-02-06 13:30:00+00:00,2020-01-10 13:30:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_pcepi_pit.parquet,macro_pcepi_pit,available_at_utc,2009-03-02 13:30:00+00:00,2020-01-01 13:30:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_pcepilfe_pit.parquet,macro_pcepilfe_pit,available_at_utc,2009-03-02 13:30:00+00:00,2020-01-01 13:30:00+00:00,daily_ou_moins (aucune colonne intraday),False
+macro_unrate_pit.parquet,macro_unrate_pit,available_at_utc,2009-02-06 13:30:00+00:00,2020-01-10 13:30:00+00:00,daily_ou_moins (aucune colonne intraday),False

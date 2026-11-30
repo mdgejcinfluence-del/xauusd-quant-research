@@ -1,0 +1,4 @@
+filtre,statut,raison
+intermarket_rules,non_entraine,aucune feature exogene disponible aux dates des cycles
+intermarket_logistic,non_entraine,0% de couverture des 330 cycles
+intermarket_tree_depth3,non_entraine,entrainer sur colonnes vides produirait un artefact

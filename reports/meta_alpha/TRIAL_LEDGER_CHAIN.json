@@ -7949,6 +7949,26 @@
     "resultats": "Carte des regimes construite (330 cycles sonde sur 22 jours proxy, 306 favorables / 24 dangereux) mais regimes quasi inseparables: medianes favorables/dangereux identiques (efficiency 0,114/0,101); l intuition tendance forte = danger non confirmee (4,2%). Filtre volatilite: validation proxy PF 2,178 et hard stops -51% MAIS design PF 0,282 (signe inverse, depend d une periode): rejete comme filtre valide, conserve comme filtre de risque partiel. Sanity HFM: aucune session systematiquement dangereuse. CONCLUSION Cas B tire vers C: pas de filtre d activation stable sur ces donnees; le hard stop reste la protection effective. Tests 6/6."
    },
    "entry_hash": "17db1fc4e55df076dcb18f1b0b1aac35ca244c00712851da310d74ac32ff0490"
+  },
+  {
+   "seq": 653,
+   "prev_hash": "17db1fc4e55df076dcb18f1b0b1aac35ca244c00712851da310d74ac32ff0490",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-056-INTERMARKET-FILTER",
+    "objet": "Tester si des variables exogenes (DXY, yields, USDJPY, SPX, VIX, calendrier macro) distinguent les cycles inventory favorables/dangereux de MA-055 (330 cycles, oct-nov 2026). Audit prealable: depot contient un pack exogene journalier PIT (FRED/Yahoo, available_at_utc) mais limite a <= 2020-01-17 expose; OOS/holdout scelles non ouverts; aucune serie intraday 5/15/60m, aucun DXY ticker intraday, calendrier FOMC <= 2019. Regle: ne pas ouvrir les periodes scellees, ne pas fabriquer de donnees, ne pas melanger des sources sans horodatage. Si couverture 2026 absente: conclusion Cas C (donnees insuffisantes) avec plan d acquisition, features en registre seulement. Branche de session Arena."
+   },
+   "entry_hash": "b6fe11734e9c86b8af8f6912050d38c8a2851ea7177dd76b298d37a6e1be36c6"
+  },
+  {
+   "seq": 654,
+   "prev_hash": "b6fe11734e9c86b8af8f6912050d38c8a2851ea7177dd76b298d37a6e1be36c6",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-056-INTERMARKET-FILTER",
+    "resultats": "Hypothese intermarche intestable: audit programme des 28 series exogenes exposees (pack certifie PIT, available_at_utc) — toutes journalieres, toutes arretees <= 2020-01-19; couverture des 330 cycles MA-055 (oct-nov 2026): 0/28. Packs OOS/HOLDOUT scelles non ouverts (gouvernance) et de toute facon journaliers. Aucune valeur inventee, aucun modele entraine sur colonnes vides (refus documente). CONCLUSION Cas C: donnees insuffisantes; plan d acquisition (DXY/USDJPY/SPX M1 meme fournisseur que le corpus XAU sur les memes fenetres; calendrier macro officiel 2026; yields intraday sans source gratuite propre notes). Tests 6/6."
+   },
+   "entry_hash": "5e863295a6b4539400e46c85c9f2580bc9b9c13403c8e8e05b66923cba1042ce"
   }
  ]
 }

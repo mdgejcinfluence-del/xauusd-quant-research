@@ -1,0 +1,21 @@
+feature,source_requise,disponible_depot,couverture_cycles_2026_pct
+dxy_return_5m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+dxy_return_15m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+dxy_return_60m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+us10y_change_5m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+us10y_change_15m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+us10y_change_60m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+usdjpy_return_5m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+usdjpy_return_15m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+usdjpy_return_60m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+spx_return_5m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+spx_return_15m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+spx_return_60m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+vix_change_60m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+xau_dxy_divergence_60m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+xau_yields_divergence_60m,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+intermarket_confirmation_score,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+risk_sentiment_score,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+minutes_to_high_impact_event,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+minutes_since_high_impact_event,intraday horodate (bid/ask ou last) aligne UTC,False,0.0
+macro_event_proximity,intraday horodate (bid/ask ou last) aligne UTC,False,0.0

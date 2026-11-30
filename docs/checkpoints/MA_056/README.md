@@ -1,0 +1,2 @@
+# MA-056 — Filtre intermarche: Conclusion Cas C (donnees insuffisantes)
+L'hypothese exogene ne peut pas etre testee: 0 des 28 series exogenes du depot couvre octobre-novembre 2026 (toutes s'arretent en janvier 2020, en journalier); les packs ulterieurs sont scelles et n'ont pas ete ouverts. Rapport de blocage + plan d'acquisition. Aucun trading reel.
