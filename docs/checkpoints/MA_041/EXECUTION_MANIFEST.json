@@ -1,0 +1,15 @@
+{
+ "mission": "MA-041",
+ "registre": [
+  "seq620 0dcd9c9a",
+  "seq621 992d6af5",
+  "seq622 14b7ee5c"
+ ],
+ "scripts": [
+  "ci_tools/ma041_follower.py",
+  "ci_tools/ma041_entry.py",
+  "ci_tools/ma041_tests.py"
+ ],
+ "tests": "6/6 PASS",
+ "regle": "niveaux A/B/C separes; simulation uniquement; REF-C gele; main intacte"
+}

@@ -1,1 +1,5 @@
 fichier,nature,statut,sha256
+/tmp/arena-coding-uploads/DetailedStatement.htm,releve suiveur HTML brut (hors depot),CERTIFIE,e72bd1ab2e37bdf837bd187e2f15782fdb3cb06dbb473e75ad5ebf5efc2b8478
+docs/checkpoints/MA_040/02_HFM_RECONSTRUCTION/trade_ledger.csv,ledger reconstruit MA-040,REPRODUIT,b076566c065ca0d405c0cbefcca4f60e5c9d2c5f64f089db567e564f93b4fe25
+docs/checkpoints/MA_039/FINANCIAL_REGISTER_REF_C.csv,registre REF-C reconcilie,REPRODUIT,3e2bae2be6be32a23e92ce14bdf079804a2204308d22234b90e6ea4bde8eadf6
+docs/checkpoints/MA_021/SOURCE_SHA256_66_PARTITIONS.json,partitions marche,CERTIFIE,5191e301070fb8f10c5ce7c0b1d407b900246947cd5bbd06cf6a45e5d9b1265d
