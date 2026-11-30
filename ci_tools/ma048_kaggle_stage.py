@@ -94,7 +94,17 @@ def main():
         time.sleep(60); st = api.kernels_status(slug); etat = str(getattr(st, 'status', st))
         print('statut kernel:', etat, flush=True)
         if 'complete' in etat.lower(): break
-        if 'error' in etat.lower() or 'cancel' in etat.lower(): raise SystemExit(f'kernel en echec: {etat}')
+        if 'error' in etat.lower() or 'cancel' in etat.lower():
+            sortie_e = pathlib.Path('/tmp/ma048_kernel_err'); sortie_e.mkdir(exist_ok=True)
+            try:
+                api.kernels_output(slug, path=str(sortie_e))
+                for f in sorted(sortie_e.rglob('*')):
+                    if f.is_file():
+                        log('sortie kernel (echec):', f.name)
+                        if f.suffix in ('.txt', '.log', '.json'): log(f.read_text(errors='ignore')[-3000:])
+                        if f.name == 'head_sample.txt': pathlib.Path('docs/checkpoints/MA_048/HEAD_SAMPLE.txt').write_text(f.read_text(errors='ignore')[:2000])
+            except Exception as e: log('kernels_output echec:', e)
+            raise SystemExit(f'kernel en echec: {etat}')
     sortie = pathlib.Path('/tmp/ma048_kernel_out'); sortie.mkdir(exist_ok=True)
     api.kernels_output(slug, path=str(sortie))
     fichiers = sorted(sortie.rglob('*')); print('sorties kernel:', [str(f) for f in fichiers if f.is_file()])
