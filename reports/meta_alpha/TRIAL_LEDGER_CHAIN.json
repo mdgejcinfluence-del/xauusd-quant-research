@@ -7779,6 +7779,16 @@
     "resultats": "BLOCAGE D ACCES DONNEES documente seq636: le fichier tick Drive (950 768 533 octets, MD5 55e3293f69f400e4ec48bb95623ba4bc confirme par connecteur) depasse la limite de telechargement connecteur de 100 Mio et l acces reseau direct a drive.google.com est bloque par la liste blanche du sandbox (TLS refuse; seuls github/pypi/npm autorises). Scripts de telechargement et de normalisation streaming prets (ffill Bid/Ask separe teste sur echantillon synthetique: PASS). En attente de livraison du fichier en morceaux <= 100 Mio (upload direct ou Drive decouper) pour executer les etapes A a H."
    },
    "entry_hash": "7b3a25846c67b09f1d1a085e0ef94924549b39c4ddf5831a4a5c9d7a292d8672"
+  },
+  {
+   "seq": 636,
+   "prev_hash": "7b3a25846c67b09f1d1a085e0ef94924549b39c4ddf5831a4a5c9d7a292d8672",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-048-HFM-TICK-TRIGGER-ENGINE",
+    "resultats": "Correction seq636: le test synthetique initial avait une colonne mal placee dans l echantillon fabrique (pas dans le script de normalisation). Test refait proprement: lignes Ask-only heritent du dernier Bid par ffill separe, spread calcule apres ffill, bid<=ask verifie: PASS. Le blocage d acces au fichier de 950 Mo reste entier."
+   },
+   "entry_hash": "308cb104907801a68916cdf26bb624c861faaa03907fe3d66d28774f80b25a51"
   }
  ]
 }
