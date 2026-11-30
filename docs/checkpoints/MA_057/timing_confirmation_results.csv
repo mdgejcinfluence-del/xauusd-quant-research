@@ -1,0 +1,13 @@
+construction,famille,periode,signaux,fill_rate_pct,expectancy_par_signal,pf_profit_factor
+delai_30,C1,dev,1320,100.0,-0.3257,0.676
+delai_30,C1,valid,1051,100.0,-0.3508,0.659
+delai_30,S1,dev,1800,100.0,-0.5711,0.501
+delai_30,S1,valid,1398,100.0,-0.6371,0.467
+delai_120,C1,dev,1320,100.0,-0.3829,0.631
+delai_120,C1,valid,1051,100.0,-0.267,0.726
+delai_120,S1,dev,1800,100.0,-0.3664,0.641
+delai_120,S1,valid,1398,100.0,-0.3748,0.64
+confirmation,C1,dev,1320,79.8,-0.3362,0.606
+confirmation,C1,valid,1051,82.7,-0.3814,0.577
+confirmation,S1,dev,1800,68.1,-0.6208,0.323
+confirmation,S1,valid,1398,68.5,-0.5626,0.366

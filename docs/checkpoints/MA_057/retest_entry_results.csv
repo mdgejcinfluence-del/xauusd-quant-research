@@ -1,0 +1,5 @@
+construction,famille,periode,signaux,fill_rate_pct,expectancy_par_signal,pf_remplis
+retest,C1,dev,1320,81.9,-0.386,0.568
+retest,C1,valid,1051,86.1,-0.2806,0.678
+retest,S1,dev,1800,91.8,-0.6859,0.403
+retest,S1,valid,1398,92.9,-0.7639,0.373
