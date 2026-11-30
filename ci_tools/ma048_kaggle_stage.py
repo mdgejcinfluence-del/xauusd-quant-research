@@ -104,4 +104,10 @@ def main():
     pathlib.Path('docs/checkpoints/MA_048/VALIDATION_KERNEL.json').write_text(json.dumps(stats, indent=1, default=str))
     print('dataset prive pret:', f'{username}/{DS_SLUG}')
 
-if __name__ == '__main__': main()
+if __name__ == '__main__':
+    try: main()
+    except Exception:
+        import traceback
+        pathlib.Path('docs/checkpoints/MA_048').mkdir(parents=True, exist_ok=True)
+        pathlib.Path('docs/checkpoints/MA_048/STAGE_ERROR.txt').write_text(traceback.format_exc())
+        print(traceback.format_exc(), flush=True); raise
