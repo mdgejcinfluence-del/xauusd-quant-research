@@ -1,0 +1,2 @@
+# Couche B continuation — non executee
+Aucun signal n'ayant passe la Couche A (PF validation > 1,10, expectancy > 0), ni le single-shot ni l'add-to-winners n'ont ete branches (ENGINE.json: non_execute_aucun_signal_valide; continuation_engine_trades.csv vide a dessein). Tester une gestion directionnelle sur un signal sans edge aurait reproduit l'erreur interdite par le protocole.

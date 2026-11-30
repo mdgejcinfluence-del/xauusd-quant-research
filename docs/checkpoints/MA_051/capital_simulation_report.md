@@ -1,0 +1,2 @@
+# Simulation de capital
+Esperances de validation par trade: C1 -0,402; C2 -0,196; C3 -0,461; C4 -0,364 USD (lot 0,01). Tout capital simule (1 000 a 20 000) decroit en esperance; aucun tableau de croissance n'est produit (CAPITAL_SIM.json).

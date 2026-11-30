@@ -1,0 +1,5 @@
+# MA-051 — aucun signal continuation selectionne (rejet propre)
+statut: rejected_no_continuation_signal_passed
+familles: [C1_breakout_acceptance, C2_pullback_continuation, C3_M1_extreme_continuation, C4_volatility_expansion]
+raison: "expectancy negative des le developpement sur toute la grille bornee (meilleures: -0,33 a -0,41 USD/trade); validation PF 0,65-0,77"
+no_live_trading: true

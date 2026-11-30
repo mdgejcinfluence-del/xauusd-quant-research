@@ -1,0 +1,2 @@
+# Stress slippage (C4, meilleur dev, parametres figes)
+Validation: slippage 0 PF 0,653 / expectancy -0,364; 0,05 -> 0,569 / -0,481; 0,10 -> 0,500 / -0,587 (1 961 trades). Negatif avant stress, degrade lineairement apres. Detail STRESS.json.

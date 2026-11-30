@@ -1,0 +1,2 @@
+# MA-051 — Continuation apres excursion: Conclusion Cas C
+Aucune famille de continuation (C1-C4) n'a d'edge, pas meme en developpement. Couche B non executee. MA-050 et tout l'historique intacts; aucun trading reel; aucune rentabilite annoncee.

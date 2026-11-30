@@ -7859,6 +7859,16 @@
     "objet": "Hypothese nouvelle issue de MA-050: continuation apres excursion sur XAUUSDc ticks HFM. Familles bornees C1 breakout acceptance, C2 pullback continuation, C3 cloture M1 extreme continuation, C4 expansion de volatilite. Signal seul en bid/ask reel, grille TP/SL/timeout bornee, choix sur dev sept-oct uniquement, validation novembre lue sans retouche, criteres PF>1,10 et expectancy>0 et concentration<=40%. Couche B directionnelle (single-shot/add-to-winners) seulement si passage; DCA MA-043 interdit comme masque. Note: sandbox reinitialise puis restaure depuis origin (MA-050 8837a46) avant cet enregistrement; aucun travail distant perdu."
    },
    "entry_hash": "055c4a3ea5267f3acee94f89cf1e00d5a7efa1c280db041f6fdce48fa0a4b6bf"
+  },
+  {
+   "seq": 644,
+   "prev_hash": "055c4a3ea5267f3acee94f89cf1e00d5a7efa1c280db041f6fdce48fa0a4b6bf",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-051-CONTINUATION",
+    "resultats": "Continuation apres excursion rejetee: C1 PF dev/valid 0,64/0,65, C2 0,595/0,773 (moins mauvais), C3 0,67/0,65, C4 0,67/0,65; expectancy negative des le developpement sur toute la grille bornee. Couche B non executee. Correction archivee: la continuation perdait moins que le retournement (MA-050), elle ne gagne pas. Avec MA-050, les deux directions immediates apres excursion sont testees et rejetees sur les memes donnees/protocole/execution. CONCLUSION CAS C: aucun edge directionnel immediat simple apres excursion sur XAUUSDc sept-nov 2026 aux horizons 1-15 min apres couts reels. Tests 6/6."
+   },
+   "entry_hash": "dc96e4ab36476304d2c529645a19b926e55917a8f3d532dd5f5069f760d330b1"
   }
  ]
 }
