@@ -7612,6 +7612,28 @@
     "resultats": "Reconstruction independante du HTML brut: 374 trades verifies (172B/202S, +7323,59 USC, PF 2,759, identite 374/374), ecritures +10103,72, total 17427,31. INVALIDATION: le compte n est pas a panier unique (7 fenetres BUY/SELL simultanees, max 11 positions le 13 oct.); les chevauchements sont inter-flux. Les codes T etaient dans le HTML, perdus par notre extraction MA-010: T3 flux rapide +5486,53 (74,9%), T1 lent +523,27 (PF 1,21), T4 deux sequences SELL +1301,47 (17,8%, renforcements adverses 7-19bp, sortie commune pres du prix moyen, trajectoire 13 oct. reconstruite), T6 negligeable. Semantiques T et o: NON IDENTIFIEES (signatures publiees). Sizing en paliers, corr 0,994 avec le solde. Architecture B double flux rejouee CI: esperance USD negative decouverte et validation, comme REF-C: la coexistence n explique pas l ecart; la selection reste le facteur non identifiable. Aucune architecture qualifiable; priorite au controleur de portefeuille et a une hypothese d entree nouvelle en prospective. Anciennes conclusions corrigees par table datee, aucun rapport reecrit. Tests 13/13."
    },
    "entry_hash": "a38395960fa21c7afbe08e8032641bca85df4cd48dab28efd525c77827030cd7"
+  },
+  {
+   "seq": 620,
+   "prev_hash": "a38395960fa21c7afbe08e8032641bca85df4cd48dab28efd525c77827030cd7",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-041-COPY-TRADING",
+    "information_utilisateur": "Compte suiveur HFM en copie proportionnelle (declaration directe de l utilisateur): depot minimum source 7000 FCFA, premier financement ~10300 FCFA, capital porte ensuite a 35000 puis +30000 = 65000 FCFA annonces. Les lots du releve sont des lots SUIVEUR transformes par la copie: toute inference vers un sizing decide par TRADER_003 est RETIREE tant que non demontree par une source independante.",
+    "protocole": "Niveaux A source / B copie / C suiveur separes partout. Reconstruction du capital suiveur (ecritures USC du releve + declarations FCFA, taux non verifies = hypotheses etiquetees), modele de copie L_suiveur = L_source x R_t avec bornes seulement (capital et lots source inconnus: aucun chiffre source fabrique), metriques normalisees par lot et en bp par position (invariantes au ratio), corrections MA-040 datees, recherche de selection d entrees preenregistree separement, controleur de portefeuille en surcouche testee sans modifier REF-C. Simulation uniquement, main et MA-037 intacts."
+   },
+   "entry_hash": "0dcd9c9a8a14638df608a48f1b764e7ab297301d6480cd81cc50e3db0e9287b6"
+  },
+  {
+   "seq": 621,
+   "prev_hash": "0dcd9c9a8a14638df608a48f1b764e7ab297301d6480cd81cc50e3db0e9287b6",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-041-ENTRY-SELECTION",
+    "hypothese": "Certaines caracteristiques observables a l instant de l entree REF-C (volatilite 60 min, amplitude du repli 30 min, retournement 3 min, spread a l entree, heure serveur) separeraient les paniers a esperance financiere positive des autres.",
+    "protocole": "Rejeu CI memes partitions certifiees janv-sept 2026, moteur REF-C inchange (controle 4045 paniers mars-sept obligatoire), caracteristiques calculees uniquement avec des informations disponibles a la cloture de la barre d entree (aucun futur). Seuils = medianes de la DECOUVERTE (janv-juin) figees avant lecture de la validation (juil-sept). Metrique: esperance USD par panier (lot 0,01, methode MA-039), centrale et stress 1,5bp. Un filtre n est prometteur que si le signe est positif en decouverte ET validation; aucun ajustement apres lecture; les filtres deja rejetes en MA-033 (repli >=25/40bp) ne sont pas re-presentes comme decouvertes."
+   },
+   "entry_hash": "992d6af50fecb5cf0318cf32cddafe422926cdc733af141244f32d6580db70f6"
   }
  ]
 }

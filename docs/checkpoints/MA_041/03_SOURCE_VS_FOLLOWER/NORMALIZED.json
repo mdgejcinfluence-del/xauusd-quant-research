@@ -1,0 +1,52 @@
+{
+ "T1": {
+  "positions": 75,
+  "pnl_suiveur_usc": 523.27,
+  "esperance_par_lot_usc": 108.52,
+  "pf_par_lot": 1.318,
+  "esperance_bp_par_position": 2.65,
+  "taux_gagnant_pct": 48.0,
+  "duree_med_min": 77.1,
+  "lot_moyen_suiveur": 0.087
+ },
+ "T3": {
+  "positions": 281,
+  "pnl_suiveur_usc": 5486.53,
+  "esperance_par_lot_usc": 150.04,
+  "pf_par_lot": 4.085,
+  "esperance_bp_par_position": 3.8,
+  "taux_gagnant_pct": 79.7,
+  "duree_med_min": 9.1,
+  "lot_moyen_suiveur": 0.126
+ },
+ "T4": {
+  "positions": 16,
+  "pnl_suiveur_usc": 1301.47,
+  "esperance_par_lot_usc": 937.44,
+  "pf_par_lot": 8.458,
+  "esperance_bp_par_position": 22.89,
+  "taux_gagnant_pct": 75.0,
+  "duree_med_min": 612.0,
+  "lot_moyen_suiveur": 0.084
+ },
+ "T6": {
+  "positions": 2,
+  "pnl_suiveur_usc": 12.32,
+  "esperance_par_lot_usc": 77.0,
+  "pf_par_lot": 3.484,
+  "esperance_bp_par_position": 1.85,
+  "taux_gagnant_pct": 50.0,
+  "duree_med_min": 28.9,
+  "lot_moyen_suiveur": 0.08
+ },
+ "TOUT": {
+  "positions": 374,
+  "pnl_suiveur_usc": 7323.59,
+  "esperance_par_lot_usc": 175.01,
+  "pf_par_lot": 2.584,
+  "esperance_bp_par_position": 4.37,
+  "taux_gagnant_pct": 73.0,
+  "duree_med_min": 16.2,
+  "lot_moyen_suiveur": 0.117
+ }
+}
