@@ -1,0 +1,5 @@
+# MA-054 — aucun candidat inventaire selectionne (rejet)
+statut: rejected_no_robust_inventory_edge
+politique_testee: P1_iroharo_like (figee MA-043) et P5_no_add, P2 documentee non retenue
+raison: "S4 negatif dev et validation; univers aleatoires disperses PF 0,49-2,06 (le hasard produit des PF > 1,3); aucun univers ne bat a la fois random et no-add de facon stable; profil 99% de gains avec queues a -3,6 USD (convexite courte)"
+no_live_trading: true

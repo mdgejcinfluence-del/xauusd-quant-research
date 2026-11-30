@@ -1,0 +1,2 @@
+# Modele de couts calibre HFM
+Spread reel MA-048: median 0,34 USD, p75 0,36, p99 0,45 (quasi constant, par construction bid/ask dans la simulation — aucun modele mid +/- spread n'a ete necessaire sur les ticks HFM eux-memes). Stress: slippage 0 / 0,05 / 0,10 USD par execution; chocs de spread x1,25 / x1,50 appliques aux prix d'entree/sortie; commission 0 (statement), variante conservative documentee comme degradation lineaire supplementaire.

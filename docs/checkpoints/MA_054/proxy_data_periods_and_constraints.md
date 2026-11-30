@@ -1,0 +1,2 @@
+# Periodes et contraintes
+Seuls les ticks HFM septembre-novembre 2026 ont ete utilises (dataset MA-048): c'est la periode autorisee et coherente avec l'execution bid/ask reelle. Le grand historique Dukascopy n'a pas ete utilise pour ce test (proxy non-HFM, ecart median 0,97 USD mesure en MA-043; et les periodes protegees/2010-2019 restent exclues par les regles du programme). Consequence assumee: deux mois, un seul regime — les conclusions portent sur cette fenetre et le rejet est d'autant plus fort que meme en echantillon (developpement) rien ne passe.

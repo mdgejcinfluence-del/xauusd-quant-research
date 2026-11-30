@@ -1,0 +1,2 @@
+# MA-054 — Inventaire entry-agnostic: Conclusion Cas D (avec profil Cas C)
+La gestion d'inventaire seule ne cree pas d'edge robuste: les vrais signaux (S4) perdent, l'aleatoire disperse autour de zero, et le profil est une convexite courte (99% de cycles gagnants, queues a -3,6 USD). Aucun trading reel, aucune promesse.

@@ -1,0 +1,2 @@
+# Simulation de capital (S4 x P1, lot 0,01)
+Drawdown sequentiel maximal: 19,44 USD, soit 1,94% a 1 000 USD, 0,39% a 5 000, 0,19% a 10 000, 0,10% a 20 000; drawdown flottant maximal -3,61 USD; proxy de ruine (perte de 50% en bootstrap de cycles): 0% partout. Ces chiffres decrivent un moteur qui perd lentement sans exploser au lot minimal — pas un moteur rentable. Toute augmentation de lot multiplie pertes et drawdowns lineairement sans changer le PF (CAPITAL_SIM.json).

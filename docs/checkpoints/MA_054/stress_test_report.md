@@ -1,0 +1,2 @@
+# Stress (S4 x P1, politique figee)
+Base: dev -0,012 USD/cycle (PF 0,689), validation -0,003 (PF 0,886). Slippage 0,05: PF 0,834/0,771. Slippage 0,10: 0,768/0,737. Spread x1,25: 0,807/0,775. Spread x1,50: 0,791/0,737. Le candidat est negatif avant stress et chaque stress le degrade: rejet selon les criteres du mandat (l'edge devait survivre a 0,05; il n'existe pas a 0). Detail: STRESS.json.

@@ -7919,6 +7919,16 @@
     "objet": "Tester Inventory Risk Premium + Entry-Agnostic Management Edge: politique d inventaire figee heritee MA-043 (grille 3,0; min 5 min; max 10; edges 1,6/1,4/0,3; hard stop adverse 35 USD et age max 24h experimentaux) appliquee a des univers d entrees S0 random clock (10 seeds), S1 cote randomise aux temps S4, S2 signaux inverses, S3 excursions, S4 signaux rejetes MA-050/051, S5 random apparie en session; baseline P5 sans ajout. Donnees: ticks HFM sept-nov 2026 uniquement (periodes protegees et 2010-2019 exclus); split dev sept-oct / validation novembre pour une politique non optimisee; criteres PF>=1,15, expectancy>0, survie slippage 0,05, superiorite vs random et no-add, sinon rejet (risque de ruine cache traque: max floating DD, tail loss, hard stops). Branche de session Arena."
    },
    "entry_hash": "2256c8d3b7b77c88160d2baa4786624e3f9d0659667645ac26e0e34b4dfbabc1"
+  },
+  {
+   "seq": 650,
+   "prev_hash": "2256c8d3b7b77c88160d2baa4786624e3f9d0659667645ac26e0e34b4dfbabc1",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-054-ENTRY-AGNOSTIC-INVENTORY",
+    "resultats": "Gestion d inventaire entry-agnostic rejetee: P1 figee perd sur les vrais signaux S4 des le dev (PF 0,689; validation 0,886); les 10 graines aleatoires dispersent PF dev 0,485-2,062 et validation 0,657-1,741 (le hasard bat les univers nommes); S2 inverse regulier (1,46/1,33) mais expectancy 0,006 USD/cycle dans le bruit et residu de signal inverse. Profil convexite courte: 99% de cycles gagnants, queues -3,6 USD bornees par hard stop; stress negatifs des slippage 0. CONCLUSION CAS D (profil Cas C): ni Inventory Risk Premium ni Entry-Agnostic Management Edge apres couts reels sur sept-nov 2026. Tests 7/7."
+   },
+   "entry_hash": "6fa1669a4a609f3a221afb36535ad79b175f6b3adf9cac6e9e4ad56e45c8b27f"
   }
  ]
 }
