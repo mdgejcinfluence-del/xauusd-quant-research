@@ -30,7 +30,7 @@ with open(src, 'rb') as f:
     for bloc in iter(lambda: f.read(1 << 23), b''): h.update(bloc)
 print('taille', taille, 'md5', h.hexdigest())
 assert taille == TAILLE and h.hexdigest() == MD5A, 'integrite du fichier telecharge non conforme'
-outdir = pathlib.Path('/kaggle/working/parquet_jours'); outdir.mkdir(exist_ok=True)
+outdir = pathlib.Path('/kaggle/working')  # racine: seuls les fichiers racine sont recuperables via kernels_output
 writers = {}; stats = {'lignes': 0, 'bid_vide': 0, 'ask_vide': 0, 'valides_apres_ffill': 0, 'spread_echantillon': []}
 dernier_bid = dernier_ask = np.nan; tmin = tmax = None
 raw_head = src.read_text(errors='ignore')[:2000]
@@ -109,7 +109,9 @@ def main():
             raise SystemExit(f'kernel en echec: {etat}')
     sortie = pathlib.Path('/tmp/ma048_kernel_out'); sortie.mkdir(exist_ok=True)
     api.kernels_output(slug, path=str(sortie))
-    fichiers = sorted(sortie.rglob('*')); print('sorties kernel:', [str(f) for f in fichiers if f.is_file()])
+    fichiers = sorted(sortie.rglob('*'))
+    log('sorties kernel:', [(f.name, f.stat().st_size) for f in fichiers if f.is_file()])
+    assert len([f for f in fichiers if f.suffix == '.parquet']) >= 40, 'parquets journaliers absents des sorties kernel'
     val = [f for f in fichiers if f.name == 'validation.json']
     assert val, 'validation.json absent des sorties kernel'
     stats = json.loads(val[0].read_text()); print(stats)
