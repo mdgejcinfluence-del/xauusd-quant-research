@@ -18,12 +18,11 @@ def categorie(t, e):
     return 'BOTH_WIN_SIMILAR' if t > 0 else 'BOTH_LOSS_SIMILAR'
 lignes = []
 for _, b in B.iterrows():
+    # edge_sortie_usd MA-043 est deja signe dans le sens du trade pour les deux cotes
+    # (verifie: edge x volume x 100 == profit_net du statement, ecart max 0,08)
     ligne = {'basket_id': b.basket_id, 'flow_id': b.flow_id, 'side': b.side, 'entry_time': b.open_first,
              'trader_exit_time': b.close_last, 'trader_n_positions': b.n_positions,
-             'trader_pnl_par_unite': round(float(b.edge_sortie_usd) * (1 if b.side == 'buy' else -1) * (1 if b.side == 'buy' else 1), 4),
-             'trader_pnl_signe_usd_prix': None}
-    # edge_sortie_usd MA-043 est deja signe dans le sens du trade (verifie MA-043: sortie - entree ponderee orientee)
-    ligne['trader_pnl_par_unite'] = round(float(b.edge_sortie_usd) if b.side == 'buy' else -float(b.edge_sortie_usd), 4)
+             'trader_pnl_par_unite': round(float(b.edge_sortie_usd), 4)}
     for moteur in ('M0_no_management', 'M1_iroharo_like'):
         r = R[(R.basket_id == b.basket_id) & (R.moteur == moteur)]
         if not len(r): ligne[moteur + '_categorie'] = 'NON_VERIFIABLE'; continue
