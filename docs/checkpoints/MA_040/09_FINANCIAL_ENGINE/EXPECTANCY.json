@@ -1,0 +1,86 @@
+{
+ "position_tout": {
+  "n": 374,
+  "pnl": 7323.59,
+  "esperance": 19.58,
+  "pf": 2.759,
+  "taux_gagnant_pct": 73.0
+ },
+ "position_T1": {
+  "n": 75,
+  "pnl": 523.27,
+  "esperance": 6.98,
+  "pf": 1.208,
+  "taux_gagnant_pct": 48.0
+ },
+ "position_T3": {
+  "n": 281,
+  "pnl": 5486.53,
+  "esperance": 19.53,
+  "pf": 4.695,
+  "taux_gagnant_pct": 79.7
+ },
+ "position_T4": {
+  "n": 16,
+  "pnl": 1301.47,
+  "esperance": 81.34,
+  "pf": 9.09,
+  "taux_gagnant_pct": 75.0
+ },
+ "position_T6": {
+  "n": 2,
+  "pnl": 12.32,
+  "esperance": 6.16,
+  "pf": 3.484,
+  "taux_gagnant_pct": 50.0
+ },
+ "position_buy": {
+  "n": 172,
+  "pnl": 2816.34,
+  "esperance": 16.37,
+  "pf": 2.003,
+  "taux_gagnant_pct": 69.2
+ },
+ "position_sell": {
+  "n": 202,
+  "pnl": 4507.25,
+  "esperance": 22.31,
+  "pf": 4.325,
+  "taux_gagnant_pct": 76.2
+ },
+ "sequence_T1": {
+  "n": 52,
+  "pnl": 523.27,
+  "esperance": 10.06,
+  "pf": 1.209,
+  "taux_gagnant_pct": 50.0
+ },
+ "sequence_T3": {
+  "n": 174,
+  "pnl": 5486.53,
+  "esperance": 31.53,
+  "pf": 17.004,
+  "taux_gagnant_pct": 98.3
+ },
+ "sequence_T4": {
+  "n": 2,
+  "pnl": 1301.47,
+  "esperance": 650.74,
+  "pf": null,
+  "taux_gagnant_pct": 100.0
+ },
+ "sequence_T6": {
+  "n": 1,
+  "pnl": 12.32,
+  "esperance": 12.32,
+  "pf": null,
+  "taux_gagnant_pct": 100.0
+ },
+ "portefeuille_par_jour": {
+  "n": 42,
+  "pnl": 7323.59,
+  "esperance": 174.37,
+  "pf": null,
+  "taux_gagnant_pct": 100.0
+ }
+}

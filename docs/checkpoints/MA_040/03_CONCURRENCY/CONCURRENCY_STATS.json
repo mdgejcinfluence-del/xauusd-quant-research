@@ -1,0 +1,7 @@
+{
+ "max_simultanees": 11,
+ "max_buy": 10,
+ "max_sell": 9,
+ "instants_avec_buy_et_sell": 21,
+ "premier_instant_mixte": "2026-10-01 12:15:48"
+}
