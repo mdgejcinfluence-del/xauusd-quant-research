@@ -1,0 +1,2 @@
+# MA-040 — Audit structurel, reconstruction multi-positions, decodage des flux
+Checkpoint complet: voir 14_FINAL_SYNTHESIS/final_verdict.md. Reconstruction independante depuis le HTML brut (scripts ci_tools/ma040_*.py, tests 13/13 PASS). REF-C gele (MOTEUR-001), MA-037 intacte, main intacte.

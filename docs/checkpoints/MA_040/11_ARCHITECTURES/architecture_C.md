@@ -1,0 +1,2 @@
+# Architecture C — principal + couverture
+Non construite: le releve ne demontre aucune couverture coordonnee (les coexistences sont inter-flux). La construire exigerait une hypothese nouvelle explicite et un protocole prospectif; ne pas la motiver par une lecture du releve qu il ne supporte pas.

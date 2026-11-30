@@ -1,0 +1,2 @@
+# Architecture B — deux flux directionnels independants
+Implementee et rejouee (ci_tools/ma040_arch.py, CI 46331589716): 4 467 paniers mars-sept., +15 952,8 bp mais -49,21 USD, esperance -0,0110 (validation -0,0026, PF 0,949; decouverte -0,0151). La coexistence directionnelle reproduit la structure observee du compte sans en reproduire l esperance: la difference entre le compte et nos moteurs n est donc pas principalement la mono-directionnalite, mais la selection/entree (non identifiable) et l absence de stop chez l observe. Rejetee en l etat.

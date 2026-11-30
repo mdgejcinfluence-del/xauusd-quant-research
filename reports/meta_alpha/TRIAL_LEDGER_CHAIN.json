@@ -7602,6 +7602,16 @@
     "protocole": "Rejeu CI partitions certifiees janv-sept 2026, moteur derive de ma039_baskets avec etat par direction, prix/volumes enregistres, controle REF-C inchange (4045 paniers mars-sept). Metriques financieres identiques a MA-039 (esperance USD lot 0,01, PF, stress 1,5bp, decouverte/validation). Aucune promotion possible sur ces fenetres consommees; resultat exploratoire pour la prospective."
    },
    "entry_hash": "c3fa1874a63183b344a83f341a3809f010d6d69090ae700775d58ad26bfd0f72"
+  },
+  {
+   "seq": 619,
+   "prev_hash": "c3fa1874a63183b344a83f341a3809f010d6d69090ae700775d58ad26bfd0f72",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-040-STRUCTURAL-AUDIT",
+    "resultats": "Reconstruction independante du HTML brut: 374 trades verifies (172B/202S, +7323,59 USC, PF 2,759, identite 374/374), ecritures +10103,72, total 17427,31. INVALIDATION: le compte n est pas a panier unique (7 fenetres BUY/SELL simultanees, max 11 positions le 13 oct.); les chevauchements sont inter-flux. Les codes T etaient dans le HTML, perdus par notre extraction MA-010: T3 flux rapide +5486,53 (74,9%), T1 lent +523,27 (PF 1,21), T4 deux sequences SELL +1301,47 (17,8%, renforcements adverses 7-19bp, sortie commune pres du prix moyen, trajectoire 13 oct. reconstruite), T6 negligeable. Semantiques T et o: NON IDENTIFIEES (signatures publiees). Sizing en paliers, corr 0,994 avec le solde. Architecture B double flux rejouee CI: esperance USD negative decouverte et validation, comme REF-C: la coexistence n explique pas l ecart; la selection reste le facteur non identifiable. Aucune architecture qualifiable; priorite au controleur de portefeuille et a une hypothese d entree nouvelle en prospective. Anciennes conclusions corrigees par table datee, aucun rapport reecrit. Tests 13/13."
+   },
+   "entry_hash": "a38395960fa21c7afbe08e8032641bca85df4cd48dab28efd525c77827030cd7"
   }
  ]
 }

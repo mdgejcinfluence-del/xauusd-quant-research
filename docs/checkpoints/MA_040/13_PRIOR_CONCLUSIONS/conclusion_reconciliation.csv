@@ -1,0 +1,9 @@
+conclusion_anterieure,portee,statut,preuve_nouvelle,consequence
+Panier unique simultane (compte reel),un seul panier actif a la fois,INVALIDEE,"7 fenetres BUY/SELL simultanees, 11 positions max: coexistence inter-flux T1/T3/T4",les modeles de portefeuille doivent autoriser plusieurs sequences; les episodes MA-010 decrivaient le flux T3
+Episodes 171/172 positifs,economie du systeme entier,CORRIGEE,"vrai a l interieur des sequences T3 regroupees (174 sequences, 98,3% positives); faux comme description du compte entier (T1: PF 1,21, 48% de positions gagnantes)","conserver comme signature du flux rapide, pas du compte"
+Pas de stop chez le trader,absence de stop observee,CONFIRMEE SOUS CONDITIONS,SL/TP nuls et sequences longues sans stop dans le releve; le risque de queue reste non borne et non observe par chance de fenetre possible,ne jamais convertir en regle de securite
+"Renforcement 7,8bp / liquidation +3,7bp du prix moyen",mecanique des paniers,CONFIRMEE SOUS CONDITIONS,compatible avec le flux T3; les sequences T4 montrent des pas adverses 5-19bp et une sortie pres du prix moyen sans regle identifiable,REF-C reste une approximation du flux rapide seulement
+Lot proportionnel au capital,sizing,CONFIRMEE,"paliers journaliers, corr 0,994 avec le solde reconstitue; sauts apres credits",formule exacte: paliers non identifies
+Swaps nuls,frais,CONFIRMEE sur la fenetre,"0 sur 374 trades; IWPF hebdomadaires sont des debits de balance distincts (-1 569,32)",ne pas generaliser aux detentions longues
+Esperance financiere REF-C negative,MA-038/039,CONFIRMEE,"deux calculateurs, 17 variantes negatives, architecture B negative",statut economique negatif definitif pour cette famille
+"+14 057,5 bp REF-C",performance,CONFIRMEE comme metrique technique,reproduite; trompeuse comme metrique economique (ponderation par volume),bp relegue au rang d indicateur secondaire permanent

@@ -1,0 +1,1 @@
+Toute valeur de ce checkpoint derive de: (a) ma040_reconstruct.py depuis le HTML brut; (b) rejeux CI sur partitions certifiees; (c) references MA-028/038/039 citees, jamais reecrites.

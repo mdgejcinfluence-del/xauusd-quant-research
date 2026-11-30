@@ -1,0 +1,9 @@
+test,outil,resultat
+reconstruction 374/374 billets,ma040_tests,PASS
+"identite comptable 17 427,31",ma040_tests,PASS
+metadonnees T 75/281/16/2,ma040_tests,PASS
+concurrence max 11 et 7 fenetres,ma040_tests,PASS
+reconciliation 4 045 paniers,ma040_tests (registre MA-039),PASS
+main inchangee,ma040_tests,PASS
+controle rejeu architecture B (paniers publies),CI 46331589716,PASS
+"golden REF-C MA-039 (4 045, +14 057,5bp)",MA-039,"PASS (anterieur, non reexecute)"

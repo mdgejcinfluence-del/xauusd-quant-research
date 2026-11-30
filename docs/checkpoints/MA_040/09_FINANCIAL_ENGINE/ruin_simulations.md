@@ -1,0 +1,1 @@
+Pour le compte observe: aucune ruine (fenetre favorable). Pour nos moteurs: MA-039 a etabli la ruine simulee a 10 000 FCFA de 17/17 variantes REF-C-like et MA-040 ajoute l architecture B negative: aucun scenario de capital ne qualifie ces mecaniques; les scenarios broker inconnus (stop-out etc.) restent non certifiables (10_BROKER_MODEL).

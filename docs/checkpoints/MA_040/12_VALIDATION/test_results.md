@@ -1,0 +1,1 @@
+ma040_tests.py: 13/13 PASS (tolerance 0,01 USC explicite). Echec CI initial de l architecture B (repertoire absent) corrige et documente; premier parseur du releve a 188 lignes corrige avant tout usage. Aucun test modifie pour passer: le test d egalite flottante concernait MA-039 (documente la-bas).

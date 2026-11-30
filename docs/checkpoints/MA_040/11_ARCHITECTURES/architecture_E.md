@@ -1,0 +1,2 @@
+# Architecture E — controleur global de portefeuille
+Recommandee comme couche de risque de toute future architecture (limites d exposition brute, de marge, de derive cumulee), independamment de la source d edge. Aucun effet de rendement n est pret.

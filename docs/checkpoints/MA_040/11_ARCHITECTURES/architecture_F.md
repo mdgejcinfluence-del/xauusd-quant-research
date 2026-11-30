@@ -1,0 +1,2 @@
+# Architecture F — allocation dynamique du capital
+Mesuree en MA-039 (4 sizings): modifie la vitesse de ruine, jamais le signe. Chez l observe, les paliers suivent le solde (corr 0,994) — gestion de copie proportionnelle, pas un mecanisme d edge.

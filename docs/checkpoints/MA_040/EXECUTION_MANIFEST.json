@@ -1,0 +1,13 @@
+{
+ "mission": "MA-040",
+ "branche": "arena/afe12737-xauusd-quant-research (branche de session)",
+ "main_attendue": "98bfd359bac34a0f62ced3eaca9975877a6f235d",
+ "registre_seq617": "9fb8fd28a68ab595",
+ "registre_seq618": "c3fa1874a63183b3",
+ "scripts": [
+  "ci_tools/ma040_reconstruct.py",
+  "ci_tools/ma040_arch.py",
+  "ci_tools/ma040_tests.py"
+ ],
+ "regle": "simulation et reconstruction uniquement; aucun ordre reel; REF-C gele; MA-037 non touche"
+}

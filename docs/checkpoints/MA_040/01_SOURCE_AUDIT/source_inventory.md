@@ -1,0 +1,1 @@
+Voir SOURCE_REGISTRY.csv (SHA-256 par source, periode, statut). Absence notable: aucun journal d execution MT4, aucune documentation des codes T/o/IWPF/IDTR/AGG dans le depot.

@@ -1,0 +1,1 @@
+Semantique de T et o; regles d entree des flux T1 et T4; regle de sortie T4 (commune, pres du prix moyen); fonction exacte des IWPF; comportement du systeme dans une derive prolongee sans retour (jamais observee dans la fenetre); positions ouvertes apres le 27 novembre; marge et compensation broker. Chacune exige une donnee absente nommee dans BLOCKERS_REGISTER.md.

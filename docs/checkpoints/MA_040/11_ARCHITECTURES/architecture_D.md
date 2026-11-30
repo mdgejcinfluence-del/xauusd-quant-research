@@ -1,0 +1,2 @@
+# Architecture D — gestion d inventaire
+La lecture T4 (accumulation contre prix, sortie pres du prix moyen, sans stop) est une mecanique d inventaire; sa regle d entree et de sortie reste non identifiable (n=2 sequences). Non testee: un backtest 'sans stop' sur nos entrees serait exactement le V11 deja rejete pour son risque (MA-033).

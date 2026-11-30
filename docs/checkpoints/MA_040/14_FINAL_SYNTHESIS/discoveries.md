@@ -1,0 +1,1 @@
+Voir DISCOVERY_REGISTER.csv: 8 decouvertes documentees (2 CRITIQUE/MAJEURE structurantes: concurrence inter-flux demontree; metadonnees T perdues par notre extraction puis retrouvees dans la source primaire).

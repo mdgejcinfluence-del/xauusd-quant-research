@@ -1,0 +1,1 @@
+Aucune architecture n est qualifiable: A et B mesurees negatives; C, D hypotheses sans mecanisme identifiable; E couche de risque; F neutre sur le signe. Qualification economique: REFUSEE pour tout candidat actuel. La prospective MA-035/037 reste le seul juge des futurs mecanismes, avec une hypothese d entree nouvelle — pas une re-optimisation.

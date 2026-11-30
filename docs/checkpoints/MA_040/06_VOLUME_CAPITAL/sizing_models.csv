@@ -1,0 +1,6 @@
+modele,verdict,preuve
+lot fixe,REJETE,paliers 0,06 a 0,19
+proportionnel solde (paliers),COMPATIBLE,corr 0,994 solde reconstitue
+proportionnel equite,FONCTIONNELLEMENT PROCHE,latent non observable en continu
+risque par position,NON IDENTIFIABLE,aucune relation lot/perte observee
+plusieurs sous-systemes,NON DEMONTRE,memes paliers pour T1/T3/T4 aux memes dates

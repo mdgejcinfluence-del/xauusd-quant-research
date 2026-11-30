@@ -1,0 +1,7 @@
+architecture,esperance_usd_par_panier,profit_factor,statut,verdict
+A flux unique (REF-C),"-0,0125","0,810",MESUREE (MA-039),rejetee economiquement
+B deux flux directionnels,"-0,0110 mars-sept; validation -0,0026","0,832 / 0,949",MESUREE (MA-040 CI),rejetee en l etat; meilleur PF de validation mais decouverte mauvaise
+C flux principal + couverture,non mesuree,-,HYPOTHESE,aucune couverture coordonnee demontree dans le releve; a construire proprement si poursuivie
+D inventaire (prix moyen global),non mesuree,-,HYPOTHESE,proche de la lecture T4 mais sans regle de sortie identifiable
+E controleur portefeuille,non mesuree,-,HYPOTHESE,"recommandee comme cadre de risque, pas comme source d edge"
+F allocation dynamique,partiellement (MA-039 sizing),-,MESUREE en partie,"change l echelle, pas le signe"

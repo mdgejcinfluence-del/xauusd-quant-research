@@ -1,0 +1,8 @@
+parametre,valeur,statut
+contract size,1,verifie (identite releve 374/374)
+devise compte,USC,verifie (releve)
+levier fournisseur,1:200,source page HFM (MA-031)
+lot min/pas,0,01,hypothetique (increments observes)
+stop-out,inconnu,INCONNU
+swap long,0 observe sur 374,fenetre seulement
+marge de couverture BUY/SELL,inconnu,INCONNU

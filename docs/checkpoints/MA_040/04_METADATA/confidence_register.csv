@@ -1,0 +1,6 @@
+element,conclusion,confiance
+T semantique,NON IDENTIFIEE,haute (absence de source)
+T signatures distinctes,PROUVE,haute
+o identifiant d ordre distinct,PROBABLE,moyenne
+regroupement par cloture commune,OPERATIONNEL (sequences),moyenne
+flux independants lors des chevauchements,PROBABLE,moyenne

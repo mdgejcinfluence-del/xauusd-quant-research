@@ -1,0 +1,1 @@
+Aucun regroupement n est une verite: le niveau sequence (T+cloture commune) est le plus operationnel (clotures reellement simultanees); le niveau direction-continuite fusionne des sequences distinctes; le niveau position reste la base comptable. Les trois niveaux sont publies (position_to_sequence.csv, sequence_ledger.csv) et les esperances sont donnees par niveau (09).

@@ -1,0 +1,1 @@
+Releve HTML: complet et auto-coherent (identite de prix 374/374 a 1,4e-11 USC). CSV certifie: memes billets, metadonnees T perdues a l extraction. Marche: partitions certifiees SHA-256 (CI). Dukascopy 13 oct.: journee partielle au sens du protocole MA-037, utilisee pour la seule trajectoire descriptive, pas pour un backtest.

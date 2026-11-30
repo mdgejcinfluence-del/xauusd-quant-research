@@ -1,0 +1,6 @@
+fichier,nature,periode,format_fuseau,statut_certification,sha256
+/tmp/arena-coding-uploads/DetailedStatement.htm,"releve HFM HTML brut (source primaire, hors depot, confidentiel)","2026-09-09 a 2026-11-28 (ecritures), trades 2026-09-30 a 2026-11-27","HTML MT4, horodatage serveur","CERTIFIEE (identique au releve TRADER_003, tickets 374/374)",e72bd1ab2e37bdf837bd187e2f15782fdb3cb06dbb473e75ad5ebf5efc2b8478
+docs/checkpoints/TRADER_003/trades_certified.csv,extraction certifiee anterieure (controle croise seulement),2026-09-30 a 2026-11-27,CSV,CERTIFIEE MA-010,9b8e34cd75774e88842be8b3bb45843d825b39314ed85eb27412e0584d11a2a5
+docs/checkpoints/MA_039/FINANCIAL_REGISTER_REF_C.csv,registre financier REF-C reconcilie MA-039,2026-03 a 2026-09,CSV,REPRODUIT (MA-028/038/039),3e2bae2be6be32a23e92ce14bdf079804a2204308d22234b90e6ea4bde8eadf6
+docs/checkpoints/MA_021/SOURCE_SHA256_66_PARTITIONS.json,manifeste des partitions marche certifiees,2026 (partitions 341-348),JSON SHA-256,CERTIFIE MA-021,5191e301070fb8f10c5ce7c0b1d407b900246947cd5bbd06cf6a45e5d9b1265d
+research/MA-EDGE-02/data/duka_2026-10-13.parquet,ticks Dukascopy journee du 13 octobre (trajectoire T4),2026-10-13,Parquet tick bid/ask UTC,"COLLECTE MA-036/037, journee partielle au sens du protocole",183e75f8611d875a7ea0a0a97f21cb6d6d5a16700e4f8c61b39bbb79420013f0

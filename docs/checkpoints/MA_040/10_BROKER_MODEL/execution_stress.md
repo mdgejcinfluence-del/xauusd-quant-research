@@ -1,0 +1,1 @@
+Stress deja etablis (MA-039): slippage 1,5bp/position degrade toutes les esperances simulees sans changer de signe. Pour le compte observe, spread inclus dans les prix executes du releve; latence/gap non mesurables dans les sources. Aucun stress ne peut etre applique retroactivement au P&L realise du releve sans prix tick complet des deux sequences T4 (28 oct. absent).

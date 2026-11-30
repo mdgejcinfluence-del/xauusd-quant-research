@@ -1,0 +1,29 @@
+{
+ "decouverte": {
+  "paniers": 4464,
+  "fermes": 4456,
+  "net_usd": -67.26,
+  "esperance_usd": -0.0151,
+  "stress_esperance": -0.029,
+  "PF": 0.808,
+  "pire_flottant_usd": -4.0
+ },
+ "validation": {
+  "paniers": 1509,
+  "fermes": 1505,
+  "net_usd": -3.9,
+  "esperance_usd": -0.0026,
+  "stress_esperance": -0.0155,
+  "PF": 0.949,
+  "pire_flottant_usd": -2.19
+ },
+ "mars_sept": {
+  "paniers": 4467,
+  "fermes": 4457,
+  "net_usd": -49.21,
+  "esperance_usd": -0.011,
+  "stress_esperance": -0.0243,
+  "PF": 0.832,
+  "pire_flottant_usd": -2.46
+ }
+}

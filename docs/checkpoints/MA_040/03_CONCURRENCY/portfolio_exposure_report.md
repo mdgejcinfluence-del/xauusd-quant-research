@@ -1,0 +1,1 @@
+Niveau portefeuille: 42 journees de cloture, toutes positives en somme quotidienne (artefact de la fenetre du releve, a ne pas generaliser); exposition maximale simultanee 11 positions; aucune liquidation forcee observee; marge reelle non calculable (parametres broker inconnus, B3).

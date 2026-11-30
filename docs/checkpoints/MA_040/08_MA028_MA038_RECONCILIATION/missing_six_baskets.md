@@ -1,0 +1,1 @@
+Reconciliation deja close en MA-039 et reverifiee ici par reference: 4 045 = 3 854 profits + 185 stops + 6 ouverts/censures identifies individuellement (13 avr., 4 mai, 28 mai, 19 juin, 7 sept., 15 sept.; latent -2,04 USD non realise). Voir MA_039/03_MISSING_SIX_BASKETS_REGISTER.csv et FINANCIAL_REGISTER_REF_C.csv (4 045 lignes controlees par ma040_tests).

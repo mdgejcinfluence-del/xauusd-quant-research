@@ -1,0 +1,4 @@
+hypothese,usage,sensibilite
+FX 600 FCFA/USD,scenarios MA-038/039/040,sans effet sur les signes
+lot unitaire 0,01 par position,metriques USD MA-039/040,echelle seulement
+heure serveur = UTC+3 en octobre,trajectoire T4,alignee par les prix au centime
