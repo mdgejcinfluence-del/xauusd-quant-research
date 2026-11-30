@@ -1,0 +1,37 @@
+{
+ "famille": "C4",
+ "config": {
+  "tp": 0.8,
+  "sl": 3.0,
+  "timeout_min": 15,
+  "expectancy": -0.33,
+  "profit_factor": 0.672,
+  "trades": 2147
+ },
+ "validation": {
+  "slippage_0.0": {
+   "trades": 1961,
+   "net_usd": -713.73,
+   "profit_factor": 0.653,
+   "expectancy": -0.364,
+   "win_rate_pct": 67.1,
+   "concentration_jour_max_pct": -0.7
+  },
+  "slippage_0.05": {
+   "trades": 1961,
+   "net_usd": -943.56,
+   "profit_factor": 0.569,
+   "expectancy": -0.481,
+   "win_rate_pct": 65.5,
+   "concentration_jour_max_pct": -1.8
+  },
+  "slippage_0.1": {
+   "trades": 1961,
+   "net_usd": -1151.0,
+   "profit_factor": 0.5,
+   "expectancy": -0.587,
+   "win_rate_pct": 64.3,
+   "concentration_jour_max_pct": -2.2
+  }
+ }
+}

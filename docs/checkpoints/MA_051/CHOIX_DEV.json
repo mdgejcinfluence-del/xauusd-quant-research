@@ -1,0 +1,34 @@
+{
+ "C1": {
+  "tp": 1.2,
+  "sl": 3.0,
+  "timeout_min": 5,
+  "expectancy": -0.391,
+  "profit_factor": 0.644,
+  "trades": 1320
+ },
+ "C2": {
+  "tp": 0.8,
+  "sl": 3.0,
+  "timeout_min": 5,
+  "expectancy": -0.388,
+  "profit_factor": 0.595,
+  "trades": 1256
+ },
+ "C3": {
+  "tp": 1.2,
+  "sl": 3.0,
+  "timeout_min": 15,
+  "expectancy": -0.405,
+  "profit_factor": 0.674,
+  "trades": 4041
+ },
+ "C4": {
+  "tp": 0.8,
+  "sl": 3.0,
+  "timeout_min": 15,
+  "expectancy": -0.33,
+  "profit_factor": 0.672,
+  "trades": 2147
+ }
+}

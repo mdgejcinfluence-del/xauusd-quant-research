@@ -1,0 +1,5 @@
+famille,description,statut
+C1,"breakout 15 min buffer 0,25 + acceptation 5 s",candidat
+C2,"pullback continuation apres breakout (<=120 s, tol/reprise 0,25)",candidat
+C3,"cloture M1 extreme + continuation 0,10 dans 10 s",candidat
+C4,"range 5 min >= q70 dev + momentum 30 s >= 0,5 USD",candidat

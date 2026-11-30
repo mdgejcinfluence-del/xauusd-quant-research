@@ -1,0 +1,5 @@
+famille,tp,sl,timeout_min,expectancy,profit_factor,trades,valid_PF,valid_expectancy,valid_trades,valid_concentration_pct,passe
+C1,1.2,3.0,5,-0.391,0.644,1320,0.651,-0.402,1052,0.4,False
+C2,0.8,3.0,5,-0.388,0.595,1256,0.773,-0.196,1018,3.1,False
+C3,1.2,3.0,15,-0.405,0.674,4041,0.648,-0.461,4156,-0.8,False
+C4,0.8,3.0,15,-0.33,0.672,2147,0.653,-0.364,1961,-0.7,False
