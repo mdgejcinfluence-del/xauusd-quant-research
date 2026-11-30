@@ -1,1 +1,1 @@
-run ere_ma048b seq640
+run ere_ma048b seq640 v2

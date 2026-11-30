@@ -1,7 +1,7 @@
 name: MA-048B analyse tick et moteur (seq640)
 on:
   push:
-    paths: ['import_trigger/ere_ma048a.txt']
+    paths: ['import_trigger/ere_ma048b.txt']
   workflow_dispatch:
 permissions: { contents: write }
 jobs:
