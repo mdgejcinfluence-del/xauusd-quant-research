@@ -1,0 +1,36 @@
+parquets: 48
+=== ma050_build_signal_events
+grille 1s: 3877002
+{'S3': 13992, 'S1': 3198, 'S2': 3198}
+
+
+=== ma050_search_signal_candidates
+S1 choix dev: {'tp': 0.8, 'sl': 1.2, 'timeout_min': 5, 'expectancy': -0.867, 'profit_factor': 0.193, 'trades': 1800} | VALIDATION: PF 0.211 exp -0.844 trades 1398 concentration% -5.3
+S2 choix dev: {'tp': 0.8, 'sl': 1.2, 'timeout_min': 15, 'expectancy': -0.835, 'profit_factor': 0.211, 'trades': 1263} | VALIDATION: PF 0.191 exp -0.877 trades 1017 concentration% -6.7
+S3 choix dev: {'tp': 0.8, 'sl': 3.5, 'timeout_min': 5, 'expectancy': -0.245, 'profit_factor': 0.716, 'trades': 7873} | VALIDATION: PF 0.678 exp -0.313 trades 6119 concentration% -0.4
+
+
+=== ma050_backtest_signal_only
+  famille   tp   sl  timeout_min  expectancy  profit_factor  trades  valid_PF  valid_expectancy  valid_trades  valid_concentration_pct  passe_couche_B
+0      S1  0.8  1.2            5      -0.867          0.193    1800     0.211            -0.844          1398                     -5.3           False
+1      S2  0.8  1.2           15      -0.835          0.211    1263     0.191            -0.877          1017                     -6.7           False
+2      S3  0.8  3.5            5      -0.245          0.716    7873     0.678            -0.313          6119                     -0.4           False
+
+
+=== ma050_backtest_inventory_engine
+Couche B non executee: aucun signal retenu
+
+
+=== ma050_stress_costs
+{'slippage_0.0': {'trades': 6119, 'net_usd': -1912.52, 'profit_factor': 0.678, 'expectancy': -0.313, 'win_rate_pct': 66.9, 'concentration_jour_max_pct': -0.4}, 'slippage_0.05': {'trades': 6119, 'net_usd': -2530.19, 'profit_factor': 0.597, 'expectancy': -0.413, 'win_rate_pct': 65.2, 'concentration_jour_max_pct': -0.9}, 'slippage_0.1': {'trades': 6119, 'net_usd': -3110.67, 'profit_factor': 0.527, 'expectancy': -0.508, 'win_rate_pct': 64.0, 'concentration_jour_max_pct': -1.4}}
+
+
+=== ma050_capital_simulation
+capital sim documentee
+
+
+=== ma050_proxy_long_horizon
+rapport proxy ecrit
+
+
+MA-050 PHASE TERMINEE

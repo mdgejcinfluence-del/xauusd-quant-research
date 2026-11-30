@@ -1,0 +1,4 @@
+famille,description,statut
+S1,"excursion+rejet tick: rebond/drop 0,8 USD depuis extreme 5 min, |z M1|>=1, spread<=0,45, cooldown 15 min",candidat
+S2,S1 + filtre regime range15 (quantiles dev 20-90%),candidat
+S3,"cloture M1 extreme (close location <=0,15 ou >=0,85) + entree seconde 5 minute suivante",candidat

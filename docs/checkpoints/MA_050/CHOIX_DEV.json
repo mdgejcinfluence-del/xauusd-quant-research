@@ -1,0 +1,26 @@
+{
+ "S1": {
+  "tp": 0.8,
+  "sl": 1.2,
+  "timeout_min": 5,
+  "expectancy": -0.867,
+  "profit_factor": 0.193,
+  "trades": 1800
+ },
+ "S2": {
+  "tp": 0.8,
+  "sl": 1.2,
+  "timeout_min": 15,
+  "expectancy": -0.835,
+  "profit_factor": 0.211,
+  "trades": 1263
+ },
+ "S3": {
+  "tp": 0.8,
+  "sl": 3.5,
+  "timeout_min": 5,
+  "expectancy": -0.245,
+  "profit_factor": 0.716,
+  "trades": 7873
+ }
+}

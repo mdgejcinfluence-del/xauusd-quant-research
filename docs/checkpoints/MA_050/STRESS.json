@@ -1,0 +1,37 @@
+{
+ "famille": "S3",
+ "config": {
+  "tp": 0.8,
+  "sl": 3.5,
+  "timeout_min": 5,
+  "expectancy": -0.245,
+  "profit_factor": 0.716,
+  "trades": 7873
+ },
+ "validation": {
+  "slippage_0.0": {
+   "trades": 6119,
+   "net_usd": -1912.52,
+   "profit_factor": 0.678,
+   "expectancy": -0.313,
+   "win_rate_pct": 66.9,
+   "concentration_jour_max_pct": -0.4
+  },
+  "slippage_0.05": {
+   "trades": 6119,
+   "net_usd": -2530.19,
+   "profit_factor": 0.597,
+   "expectancy": -0.413,
+   "win_rate_pct": 65.2,
+   "concentration_jour_max_pct": -0.9
+  },
+  "slippage_0.1": {
+   "trades": 6119,
+   "net_usd": -3110.67,
+   "profit_factor": 0.527,
+   "expectancy": -0.508,
+   "win_rate_pct": 64.0,
+   "concentration_jour_max_pct": -1.4
+  }
+ }
+}

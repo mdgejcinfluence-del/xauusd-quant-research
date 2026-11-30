@@ -1,0 +1,2 @@
+# Proxy long horizon Dukascopy (MA-050)
+Non execute: le test proxy n'a de sens que si le signal passe la validation HFM tick (voir SIGNAL_VERDICT.csv). Dukascopy n'est pas HFM: proxy only, not proof of HFM performance. Si la Couche A echoue, backtester le signal sur 2010-2019 reviendrait a chercher un regime ou il marche — exactement la sur-optimisation interdite par le protocole.

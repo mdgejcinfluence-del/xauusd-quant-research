@@ -1,0 +1,15 @@
+{
+ "base": "esperance de validation du signal seul (SIGNAL_VERDICT.csv)",
+ "capital_simule_usd": [
+  1000,
+  5000,
+  10000,
+  20000
+ ],
+ "esperance_validation_par_trade_usd_lot001": [
+  -0.844,
+  -0.877,
+  -0.313
+ ],
+ "note": "si esperance <= 0, tout capital decroit en esperance; aucun pourcentage de croissance n est simule"
+}
