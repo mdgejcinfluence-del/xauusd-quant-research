@@ -1,0 +1,2 @@
+# MA-044 — Signal initial iroharo
+MA-043 gele et non modifie. Labels: real_initial_entries.csv (188 premieres entrees). Audit sur proxy Dukascopy (jours collectes MA-036/037): 41 entrees testables. Conclusion: candidat trigger v1 (retournement) NON CONFIRME — voir ma044_final_report.md.

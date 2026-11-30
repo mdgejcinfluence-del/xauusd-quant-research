@@ -7686,6 +7686,27 @@
     "resultats": "Mode A: 188 paniers reels reconstruits sans fusion de flux, 374/374 positions assignees, 4 exceptions documentees; espacements medians 3,06 USD (BUY) / 3,02 (SELL) et 5,04 min, taille max 10; edges de sortie medians par profondeur 1,64 / 1,44 / 0,32 USD: la structure d objectifs de la mission est deduite des donnees. Moteur Inventory DCA implemente (config versionnee, signal initial ESTIME declare, protections experimentales, logs de decisions, no-live), tests 9/9. Mode B limite par les donnees: corpus jusqu au 30 sept. 2026, statement a partir du 30 sept. (recouvrement 1 journee): simulation septembre 677 paniers, structure proche de la reelle (taille moyenne 2,06 vs 1,99), esperance normalisee negative -1,02 USD/unite de lot; trailing inutile desactive; 1 entree simulee a 15 min de la premiere sequence reelle du 30 sept. Ecart de cotation proxy vs HFM: median 0,97 USD, p90 2,44: les ticks HFM exacts sont necessaires pour une reproduction fine. Aucune rentabilite annoncee; MA-042 conserve et non contredit."
    },
    "entry_hash": "a7d1bae7e8e93aaae63fd058cc5df1d20a03a64d5a53b7b3580e430d744245f9"
+  },
+  {
+   "seq": 627,
+   "prev_hash": "a7d1bae7e8e93aaae63fd058cc5df1d20a03a64d5a53b7b3580e430d744245f9",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-044-IROHARO-INITIAL-TRIGGER",
+    "objet": "Identifier le filtre de premiere entree d iroharo uniquement. MA-043 gele (grille, targets, moteur intacts); REF-C, MA-037 a MA-043 non modifies. Branche de session Arena = branche dediee imposee par la plateforme.",
+    "protocole": "Labels = premiere position des 188 paniers reels MA-043. Features calculees sur barres M1 Dukascopy (proxy declare, decalage serveur UTC+3 jusqu au 25 oct. puis UTC+2) uniquement pour les entrees dont la journee est collectee (MA-036/037); octobre-novembre sans ticks = structure seule. Candidats negatifs: signaux initiaux du moteur MA-043 rejoue sur ces memes journees sans premiere entree reelle a +-15 min dans le meme sens. Filtres simples predefinis (session, z-score, deviation, impulsion/ralentissement, volatilite, spread, par flux T), metriques imposees: recall, reduction de faux positifs, side match, erreur temporelle mediane, ratio de paniers. Aucune optimisation du P/L. Conclusion A (trigger v1 parametre) seulement si un filtre reduit fortement les faux positifs en conservant l essentiel du recall sur les entrees testables; sinon conclusion B (ticks HFM requis)."
+   },
+   "entry_hash": "183b83ae0ecbd1bd097744723149511c531eeaa1e9f2be71d1144878205d731e"
+  },
+  {
+   "seq": 628,
+   "prev_hash": "183b83ae0ecbd1bd097744723149511c531eeaa1e9f2be71d1144878205d731e",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-044-IROHARO-INITIAL-TRIGGER",
+    "resultats": "41 premieres entrees testables (proxy Dukascopy, jours partiels). Profil reel: sur-extension vs EMA20 (z median +-1,5) avec retournement 3m deja dans le sens du trade dans 73,2% des cas — inverse du trigger MA-043 (impulsion continue). Filtres sur le trigger de base (session, z severe, deviation, spread, volatilite): reduction des faux positifs proportionnelle au recall, aucun pouvoir discriminant; ralentissement: recall 0,024. Trigger candidat RETOURNEMENT (meme sur-extension + ret3 dans le sens du trade, cooldown 30 min): 119 signaux contre 247, recall 0,610 contre 0,683, faux positifs -55% (99 contre 220), erreur temporelle mediane 120s contre 480s. Produit iroharo_initial_trigger_v1.yaml comme CANDIDAT ESTIME NON CONFIRME; confirmation impossible sans ticks HFM sept-nov 2026 ou prospective figee. MA-043 gele intact."
+   },
+   "entry_hash": "8f3e3abf3a0a9d777a3d190642c7a56bda9d657f791eb7a5df51f555bcf24b07"
   }
  ]
 }

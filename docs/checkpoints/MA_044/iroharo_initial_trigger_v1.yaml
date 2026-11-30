@@ -1,0 +1,17 @@
+# iroharo_initial_trigger_v1 — CANDIDAT MA-044 (seq627), NON CONFIRME
+# A utiliser uniquement en recherche/prospective; ne modifie pas MA-043.
+version: 1
+statut_global: ESTIME / NON CONFIRME (41 premieres entrees testables, proxy Dukascopy)
+base: sur-extension contre EMA20 + retournement 3m deja engage
+session_server: "04:00-20:00"        # OBSERVE/ESTIME (aucun gain mesure du 05-19)
+zscore_20m_seuil: 1.6                # repris de MA-043 (ESTIME)
+deviation_ema20_min_usd: 2.5         # repris de MA-043 (ESTIME)
+retournement_3m: "return_3m dans le sens du trade (>0 achat, <0 vente)"  # DEDUIT: 73% des entrees reelles testables
+spread_max_usd: 1.0                  # ESTIME
+cooldown_min_par_sens: 30            # ESTIME (anti-rafale)
+filtres_rejetes: [zscore_plus_severe, deviation_4usd, spread_bas, vol60_basse, ralentissement]
+performance_mesuree_proxy:
+  real_entry_recall: 0.610
+  faux_positifs_vs_base_ma043: "-55%"
+  median_time_error_s: 120
+validation_requise: "ticks HFM XAUUSDc sept-nov 2026 ou prospective preenregistree; aucune qualification a ce stade"
