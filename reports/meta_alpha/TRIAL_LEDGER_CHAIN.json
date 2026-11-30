@@ -7799,6 +7799,16 @@
     "resultats": "Test ffill definitivement PASS: 2 lignes valides apres ffill separe sur l echantillon synthetique, bid<=ask partout, spread final 0,30 USD. Les deux echecs precedents venaient de l echantillon de test fabrique (colonne decalee, puis comparaison sur ligne sans Ask connu), jamais du script de normalisation. Pret a executer des reception du fichier tick en morceaux <= 100 Mio."
    },
    "entry_hash": "a362e8b4dbac84bbe3c95501fd737b3d568bd52d1124853bd9faac87904919d9"
+  },
+  {
+   "seq": 638,
+   "prev_hash": "a362e8b4dbac84bbe3c95501fd737b3d568bd52d1124853bd9faac87904919d9",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-048B-KAGGLE-STAGING",
+    "objet": "Staging Kaggle pour MA-048: notebook Kaggle avec Internet telecharge le fichier Drive public (ID 161w3z9fN1FY4qwmfqNjcF4ICofLaH_6x, 950 768 533 octets, MD5 55e3293f69f400e4ec48bb95623ba4bc), valide taille/lignes/timestamps, parse Bid/Ask nullable, trie, forward-fill separe, spread/mid apres ffill seulement, conversion Parquet compresse par jour, puis dataset Kaggle prive reutilisable par la CI pour les etapes B a H de MA-048. Orchestration via GitHub Actions (secrets Kaggle existants), aucun transit du fichier par le sandbox ni la conversation."
+   },
+   "entry_hash": "1136db5b83cd80a1d4c65c22062285435911f1b4782dca06c136c2abd2112c77"
   }
  ]
 }
