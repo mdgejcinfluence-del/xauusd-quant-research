@@ -32,8 +32,8 @@ def main():
     T = pd.read_csv('docs/checkpoints/MA_040/02_HFM_RECONSTRUCTION/trade_ledger.csv', parse_dates=['open_time', 'close_time'])
     evts = []
     for _, r in T.iterrows():
-        evts.append((r.open_time, 'ask' if r.side == 'buy' else 'bid', r.open_price, r.ticket if 'ticket' in r else None, 'open', r.side))
-        evts.append((r.close_time, 'bid' if r.side == 'buy' else 'ask', r.close_price, r.ticket if 'ticket' in r else None, 'close', r.side))
+        evts.append((r.open_time, 'ask' if r.type == 'buy' else 'bid', r.open_price, r.ticket if 'ticket' in r else None, 'open', r.type))
+        evts.append((r.close_time, 'bid' if r.type == 'buy' else 'ask', r.close_price, r.ticket if 'ticket' in r else None, 'close', r.type))
     # offsets: taux de correspondance a +-2s et 0,05 USD
     taux = {}
     for off in range(-3, 4):
