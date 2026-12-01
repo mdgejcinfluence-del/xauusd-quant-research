@@ -1,0 +1,2 @@
+# Features de detection
+17 features point-in-time par candidat (retours 5-60 s, bounce/drop 5 min, ranges 5/15 min, distance EMA20, spread, volatilite 15 min, heure, seconde, versions orientees dans le sens du candidat), calculees sur grille HFM 1 s par rolling/shift strictement passes. Jeu complet: entry_detection_training_set.csv (24 897 candidats; zone ambigue +-180 s exclue de l'entrainement, 168 candidats). Deux incidents d'unite temporelle pandas 3 (us contre ns) ont fausse un premier run — corriges, traces au PHASE_LOG.

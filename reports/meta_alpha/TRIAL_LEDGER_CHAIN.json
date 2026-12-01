@@ -8019,6 +8019,16 @@
     "objet": "Audit prealable: MA-058 a injecte UNIQUEMENT la premiere entree de chaque panier (open_first, side); les ajouts etaient generes par le moteur fige, jamais les renforcements du trader — R1=R2=R3 par construction, a consolider chiffres a l appui. Detection: univers controle (S1, C1, S3, burst) sur ticks HFM sept-nov 2026; positif = meme cote a +-60 s d un seed trader (188), zone ambigue +-180 s exclue; features point-in-time grille 1 s; modeles interpretes (logistique, arbre<=3); double cible imitation ET outcome moteur (replay M1 isole par candidat); split train sept-oct / test novembre (non vierge, documente); economie sur outcomes des selectionnes contre random meme frequence et replay force MA-058; slippage 0,05. Sandbox reinitialise au demarrage: restauration origin (MA-058 seq657), aucune perte; un pre-enregistrement ecrit par erreur sur l arbre perime a ete ecrase par la restauration et refait ici."
    },
    "entry_hash": "52ff107fde927bff986215a2c401f1641072a48d9ad5acf9923c41e6124f8394"
+  },
+  {
+   "seq": 660,
+   "prev_hash": "52ff107fde927bff986215a2c401f1641072a48d9ad5acf9923c41e6124f8394",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-059-ENTRY-DETECTION",
+    "resultats": "Audit: MA-058 etait deja seed-only (R1=R2=R3, +1,522/unite) — Cas D exclu. Detection: univers 24 897 candidats (S1/C1/C2/S3/BURST) mais couverture des 188 seeds seulement 31,4% (129 manques, 116 du flux T3); imitation logistique AUC 0,68, precision 0,5% (~2x base). Outcome moteur: 99% de candidats positifs en par-unite = artefact de normalisation (en PnL total MA-054: +0,0016/candidat, zero); selecteur outcome x imitation: hard stops 0,43% vs 0,82%, expectancy totale +0,0150 vs +0,0003 sur test (novembre lu) — signal partiel, pas un detecteur. CONCLUSION Cas B partiel (imitation Cas C). Tests 7/7. Incidents: unites pandas 3 us/ns corrigees, git add MA_059 corrige."
+   },
+   "entry_hash": "e6337379ffbcfb8d1b050423baa6914fcde99cf8969d36c77bf6f3ee947d77bb"
   }
  ]
 }

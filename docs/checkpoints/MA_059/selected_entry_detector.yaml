@@ -1,0 +1,5 @@
+# MA-059 — aucun detecteur selectionne comme valide
+statut: not_selected_partial_outcome_signal_only
+imitation_trader: "rejetee: couverture des seeds 31,4% (objectif 90%), AUC 0,68, precision ~2x le taux de base"
+outcome_selector: "signal partiel conserve pour archive: intersection imitation x outcome, expectancy totale +0,0150/candidat sur test, hard stops 0,43% — insuffisant et non prospectif (novembre deja lu)"
+no_live_trading: true

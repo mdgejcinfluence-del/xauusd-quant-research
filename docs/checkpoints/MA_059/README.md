@@ -1,0 +1,2 @@
+# MA-059 — Detection des entrees: Cas B (partiel) tirant vers C pour l'imitation
+Le seed-only suffit (audit MA-058), mais l'univers de candidats ne couvre que 31% des entrees trader et l'imitation est faible (AUC 0,68); le selecteur par outcome moteur montre un signal partiel qui ne vaut pas detecteur. Aucun trading reel.

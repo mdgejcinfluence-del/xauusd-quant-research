@@ -1,0 +1,2 @@
+# Backtest des entrees detectees
+Voir engine_outcome_selection_report.md et detected_entries_economics.csv. Aucune selection n'atteint les criteres de passage (couverture, validation vierge, valeur absolue); le backtest economique complet (detecteur -> moteur -> couts) donne, pour la meilleure intersection: +0,0150 USD/candidat en convention totale, stress slippage 0,05 deja inclus dans la lecture par unite (+1,54). Presente comme piste, pas comme strategie.
