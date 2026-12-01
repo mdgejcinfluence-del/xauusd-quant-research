@@ -1,0 +1,35 @@
+{
+ "mission": "MA-068",
+ "objet": "Reconstruction 2026 multi-source + evaluation moteurs a couts calibres HFM. Serie nommee XAUUSD_2026_HFM_COST_CALIBRATED = historique externe 2026 avec modele de couts calibre sur HFM. JAMAIS presentee comme historique HFM reel ni preuve de rentabilite.",
+ "perimetre": "2026-01-01 a 2026-12-01 UTC, donnees reelles uniquement; decembre suppose indisponible; aucun tick 2023-2025 ni 2010-2019; aucune interpolation",
+ "sources": {
+  "externe": "Dukascopy datafeed XAUUSD (ci_tools/edge02_dukascopy.py, .bi5 horaires, bid/ask, UTC)",
+  "hfm": "dataset Kaggle ma048-hfm-ticks-v2 (parquets MA-048, 2026-09-24 a 11-30) + artefacts MA-045/059 du depot"
+ },
+ "politiques_gelees": {
+  "spec_MA064_P0_P3": "e1c7549ed9c9bc48fb564b37a60e0882669b9a24b7c55c84a110bbf38c174f3f",
+  "spec_MA065_A4": "1582d9729af9821472838af0e720500d18aec4745a08b7a3a8b85665a1c90d5d",
+  "spec_MA066_A5_A6": "170dd6ed4bb5d7dfe21e40a8ad371e1fa4046b34987e92ce8e570c182e96b570",
+  "protocole_MA067": "5434d8e756fb60694dbe47e3927dde42da4c160f937cfb46fd4c49cf1a15a7ca",
+  "moteur_MA066": "c2afe615d2359d3bdb3393f3c7f9c1f13543ccaabb24942924fa48d418cd3ea2",
+  "moteur_MA065": "f12819f3175c2db7f2341a95b1c928ad04f1de3a5bed5496f998ad8a2514b285",
+  "comparees": "P1, A4, A5, A6 (parametres geles, aucune recalibration sur la serie reconstruite)"
+ },
+ "reconstruction_R1": "mid externe (bid+ask Dukascopy)/2; bid/ask synthetiques = mid -/+ spread_HFM(h)/2, spread_HFM = mediane HFM par heure du jour mesuree sur les parquets HFM reels (sept-nov 2026); scenarios: central=mediane, prudent=p75, defavorable=p95. Le spread propre Dukascopy n'est PAS ajoute (pas de double comptage): seul le mid externe est conserve.",
+ "candidats": "memes familles que l'univers MA-059 (S1, S3, C1, C2, BURST) recalculees sur la grille externe avec les memes formules (zscore M1 EMA20/sigma60 inclus), memes features point-in-time MA-059; score qualite = modele MA-063/066 entraine sur dev HFM (octobre, anterieur), seuils et terciles figes de ce dev; modes friction = table MA-066 (haute 0,0122 MODE1, moyenne 0,0057 MODE2)",
+ "couts": "spread paye via bid/ask reconstruits; slippage additionnel scenarios 0/0,005/0,01/0,02/0,05 USD/position ponderee (post-hoc); COMMISSION_UNKNOWN et SWAP_UNKNOWN declares, jamais inventes; PnL 'net simule' = apres spread reconstruit + slippage de scenario, hors commissions/swaps inconnus",
+ "segments": [
+  "2026-01/02",
+  "2026-03/04",
+  "2026-05/06",
+  "2026-07/08",
+  "2026-09 (chevauchement+mois HFM partiel)",
+  "oct-nov HFM reel deja evalue en MA-066 (reference citee, non rejouee)"
+ ],
+ "conclusions_possibles": "Cas A robustesse historique confirmee / B partielle / C avantage non confirme / D reconstruction insuffisante — D ne peut jamais etre transforme en A",
+ "interdits": [
+  "modifier protocoles MA-064/MA-067 ou politiques gelees",
+  "selectionner le scenario le plus favorable",
+  "trading reel"
+ ]
+}

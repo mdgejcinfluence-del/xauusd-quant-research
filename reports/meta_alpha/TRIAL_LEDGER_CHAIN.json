@@ -8213,6 +8213,18 @@
     "etat": "VALIDATION NON EXECUTEE: 0 fichier scelle, garde-fou ma067_prospective_runner.py refuse l execution, tests protocole 15/15"
    },
    "entry_hash": "3bf1650556e6049c20c5ba000384aff74764b399d962ca2fcd8d9b778c1d9cf8"
+  },
+  {
+   "seq": 678,
+   "prev_hash": "3bf1650556e6049c20c5ba000384aff74764b399d962ca2fcd8d9b778c1d9cf8",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-068-2026-MULTISOURCE-HFM-COST",
+    "manifeste": "docs/checkpoints/MA_068/FROZEN_POLICY_MANIFEST.json",
+    "perimetre": "2026 uniquement, Dukascopy externe + HFM reel sept-nov; reconstruction R1 mid externe + spread HFM median par heure (p75/p95 scenarios); candidats familles MA-059 recalculees, score et modes figes du dev HFM; politiques P1/A4/A5/A6 gelees; COMMISSION_UNKNOWN/SWAP_UNKNOWN",
+    "interdits": "protocoles MA-064/MA-067 intacts; aucun scenario favorable selectionne; pas de decembre suppose"
+   },
+   "entry_hash": "289e3775bbb98229cd2e4fbef7cae09c1cd06344a6fec376a0340405bd5b72aa"
   }
  ]
 }
