@@ -42,7 +42,9 @@ def main():
         for nom in ['A_reference', 'B_protege', 'C_laisse_courir', 'D_refus_faible', 'E_combinee', 'random_refus']:
             cfg = politique(nom, c.classe)
             if cfg is None: lignes.append({'politique': nom, 'pnl_total': 0.0, 'hard_stop': 0, 'refuse': 1}); continue
-            if nom == 'random_refus' and not c.refus_random: cfg = REF
+            if cfg == 'RANDOM':
+                if c.refus_random: lignes.append({'politique': nom, 'pnl_total': 0.0, 'hard_stop': 0, 'refuse': 1}); continue
+                cfg = REF
             r, _ = rejouer_p(bid, ask, tsec, temps, i, s, cfg)
             lignes.append({'politique': nom, 'pnl_total': r['pnl_usd_lot001'], 'hard_stop': int(r['motif'] == 'HARD_STOP'), 'refuse': 0})
     R = pd.DataFrame(lignes)
