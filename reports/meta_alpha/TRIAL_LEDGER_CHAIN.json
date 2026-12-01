@@ -8099,6 +8099,16 @@
     "objet": "Axe A: protocole de collecte prospective scellee implemente (collecteur, manifeste SHA-256 append-only); recherche Drive effectuee: aucun fichier prospectif trouve — collecte armee, zero donnee scellee a ce jour, rien d invente. Axe B: contexte volatilite en terciles, stabilite et dangerosite (hard stops) sans modifier les features MA-061. Axe C: calendrier limite aux decisions FOMC 2026 (calendrier officiel Fed publie a l avance; CPI/NFP marques non verifies et exclus plutot qu inventes), proximite des entrees sans causalite. Axe D: collecte Dukascopy USDJPY et XAGUSD (meme connecteur public que le corpus XAU, gratuit) sur la fenetre sept-nov 2026, features point-in-time. Axe E: comparaison 4 configurations en AUC dev/test + economie du selecteur inchangee (moteur MA-058 fige). Aucun achat, aucun trading."
    },
    "entry_hash": "d4c1259d881fa8abc156186531da5c6c54390c3b2cf3dbaed9e33bda5b35d9ac"
+  },
+  {
+   "seq": 668,
+   "prev_hash": "d4c1259d881fa8abc156186531da5c6c54390c3b2cf3dbaed9e33bda5b35d9ac",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-062-PROSPECTIVE-MACRO-INTERMARKET",
+    "resultats": "Axe A: collecte prospective armee (collecteur + manifeste append-only, recherche Drive negative), 0 fichier scelle — aucune donnee inventee. Axe B: volatilite elevee concentre les entrees trader (0,53/0,39% vs 0,11/0,04%) mais pire expectancy moteur et plus de hard stops: filtre de risque, pas declencheur. Axe C: calendrier limite aux 8 FOMC 2026 officiels (CPI/NFP exclus non verifies); 1 evenement dans la fenetre, apport AUC nul. Axe D: Dukascopy USDJPY 1,31M et XAGUSD 1,85M ticks collectes en CI (3h02); Axe E: XAU seul AUC test 0,445; +volatilite 0,711; +macro 0,443; +intermarche+vol 0,673 (degrade); combinaison 0,670. VERDICT Cas B (contexte) + Cas D (declenchement toujours absent). Tests 6/6, CI 46599198737 success."
+   },
+   "entry_hash": "196698aaecb785be4f4ae87d607f22943008116ae4529c287c2a7bb61afbc5ab"
   }
  ]
 }
