@@ -8109,6 +8109,16 @@
     "resultats": "Axe A: collecte prospective armee (collecteur + manifeste append-only, recherche Drive negative), 0 fichier scelle — aucune donnee inventee. Axe B: volatilite elevee concentre les entrees trader (0,53/0,39% vs 0,11/0,04%) mais pire expectancy moteur et plus de hard stops: filtre de risque, pas declencheur. Axe C: calendrier limite aux 8 FOMC 2026 officiels (CPI/NFP exclus non verifies); 1 evenement dans la fenetre, apport AUC nul. Axe D: Dukascopy USDJPY 1,31M et XAGUSD 1,85M ticks collectes en CI (3h02); Axe E: XAU seul AUC test 0,445; +volatilite 0,711; +macro 0,443; +intermarche+vol 0,673 (degrade); combinaison 0,670. VERDICT Cas B (contexte) + Cas D (declenchement toujours absent). Tests 6/6, CI 46599198737 success."
    },
    "entry_hash": "196698aaecb785be4f4ae87d607f22943008116ae4529c287c2a7bb61afbc5ab"
+  },
+  {
+   "seq": 669,
+   "prev_hash": "196698aaecb785be4f4ae87d607f22943008116ae4529c287c2a7bb61afbc5ab",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-063-ADAPTIVE-QUALITY-ENGINE",
+    "objet": "Perimetre borne predeclare: (A) audit des familles sur artefacts MA-059/060 en PnL TOTAL uniquement; (B/C/D) environnement pre-entree gagnants vs perdants sur les 24 897 candidats etiquetes (appariement par terciles de volatilite et profondeur d excursion), arbre <=3 et configurations par quantiles, stabilite dev/test; (E) score de qualite = modele outcome MA-059 reentraine a l identique sur dev, recommandations apprises sur dev; (F) politiques adaptatives predeployees: A reference figee, B qualite faible protegee (max 3, hard stop 20, age 6h), C qualite haute laisse courir (edges 2,4/2,0,0,8, hard stop 50), D refus des faibles, E combinaison — rejouees en CI sur les candidats test, refus comptes a zero, random meme taux; (G) T1-B-001: contrefactuels une dimension a la fois (hard stop 35/50/70/aucun, max 6, grille 4,5, age 12h) sur les 188 paniers. Aucune modification du moteur de reference; novembre jamais presente comme vierge."
+   },
+   "entry_hash": "95145795efb0864aea11e928c6fd6634539f31a428ef404700031ab1f8e899aa"
   }
  ]
 }
