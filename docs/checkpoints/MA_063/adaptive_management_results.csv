@@ -1,0 +1,7 @@
+politique,candidats,expectancy_totale,somme,hard_stop_pct,refus
+A_reference,11027,0.0003,3.5806,0.82,0
+B_protege,11027,-0.0009,-9.5168,3.14,0
+C_laisse_courir,11027,0.0036,39.3503,0.77,0
+D_refus_faible,11027,0.0048,53.4754,0.32,4936
+E_combinee,11027,0.0081,89.2451,0.27,4936
+random_refus,11027,-0.002,-22.2009,0.53,4939
