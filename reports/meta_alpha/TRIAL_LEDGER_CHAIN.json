@@ -8009,6 +8009,16 @@
     "resultats": "Experience A (replay aveugle, 188 paniers, alignement 372/374 a 0,03 USD median): a entrees TRADER_003 imposees, M1 inventaire fige capte +1,522 USD/unite (0,01 lot) contre +1,754 trader (86%), win 99,5% vs 96,3%, 1 hard stop; M0 sans gestion +0,116 seulement. Ecart: sorties trop tot (61 paniers) et unique catastrophe T1-B-001 (-35,13 vs +0,34 trader, tolerance de drawdown sans stop). Les 7 paniers perdants du trader deviennent gagnants sous M1. CONCLUSION Cas A borne: la gestion sait exploiter des entrees de qualite; la detection reste le maillon manquant (MA-048). Incident corrige: un premier compare signe inverse (course de deux runs CI) ecrase puis corrige et reverifie (trader +329,7). Tests 8/8."
    },
    "entry_hash": "a4945a245e31812ba269f8d63d63127b54f7acfcbad6d7a36329d4c0180deddf"
+  },
+  {
+   "seq": 659,
+   "prev_hash": "a4945a245e31812ba269f8d63d63127b54f7acfcbad6d7a36329d4c0180deddf",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-059-ENTRY-DETECTION",
+    "objet": "Audit prealable: MA-058 a injecte UNIQUEMENT la premiere entree de chaque panier (open_first, side); les ajouts etaient generes par le moteur fige, jamais les renforcements du trader — R1=R2=R3 par construction, a consolider chiffres a l appui. Detection: univers controle (S1, C1, S3, burst) sur ticks HFM sept-nov 2026; positif = meme cote a +-60 s d un seed trader (188), zone ambigue +-180 s exclue; features point-in-time grille 1 s; modeles interpretes (logistique, arbre<=3); double cible imitation ET outcome moteur (replay M1 isole par candidat); split train sept-oct / test novembre (non vierge, documente); economie sur outcomes des selectionnes contre random meme frequence et replay force MA-058; slippage 0,05. Sandbox reinitialise au demarrage: restauration origin (MA-058 seq657), aucune perte; un pre-enregistrement ecrit par erreur sur l arbre perime a ete ecrase par la restauration et refait ici."
+   },
+   "entry_hash": "52ff107fde927bff986215a2c401f1641072a48d9ad5acf9923c41e6124f8394"
   }
  ]
 }

@@ -1,0 +1,6 @@
+mode,definition,paniers,expectancy_par_unite,somme_par_unite,win_rate_pct
+R1_MA058_exact,premieres entrees de panier + ajouts moteur M1 (tel que publie),188,1.522,286.19,99.5
+R2_seed_only,identique a R1 par construction (audit): aucun renforcement trader injecte,188,1.522,286.19,99.5
+R3_seed_plus_politique_MA043,identique a R1: politique d ajout MA-043 deja active et journalisee (decision_log MA-058),188,1.522,286.19,99.5
+M0_sans_ajout (contraste),"seed seul, aucun ajout moteur: montre ce que les ajouts apportent",188,0.116,21.9,94.7
+TRADER_003 (reference descriptive),"sorties historiques, post-hoc uniquement",188,1.754,329.73,96.3
