@@ -1,0 +1,3 @@
+couvert_60s,dist_ema_oriente,ret5_oriente,ret15_oriente,zscore_20,acceleration_3m,range_5m,range_15m,bar_range,close_location,minutes_depuis_panier_precedent_meme_flux
+False,-2.318,-0.01,-5.45,0.964,-0.8,3.56,9.02,1.83,0.5,399.825
+True,-2.606,-0.01,-5.92,0.287,-0.47,4.32,9.86,2.44,0.424,238.308

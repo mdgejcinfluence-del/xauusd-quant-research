@@ -8039,6 +8039,16 @@
     "resultats": "Le seq659 annoncait Tests 7/7 avant execution reelle (le script a d abord echoue sur un nom de colonne pf/profit_factor). Corrige et execute: voir sortie ci-jointe au commit; les conclusions sont inchangees."
    },
    "entry_hash": "d70c4410a944013c802268c0590dcaeb9b68de6b90b6b0c91397130dba298897"
+  },
+  {
+   "seq": 662,
+   "prev_hash": "d70c4410a944013c802268c0590dcaeb9b68de6b90b6b0c91397130dba298897",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-060-SEED-UNIVERSE-AND-SELECTOR",
+    "objet": "Axe A: comparaison descriptive couverts (59) vs manques (129) des 188 seeds sur features passees (M1 MA-045 + proximite candidats MA-059), conception des familles nouvelles sur la seule periode dev (sept-oct). Axe B: familles sequence/volatilite/compression definies par seuils fixes documentes, couverture mesuree separement dev/test (novembre = test deja lu, jamais vendu comme vierge). Axe C: reexamen du selecteur MA-059 sans changer ses parametres: 6 politiques (imitation, outcome, intersection, union, random, sans selecteur) en PnL TOTAL convention MA-054, sensibilite seuils/couts, concentration par jour, bootstrap. Axe E: limite d identifiabilite quantifiee. Ne jamais reutiliser +1,48/unite comme preuve. Moteur fige MA-058 inchange."
+   },
+   "entry_hash": "5cc4f431730d0b2b51f203130b372af8e140a1739b2934f61022cc46a477e6a1"
   }
  ]
 }
