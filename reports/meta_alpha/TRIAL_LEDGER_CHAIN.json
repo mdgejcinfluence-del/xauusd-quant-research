@@ -8153,6 +8153,20 @@
     "resultats": "Spec figee hashee AVANT donnees (e1c7549e, seq671). Collecteur reverifie: 0 fichier scelle, question prospective OUVERTE, rien fabrique. Replay sequentiel portefeuille novembre (deja lu, secondaire): equivalence sequentiel=isole verifiee (P0 +3,58; P1 +89,25). Q1 OUI sur donnees lues: P1 +89,25 PF 1,81 DD -46, 5/5 semaines positives, max 36 paniers/266 positions simultanes. Q2 NON: P2 stop50 seul -21,17, DD -148, pire -5,47; 90 paniers excursion>35: -313 sous P2 contre -288 sous P0 — transfert de risque refute comme robustesse (contre-pied de T1-B-001). Q3 NON: P3 +66 < P1. Slippage 0,05 USD/position: toutes politiques tres negatives (P1 -487). Tests 8/8, CI 46643063626 success."
    },
    "entry_hash": "64d7c1d150c88d8de8a4c04279ea82cf8bc77b38d80d06cca7fa31b3856d1814"
+  },
+  {
+   "seq": 673,
+   "prev_hash": "64d7c1d150c88d8de8a4c04279ea82cf8bc77b38d80d06cca7fa31b3856d1814",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-065-ADAPTIVE-CAPITAL-ALLOCATION",
+    "spec": "docs/checkpoints/MA_065/FROZEN_ALLOCATION_SPEC.json",
+    "politiques": "P0/P1 gelees references; A0 fixe; A1 qualite w haute=2; A2 risque 1.5/1/0.5; A3 combinee plafonds 120/80; A4 +ajouts gagnants bornes (+1.5 USD, 600 s, max 2); A5 +profit capture breakeven",
+    "friction": "0/0.01/0.02/0.05 USD par position ponderee; rupture calculee",
+    "donnees": "novembre 2026 deja lu secondaire; prospectif decembre sous protocole MA-064 separe intact (0 fichier scelle)",
+    "interdits": "P1 non modifiee; aucun capital/marge invente; aucun trading reel"
+   },
+   "entry_hash": "979f8a8d808952bef1e922a277f945fee6655eadbeee79c09bb31a22580d988d"
   }
  ]
 }

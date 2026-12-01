@@ -1,0 +1,79 @@
+{
+ "mission": "MA-065",
+ "statut": "PREENREGISTRE avant execution; novembre 2026 deja lu (secondaire, jamais validation independante); prospectif decembre = protocole MA-064 separe et intact",
+ "references_gelees": {
+  "spec_MA064": "e1c7549ed9c9bc48fb564b37a60e0882669b9a24b7c55c84a110bbf38c174f3f",
+  "moteur_MA063": "4a9ac6cea5419a679b2d9730d27946f315c9773253e3f98edc3af67e6d568df2",
+  "politique_E_MA063": "5f2ddf46ac0e711e287081147ea0ed4fbbeaef4f147255053c7a5ece6e8b9ba3",
+  "P1": "E MA-063 exacte: faible refuse(0); moyenne REF(grid3,min300,max10,edges1.6/1.4/0.3,hard35,age24h); haute LAISSE_COURIR(edges2.4/2.0/0.8,hard50). P1 n'est ni modifiee ni remplacee pendant MA-065."
+ },
+ "unite": "1 position = lot 0,01 (convention MA-058/063/064); l'allocation est un multiplicateur borne w applique au panier; PnL panier = w x PnL unitaire rejoue; aucune taille reelle ni capital HFM invente",
+ "regime (Axe1, regles apprises sur dev uniquement)": {
+  "terciles_vol": "vol_15m, terciles calcules sur les candidats dev (<2026-11-01)",
+  "FAVORABLE": "classe qualite != faible ET tercile vol bas ou moyen",
+  "DEFAVORABLE": "classe faible OU tercile vol eleve",
+  "NEUTRE": "le reste (classe haute en vol elevee)",
+  "principe": "classe selon rendement net et risque observes sur dev (MA-062/063: vol elevee = expectancy negative et hard stops max), jamais selon l'apparence"
+ },
+ "confirmations (Axe2, mesurees pas imposees)": [
+  "C1 score qualite seul (=P1)",
+  "C2 + regime != DEFAVORABLE",
+  "C3 + spread <= mediane dev; contribution marginale dev et test; toute confirmation sans apport hors echantillon est documentee comme a supprimer"
+ ],
+ "politiques (Axe3/7, espace borne, aucun autre parametre teste)": {
+  "P0": "reference MA-058, w=1",
+  "P1": "politique E gelee, w=1",
+  "A0": "allocation fixe: P1 exacte, w=1 (=P1, controle d'implementation)",
+  "A1": "qualite: w(moyenne)=1, w(haute)=2",
+  "A2": "risque: w = 1,5 (vol basse) / 1 (moyenne) / 0,5 (elevee), quelle que soit la classe acceptee par P1",
+  "A3": "combinee: w = qualite(haute 2, moyenne 1) x risque(1,25/1/0,5), plafond w=2,5; plafond portefeuille 120 positions ponderees ouvertes (au-dela: entree refusee); reserve: classe moyenne refusee si >= 80 positions ponderees ouvertes",
+  "A4": "A3 + ajouts GAGNANTS (pyramidage, distinct des renforcements adverses de la grille P1 qui restent inchanges): si profit flottant par unite >= +1,5 USD et >= 600 s depuis le dernier ajout, +1 unite au poids w, max 2 ajouts gagnants par panier; chaque ajout evalue par comparaison A4-A3",
+  "A5": "A4 + profit capture: si l'excursion favorable maximale atteint l'edge de sortie du panier, le seuil adverse effectif devient 0 (breakeven sur prix moyen) au lieu du hard stop; sortie complete par ailleurs inchangee"
+ },
+ "friction (Axe6)": {
+  "definition": "Profit net = brut - spread (deja paye en bid/ask dans le moteur) - slippage additionnel par position ponderee ouverte",
+  "scenarios_usd_par_position": [
+   0,
+   0.01,
+   0.02,
+   0.05
+  ],
+  "sortie": "PnL net par politique et friction de rupture (PnL/positions ponderees); 0,05 = stress test MA-064, jamais contourne"
+ },
+ "risque (Axe9)": {
+  "capitaux_parametres_usd": [
+   500,
+   1000,
+   5000
+  ],
+  "note": "scenarios parametres explicitement, NON des capacites HFM; drawdown d'equity (realisee+flottante) rapporte a chaque capital; marge/levier non documentes = non modelises",
+  "mesures": [
+   "exposition max simultanee ponderee",
+   "par direction",
+   "DD max",
+   "pire panier pondere",
+   "pire suite de pertes"
+  ]
+ },
+ "metriques": [
+  "PnL net total par friction",
+  "esperance par candidat (refus=0)",
+  "PF panier",
+  "DD equity",
+  "rendement sur capital parametre",
+  "positions simultanees max",
+  "positions moyennes par panier",
+  "contribution des ajouts gagnants (A4-A3)",
+  "profit abandonne/perdu (MFE/MAE par panier)",
+  "BUY/SELL",
+  "stabilite hebdomadaire",
+  "part du profit des 10% meilleurs paniers"
+ ],
+ "interdits": [
+  "aucun reajustement sur novembre presente comme validation",
+  "aucune modification de P1/P0/spec MA-064",
+  "aucun capital, levier ou marge invente",
+  "aucun trading reel",
+  "pas de backtest 2010-2019"
+ ]
+}
