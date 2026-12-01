@@ -1,0 +1,9 @@
+groupe_features,periode,n,positifs,auc
+prix_structure,dev,13698,34,0.682
+prix_structure,test,11027,29,0.477
+volatilite_spread,dev,13698,34,0.77
+volatilite_spread,test,11027,29,0.763
+temps,dev,13698,34,0.628
+temps,test,11027,29,0.469
+tout,dev,13698,34,0.808
+tout,test,11027,29,0.68

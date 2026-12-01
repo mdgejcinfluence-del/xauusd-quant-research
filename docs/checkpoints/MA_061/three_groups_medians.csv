@@ -1,0 +1,4 @@
+groupe,dist_ema_oriente,ret5_oriente,ret15_oriente,zscore_20,range_5m,range_15m,bar_range,minutes_depuis_panier_precedent_meme_flux
+dense_ajoute,-3.305,-0.255,-6.6,1.032,4.21,11.45,2.03,147.0
+toujours_manque,-1.889,0.15,-4.31,0.964,3.3,8.08,1.65,720.867
+v2_couvert,-2.606,-0.01,-5.92,0.287,4.32,9.86,2.44,238.308

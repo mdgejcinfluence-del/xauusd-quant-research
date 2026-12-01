@@ -1,0 +1,7 @@
+rang,source,information_apportee,precision,cout,accessible,synchronisable,validation_independante,valeur_probable
+1,ticks HFM decembre 2026+ collectes prospectivement et scelles (protocole MA-053),memes cotations que la periode etudiee mais jamais regardees,ms,nul,oui,oui,oui,elevee: seule voie vers une validation propre du selecteur
+2,calendrier macro officiel 2026 horodate (BLS/Fed),fenetres evenements CPI/NFP/FOMC,minute,nul (public),oui,oui,oui,moyenne: teste l hypothese contexte sans achat
+3,DXY/USDJPY/SPX en M1 meme fournisseur que le corpus XAU (Dukascopy),contexte intermarket aligne,intraminute,nul (meme canal),oui,oui,oui,moyenne: ferme la question MA-056 proprement
+4,flux exact XAUUSDc du serveur HFM (export tick du broker),cotations du serveur reel plutot que proxy,ms,depend du broker,incertain,oui,non,moyenne: reduit l ecart de flux sans contenir les trades
+5,trades executes / profondeur (feed institutionnel),order flow et carnet reel,ms,payant,non sans autorisation distincte,oui,non,inconnue: potentiellement forte mais hors moyens et non autorisee
+6,logs ou parametres de l EA source,regle de declenchement elle-meme,exacte,non applicable,non (historique prive jamais demande),n/a,n/a,decisive mais explicitement hors perimetre
