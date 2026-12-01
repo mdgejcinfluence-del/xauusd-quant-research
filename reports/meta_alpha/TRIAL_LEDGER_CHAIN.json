@@ -8143,6 +8143,16 @@
     "interdits": "aucun reajustement sur decembre; aucun parametre reinterprete; aucun trading reel"
    },
    "entry_hash": "6cc05c3aec1dc425f09046911150f156f5795bfabd6586889907be1eeb000dd0"
+  },
+  {
+   "seq": 672,
+   "prev_hash": "6cc05c3aec1dc425f09046911150f156f5795bfabd6586889907be1eeb000dd0",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-064-PROSPECTIVE-VALIDATION",
+    "resultats": "Spec figee hashee AVANT donnees (e1c7549e, seq671). Collecteur reverifie: 0 fichier scelle, question prospective OUVERTE, rien fabrique. Replay sequentiel portefeuille novembre (deja lu, secondaire): equivalence sequentiel=isole verifiee (P0 +3,58; P1 +89,25). Q1 OUI sur donnees lues: P1 +89,25 PF 1,81 DD -46, 5/5 semaines positives, max 36 paniers/266 positions simultanes. Q2 NON: P2 stop50 seul -21,17, DD -148, pire -5,47; 90 paniers excursion>35: -313 sous P2 contre -288 sous P0 — transfert de risque refute comme robustesse (contre-pied de T1-B-001). Q3 NON: P3 +66 < P1. Slippage 0,05 USD/position: toutes politiques tres negatives (P1 -487). Tests 8/8, CI 46643063626 success."
+   },
+   "entry_hash": "64d7c1d150c88d8de8a4c04279ea82cf8bc77b38d80d06cca7fa31b3856d1814"
   }
  ]
 }
