@@ -8079,6 +8079,16 @@
     "resultats": "Diagnostic sans nouvelle famille: sources auditees (cotations HFM ms sans trades ni profondeur; copieur distinct du maitre; synchronisation bonne 0,03 USD — Cas C ecarte comme cause premiere). Groupes de seeds: 59 v2 / 44 DENSE / 85 toujours manques (les moins enfonces, delai median 721 min). Separabilite: volatilite/spread stable AUC 0,770 dev / 0,763 test; structure prix 0,68 -> 0,48; modele complet 0,81 -> 0,68 sur 34/29 positifs. VERDICT Cas B principal + Cas D pour l instant exact de declenchement (absent des prix passes). Priorites: collecte prospective scellee decembre (protocole MA-053), calendrier macro et intermarche gratuits alignes; order flow payant non autorise; logs EA jamais demandes. Tests 6/6."
    },
    "entry_hash": "0cebd562f610e1f6467aea131af959bcdf956c265e35897b91857f9443406c39"
+  },
+  {
+   "seq": 666,
+   "prev_hash": "0cebd562f610e1f6467aea131af959bcdf956c265e35897b91857f9443406c39",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "MA-061-IDENTIFIABILITY-DIAGNOSTIC",
+    "resultats": "Correction de format: les matrices CSV MA-061 contenaient des virgules non quotees (colonnes decalees); reecrites via csv.writer et tests relances a 6/6. Conclusions inchangees."
+   },
+   "entry_hash": "85a29cb2d52cadaeeccc3dee31df56669b65f8047f8392fcac9a9f0114ced4ea"
   }
  ]
 }

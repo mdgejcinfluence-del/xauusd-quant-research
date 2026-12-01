@@ -1,10 +1,10 @@
 information,statut,preuve,impact_sur_detection
-etat_prix_passe (excursion, ranges, retours),PRESENT discriminant insuffisant,"AUC groupes: volatilite/spread 0,77 stable dev/test; structure prix s'effondre 0,68->0,48",separe le contexte pas l'instant
-instant_exact_de_declenchement,ABSENT des prix passes,"imitation precision 0,5% (x2 hasard); 85 seeds sans candidat a +-60 s meme apres densification",c'est l'information centrale manquante
-rythme_de_cotation (updates/s),PRESENT approximatif,"MA-048: updates_60s calcule par panier (139-562)",proxy d'activite, pas un flux de transactions
-transactions_executees (trades, agresseur),ABSENT,"ticks HFM = cotations bid/ask exportees, aucun trade, aucun volume reel exploitable",order flow non reconstruisible proprement
-profondeur_de_marche (carnet),ABSENT,aucun champ de profondeur dans aucune source du depot,absorption/consommation non observables
-flux_source_et_regles_internes_EA,ABSENT et non demande,"flux T concurrents non identifies (MA-040/041); logs EA indisponibles",peut contenir la regle de declenchement
-sizing_du_compte_maitre,ABSENT par construction,"compte = suiveur en copie proportionnelle (MA-040); lots du copieur seulement",les volumes ne revelent pas la logique source
-contexte_macro_intermarket_horodate,ABSENT pour 2026,"MA-056: pack exogene journalier <= 2020; packs scelles non ouverts",non testable, valeur inconnue
-horodatage_des_entrees,PRECIS (seconde; ticks a la ms),"alignement median 0,03 USD sur grille 1 s (MA-058)",la synchronisation n'est pas le probleme principal
+etat_prix_passe (excursion ranges retours),PRESENT discriminant insuffisant,"AUC groupes: volatilite/spread 0,77 stable dev/test; structure prix 0,68 vers 0,48",separe le contexte pas l instant
+instant_exact_de_declenchement,ABSENT des prix passes,"imitation precision 0,5% (x2 hasard); 85 seeds sans candidat apres densification",information centrale manquante
+rythme_de_cotation (updates/s),PRESENT approximatif,MA-048: updates_60s par panier (139-562),proxy d activite pas un flux de transactions
+transactions_executees (trades agresseur),ABSENT,ticks HFM = cotations bid/ask; aucun trade ni volume reel,order flow non reconstruisible proprement
+profondeur_de_marche (carnet),ABSENT,aucun champ de profondeur dans les sources du depot,absorption et consommation non observables
+flux_source_et_regles_internes_EA,ABSENT et non demande,flux T concurrents non identifies (MA-040/041); logs EA indisponibles,peut contenir la regle de declenchement
+sizing_du_compte_maitre,ABSENT par construction,compte suiveur en copie proportionnelle (MA-040),les volumes ne revelent pas la logique source
+contexte_macro_intermarket_horodate,ABSENT pour 2026,MA-056: pack exogene journalier <= 2020; packs scelles non ouverts,non testable; valeur inconnue
+horodatage_des_entrees,PRECIS (seconde; ticks ms),"alignement median 0,03 USD sur grille 1 s (MA-058)",la synchronisation n est pas le probleme principal
