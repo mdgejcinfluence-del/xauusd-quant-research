@@ -1,0 +1,19 @@
+{
+ "mission": "MA-067",
+ "objet": "Manifeste du protocole prospectif A4/A5/A6 (enregistre, non execute)",
+ "fichiers": {
+  "docs/checkpoints/MA_067/PROSPECTIVE_PROTOCOL.md": "7423300b1ace51bff7e87c2f13a1064f420a5aba2bb0eaaa3b5e728d3d841966",
+  "docs/checkpoints/MA_067/FROZEN_PARAMETERS.json": "5434d8e756fb60694dbe47e3927dde42da4c160f937cfb46fd4c49cf1a15a7ca",
+  "ci_tools/ma067_prospective_runner.py": "2204bf03f75f81bb392c16533878a9f43b2abe2b396c50ed84f10cad8e4b7e78",
+  "ci_tools/ma067_tests.py": "4cc3da7bbb137fb10993a04f3947ab4c0ef683ac998eefd34194215a1094938e",
+  "docs/checkpoints/MA_066/FROZEN_COST_SPEC.json": "170dd6ed4bb5d7dfe21e40a8ad371e1fa4046b34987e92ce8e570c182e96b570",
+  "docs/checkpoints/MA_065/FROZEN_ALLOCATION_SPEC.json": "1582d9729af9821472838af0e720500d18aec4745a08b7a3a8b85665a1c90d5d",
+  "docs/checkpoints/MA_064/FROZEN_POLICY_SPEC.json": "e1c7549ed9c9bc48fb564b37a60e0882669b9a24b7c55c84a110bbf38c174f3f",
+  "ci_tools/ma066_cost_aware_allocation.py": "c2afe615d2359d3bdb3393f3c7f9c1f13543ccaabb24942924fa48d418cd3ea2",
+  "ci_tools/ma065_adaptive_allocation.py": "f12819f3175c2db7f2341a95b1c928ad04f1de3a5bed5496f998ad8a2514b285",
+  "ci_tools/ma062_prospective_collector.py": "2950602669f72159d6f3218f37df7800dbf33e37c69a01ee7334e1381bfe648a"
+ },
+ "donnees_scellees": 0,
+ "validation_executee": false,
+ "note": "Toute modification d un fichier liste invalide le protocole: re-verification obligatoire avant ouverture des donnees."
+}

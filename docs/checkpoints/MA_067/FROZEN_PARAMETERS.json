@@ -1,0 +1,77 @@
+{
+ "mission": "MA-067",
+ "objet": "Protocole prospectif INDEPENDANT pour A4/A5/A6 — ENREGISTRE, NON EXECUTE",
+ "separation": "Le protocole MA-064 (P0-P3, spec e1c7549e...) reste intact et distinct. Aucune donnee n'est ouverte pour ajuster quoi que ce soit apres ce scellement.",
+ "sources": {
+  "spec_MA064_P0_P3": [
+   "docs/checkpoints/MA_064/FROZEN_POLICY_SPEC.json",
+   "e1c7549ed9c9bc48fb564b37a60e0882669b9a24b7c55c84a110bbf38c174f3f"
+  ],
+  "spec_MA065_A4": [
+   "docs/checkpoints/MA_065/FROZEN_ALLOCATION_SPEC.json",
+   "1582d9729af9821472838af0e720500d18aec4745a08b7a3a8b85665a1c90d5d"
+  ],
+  "spec_MA066_A5_A6": [
+   "docs/checkpoints/MA_066/FROZEN_COST_SPEC.json",
+   "170dd6ed4bb5d7dfe21e40a8ad371e1fa4046b34987e92ce8e570c182e96b570"
+  ],
+  "moteur_MA065": [
+   "ci_tools/ma065_adaptive_allocation.py",
+   "f12819f3175c2db7f2341a95b1c928ad04f1de3a5bed5496f998ad8a2514b285"
+  ],
+  "moteur_MA066": [
+   "ci_tools/ma066_cost_aware_allocation.py",
+   "c2afe615d2359d3bdb3393f3c7f9c1f13543ccaabb24942924fa48d418cd3ea2"
+  ],
+  "moteur_MA063": [
+   "ci_tools/ma063_replay_engine.py",
+   "4a9ac6cea5419a679b2d9730d27946f315c9773253e3f98edc3af67e6d568df2"
+  ],
+  "politique_E_MA063": [
+   "ci_tools/ma063_adaptive_management.py",
+   "5f2ddf46ac0e711e287081147ea0ed4fbbeaef4f147255053c7a5ece6e8b9ba3"
+  ]
+ },
+ "politiques_gelees": {
+  "A4_reference_historique": "MA-065: w = min(2,5; qualite(haute 2, moyenne 1) x risque(1,25/1/0,5 selon tercile vol_15m dev)); plafonds entrees 120 (toutes) / 80 (moyenne); ajouts gagnants: fav >= +1,5 USD/unite, >= 600 s depuis dernier ajout, max 2/panier; mecanique panier = P1 (REF grille 3,0/min 300 s/max 10/edges 1,6-1,4-0,3/hard 35/age 24 h; haute: edges 2,4/2,0/0,8, hard 50); faible refusee. Reproduction historique obligatoire: +179,41 et 799 ajouts sur novembre (deja lu).",
+  "A5_candidate_allocation_selective": "MA-066: allocation A3 ci-dessus modulee par budget de friction pilote par la table DEV recalculee sur la periode d'apprentissage precedant les donnees scellees (jamais sur les donnees scellees): rupture_classe >= 0,01 MODE1 (normal); 0,005-0,01 MODE2 (w x 0,5, aucun ajout); < 0,005 MODE3 (refus compte zero). Aucun ajout gagnant.",
+  "A6_candidate_renforcement_conditionnel": "A5 + ajouts gagnants si: panier MODE1, fav >= +1,5, >= 600 s, max 2, spread courant (ask-bid de la barre) <= mediane dev des spreads. Renforcements adverses = uniquement la grille gelee P1, toujours comptes separement."
+ },
+ "question": "A5 et A6 conservent-elles leur avantage sur donnees reellement inedites, par selection economique, reduction des allocations insuffisamment remuneratrices (A5), renforcements gagnants conditionnels (A6) et efficacite du capital apres couts — en distinguant profit absolu et rendement net par unite de capital/position?",
+ "donnees_admissibles": {
+  "source": "exports tick HFM XAUUSDc posterieurs au 2026-11-30, scelles via ci_tools/ma062_prospective_collector.py (SHA-256/MD5 au manifeste, append-only, re-ingestion refusee)",
+  "minimum": ">= 4 semaines scellees ET >= 1000 candidats evalues, sinon verdict DONNEES INSUFFISANTES sans autre conclusion",
+  "apprentissage": "score qualite, terciles, medianes et table de friction recalcules UNIQUEMENT sur les donnees anterieures au scellement (dev historique fige), jamais sur les donnees scellees"
+ },
+ "comparaison": "A4, A5, A6 (references P1 egalement rejouee a titre de controle) sur exactement les memes opportunites scellees, memes executions bid/ask, replay sequentiel chronologique, etat de portefeuille independant par politique, refus comptes zero, denominateurs candidat/panier/position/capital jamais melanges, ajouts gagnants et renforcements adverses rapportes separement",
+ "friction_scenarios_usd_par_position": [
+  0,
+  0.005,
+  0.01,
+  0.02,
+  0.05
+ ],
+ "limites_connues": "commissions, swaps, marge et specification de contrat HFM non documentes (MA-061): couts estimes = minorants; aucun capital reel attribue; capitaux 500/1000/5000 USD rapportes comme scenarios parametres uniquement",
+ "criteres_retenue (tous requis)": [
+  "1. PnL net au scenario f=0,01 superieur a celui de A4 sur les memes donnees",
+  "2. friction de rupture >= celle de A4",
+  "3. pour A6: contribution nette des ajouts (A6 - A5) positive apres friction f=0,01",
+  "4. drawdown d'equity >= 1,5 x celui de A4 (pas plus de 50% pire)",
+  "5. stabilite: >= 60% de semaines positives et aucune semaine ne represente > 50% du PnL total positif",
+  "6. aucune politique n'est declaree RENTABLE si son PnL net a f=0,02 est negatif, quels que soient les autres criteres",
+  "7. reproduction des references historiques (P1 +89,25; A4 +179,41 sur novembre) re-verifiee avant l'ouverture des donnees scellees; tout ecart = arret du protocole"
+ ],
+ "procedure_execution_future": [
+  "1. ingestion scellee (collecteur MA-062) et verification du manifeste",
+  "2. re-verification des hashes du present protocole et des moteurs",
+  "3. garde-fou ci_tools/ma067_prospective_runner.py: refuse toute execution si manifeste vide ou hashes non conformes",
+  "4. un seul passage d'evaluation, aucun reajustement, resultats (y compris negatifs) au registre",
+  "5. verdict selon les criteres ci-dessus, sans exception post-hoc"
+ ],
+ "interdits": [
+  "aucune validation lancee pendant MA-067",
+  "aucune donnee fabriquee ou simulee comme prospective",
+  "aucune modification des parametres geles ni du protocole MA-064",
+  "aucun trading reel, aucun backtest 2010-2019"
+ ]
+}

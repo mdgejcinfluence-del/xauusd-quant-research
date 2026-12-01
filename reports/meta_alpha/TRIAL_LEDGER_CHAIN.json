@@ -8200,6 +8200,19 @@
     "resultats": "Spec figee seq675 (170dd6ed). References gelees reproduites exactement (P1 89,25; A4 179,41/799). Table dev: rupture haute 0,0122 MODE1, moyenne 0,0057 MODE2. Novembre (deja lu): A5 budget friction rupture 0,0140 (meilleure), PnL net f0,01 +44,70; A6 renforcements conditionnels 605 ajouts, +14,2 contre A5, net f0,005 +108,66 (meilleur); A7 capture partielle REFUTEE (278 captures, partiel -36,48, 146,87<A6) — 2e variante de capture negative apres breakeven MA-065. Courbe friction: f0,02 et f0,05 negatives pour TOUTES. Commissions/swaps/marge non identifiables: couts minorants. VERDICT: efficacite amelioree, rentabilite nette exploitable NON demontree; A5/A6 candidates prospectif separe, A4 gelee conservee. Tests 9/9, CI 46656692970 success."
    },
    "entry_hash": "eed40feba895916bba540870cff39170f240d09055a97d79d3834a92bbc3a469"
+  },
+  {
+   "seq": 677,
+   "prev_hash": "eed40feba895916bba540870cff39170f240d09055a97d79d3834a92bbc3a469",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-067-PROSPECTIVE-PROTOCOL-A4A5A6",
+    "protocole": "docs/checkpoints/MA_067/PROSPECTIVE_PROTOCOL.md; parametres geles sha256=5434d8e756fb60694dbe47e3927dde42da4c160f937cfb46fd4c49cf1a15a7ca; manifeste PROSPECTIVE_MANIFEST.json",
+    "politiques": "A4 reference MA-065 (1582d972), A5 budget friction et A6 renforcements conditionnels MA-066 (170dd6ed), gelees non modifiees; MA-064 P0-P3 intact et distinct",
+    "criteres": "7 criteres preenregistres dont rentable exige PnL net >0 a f=0,02; minimum 4 semaines et 1000 candidats scelles sinon donnees insuffisantes; arret si P1/A4 historiques non reproduites",
+    "etat": "VALIDATION NON EXECUTEE: 0 fichier scelle, garde-fou ma067_prospective_runner.py refuse l execution, tests protocole 15/15"
+   },
+   "entry_hash": "3bf1650556e6049c20c5ba000384aff74764b399d962ca2fcd8d9b778c1d9cf8"
   }
  ]
 }
