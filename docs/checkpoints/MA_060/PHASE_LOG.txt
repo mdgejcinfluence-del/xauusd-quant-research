@@ -1,0 +1,37 @@
+demarrage MA-060
+kaggle user: shalom5123
+parquets: 48
+=== ma050_build_signal_events
+grille 1s: 3877002
+{'S3': 13992, 'S1': 3198, 'S2': 3198}
+
+
+=== ma051_build_continuation_events
+grille 1s: 3877002
+{'C3': 8197, 'C4': 4108, 'C1': 2372, 'C2': 2274}
+
+
+=== ma059_build_candidate_entry_universe
+{'S3': 13992, 'S1': 3198, 'BURST': 3061, 'C1': 2372, 'C2': 2274} | total: 24897
+
+
+=== ma060_build_universe_v3
+candidats DENSE_EXCURSION: 4172 | par jour ~ 94.8
+
+
+=== ma060_measure_coverage_v3
+     univers periode  seeds  couverts  couverture_pct
+0   v2_MA059     dev     97        31            32.0
+1   v2_MA059    test     91        28            30.8
+2  v3_+DENSE     dev     97        48            49.5
+3  v3_+DENSE    test     91        55            60.4
+
+
+=== ma060_label_dense_outcomes
+         candidats  expectancy_totale  hard_stops
+periode                                          
+dev           2187            -0.0059          19
+test          1985            -0.0140          23
+
+
+MA-060 PHASE TERMINEE
