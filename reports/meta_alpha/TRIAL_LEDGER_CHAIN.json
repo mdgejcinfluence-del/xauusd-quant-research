@@ -8089,6 +8089,16 @@
     "resultats": "Correction de format: les matrices CSV MA-061 contenaient des virgules non quotees (colonnes decalees); reecrites via csv.writer et tests relances a 6/6. Conclusions inchangees."
    },
    "entry_hash": "85a29cb2d52cadaeeccc3dee31df56669b65f8047f8392fcac9a9f0114ced4ea"
+  },
+  {
+   "seq": 667,
+   "prev_hash": "85a29cb2d52cadaeeccc3dee31df56669b65f8047f8392fcac9a9f0114ced4ea",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-062-PROSPECTIVE-MACRO-INTERMARKET",
+    "objet": "Axe A: protocole de collecte prospective scellee implemente (collecteur, manifeste SHA-256 append-only); recherche Drive effectuee: aucun fichier prospectif trouve — collecte armee, zero donnee scellee a ce jour, rien d invente. Axe B: contexte volatilite en terciles, stabilite et dangerosite (hard stops) sans modifier les features MA-061. Axe C: calendrier limite aux decisions FOMC 2026 (calendrier officiel Fed publie a l avance; CPI/NFP marques non verifies et exclus plutot qu inventes), proximite des entrees sans causalite. Axe D: collecte Dukascopy USDJPY et XAGUSD (meme connecteur public que le corpus XAU, gratuit) sur la fenetre sept-nov 2026, features point-in-time. Axe E: comparaison 4 configurations en AUC dev/test + economie du selecteur inchangee (moteur MA-058 fige). Aucun achat, aucun trading."
+   },
+   "entry_hash": "d4c1259d881fa8abc156186531da5c6c54390c3b2cf3dbaed9e33bda5b35d9ac"
   }
  ]
 }
