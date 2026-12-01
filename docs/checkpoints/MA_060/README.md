@@ -1,0 +1,2 @@
+# MA-060 — Univers d'entrees et selecteur: Verdict Cas B (avec elements C et limite D)
+La couverture passe de 31% a 50-60% avec une representation par etat, sans atteindre 90%; les nouveaux candidats sont economiquement negatifs seuls; le signal du selecteur est reel sur le test mais fragile au seuil. Aucun trading reel.
