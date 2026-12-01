@@ -1,0 +1,6 @@
+selection,n,expectancy_par_unite,pf,win_rate_pct,hard_stops,pire,stress_slip_0.05_exp
+tous_candidats_test,11027,1.4769,6.053,99.2,90.0,-41.68,1.3769
+imitation_logistique,3106,1.5226,6.3,99.2,25.0,-37.1,1.4226
+outcome_logistique,5743,1.563,9.082,99.5,31.0,-41.68,1.463
+intersection,1843,1.6416,11.481,99.6,8.0,-37.1,1.5416
+random_meme_frequence,5743,1.4751,6.096,99.2,46.8,,

@@ -52,3 +52,195 @@ Traceback (most recent call last):
     raise ValueError(
 ValueError: Found array with 0 sample(s) (shape=(0, 17)) while a minimum of 1 is required by LogisticRegression.
 
+demarrage MA-059
+kaggle user: shalom5123
+parquets: 48
+=== ma050_build_signal_events
+grille 1s: 3877002
+{'S3': 13992, 'S1': 3198, 'S2': 3198}
+
+
+=== ma051_build_continuation_events
+grille 1s: 3877002
+{'C3': 8197, 'C4': 4108, 'C1': 2372, 'C2': 2274}
+
+
+=== ma059_build_candidate_entry_universe
+{'S3': 13992, 'S1': 3198, 'BURST': 3061, 'C1': 2372, 'C2': 2274} | total: 24897
+
+
+=== ma059_build_entry_features
+features: (24897, 18)
+
+
+=== ma059_label_engine_outcomes
+{'engine_positive': 24703, 'engine_dangerous': 191, 'engine_neutral': 3} | expectancy tous candidats: 1.4801
+
+
+=== ma059_build_detection_training_set
+candidats: 24897 | positifs imitation: 63 | ambigus exclus a l entrainement: 168
+couverture seeds (+-60 s, meme cote): 59 / 188 = 31.4 %
+
+
+=== ma059_train_imitation_detector
+train/test: 13698 11027 | positifs imitation train: 34
+imitation_label logistique {'modele': LogisticRegression(class_weight='balanced', max_iter=1000), 'mu': ret_5s               0.012035
+ret_15s              0.000260
+ret_30s             -0.010981
+ret_60s             -0.027569
+bounce_5m            2.330784
+drop_5m              2.454365
+range_15m            7.777615
+range_5m             4.785149
+dist_ema20           0.004303
+spread               0.350868
+vol_15m              0.213654
+hour                11.607753
+seconde             14.352752
+signe                0.022193
+bounce_orientee      2.174854
+ret_60s_oriente     -0.285073
+dist_ema_oriente     0.090987
+dtype: float64, 'sd': ret_5s               0.730851
+ret_15s              1.177243
+ret_30s              1.599105
+ret_60s              2.099833
+bounce_5m            2.474511
+drop_5m              2.446574
+range_15m            4.352612
+range_5m             2.645665
+dist_ema20           0.711895
+spread               0.013819
+vol_15m              0.070709
+hour                 4.636352
+seconde             15.778763
+signe                0.999790
+bounce_orientee      2.316314
+ret_60s_oriente      2.080573
+dist_ema_oriente     0.706069
+dtype: float64, 'proba_test': array([0.18702865, 0.08462799, 0.32655751, ..., 0.36312786, 0.12373953,
+       0.68488214], shape=(11027,)), 'auc': 0.68, 'precision': 0.005, 'recall': 0.517, 'selection_test': 3106}
+imitation_label arbre3 {'modele': DecisionTreeClassifier(class_weight='balanced', max_depth=3, random_state=0), 'mu': ret_5s               0.012035
+ret_15s              0.000260
+ret_30s             -0.010981
+ret_60s             -0.027569
+bounce_5m            2.330784
+drop_5m              2.454365
+range_15m            7.777615
+range_5m             4.785149
+dist_ema20           0.004303
+spread               0.350868
+vol_15m              0.213654
+hour                11.607753
+seconde             14.352752
+signe                0.022193
+bounce_orientee      2.174854
+ret_60s_oriente     -0.285073
+dist_ema_oriente     0.090987
+dtype: float64, 'sd': ret_5s               0.730851
+ret_15s              1.177243
+ret_30s              1.599105
+ret_60s              2.099833
+bounce_5m            2.474511
+drop_5m              2.446574
+range_15m            4.352612
+range_5m             2.645665
+dist_ema20           0.711895
+spread               0.013819
+vol_15m              0.070709
+hour                 4.636352
+seconde             15.778763
+signe                0.999790
+bounce_orientee      2.316314
+ret_60s_oriente      2.080573
+dist_ema_oriente     0.706069
+dtype: float64, 'proba_test': array([0.        , 0.09958966, 0.09958966, ..., 0.71661637, 0.        ,
+       0.71661637], shape=(11027,)), 'auc': 0.574, 'precision': 0.004, 'recall': 0.586, 'selection_test': 4737}
+
+
+=== ma059_train_engine_outcome_selector
+ur                11.607753
+seconde             14.352752
+signe                0.022193
+bounce_orientee      2.174854
+ret_60s_oriente     -0.285073
+dist_ema_oriente     0.090987
+dtype: float64, 'sd': ret_5s               0.730851
+ret_15s              1.177243
+ret_30s              1.599105
+ret_60s              2.099833
+bounce_5m            2.474511
+drop_5m              2.446574
+range_15m            4.352612
+range_5m             2.645665
+dist_ema20           0.711895
+spread               0.013819
+vol_15m              0.070709
+hour                 4.636352
+seconde             15.778763
+signe                0.999790
+bounce_orientee      2.316314
+ret_60s_oriente      2.080573
+dist_ema_oriente     0.706069
+dtype: float64, 'proba_test': array([0.25209553, 0.17124426, 0.26740479, ..., 0.44388644, 0.35104804,
+       0.7710692 ], shape=(11027,)), 'auc': 0.595, 'precision': 0.995, 'recall': 0.522, 'selection_test': 5743}
+engine_positive arbre3 {'modele': DecisionTreeClassifier(class_weight='balanced', max_depth=3, random_state=0), 'mu': ret_5s               0.012035
+ret_15s              0.000260
+ret_30s             -0.010981
+ret_60s             -0.027569
+bounce_5m            2.330784
+drop_5m              2.454365
+range_15m            7.777615
+range_5m             4.785149
+dist_ema20           0.004303
+spread               0.350868
+vol_15m              0.213654
+hour                11.607753
+seconde             14.352752
+signe                0.022193
+bounce_orientee      2.174854
+ret_60s_oriente     -0.285073
+dist_ema_oriente     0.090987
+dtype: float64, 'sd': ret_5s               0.730851
+ret_15s              1.177243
+ret_30s              1.599105
+ret_60s              2.099833
+bounce_5m            2.474511
+drop_5m              2.446574
+range_15m            4.352612
+range_5m             2.645665
+dist_ema20           0.711895
+spread               0.013819
+vol_15m              0.070709
+hour                 4.636352
+seconde             15.778763
+signe                0.999790
+bounce_orientee      2.316314
+ret_60s_oriente      2.080573
+dist_ema_oriente     0.706069
+dtype: float64, 'proba_test': array([0.46343052, 0.46343052, 0.24775089, ..., 0.46343052, 0.46343052,
+       0.66965041], shape=(11027,)), 'auc': 0.599, 'precision': 0.995, 'recall': 0.508, 'selection_test': 5584}
+               selection      n  expectancy_par_unite      pf  win_rate_pct  hard_stops   pire  stress_slip_0.05_exp
+0    tous_candidats_test  11027                1.4769   6.053          99.2        90.0 -41.68                1.3769
+1   imitation_logistique   3106                1.5226   6.300          99.2        25.0 -37.10                1.4226
+2     outcome_logistique   5743                1.5630   9.082          99.5        31.0 -41.68                1.4630
+3           intersection   1843                1.6416  11.481          99.6         8.0 -37.10                1.5416
+4  random_meme_frequence   5743                1.4751   6.096          99.2        46.8    NaN                   NaN
+
+
+=== ma059_backtest_detected_entries
+               selection      n  expectancy_par_unite      pf  win_rate_pct  hard_stops   pire  stress_slip_0.05_exp
+0    tous_candidats_test  11027                1.4769   6.053          99.2        90.0 -41.68                1.3769
+1   imitation_logistique   3106                1.5226   6.300          99.2        25.0 -37.10                1.4226
+2     outcome_logistique   5743                1.5630   9.082          99.5        31.0 -41.68                1.4630
+3           intersection   1843                1.6416  11.481          99.6         8.0 -37.10                1.5416
+4  random_meme_frequence   5743                1.4751   6.096          99.2        46.8    NaN                   NaN
+Reference MA-058 (entrees trader forcees): expectancy +1,522/unite, PF implicite eleve, 188 paniers.
+
+
+=== ma059_error_analysis
+seeds sans candidat a +-60 s: 129 / 188
+{'T3': 116, 'T1': 11, 'T6': 1, 'T4': 1}
+
+
+MA-059 PHASE TERMINEE
