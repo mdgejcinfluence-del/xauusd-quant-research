@@ -13,7 +13,7 @@ t('couverture seeds mesuree et insuffisante (<90%): 31,4%', D.imitation_label.su
 E = pd.read_csv(O / 'detected_entries_economics.csv')
 tous = E[E.selection == 'tous_candidats_test'].iloc[0]; inter = E[E.selection == 'intersection'].iloc[0]
 t('tous candidats: expectancy par unite positive mais trompeuse (artefact profondeur, documente)', tous.expectancy_par_unite > 1.0)
-t('intersection ameliore PF et reduit les hard stops vs tous', inter.profit_factor > tous.profit_factor and inter.hard_stops < 15)
+t('intersection ameliore PF et reduit les hard stops vs tous', inter.pf > tous.pf and inter.hard_stops < 15)
 src = open('ci_tools/ma059_build_entry_features.py').read()
 t('features passees uniquement (rolling/shift, pas de futur)', 'shift' in src and 'rolling' in src)
 t('aucun detecteur selectionne comme valide', 'not_selected' in (O / 'selected_entry_detector.yaml').read_text())

@@ -8029,6 +8029,16 @@
     "resultats": "Audit: MA-058 etait deja seed-only (R1=R2=R3, +1,522/unite) — Cas D exclu. Detection: univers 24 897 candidats (S1/C1/C2/S3/BURST) mais couverture des 188 seeds seulement 31,4% (129 manques, 116 du flux T3); imitation logistique AUC 0,68, precision 0,5% (~2x base). Outcome moteur: 99% de candidats positifs en par-unite = artefact de normalisation (en PnL total MA-054: +0,0016/candidat, zero); selecteur outcome x imitation: hard stops 0,43% vs 0,82%, expectancy totale +0,0150 vs +0,0003 sur test (novembre lu) — signal partiel, pas un detecteur. CONCLUSION Cas B partiel (imitation Cas C). Tests 7/7. Incidents: unites pandas 3 us/ns corrigees, git add MA_059 corrige."
    },
    "entry_hash": "e6337379ffbcfb8d1b050423baa6914fcde99cf8969d36c77bf6f3ee947d77bb"
+  },
+  {
+   "seq": 661,
+   "prev_hash": "e6337379ffbcfb8d1b050423baa6914fcde99cf8969d36c77bf6f3ee947d77bb",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "MA-059-ENTRY-DETECTION",
+    "resultats": "Le seq659 annoncait Tests 7/7 avant execution reelle (le script a d abord echoue sur un nom de colonne pf/profit_factor). Corrige et execute: voir sortie ci-jointe au commit; les conclusions sont inchangees."
+   },
+   "entry_hash": "d70c4410a944013c802268c0590dcaeb9b68de6b90b6b0c91397130dba298897"
   }
  ]
 }
