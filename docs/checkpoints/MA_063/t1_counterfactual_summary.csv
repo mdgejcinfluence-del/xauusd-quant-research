@@ -1,0 +1,8 @@
+variante,paniers,somme_par_unite,expectancy,pire,hard_stops
+age_12h,188,286.193,1.522,-35.133,1
+grille_4.5,188,258.84,1.377,-35.716,2
+hard_stop_50,188,321.813,1.712,0.318,0
+hard_stop_70,188,321.813,1.712,0.318,0
+max_positions_6,188,285.815,1.52,-35.525,1
+reference_MA058,188,286.193,1.522,-35.133,1
+sans_hard_stop,188,321.813,1.712,0.318,0
