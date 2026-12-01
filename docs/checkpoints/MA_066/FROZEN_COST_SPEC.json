@@ -1,0 +1,55 @@
+{
+ "mission": "MA-066",
+ "statut": "PREENREGISTRE avant evaluation; novembre 2026 deja lu (secondaire, jamais validation); aucune donnee decembre requise ni annoncee; protocole MA-064 intact et separe",
+ "references_gelees": {
+  "spec_MA064_P1": "e1c7549ed9c9bc48fb564b37a60e0882669b9a24b7c55c84a110bbf38c174f3f",
+  "spec_MA065_A4": "1582d9729af9821472838af0e720500d18aec4745a08b7a3a8b85665a1c90d5d",
+  "moteur_MA065": "f12819f3175c2db7f2341a95b1c928ad04f1de3a5bed5496f998ad8a2514b285",
+  "P1": "E MA-063 exacte (reference, non modifiee)",
+  "A4": "allocation combinee MA-065 + ajouts gagnants (candidate gelee, non modifiee, non remplacee)"
+ },
+ "intelligence_couts (par decision, point-in-time)": {
+  "couts_observes": "spread bid/ask reel du moteur (deja paye dans le replay) + ecart spread courant a l'entree; commissions/swaps/marge HFM: NON DOCUMENTES = declares non identifiables, jamais inventes",
+  "par_candidat": "spread d'entree, cout de friction additionnel par position f, mouvement breakeven par unite = f/0,01 (convention moteur lot 0,01), friction de rupture de la classe (dev)",
+  "table_dev": "pour chaque classe qualite (haute/moyenne) acceptee par P1: esperance brute dev par candidat, positions moyennes, friction de rupture dev = PnL/positions ponderees — calculee sur dev (<2026-11-01) dans le meme run, jamais sur le test"
+ },
+ "budget_friction (seuils preenregistres, ancres sur la grille de scenarios mesuree)": {
+  "MODE1_FRICTION_FAIBLE": "rupture_dev de la classe >= 0,01 USD/position: allocation A3 normale",
+  "MODE2_INTERMEDIAIRE": "0,005 <= rupture_dev < 0,01: w x 0,5, aucun ajout gagnant",
+  "MODE3_EXcessive": "rupture_dev < 0,005: entree refusee (comptee zero)",
+  "principe": "augmenter le volume ne supprime pas les frais proportionnels; si l'esperance nette de classe est insuffisante face a la friction, on reduit ou on refuse — jamais on grossit pour compenser"
+ },
+ "politiques_comparees (memes opportunites, etats independants, sequentiel)": {
+  "P1": "gelee",
+  "A4": "gelee (reproduction obligatoire a l'identique)",
+  "A5": "allocation A3 (qualite x risque, plafonds 120/80) + budget de friction ci-dessus; AUCUN ajout gagnant, AUCUN renforcement adverse nouveau (grille P1 inchangee dans la mecanique panier)",
+  "A6": "A5 + renforcements GAGNANTS conditionnels: fav >= +1,5 USD/unite, >= 600 s depuis dernier ajout, max 2/panier, ET spread courant <= mediane dev des spreads, ET mode friction != MODE3 au moment de l'ajout; chaque ajout justifie separement (cout marginal = spread courant + f), contribution mesuree A6-A5",
+  "A7": "A6 + poursuite/capture adaptative SANS breakeven anticipe (refute MA-065): si MFE >= 2 x edge courant, cloture partielle de la moitie des positions au prix courant (profit realise), le reste conserve avec hard stop d'origine; aucune autre modification de sortie"
+ },
+ "friction_scenarios_usd_par_position": [
+  0,
+  0.005,
+  0.01,
+  0.02,
+  0.05
+ ],
+ "sorties": [
+  "PnL brut et net par scenario (courbe slippage -> PnL)",
+  "friction de rupture par politique",
+  "PnL par candidat/panier/position (denominateurs separes)",
+  "DD equity, exposition max, pire panier/suite",
+  "contribution nette de chaque ajout (A6-A5, A7-A6)",
+  "stabilite hebdomadaire",
+  "BUY/SELL",
+  "part des 10% meilleurs paniers",
+  "rendement sur capitaux parametres 500/1000/5000 (scenarios, pas HFM)"
+ ],
+ "interdits": [
+  "aucune modification de P1/A4/spec MA-064",
+  "aucun seuil presente comme decouvert apres coup",
+  "augmenter le volume pour masquer une esperance nette negative",
+  "confondre renforcement gagnant et martingale",
+  "aucun trading reel",
+  "pas de backtest 2010-2019"
+ ]
+}

@@ -8177,6 +8177,19 @@
     "resultats": "Spec figee seq673 (1582d972) avant execution. Novembre deja lu, sequentiel: A0=P1 (+89,25, controle). Friction de rupture/position: P1 0,0077; A1 0,0105; A2 0,0088; A3 0,0113; A4 0,0119 (PnL 179, PF 3,20, DD -99); ajouts gagnants 799, contribution A4-A3 +27. NEGATIFS conserves: regime dev non transferable (FAVORABLE +0,0002 contre NEUTRE +0,0400); confirmations C2/C3 destructrices (0,0060/0,0033 contre 0,0081) a supprimer; profit capture breakeven A5 PnL 59,8 (665 sorties zero). Stress friction: 0,01 seules A3/A4 positives; 0,02 aucune; 0,05 toutes tres negatives — critere couts NON satisfait. Sizing = efficacite, pas alpha (A1 PnL et DD x2). VERDICT: rentabilite nette non demontree; hypothese prometteuse A4 pour validation prospective separee (protocole MA-064 intact, 0 scelle). Tests 8/8, CI 46647421856 success."
    },
    "entry_hash": "d873fa4f8528af0264fbe5cdad03c2af7e6ab0578d8aa737248d47193f9182cf"
+  },
+  {
+   "seq": 675,
+   "prev_hash": "d873fa4f8528af0264fbe5cdad03c2af7e6ab0578d8aa737248d47193f9182cf",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-066-COST-AWARE-CAPITAL",
+    "spec": "docs/checkpoints/MA_066/FROZEN_COST_SPEC.json",
+    "politiques": "P1 et A4 gelees reproduites; A5 budget friction (rupture dev par classe: >=0.01 normal, 0.005-0.01 moitie sans ajout, <0.005 refus); A6 +renforcements gagnants conditionnels (spread courant <= mediane dev); A7 +capture partielle MFE>=2x edge sans breakeven",
+    "friction": "courbe 0/0.005/0.01/0.02/0.05 USD par position",
+    "donnees": "historique autorise uniquement, novembre deja lu secondaire; decembre non requis, protocole MA-064 intact"
+   },
+   "entry_hash": "f3a7dea0847ceb75ec44ed3c7a6ff7d356743cc33a18cee524ffe780d3c49bd4"
   }
  ]
 }
