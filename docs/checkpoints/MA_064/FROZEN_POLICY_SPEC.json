@@ -1,0 +1,69 @@
+{
+ "mission": "MA-064",
+ "statut": "PREENREGISTRE AVANT OUVERTURE DES DONNEES PROSPECTIVES",
+ "source_politiques": {
+  "moteur": "ci_tools/ma063_replay_engine.py",
+  "sha256_moteur": "4a9ac6cea5419a679b2d9730d27946f315c9773253e3f98edc3af67e6d568df2",
+  "politiques": "ci_tools/ma063_adaptive_management.py",
+  "sha256_politiques": "5f2ddf46ac0e711e287081147ea0ed4fbbeaef4f147255053c7a5ece6e8b9ba3",
+  "reference_ma058": "ci_tools/ma058_forced_entry_replay.py"
+ },
+ "REF_MA058": {
+  "grid": 3.0,
+  "min_add_s": 300,
+  "max_pos": 10,
+  "edges": [
+   1.6,
+   1.4,
+   0.3
+  ],
+  "hard": 35.0,
+  "age_s": 86400,
+  "ajouts": true
+ },
+ "LAISSE_COURIR_MA063": {
+  "grid": 3.0,
+  "min_add_s": 300,
+  "max_pos": 10,
+  "edges": [
+   2.4,
+   2.0,
+   0.8
+  ],
+  "hard": 50.0,
+  "age_s": 86400,
+  "ajouts": true
+ },
+ "score_qualite": {
+  "modele": "LogisticRegression(max_iter=1000, class_weight=balanced), features MA-063 FEAT (12), standardisation dev",
+  "seuils": "terciles du score sur dev (<2026-11-01): faible <= q1/3, haute >= q2/3 (recalcules a l'identique du code MA-063, jamais sur le test)"
+ },
+ "politiques": {
+  "P0": "REF_MA058 pour tout candidat accepte (aucun refus)",
+  "P1": "politique E exacte MA-063: faible -> REFUS (compte zero); moyenne -> REF; haute -> LAISSE_COURIR (edges 2.4/2.0/0.8, hard 50)",
+  "P2": "REF avec hard=50.0 pour tous (contrefactuel MA-063 Axe G etendu a tous)",
+  "P3": "P1 + P2: faible -> REFUS; moyenne -> REF hard 50; haute -> LAISSE_COURIR"
+ },
+ "replay_principal": "SEQUENTIEL chronologique portefeuille complet (grille 5 s bid/ask): chaque politique recoit les memes candidats dans l'ordre, etat propre, paniers simultanes autorises et mesures, aucune information croisee ni future. Refus comptes zero dans l'esperance par candidat.",
+ "replays_isoles": "secondaires uniquement (attribution), jamais presentes comme validation portefeuille",
+ "univers": "candidats MA-059 non ambigus avec features completes; periode d'evaluation principale = donnees prospectives scellees (decembre 2026+, collecteur MA-062); a defaut, rejeu sequentiel sur novembre 2026 EXPLICITEMENT etiquete deja lu, non vierge",
+ "contraintes_capital_marge": "NON DOCUMENTEES (lots/capital source non identifiables, MA-061): aucune contrainte de capital appliquee; exposition mesuree en paniers/positions simultanes et PnL flottant, jamais convertie en marge inventee",
+ "metriques": [
+  "PnL total net",
+  "esperance par candidat (refus=0)",
+  "profit factor par panier",
+  "drawdown maximal (equity realisee + flottante)",
+  "exposition maximale simultanee (paniers et positions)",
+  "frequence hard stops",
+  "pire panier",
+  "pire sequence de pertes consecutives",
+  "duree d'exposition",
+  "sensibilite slippage 0 / 0.05 / 0.10 USD par position",
+  "stabilite chronologique hebdomadaire"
+ ],
+ "interdits": [
+  "aucun reajustement sur decembre",
+  "aucun parametre reinterprete",
+  "aucun trading reel"
+ ]
+}

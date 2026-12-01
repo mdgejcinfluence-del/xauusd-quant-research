@@ -8129,6 +8129,20 @@
     "resultats": "Audit familles (PnL total): seule S3 positive dev+test (+0,0070/+0,0036), aucune robuste. Score qualite (outcome, dev): test ACCEPT +0,0188 / REJECT -0,0101, HS 0,32 vs 1,11%. Gestion adaptative sur 11 027 candidats test: A +0,0003; B protege -0,0009 (HS 3,14%: la protection intuitive nuit); C +0,0036; D refus +0,0048; E combinee +0,0081 (HS 0,27%); random -0,0020. T1-B-001: cause = seuil de stop 35 (HS 50/70/aucun: T1 +0,49, somme 188 paniers 286,2 -> 321,8, pire +0,32; risque transfere, pas supprime). Asymetrie BUY/SELL probablement derive de fenetre (test falsifiable sur decembre scelle). VERDICT Cas B + C, piste Cas E (calibrage du stop a tester en prospectif). Tests 6/6, CI 46634552397 success apres fix random_refus."
    },
    "entry_hash": "c1b94fd12b617aca082584b92096232f1407c5477534a28061d0c8e7bdb443b3"
+  },
+  {
+   "seq": 671,
+   "prev_hash": "c1b94fd12b617aca082584b92096232f1407c5477534a28061d0c8e7bdb443b3",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MA-064-PROSPECTIVE-VALIDATION",
+    "spec": "docs/checkpoints/MA_064/FROZEN_POLICY_SPEC.json sha256=e1c7549ed9c9bc48fb564b37a60e0882669b9a24b7c55c84a110bbf38c174f3f; moteur MA-063 sha256=4a9ac6cea5419a67, politiques sha256=5f2ddf46ac0e711e",
+    "politiques": "P0 reference MA-058; P1=E MA-063 exacte; P2 hard stop 50 tous; P3 P1+P2",
+    "experience_principale": "replay sequentiel portefeuille complet, paniers simultanes, etats independants, refus=0",
+    "donnees": "prospectives scellees decembre 2026+ (collecteur MA-062: 0 fichier scelle au preenregistrement); novembre 2026 deja lu = secondaire etiquete non vierge uniquement",
+    "interdits": "aucun reajustement sur decembre; aucun parametre reinterprete; aucun trading reel"
+   },
+   "entry_hash": "6cc05c3aec1dc425f09046911150f156f5795bfabd6586889907be1eeb000dd0"
   }
  ]
 }
