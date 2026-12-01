@@ -1,0 +1,48 @@
+demarrage MA-062
+kaggle user: shalom5123
+parquets: 48
+=== ma050_build_signal_events
+grille 1s: 3877002
+{'S3': 13992, 'S1': 3198, 'S2': 3198}
+
+
+=== ma051_build_continuation_events
+grille 1s: 3877002
+{'C3': 8197, 'C4': 4108, 'C1': 2372, 'C2': 2274}
+
+
+=== ma059_build_candidate_entry_universe
+{'S3': 13992, 'S1': 3198, 'BURST': 3061, 'C1': 2372, 'C2': 2274} | total: 24897
+
+
+=== ma059_build_entry_features
+features: (24897, 18)
+
+
+=== ma059_label_engine_outcomes
+{'engine_positive': 24703, 'engine_dangerous': 191, 'engine_neutral': 3} | expectancy tous candidats: 1.4801
+
+
+=== ma059_build_detection_training_set
+candidats: 24897 | positifs imitation: 63 | ambigus exclus a l entrainement: 168
+couverture seeds (+-60 s, meme cote): 59 / 188 = 31.4 %
+
+
+=== ma062_collect_intermarket
+USDJPY ticks: 1314334 | minutes: 96300 | 2026-09-24 20:00:00 -> 2026-11-30 16:59:00
+XAGUSD ticks: 1853569 | minutes: 96540 | 2026-09-24 19:00:00 -> 2026-11-30 19:59:00
+
+/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma062_collect_intermarket.py:27: Pandas4Warning: Timestamp.dayofweek is deprecated and will be removed in a future version. Use Timestamp.day_of_week instead.
+  if j.dayofweek >= 5: continue
+/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma062_collect_intermarket.py:27: Pandas4Warning: Timestamp.dayofweek is deprecated and will be removed in a future version. Use Timestamp.day_of_week instead.
+  if j.dayofweek >= 5: continue
+
+=== ma062_information_value
+1_xau_seul {'configuration': '1_xau_seul', 'features': 7, 'auc_dev': 0.646, 'auc_test': 0.445}
+2_xau+volatilite {'configuration': '2_xau+volatilite', 'features': 11, 'auc_dev': 0.783, 'auc_test': 0.711}
+3_xau+macro {'configuration': '3_xau+macro', 'features': 8, 'auc_dev': 0.649, 'auc_test': 0.443}
+4_xau+intermarche+vol {'configuration': '4_xau+intermarche+vol', 'features': 16, 'auc_dev': 0.798, 'auc_test': 0.673}
+5_combinaison {'configuration': '5_combinaison', 'features': 17, 'auc_dev': 0.799, 'auc_test': 0.67}
+
+
+MA-062 PHASE TERMINEE

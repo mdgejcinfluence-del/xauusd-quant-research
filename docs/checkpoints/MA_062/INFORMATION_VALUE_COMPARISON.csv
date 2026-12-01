@@ -1,0 +1,6 @@
+configuration,features,auc_dev,auc_test
+1_xau_seul,7,0.646,0.445
+2_xau+volatilite,11,0.783,0.711
+3_xau+macro,8,0.649,0.443
+4_xau+intermarche+vol,16,0.798,0.673
+5_combinaison,17,0.799,0.67
