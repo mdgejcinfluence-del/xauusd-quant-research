@@ -1,1 +1,1 @@
-lancement MA-068
+relance MA-068 (collecte parallele bornee)
