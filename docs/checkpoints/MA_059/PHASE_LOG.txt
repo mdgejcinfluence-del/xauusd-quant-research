@@ -1,0 +1,54 @@
+demarrage MA-059
+kaggle user: shalom5123
+parquets: 48
+=== ma050_build_signal_events
+grille 1s: 3877002
+{'S3': 13992, 'S1': 3198, 'S2': 3198}
+
+
+=== ma051_build_continuation_events
+grille 1s: 3877002
+{'C3': 8197, 'C4': 4108, 'C1': 2372, 'C2': 2274}
+
+
+=== ma059_build_candidate_entry_universe
+{'S3': 13992, 'S1': 3198, 'BURST': 3061, 'C1': 2372} | total: 22623
+
+
+=== ma059_build_entry_features
+features: (22623, 18)
+
+
+=== ma059_label_engine_outcomes
+{'engine_positive': 22451, 'engine_dangerous': 170, 'engine_neutral': 2} | expectancy tous candidats: 1.486
+
+
+=== ma059_build_detection_training_set
+candidats: 22623 | positifs imitation: 17309 | ambigus exclus a l entrainement: 3459
+couverture seeds (+-60 s, meme cote): 59 / 188 = 31.4 %
+
+
+=== ma059_train_imitation_detector
+train/test: 0 0 | positifs imitation train: 0
+
+Traceback (most recent call last):
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma059_train_imitation_detector.py", line 34, in <module>
+    entrainer(D, 'imitation_label')
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma059_train_imitation_detector.py", line 22, in entrainer
+    m.fit(((tr[FEATURES] - mu) / sd) if nom == 'logistique' else tr[FEATURES], tr[cible])
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/linear_model/_logistic.py", line 1437, in fit
+    X, y = validate_data(
+           ^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/utils/validation.py", line 3058, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/utils/validation.py", line 1330, in check_X_y
+    X = check_array(
+        ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sklearn/utils/validation.py", line 1113, in check_array
+    raise ValueError(
+ValueError: Found array with 0 sample(s) (shape=(0, 17)) while a minimum of 1 is required by LogisticRegression.
+
