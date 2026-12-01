@@ -16,7 +16,7 @@ def calculer_features(G, C):
     F['dist_ema20'] = mid - ema20; F['spread'] = ask - bid
     F['vol_15m'] = mid.diff().rolling(900).std()
     tsec = G.index.astype('int64').to_numpy() // 10**9
-    pos = np.searchsorted(tsec, (C.ts_candidate.astype('int64').to_numpy() // 10**9))
+    pos = np.searchsorted(tsec, (pd.to_datetime(C.ts_candidate).astype('datetime64[ns]').astype('int64').to_numpy() // 10**9))
     X = F.iloc[np.clip(pos, 0, len(F) - 1)].reset_index(drop=True)
     X.insert(0, 'candidate_id', C.candidate_id.values); X['hour'] = C.ts_candidate.dt.hour.values
     X['seconde'] = C.ts_candidate.dt.second.values

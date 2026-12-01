@@ -10,7 +10,7 @@ def charger_candidats():
     E50 = pd.read_csv('/tmp/ma050/events.csv', parse_dates=['time'])
     E51 = pd.read_csv('/tmp/ma051/events.csv', parse_dates=['time'])
     C = pd.concat([E50[E50.famille.isin(['S1', 'S3'])][['time', 'side', 'famille']],
-                   E51[E51.famille == 'C1'][['time', 'side', 'famille']]]).rename(columns={'time': 'ts_candidate', 'side': 'side_candidate', 'famille': 'family'})
+                   E51[E51.famille.isin(['C1', 'C2'])][['time', 'side', 'famille']]]).rename(columns={'time': 'ts_candidate', 'side': 'side_candidate', 'famille': 'family'})
     G = pd.read_parquet('/tmp/ma050/grid1s.parquet'); mid = G.mid
     mv60 = mid - mid.shift(60); rg60 = mid.rolling(60).max() - mid.rolling(60).min()
     burst, dernier = [], {}
@@ -24,7 +24,7 @@ def charger_candidats():
     C = pd.concat([C, pd.DataFrame(burst)]).sort_values('ts_candidate')
     C = C[(C.ts_candidate.dt.hour >= 4) & (C.ts_candidate.dt.hour < 20)].reset_index(drop=True)
     C['candidate_id'] = ['CAND-%05d' % k for k in range(len(C))]
-    C['params_hash'] = hashlib.sha256(b'MA059-universe-v1-S1-C1-S3-BURST').hexdigest()[:12]
+    C['params_hash'] = hashlib.sha256(b'MA059-universe-v2-S1-C1-C2-S3-BURST').hexdigest()[:12]
     return C
 if __name__ == '__main__':
     C = charger_candidats(); C.to_csv(O / 'candidate_entry_universe.csv', index=False)
