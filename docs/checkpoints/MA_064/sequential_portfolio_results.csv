@@ -1,0 +1,5 @@
+,candidats,refus,paniers,pnl_total,esperance_par_candidat,pf_panier,max_dd_equity,max_paniers_simultanes,max_positions_simultanees,hard_stop_pct,pire_panier,pire_suite_pertes,duree_mediane_min,positions_total,pnl_slippage_005,pnl_slippage_010,paniers_excursion_sup35,paniers_excursion_sup50
+P0,11027.0,0.0,11027.0,3.581,0.00032,1.012,-103.06,33.0,183.0,0.82,-4.17,-17.86,5.9,20165.0,-1004.67,-2012.92,90.0,0.0
+P1,11027.0,4936.0,6091.0,89.245,0.00809,1.809,-46.22,36.0,266.0,0.49,-5.18,-18.98,8.2,11524.0,-486.95,-1063.15,37.0,4.0
+P2,11027.0,0.0,11027.0,-21.171,-0.00192,0.933,-148.06,33.0,183.0,0.56,-5.47,-25.79,5.9,20231.0,-1032.72,-2044.27,90.0,62.0
+P3,11027.0,4936.0,6091.0,66.006,0.00599,1.494,-57.3,36.0,266.0,0.43,-5.47,-20.47,8.2,11538.0,-510.89,-1087.79,37.0,26.0
