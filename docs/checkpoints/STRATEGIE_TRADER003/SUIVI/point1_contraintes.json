@@ -1,0 +1,20 @@
+{
+ "n_paniers_oct_nov": 178,
+ "paniers_simultanes_max": 2,
+ "cooldown_min_min": -743.8,
+ "cooldown_median_min": 137.7,
+ "cooldown_pct_le_5min": 12.4,
+ "paniers_par_jour_median": 4.0,
+ "paniers_par_jour_max": 9,
+ "part_secondes_0": 0.337,
+ "part_minutes_mult5": 0.202,
+ "accord_tendance_H1": 0.275,
+ "accord_tendance_H4": 0.961,
+ "robot_v2": {
+  "paniers_robot_novembre": 189,
+  "vrais_paniers": 89,
+  "retrouves_15min": 17,
+  "pnl_par_unite_total": 345.82,
+  "pire_flottant_usd_lot001": -343.5
+ }
+}

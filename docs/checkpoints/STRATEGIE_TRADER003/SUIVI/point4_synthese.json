@@ -1,0 +1,34 @@
+{
+ "n_seeds": 178,
+ "n_ratees_union_top10": 125,
+ "comparaison_mediane": {
+  "heure": {
+   "false": 11.0,
+   "true": 13.0
+  },
+  "jour_semaine": {
+   "false": 3.0,
+   "true": 3.0
+  },
+  "panier_deja_ouvert": {
+   "false": 0.0,
+   "true": 0.0
+  },
+  "flottant_copieur_usd_a_t": {
+   "false": 0.0,
+   "true": 0.0
+  },
+  "min_depuis_cloture_prec": {
+   "false": 169.2,
+   "true": 120.9
+  },
+  "tendance_H4_accord": {
+   "false": 1.0,
+   "true": 1.0
+  },
+  "mvt15_oriente": {
+   "false": -5.45,
+   "true": -5.56
+  }
+ }
+}

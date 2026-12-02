@@ -1,0 +1,87 @@
+{
+ "regle_entree": {
+  "N_min": 30,
+  "X_usd": 8.0,
+  "tendance_H4": true
+ },
+ "capital_scenario_usd": 5000,
+ "grille_octobre": [
+  {
+   "pct_coupe": 3,
+   "max_pos": 6,
+   "octobre": {
+    "n_paniers": 183,
+    "profit_par_unite_total": 238.51,
+    "profit_usd_lot001_total": -78.24,
+    "pire_flottant_usd_lot001": -156.26,
+    "pire_panier_par_unite": -26.04
+   }
+  },
+  {
+   "pct_coupe": 3,
+   "max_pos": 10,
+   "octobre": {
+    "n_paniers": 180,
+    "profit_par_unite_total": 268.72,
+    "profit_usd_lot001_total": -8.91,
+    "pire_flottant_usd_lot001": -152.62,
+    "pire_panier_par_unite": -21.76
+   }
+  },
+  {
+   "pct_coupe": 5,
+   "max_pos": 6,
+   "octobre": {
+    "n_paniers": 171,
+    "profit_par_unite_total": 209.72,
+    "profit_usd_lot001_total": -151.22,
+    "pire_flottant_usd_lot001": -426.48,
+    "pire_panier_par_unite": -71.08
+   }
+  },
+  {
+   "pct_coupe": 5,
+   "max_pos": 10,
+   "octobre": {
+    "n_paniers": 177,
+    "profit_par_unite_total": 278.04,
+    "profit_usd_lot001_total": 22.01,
+    "pire_flottant_usd_lot001": -256.46,
+    "pire_panier_par_unite": -28.5
+   }
+  },
+  {
+   "pct_coupe": 10,
+   "max_pos": 6,
+   "octobre": {
+    "n_paniers": 170,
+    "profit_par_unite_total": 323.67,
+    "profit_usd_lot001_total": 532.45,
+    "pire_flottant_usd_lot001": -426.48,
+    "pire_panier_par_unite": -8.35
+   }
+  },
+  {
+   "pct_coupe": 10,
+   "max_pos": 10,
+   "octobre": {
+    "n_paniers": 174,
+    "profit_par_unite_total": 214.4,
+    "profit_usd_lot001_total": -603.99,
+    "pire_flottant_usd_lot001": -619.78,
+    "pire_panier_par_unite": -61.98
+   }
+  }
+ ],
+ "parametres_choisis_octobre": {
+  "pct_coupe": 10,
+  "max_pos": 6
+ },
+ "novembre": {
+  "n_paniers": 207,
+  "profit_par_unite_total": 198.68,
+  "profit_usd_lot001_total": -361.11,
+  "pire_flottant_usd_lot001": -508.17,
+  "pire_panier_par_unite": -84.69
+ }
+}
