@@ -7,8 +7,11 @@ def log(*a):
     with open(LOGP, 'a') as f: f.write(' '.join(str(x) for x in a) + '\n')
     print(*a, flush=True)
 log('demarrage MA-071')
-from kaggle.api.kaggle_api_extended import KaggleApi
-api = KaggleApi(); api.authenticate(); u = api.config_values.get('username'); log('kaggle user:', u)
+try:
+    from kaggle.api.kaggle_api_extended import KaggleApi
+    api = KaggleApi(); api.authenticate(); u = api.config_values.get('username'); log('kaggle user:', u)
+except Exception as ex:
+    log('ECHEC AUTH KAGGLE:', repr(ex)); raise
 pathlib.Path('/tmp/ma048ds').mkdir(exist_ok=True)
 try: api.dataset_download_files(f'{u}/ma048-hfm-ticks-v2', path='/tmp/ma048ds', unzip=True, quiet=False)
 except Exception as ex: log('ECHEC TELECHARGEMENT:', repr(ex)); raise
