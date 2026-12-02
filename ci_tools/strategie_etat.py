@@ -109,19 +109,18 @@ p3['part_seeds_pnl_jour_positif'] = round(float((F[y == 1].pnl_realise_jour_usd 
 p3['part_minutes_pnl_jour_positif'] = round(float((F.pnl_realise_jour_usd > 0).mean()), 3)
 ratio = F.flottant_usd / F.solde_estime_usd.replace(0, np.nan)
 p3['flottant_sur_solde'] = {'mediane_seeds': round(float(ratio[y == 1].median()), 4), 'mediane_minutes': round(float(ratio.median()), 4)}
+seed_states = []
+for r in P.itertuples():
+    px = float(prix[np.searchsorted(mns, pd.Timestamp(r.seed_time).value, side='right') - 1])
+    seed_states.append(etat_reel(r.seed_time, px))
+SS = pd.DataFrame(seed_states)
+p3['toutes_seeds'] = {'n': len(SS), 'part_panier_deja_ouvert': round(float((SS.positions_ouvertes > 0).mean()), 3),
+                      'flottant_median_usd': round(float(SS.flottant_usd.median()), 2),
+                      'flottant_p10_usd': round(float(SS.flottant_usd.quantile(0.1)), 2),
+                      'solde_median_usd': round(float(SS.solde_estime_usd.median()), 0),
+                      'part_flottant_negatif': round(float((SS.flottant_usd < 0).mean()), 3)}
 (O / 'point3_declencheurs_compte.json').write_text(json.dumps(p3, indent=1, default=str)); print('P3 compte', p3, flush=True)
 # ---------- POINT 2 reduit: BUY vs SELL (1 seule paire) ----------
-def regles_par_cote(cote):
-    out = []
-    seeds_c = P[P.side == cote]; st = list(seeds_c.seed_time)
-    for N in (5, 10, 15, 30):
-        for X in (3, 5, 8):
-            evts = []
-            for lab, Fr in frames.items():
-                D = Fr[Fr.side_h4 == cote]
-                can = D[(D.mvt30_contre >= X) if N == 30 else D.assign(mv=-((D.s * 0) + 0)) ]  # placeholder corrige ci-dessous
-            out.append((N, X))
-    return out
 # calcul direct par cote sur grille minute (mvt N recalcule)
 rows2 = []
 for cote, s in (('buy', 1), ('sell', -1)):
@@ -137,7 +136,7 @@ for cote, s in (('buy', 1), ('sell', -1)):
                 for t in tir.t:
                     if last is not None and (t - last).total_seconds() < 900: continue
                     evts.append(t); last = t
-                st = [x for x in seeds_c if d0 <= x < d1]
+                st = [x for x in seeds_c if pd.Timestamp(d0) <= x < pd.Timestamp(d1)]
                 tp_s = sum(any(abs((e - x).total_seconds()) <= 120 for e in evts) for x in st)
                 tp_e = sum(any(abs((e - x).total_seconds()) <= 120 for x in st) for e in evts)
                 rows2.append({'cote': cote, 'N': N, 'X': X, 'mois': lab, 'evenements': len(evts),
