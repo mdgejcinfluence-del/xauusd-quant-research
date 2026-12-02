@@ -1,3 +1,59 @@
 demarrage MA-071
 demarrage MA-071
 ECHEC AUTH KAGGLE: ModuleNotFoundError("No module named 'six'")
+demarrage MA-071
+kaggle user: shalom5123
+parquets: 48
+temoins generes: 1432
+2026-09-24 fenetres traitees
+2026-09-25 fenetres traitees
+2026-09-28 fenetres traitees
+2026-09-29 fenetres traitees
+2026-09-30 fenetres traitees
+2026-10-01 fenetres traitees
+2026-10-02 fenetres traitees
+2026-10-05 fenetres traitees
+2026-10-06 fenetres traitees
+2026-10-07 fenetres traitees
+2026-10-08 fenetres traitees
+2026-10-09 fenetres traitees
+2026-10-12 fenetres traitees
+2026-10-13 fenetres traitees
+2026-10-14 fenetres traitees
+2026-10-15 fenetres traitees
+2026-10-16 fenetres traitees
+2026-10-19 fenetres traitees
+2026-10-20 fenetres traitees
+2026-10-21 fenetres traitees
+2026-10-22 fenetres traitees
+2026-10-23 fenetres traitees
+2026-10-26 fenetres traitees
+2026-10-27 fenetres traitees
+2026-10-28 fenetres traitees
+2026-10-29 fenetres traitees
+2026-10-30 fenetres traitees
+2026-11-02 fenetres traitees
+2026-11-03 fenetres traitees
+2026-11-04 fenetres traitees
+2026-11-05 fenetres traitees
+2026-11-06 fenetres traitees
+2026-11-09 fenetres traitees
+2026-11-10 fenetres traitees
+2026-11-11 fenetres traitees
+2026-11-12 fenetres traitees
+2026-11-13 fenetres traitees
+2026-11-16 fenetres traitees
+2026-11-17 fenetres traitees
+2026-11-18 fenetres traitees
+2026-11-19 fenetres traitees
+2026-11-20 fenetres traitees
+2026-11-23 fenetres traitees
+2026-11-24 fenetres traitees
+2026-11-25 fenetres traitees
+2026-11-26 fenetres traitees
+2026-11-27 fenetres traitees
+2026-11-30 fenetres traitees
+{('detectable', True): 103, ('invisible', True): 85, ('temoin', False): 30, ('temoin', True): 1402}
+
+
+MA-071 PHASE TERMINEE
