@@ -1,0 +1,5 @@
+experience,n_dev,n_test,positifs_test,auc_test,precision_taux_base,rappel,alertes_test,baseline_n_ticks_auc,baseline_spread_auc
+E1_invisibles_contre_detectables,97,91,36,0.607,0.474,0.25,19,0.371,0.456
+E2_invisibles_contre_temoins,854,633,36,0.549,0.064,0.417,235,0.432,0.466
+E3a_invisibles_BUY_contre_temoins,825,610,13,0.464,0.021,0.154,95,0.41,0.384
+E3b_invisibles_SELL_contre_temoins,834,620,23,0.556,0.048,0.565,272,0.444,0.512

@@ -8286,6 +8286,16 @@
     "donnees": "parquets HFM MA-048 via CI Kaggle; aucune donnee nouvelle"
    },
    "entry_hash": "9c0f8e53b97bc51d37f313d4ea33e737958c0e23eb0cbc51f1363a411e40b332"
+  },
+  {
+   "seq": 685,
+   "prev_hash": "9c0f8e53b97bc51d37f313d4ea33e737958c0e23eb0cbc51f1363a411e40b332",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-071-TICK-MICROSTRUCTURE",
+    "resultats": "Protocole preenregistre (spec 0d68288c): 16 features tick [T-60s,T), 1402 temoins sans fuite, seuil Youden dev. E2 invisibles contre temoins AUC test 0,549 (critere 0,70); BUY 0,464; SELL 0,556; precision taux de base 6,4% (taux 5,7%), 235 alertes 93,6% fausses; E1 inv contre detectables 0,607; aucune univariee >0,59. VERDICT Cas C: piste bid/ask FERMEE definitivement, y compris tick brut; pas de transformation supplementaire. Protocoles prospectifs intacts, 0 scelle. Tests 8/8, CI 46927227234 success apres corrections six/auth."
+   },
+   "entry_hash": "40f8f35eb4011cf28e40355d4152c1db9515e898abb31637f28f0593e5ba111d"
   }
  ]
 }

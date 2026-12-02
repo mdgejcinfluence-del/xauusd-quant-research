@@ -1,0 +1,22 @@
+{
+ "mission": "MA-071",
+ "fichiers": {
+  "docs/checkpoints/MA_071/FROZEN_MICRO_SPEC.json": "0d68288c62e783d2be406d0c4c4d75136e948d25cd85d32665de38af779f81d8",
+  "docs/checkpoints/MA_071/MA071_BASE_RATE_PRECISION_REPORT.md": "265b633f3c5662ced1b7df81dae03cffbe983f1503ba943f30f524533bce32a2",
+  "docs/checkpoints/MA_071/MA071_BUY_SELL_STABILITY.csv": "bfb3493805b2677ae06908bfa102ad393a809da7b9642312c917d5dfb5dd7b39",
+  "docs/checkpoints/MA_071/MA071_COMPARISON_POPULATION.csv": "e32ad05d1ebccaf584f0335db9b4aaea9c032a5510219bb46718732e59d2014a",
+  "docs/checkpoints/MA_071/MA071_DISCRIMINATION_RESULTS.csv": "cfbcabc84a332ae8b1d633e54f303f875d4153f0b33227406de9db53a88511cf",
+  "docs/checkpoints/MA_071/MA071_ENTRY_WINDOWS_MANIFEST.csv": "8a29e0fe1f24f8b05c609688d6e06e8d633be758d57f4aa88fe64ac3c26f744f",
+  "docs/checkpoints/MA_071/MA071_EXECUTIVE_REPORT.md": "4e656d49351f9d5e342e8c713a9efc161f3b2003b49ade5c04319be16556ba57",
+  "docs/checkpoints/MA_071/MA071_FAILURE_ANALYSIS.md": "104c2130b5c4b2f398b5caf3208a148075dda8e54fb34defced7fda802502094",
+  "docs/checkpoints/MA_071/MA071_MICROSTRUCTURE_FEATURES.csv": "7fc3126b36a9d4be2a034267e3fa316b3fb9d65e933b4b8dcd9430751bd2ae96",
+  "docs/checkpoints/MA_071/MA071_NEXT_STEP_DECISION.md": "8de4b60d9f2775e19df52c8160bf0e26dd4c0f1bf2cfb2e20bce071497abc65d",
+  "docs/checkpoints/MA_071/MA071_TICK_DATA_AUDIT.md": "80cd736072040423f600c379a1d660e90dcb7713db01d0cdf6d12b4e4993aedc",
+  "docs/checkpoints/MA_071/PHASE_LOG.txt": "250b595fc5f794b840c6babbd91015305122bada21aea09e1b8c37fc291d01d4",
+  "docs/checkpoints/MA_071/tick_audit_by_day.csv": "e5eff7c2eee6a6917ebf7e3780e33b58f3588e7180d2876d22dfdaf3fde3bd47",
+  "docs/checkpoints/MA_071/univariate_temoins.csv": "38682837df5097442962bb9a92d915fba04e0582bacd56b80484a3df0406277c",
+  "ci_tools/ma071_microstructure.py": "f2feed28d308c7fb7c34765a953dbe261bf0c4bd9e320ccf77b6343d59e529a5",
+  "ci_tools/ma071_discrimination.py": "6d9aefe62856be5b2e9ff25b78255a0efa77cc2fa3d9c5c9e4fadc507ebfc40c",
+  "ci_tools/ma071_tests.py": "842c7fd616c6ffd6658748aba9e769ba2f53573853c6df4219365c80601e4f35"
+ }
+}
