@@ -1,13 +1,13 @@
 {
  "arbre_octobre": {
-  "seeds_couvertes_pct": 100.0,
-  "fausses_entrees_temoins_pct": 3.47,
-  "n_alertes": 215
+  "seeds_couvertes_pct": 93.3,
+  "fausses_entrees_temoins_pct": 5.64,
+  "n_alertes": 288
  },
  "arbre_novembre": {
-  "seeds_couvertes_pct": 98.9,
-  "fausses_entrees_temoins_pct": 0.68,
-  "n_alertes": 112
+  "seeds_couvertes_pct": 92.1,
+  "fausses_entrees_temoins_pct": 8.19,
+  "n_alertes": 371
  },
  "classiques": {
   "mouvement_15m_contre": {

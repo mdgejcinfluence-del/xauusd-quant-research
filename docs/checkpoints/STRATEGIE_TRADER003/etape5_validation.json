@@ -1,0 +1,25 @@
+{
+ "paniers_robot": 825,
+ "pnl_par_unite_robot": 1154.57,
+ "vrais_paniers_novembre": 89,
+ "vrais_retrouves_meme_sens_15min": 55,
+ "pnl_par_unite_vrai_novembre": 14143.23,
+ "stabilite": {
+  "grille_-20%": {
+   "paniers": 841,
+   "pnl_par_unite_total": 1177.49
+  },
+  "grille_+20%": {
+   "paniers": 811,
+   "pnl_par_unite_total": 1147.23
+  },
+  "edges_-20%": {
+   "paniers": 931,
+   "pnl_par_unite_total": 1069.95
+  },
+  "edges_+20%": {
+   "paniers": 750,
+   "pnl_par_unite_total": 1234.73
+  }
+ }
+}

@@ -101,3 +101,121 @@ Traceback (most recent call last):
        ~~~^^^^^^^^^^
 KeyError: 'ajouts'
 
+demarrage STRATEGIE
+kaggle user: shalom5123
+parquets: 48
+    0.500
+13              spread        0.285         0.324              0.340                0.360
+14         vitesse_60s        0.678         0.667              7.700                6.025
+15               heure        0.449         0.539             10.000               12.000
+16       panier_ouvert        0.475         0.492              0.000                0.000
+17  min_depuis_cloture        0.307         0.280            136.517              589.333
+|--- ret_15m_s <= -3.15
+|   |--- rsi_os_M15 <= 50.10
+|   |   |--- ret_5m_s <= -2.63
+|   |   |   |--- class: 0
+|   |   |--- ret_5m_s >  -2.63
+|   |   |   |--- class: 1
+|   |--- rsi_os_M15 >  50.10
+|   |   |--- boll_os <= 1.92
+|   |   |   |--- class: 0
+|   |   |--- boll_os >  1.92
+|   |   |   |--- class: 1
+|--- ret_15m_s >  -3.15
+|   |--- macd_hist_M5_s <= -0.71
+|   |   |--- rsi_os_M15 <= 48.97
+|   |   |   |--- class: 1
+|   |   |--- rsi_os_M15 >  48.97
+|   |   |   |--- class: 0
+|   |--- macd_hist_M5_s >  -0.71
+|   |   |--- pos_range_240m <= 0.82
+|   |   |   |--- class: 0
+|   |   |--- pos_range_240m >  0.82
+|   |   |   |--- class: 0
+
+{
+ "arbre_octobre": {
+  "seeds_couvertes_pct": 93.3,
+  "fausses_entrees_temoins_pct": 5.64,
+  "n_alertes": 288
+ },
+ "arbre_novembre": {
+  "seeds_couvertes_pct": 92.1,
+  "fausses_entrees_temoins_pct": 8.19,
+  "n_alertes": 371
+ },
+ "classiques": {
+  "mouvement_15m_contre": {
+   "octobre": {
+    "seeds_couvertes_pct": 50.6,
+    "fausses_entrees_temoins_pct": 7.82
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 56.2,
+    "fausses_entrees_temoins_pct": 24.72
+   }
+  },
+  "rsi_oversold_70": {
+   "octobre": {
+    "seeds_couvertes_pct": 0.0,
+    "fausses_entrees_temoins_pct": 3.22
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 0.0,
+    "fausses_entrees_temoins_pct": 3.4
+   }
+  },
+  "rebond_bas_range_60m": {
+   "octobre": {
+    "seeds_couvertes_pct": 25.8,
+    "fausses_entrees_temoins_pct": 11.95
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 19.1,
+    "fausses_entrees_temoins_pct": 10.66
+   }
+  },
+  "apres_cloture_60min": {
+   "octobre": {
+    "seeds_couvertes_pct": 31.5,
+    "fausses_entrees_temoins_pct": 12.44
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 33.7,
+    "fausses_entrees_temoins_pct": 11.79
+   }
+  }
+ },
+ "seuil_mouvement_X_usd": -5.190000000000509,
+ "n_seeds_oct": 89,
+ "n_seeds_nov": 89
+}
+{'espacement_median_usd': 3.28, 'delai_median_min': 5.9, 'max_positions_octobre': 10, 'edges_sortie_par_profondeur': {'4+': 0.86, '1': 1.52, '2-3': 1.43}, 'n_paniers_octobre': 90}
+{
+ "paniers_robot": 825,
+ "pnl_par_unite_robot": 1154.57,
+ "vrais_paniers_novembre": 89,
+ "vrais_retrouves_meme_sens_15min": 55,
+ "pnl_par_unite_vrai_novembre": 14143.23,
+ "stabilite": {
+  "grille_-20%": {
+   "paniers": 841,
+   "pnl_par_unite_total": 1177.49
+  },
+  "grille_+20%": {
+   "paniers": 811,
+   "pnl_par_unite_total": 1147.23
+  },
+  "edges_-20%": {
+   "paniers": 931,
+   "pnl_par_unite_total": 1069.95
+  },
+  "edges_+20%": {
+   "paniers": 750,
+   "pnl_par_unite_total": 1234.73
+  }
+ }
+}
+
+
+STRATEGIE PHASE TERMINEE

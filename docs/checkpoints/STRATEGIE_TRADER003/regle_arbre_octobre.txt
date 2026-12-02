@@ -1,10 +1,22 @@
-|--- panier_ouvert <= 0.50
-|   |--- class: 0
-|--- panier_ouvert >  0.50
-|   |--- ret_15m_s <= 0.47
-|   |   |--- pos_range_240m <= 0.33
+|--- ret_15m_s <= -3.15
+|   |--- rsi_os_M15 <= 50.10
+|   |   |--- ret_5m_s <= -2.63
 |   |   |   |--- class: 0
-|   |   |--- pos_range_240m >  0.33
+|   |   |--- ret_5m_s >  -2.63
 |   |   |   |--- class: 1
-|   |--- ret_15m_s >  0.47
-|   |   |--- class: 0
+|   |--- rsi_os_M15 >  50.10
+|   |   |--- boll_os <= 1.92
+|   |   |   |--- class: 0
+|   |   |--- boll_os >  1.92
+|   |   |   |--- class: 1
+|--- ret_15m_s >  -3.15
+|   |--- macd_hist_M5_s <= -0.71
+|   |   |--- rsi_os_M15 <= 48.97
+|   |   |   |--- class: 1
+|   |   |--- rsi_os_M15 >  48.97
+|   |   |   |--- class: 0
+|   |--- macd_hist_M5_s >  -0.71
+|   |   |--- pos_range_240m <= 0.82
+|   |   |   |--- class: 0
+|   |   |--- pos_range_240m >  0.82
+|   |   |   |--- class: 0
