@@ -1,0 +1,35 @@
+name: MA-068 reprise par mois (seq668 reprise)
+on:
+  push:
+    paths: ['import_trigger/ere_ma068_months.txt']
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  mois:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      max-parallel: 9
+      matrix:
+        mois: ['2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08','2026-09']
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy pyarrow kaggle gdown six scikit-learn
+      - name: Pipeline mois MA-068
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
+        run: python3 ci_tools/ma068_month_pipeline.py ${{ matrix.mois }} 2>&1 | tee docs/checkpoints/MA_068/log_${{ matrix.mois }}.txt
+      - name: Commit mois (toujours, avec reprises)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/checkpoints/MA_068 || true
+          git diff --cached --quiet && exit 0
+          git commit -m "MA-068: mois ${{ matrix.mois }} (reprise idempotente)"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin arena/afe12737-xauusd-quant-research && git push origin HEAD:arena/afe12737-xauusd-quant-research && break || sleep 20; done

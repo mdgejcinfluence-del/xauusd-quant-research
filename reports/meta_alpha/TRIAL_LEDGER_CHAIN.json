@@ -8225,6 +8225,16 @@
     "interdits": "protocoles MA-064/MA-067 intacts; aucun scenario favorable selectionne; pas de decembre suppose"
    },
    "entry_hash": "289e3775bbb98229cd2e4fbef7cae09c1cd06344a6fec376a0340405bd5b72aa"
+  },
+  {
+   "seq": 679,
+   "prev_hash": "289e3775bbb98229cd2e4fbef7cae09c1cd06344a6fec376a0340405bd5b72aa",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "MA-068-REPRISE",
+    "etat": "Audit reprise: checkpoint durable distant a3394f9 (preenregistrement, manifeste gele, inventaire externe janv-22 juin valides); commit fd9e8df absent local ET distant (jamais pousse, erreurs GitHub) non recuperable, aucun resultat durable perdu; runs CI sequentiels annules a 5h40 (timeout), grilles RAM perdues, inventaire seul archive; collecte 9 mois interrompue a juin. Reprise idempotente par mois (ma068_month_pipeline: skip si month_results existe, grille hashee non stockee, jobs matrice paralleles, commits par mois avec reprises). Aucun parametre gele modifie."
+   },
+   "entry_hash": "6573390357ea3f8e3141778c7fcebab33283a1d8ddc353c6b841c6fa413dd556"
   }
  ]
 }
