@@ -46,6 +46,7 @@ def collecter():
     D = pd.concat(morceaux).sort_values('ts')
     G = D.set_index('ts').resample('1s').agg({'bid': 'last', 'ask': 'last'}).ffill().dropna()
     G = G[~G.index.duplicated(keep='last')]
+    G.index = G.index.astype('datetime64[ns]')  # unite ns obligatoire (moteurs geles)
     p = TMP / 'grid.parquet'; G.to_parquet(p)
     sha = hashlib.sha256(p.read_bytes()).hexdigest()
     pd.DataFrame(inv).assign(mois=MOIS, grille_secondes=len(G), grille_sha256=sha,
@@ -73,9 +74,16 @@ def chevauchement(G, H):
     J = E.loc[a:b, ['mid', 'spread']].join(H.loc[a:b, ['mid', 'spread']], lsuffix='_ext', rsuffix='_hfm', how='inner').dropna()
     d = J.mid_ext - J.mid_hfm
     r_ext = J.mid_ext.resample('1min').last().pct_change(); r_hfm = J.mid_hfm.resample('1min').last().pct_change()
+    # decalage horaire d'abord (fuseau serveur HFM contre UTC), mesure, jamais suppose
+    corr_h = {}
+    for dh in range(-4, 5):
+        y = r_hfm.shift(60 * dh); m = r_ext.notna() & y.notna()
+        corr_h[dh] = float(np.corrcoef(r_ext[m], y[m])[0, 1]) if m.sum() > 100 else -9
+    dh_best = max(corr_h, key=corr_h.get)
+    r_hfm_aligne = r_hfm.shift(60 * dh_best)
     lags = {}
     for lag in range(-5, 6):
-        x, y = r_ext, r_hfm.shift(lag); m = x.notna() & y.notna()
+        x, y = r_ext, r_hfm_aligne.shift(lag); m = x.notna() & y.notna()
         lags[lag] = round(float(np.corrcoef(x[m], y[m])[0, 1]), 4) if m.sum() > 100 else None
     S = pd.DataFrame([
         {'metrique': 'secondes_communes', 'valeur': len(J)}, {'metrique': 'ecart_mid_mediane_ext_moins_hfm', 'valeur': round(float(d.median()), 4)},
@@ -83,6 +91,7 @@ def chevauchement(G, H):
         {'metrique': 'ecart_abs_p90', 'valeur': round(float(d.abs().quantile(.9)), 4)}, {'metrique': 'ecart_abs_p99', 'valeur': round(float(d.abs().quantile(.99)), 4)},
         {'metrique': 'spread_mediane_ext', 'valeur': round(float(J.spread_ext.median()), 4)}, {'metrique': 'spread_mediane_hfm', 'valeur': round(float(J.spread_hfm.median()), 4)},
         {'metrique': 'vol_1min_ext', 'valeur': round(float(r_ext.std()), 6)}, {'metrique': 'vol_1min_hfm', 'valeur': round(float(r_hfm.std()), 6)},
+        {'metrique': 'decalage_horaire_heures (hfm shift)', 'valeur': dh_best}, {'metrique': 'corr_apres_alignement_horaire', 'valeur': round(corr_h[dh_best], 4)},
         {'metrique': 'meilleur_lag_minutes', 'valeur': max(lags, key=lambda k: lags[k] if lags[k] is not None else -9)},
         {'metrique': 'corr_lag0', 'valeur': lags[0]}, {'metrique': 'corr_meilleur_lag', 'valeur': max(v for v in lags.values() if v is not None)}])
     S.to_csv(O / 'overlap_stats.csv', index=False)
