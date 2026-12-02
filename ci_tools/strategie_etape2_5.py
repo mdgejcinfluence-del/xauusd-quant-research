@@ -18,7 +18,9 @@ def rsi(c, n=14):
     d = c.diff(); up = d.clip(lower=0).ewm(alpha=1/n, adjust=False).mean(); dn = (-d.clip(upper=0)).ewm(alpha=1/n, adjust=False).mean()
     return 100 - 100 / (1 + up / dn.replace(0, np.nan))
 def auc(y, x):
-    y, x = np.asarray(y), np.asarray(x, dtype=float); r = pd.Series(x).rank().to_numpy()
+    y, x = np.asarray(y), np.asarray(x, dtype=float); m = ~np.isnan(x); y, x = y[m], x[m]
+    if len(np.unique(y)) < 2: return np.nan
+    r = pd.Series(x).rank().to_numpy()
     n1, n0 = y.sum(), len(y) - y.sum()
     return float((r[y == 1].sum() - n1 * (n1 + 1) / 2) / (n1 * n0)) if n1 and n0 else np.nan
 
@@ -61,7 +63,7 @@ def main():
     P = pd.read_csv('docs/checkpoints/RAPPORT_COPIEUR_2026/paniers_reconstruits.csv', parse_dates=['seed_time', 'close_last'])
     P = P[pd.to_datetime(P.seed_time) < pd.Timestamp('2026-12-01')].reset_index(drop=True)
     def etat_compte(t):
-        ouvert = int(((T.open <= t) & (T.close > t)).any())
+        ouvert = int(((T.open < t) & (T.close > t)).any())  # strictement avant t: le seed lui-meme est exclu (anti-fuite)
         avant = P[pd.to_datetime(P.close_last) <= t]
         return ouvert, (t - pd.to_datetime(avant.close_last).max()).total_seconds() / 60 if len(avant) else 9999.0
     def photo(t, side):
@@ -151,22 +153,27 @@ def main():
     cfg_base = {'grid': params['espacement_median_usd'], 'min_add_s': int(params['delai_median_min'] * 60),
                 'max_pos': 10, 'edges': (eg.get('1', 1.5), eg.get('2-3', 1.2), eg.get('4+', 0.4)), 'hard': None, 'age_s': 86400, 'ajouts': True}
     minutes = pd.date_range('2026-11-01', '2026-12-01', freq='1min', inclusive='left')
-    photos_nov = []
-    for t in minutes:
-        if not (4 <= t.hour < 20): continue
-        for side in ('buy', 'sell'):
-            ph = photo(t, side); ph['t'] = t; ph['side'] = side; photos_nov.append(ph)
-    PN = pd.DataFrame(photos_nov)
-    PN['signal'] = arbre.predict(PN[FEAT].fillna(oct_[FEAT].median()))
+    photo_cache = {}
+    def photo_robot(t, side, ouvert_robot, depuis_robot):
+        ph = photo(t, side); ph['panier_ouvert'] = ouvert_robot; ph['min_depuis_cloture'] = depuis_robot
+        return ph
     def run_robot(facteur_grid=1.0, facteur_edge=1.0):
         cfg = {**cfg_base, 'grid': cfg_base['grid'] * facteur_grid, 'edges': tuple(e * facteur_edge for e in cfg_base['edges'])}
-        ouverts_jusqua = {'buy': -1, 'sell': -1}; sorties = []
-        for r in PN[PN.signal == 1].sort_values('t').itertuples():
-            i0 = int(np.searchsorted(tsec, pd.Timestamp(r.t).timestamp()))
-            if i0 >= len(G5) or i0 <= ouverts_jusqua[r.side]: continue
-            res, _ = rejouer_p(bid_, ask_, tsec, temps, i0, 1 if r.side == 'buy' else -1, cfg)
-            ouverts_jusqua[r.side] = i0 + int(res['duree_min'] * 12)
-            sorties.append({'seed_robot': r.t, 'side': r.side, **res})
+        fin_robot = {'buy': pd.Timestamp('2026-11-01'), 'sell': pd.Timestamp('2026-11-01')}; derniere_cloture = None; sorties = []
+        for t in minutes:
+            if not (4 <= t.hour < 20): continue
+            for side in ('buy', 'sell'):
+                ouvert_robot = int(any(fin_robot[c] > t for c in ('buy', 'sell')))
+                depuis = (t - derniere_cloture).total_seconds() / 60 if derniere_cloture is not None else 9999.0
+                ph = photo_robot(t, side, ouvert_robot, min(depuis, 9999.0))
+                X = pd.DataFrame([ph])[FEAT].fillna(oct_[FEAT].median())
+                if not int(arbre.predict(X)[0]): continue
+                if fin_robot[side] > t: continue
+                i0 = int(np.searchsorted(tsec, t.timestamp()))
+                if i0 + 10 >= len(G5): continue
+                res, _ = rejouer_p(bid_, ask_, tsec, temps, i0, 1 if side == 'buy' else -1, cfg)
+                fin_robot[side] = pd.Timestamp(res['fin']); derniere_cloture = pd.Timestamp(res['fin'])
+                sorties.append({'seed_robot': t, 'side': side, **res})
         return pd.DataFrame(sorties)
     ROB = run_robot(); ROB.to_csv(O / 'robot_novembre_paniers.csv', index=False)
     vrais = P[pd.to_datetime(P.seed_time) >= pd.Timestamp('2026-11-01')]
