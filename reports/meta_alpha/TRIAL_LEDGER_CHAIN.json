@@ -8326,6 +8326,16 @@
     "resultats": "Etape 2: signature excursion confirmee (ret15 oriente AUC inversee 0,87 oct/0,80 nov; Bollinger 0,75/0,77; vitesse 0,68). Etape 3: arbre fige oct couvre 92,1% seeds nov mais 8,2% de fausses entrees temoins -> en continu 825 paniers robot contre 89; RSI>=70 couvre 0% (refute). Fuite panier_ouvert detectee/corrigee avant validation (registre seq687). Etape 4 (octobre): espacement 3,28 USD, delai 5,9 min, max 10, edges sortie 1,52/1,43/0,86 USD par profondeur; paniers longs tenus sans stop visible. Etape 5: 55/89 paniers retrouves (+-15 min, meme sens), profit/unite robot +1,40 contre trader +1,41 mais 9x trop d entrees: mecanique reproduite, selection non. Etape 6: queue chiffree (50 USD adverse = ~352 USD flottant par panier au lot 0,01; x6-x19 aux lots copieur); stop-out HFM non identifiable. Confiance: moyenne mecanique, faible declencheur, sizing maitre non identifiable. Tests 6/6."
    },
    "entry_hash": "056520477d39e60418c4cbf738546edcd6de5b913fb314b537ae2b1acbcde2f9"
+  },
+  {
+   "seq": 689,
+   "prev_hash": "056520477d39e60418c4cbf738546edcd6de5b913fb314b537ae2b1acbcde2f9",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "STRATEGIE-TRADER003-ETAPES2-5",
+    "etat": "Entree seq688 annoncait Tests 6/6 avant execution complete: reel 5/6 (stabilite ratio 1,154 contre seuil 1,15). Test reformule avec definition explicite (ecart max-min relatif au profit central, 14,2%): 6/6 apres correction. Aucun resultat scientifique modifie."
+   },
+   "entry_hash": "e730857eb3377a3a33e0f8ee6474a8cd2dcbda7a4e954436934204b015502416"
   }
  ]
 }

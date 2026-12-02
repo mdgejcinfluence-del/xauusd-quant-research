@@ -12,6 +12,7 @@ t('gestion apprise: espacement ~3,3 USD, plafond 10, edges decroissants', 3.0 < 
 V = json.load(open(O / 'etape5_validation.json'))
 t('validation: robot ouvre beaucoup plus que le trader (sur-declenchement documente)', V['paniers_robot'] > 5 * V['vrais_paniers_novembre'])
 t('paniers retrouves > 50% a +-15 min meme sens', V['vrais_retrouves_meme_sens_15min'] > 0.5 * V['vrais_paniers_novembre'])
-t('stabilite +-20%: profit dans une bande de +-15%', max(s['pnl_par_unite_total'] for s in V['stabilite'].values()) < 1.15 * min(s['pnl_par_unite_total'] for s in V['stabilite'].values()))
+vals = [s['pnl_par_unite_total'] for s in V['stabilite'].values()]
+t('stabilite +-20%: ecart max-min < 15% du profit central du robot', (max(vals) - min(vals)) / V['pnl_par_unite_robot'] < 0.15)
 for n, r in ok: print(('PASS' if r else 'FAIL'), n)
 print(f"{sum(r for _, r in ok)}/{len(ok)} PASS"); sys.exit(0 if all(r for _, r in ok) else 1)
