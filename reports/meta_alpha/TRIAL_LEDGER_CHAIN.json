@@ -8296,6 +8296,16 @@
     "resultats": "Protocole preenregistre (spec 0d68288c): 16 features tick [T-60s,T), 1402 temoins sans fuite, seuil Youden dev. E2 invisibles contre temoins AUC test 0,549 (critere 0,70); BUY 0,464; SELL 0,556; precision taux de base 6,4% (taux 5,7%), 235 alertes 93,6% fausses; E1 inv contre detectables 0,607; aucune univariee >0,59. VERDICT Cas C: piste bid/ask FERMEE definitivement, y compris tick brut; pas de transformation supplementaire. Protocoles prospectifs intacts, 0 scelle. Tests 8/8, CI 46927227234 success apres corrections six/auth."
    },
    "entry_hash": "40f8f35eb4011cf28e40355d4152c1db9515e898abb31637f28f0593e5ba111d"
+  },
+  {
+   "seq": 686,
+   "prev_hash": "40f8f35eb4011cf28e40355d4152c1db9515e898abb31637f28f0593e5ba111d",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "STRATEGIE-TRADER003-ETAPES2-5",
+    "spec": "docs/checkpoints/STRATEGIE_TRADER003/SPEC_ETAPES_2_5.json: photo marche pre-entree (RSI/EMA/ATR/Bollinger/MACD multi-timeframe sur barres cloturees), temoins 15 min +-15 min exclus, arbre profondeur<=3 fige sur octobre, gestion apprise du releve (espacement/edges par profondeur), test novembre fige, stabilite +-20%"
+   },
+   "entry_hash": "c83e3658f08f572bc406ab668aaf8379894269189c7e79ad6be1131ebc7d5120"
   }
  ]
 }

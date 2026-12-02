@@ -1,0 +1,35 @@
+{
+ "mission": "STRATEGIE-TRADER003 (etapes 2-5)",
+ "split": "apprentissage octobre 2026, test novembre 2026, regles figees entre les deux; decembre exclu (pas de ticks); novembre deja lu par des analyses precedentes: jamais vu pour les regles nouvelles, pas vierge de maniere absolue",
+ "photo_marche": "barres M1 reconstruites depuis les ticks HFM (mid), indicateurs calcules sur barres CLOTUREES avant l'instant d'entree (aucun futur): RSI14 M5/M15, EMA20/50 M5 (distance et pente), ATR14 M15, Bollinger20 M15 (%B), MACD M5, position dans range 60m/240m, retours 5/15/60m, spread et vitesse tick (grille 1s), heure/session, etat du compte (panier ouvert, delai depuis derniere cloture) depuis le releve seul",
+ "temoins": "octobre et novembre: toutes les 15 min de 04h a 19h serveur, exclusion +-15 min autour de tout seed; chaque temoin evalue en version buy et sell (features orientees par cote)",
+ "features_orientees (par cote s)": [
+  "ret_5m_s",
+  "ret_15m_s",
+  "ret_60m_s",
+  "rsi_oversold_M5 (100-RSI si buy, RSI si sell)",
+  "rsi_oversold_M15",
+  "dist_ema20_M5_s",
+  "pente_ema20_M5_s",
+  "dist_ema50_M5_s",
+  "atr15",
+  "bollinger_os (ecart a la bande basse si buy, haute si sell, en ATR)",
+  "macd_hist_M5_s",
+  "pos_range_60m (0=bas,1=haut, orientee)",
+  "pos_range_240m",
+  "spread",
+  "vitesse_tick_60s",
+  "heure",
+  "panier_deja_ouvert",
+  "minutes_depuis_cloture_precedente"
+ ],
+ "selection_regle (algorithme fige, aucun choix apres lecture)": "1) AUC univariees octobre; 2) arbre de decision profondeur<=3, feuille>=20, sur les features orientees (octobre); la regle retenue = l'arbre; regles classiques testees separement: mouvement >= X USD (X = mediane des excursions seeds), RSI oversold >= 70, intervalle fixe apres cloture, cassure/rebond de range 60m",
+ "gestion_apprise_octobre (depuis le releve seul)": "espacement median des ajouts (USD), delai median, plafond = max observe, edges de sortie par profondeur = mediane de s*(prix_cloture_commun - prix moyen pondere d'entree) pour profondeurs 1, 2-3, 4+",
+ "validation_novembre": "moteur tick (grille 5s bid/ask reconstruite des ticks, spread reel) importe de MA-063 (gele) avec parametres appris; correspondance panier robot/trader: meme sens et |ecart seed| <= 15 min (justifie par l'incertitude de datation mesuree MA-060, ~129 s mediane au candidat le plus proche: fenetre large assumee et declaree); stabilite: grille et edges +-20%",
+ "risque": "scenarios analytiques -20/-50/-100 USD avec la mecanique apprise (10 positions, lot de base 0,01) + pire excursion historique mesuree par rejeu; marge/stop-out HFM: NON documentes dans nos fichiers = scenarios parametres declares, pas des faits broker",
+ "interdits": [
+  "aucun futur dans les features",
+  "aucune modification des moteurs geles",
+  "robot en demo avant tout reel"
+ ]
+}
