@@ -8366,6 +8366,16 @@
     "etat": "Entree seq691: (a) annoncait 280 regles, reel 140 (5 fenetres x 7 seuils x 2 tendance x 2 cooldown); (b) annoncait Tests 8/8 avant execution complete, reel initial 7/8 sur ce seul comptage. Rapport et test corriges, 8/8 apres correction. Aucun resultat scientifique modifie (F1 max 0,084 inchange)."
    },
    "entry_hash": "af4f3a2d87055748968ba869831ae2bef044f4a361ca715ed37fa05f1af4ba24"
+  },
+  {
+   "seq": 693,
+   "prev_hash": "af4f3a2d87055748968ba869831ae2bef044f4a361ca715ed37fa05f1af4ba24",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "STRATEGIE-TRADER003-ETAT-REEL",
+    "spec": "SPEC_ETAT.json: rejeu novembre dans etat reel du trader (P(seed|marche+compte), regle 30/8/H4 dans ce cadre), point paires declare impossible (1 seule paire xauusdc 397/397, substitut BUY/SELL), declencheurs etat de compte, hasard conditionne 1000 tirages + rejeu mecanique compare, protection copie (table flottant + coupe testee sur paniers longs). Declare avant calcul."
+   },
+   "entry_hash": "3a1b8ef3af85dfd8317e092db3f4e2373b55bea3784a429271a56d219d45082f"
   }
  ]
 }
