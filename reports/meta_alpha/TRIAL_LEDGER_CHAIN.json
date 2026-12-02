@@ -8245,6 +8245,16 @@
     "etat": "Sorties mensuelles invalides detectees a l audit (month_results vides, aucune ferme): cause = unite DatetimeIndex ms Dukascopy contre ns attendue par les moteurs geles (piege MA-059/060) — features et arrivages corrompus. Correction pipeline uniquement (aucun moteur gele touche): index converti datetime64[ns] a la construction; chevauchement: recherche du decalage en heures (corr ~0 a lag minute = fuseaux differents mesures, pas supposes). Fichiers invalides retires pour regeneration; inventaires valides conserves."
    },
    "entry_hash": "3f1d042d5ddf9c66c5a5409ce155c42a51da394be9c85bab06faa84339ebf26f"
+  },
+  {
+   "seq": 681,
+   "prev_hash": "3f1d042d5ddf9c66c5a5409ce155c42a51da394be9c85bab06faa84339ebf26f",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-068-2026-MULTISOURCE",
+    "resultats": "Reprise idempotente: 9/9 mois collectes (34 497 033 ticks Dukascopy 2026, grilles 1s hashees SHA-256, non stockees), chevauchement 24-30 sept: decalage serveur HFM -3h MESURE, corr 1min alignee 0,575, vol ext 0,000331/hfm 0,000350, spreads 0,70 contre 0,34. Rejeu gele P1/A4/A5/A6 (R1 mid externe +/- spread HFM horaire, 3 scenarios quasi identiques): cumul janv-sept CENTRAL TOUT NEGATIF: P1 -116,6; A4 -191,3; A5 -108,7 (moins negative); A6 -126,5; renforcements A6-A5 = -17,8 (negatifs ici). Mois positifs: janv, mai, juin, sept(reconstruit); aout tres negatif (A4 -174,6). Friction de rupture cumulee negative: avantage absent des la friction nulle sur cette serie. VERDICT: Cas C dominant, Cas B partiel (A5), limite Cas D partielle (corr 0,58). Protocoles MA-064/067 intacts, 0 scelle. Tests 9/9; CI mois 46840578585 apres correction unite ns."
+   },
+   "entry_hash": "43759434ae04ff74ae2a98fc4e1a024648bff022456f939aca3d327ce3110dde"
   }
  ]
 }

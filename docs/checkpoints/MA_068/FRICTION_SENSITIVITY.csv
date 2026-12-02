@@ -1,0 +1,25 @@
+scenario,politique,periode,pnl_net_f0,pnl_net_f0.005,pnl_net_f0.01,pnl_net_f0.02,pnl_net_f0.05,friction_rupture
+central,A4,2026-01 a 08 externe reconstruit,-198.75,-363.2,-527.64,-856.54,-1843.22,-0.006
+central,A4,2026-09 chevauchement reconstruit,7.41,-19.98,-47.38,-102.16,-266.52,
+central,A5,2026-01 a 08 externe reconstruit,-139.28,-255.74,-372.21,-605.14,-1303.92,-0.006
+central,A5,2026-09 chevauchement reconstruit,30.55,11.47,-7.62,-45.79,-160.3,
+central,A6,2026-01 a 08 externe reconstruit,-125.68,-257.62,-389.57,-653.45,-1445.11,-0.0048
+central,A6,2026-09 chevauchement reconstruit,-0.85,-22.7,-44.54,-88.24,-219.32,
+central,P1,2026-01 a 08 externe reconstruit,-147.15,-255.03,-362.92,-578.69,-1226.0,-0.0068
+central,P1,2026-09 chevauchement reconstruit,30.54,12.94,-4.65,-39.84,-145.41,
+defavorable,A4,2026-01 a 08 externe reconstruit,-196.87,-362.0,-527.12,-857.37,-1848.12,-0.006
+defavorable,A4,2026-09 chevauchement reconstruit,7.96,-19.64,-47.25,-102.46,-268.08,
+defavorable,A5,2026-01 a 08 externe reconstruit,-151.1,-267.9,-384.71,-618.32,-1319.14,-0.0065
+defavorable,A5,2026-09 chevauchement reconstruit,30.1,10.96,-8.18,-46.46,-161.31,
+defavorable,A6,2026-01 a 08 externe reconstruit,-151.1,-267.9,-384.71,-618.32,-1319.14,-0.0065
+defavorable,A6,2026-09 chevauchement reconstruit,30.1,10.96,-8.18,-46.46,-161.31,
+defavorable,P1,2026-01 a 08 externe reconstruit,-151.81,-260.03,-368.25,-584.69,-1234.01,-0.007
+defavorable,P1,2026-09 chevauchement reconstruit,30.26,12.58,-5.1,-40.46,-146.54,
+prudent,A4,2026-01 a 08 externe reconstruit,-196.66,-361.72,-526.78,-856.89,-1847.24,-0.006
+prudent,A4,2026-09 chevauchement reconstruit,8.18,-19.34,-46.86,-101.9,-267.02,
+prudent,A5,2026-01 a 08 externe reconstruit,-151.05,-267.86,-384.66,-618.28,-1319.12,-0.0065
+prudent,A5,2026-09 chevauchement reconstruit,30.42,11.29,-7.84,-46.1,-160.89,
+prudent,A6,2026-01 a 08 externe reconstruit,-167.68,-288.37,-409.06,-650.44,-1374.58,-0.0069
+prudent,A6,2026-09 chevauchement reconstruit,20.68,0.99,-18.7,-58.07,-176.2,
+prudent,P1,2026-01 a 08 externe reconstruit,-151.78,-259.9,-368.02,-584.26,-1232.98,-0.007
+prudent,P1,2026-09 chevauchement reconstruit,30.44,12.76,-4.91,-40.26,-146.31,

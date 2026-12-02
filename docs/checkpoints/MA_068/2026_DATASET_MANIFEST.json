@@ -1,0 +1,192 @@
+{
+ "serie": "XAUUSD_2026_HFM_COST_CALIBRATED",
+ "identite": "Historique externe 2026 (Dukascopy) avec modele de couts calibre sur HFM — JAMAIS un historique HFM reel",
+ "mois": {
+  "2026-01": {
+   "grille_secondes": 2501992,
+   "grille_sha256": "090d85fb9da62e434b38a8e062b93b44553bd6521aef5e712580897382acc323",
+   "ticks": 4933148,
+   "jours_avec_donnees": 23
+  },
+  "2026-02": {
+   "grille_secondes": 2239200,
+   "grille_sha256": "e56009be5ffd0474eb2d9c7ad3ebe5145fcaa57cfde28e9ae456d031b0b1a6d8",
+   "ticks": 4023390,
+   "jours_avec_donnees": 21
+  },
+  "2026-03": {
+   "grille_secondes": 2595585,
+   "grille_sha256": "fdb33bb5d0d8649ede59f648318b461b07b4e31b07ce3aefa265c3ea79ca307e",
+   "ticks": 4742363,
+   "jours_avec_donnees": 24
+  },
+  "2026-04": {
+   "grille_secondes": 2588396,
+   "grille_sha256": "99615cfff053330e55cf7366d25b06aec6d0befb173c1cf97e0c1ac43a25d90f",
+   "ticks": 3548217,
+   "jours_avec_donnees": 21
+  },
+  "2026-05": {
+   "grille_secondes": 2678399,
+   "grille_sha256": "37969f13778876e2c63490d92becebae44d4575b4bfa1687b46903a69e412f7a",
+   "ticks": 3677167,
+   "jours_avec_donnees": 24
+  },
+  "2026-06": {
+   "grille_secondes": 2592000,
+   "grille_sha256": "4886444943d54208be392933012961c45067e40500af3bf1861b7fbb238781d3",
+   "ticks": 3740606,
+   "jours_avec_donnees": 23
+  },
+  "2026-07": {
+   "grille_secondes": 2667543,
+   "grille_sha256": "05f43ddec1f01ac122de7b843085d83303e2727b2acfb2a4bde8e8473b086c62",
+   "ticks": 3266028,
+   "jours_avec_donnees": 25
+  },
+  "2026-08": {
+   "grille_secondes": 2494800,
+   "grille_sha256": "b0795da8aee88f4bcee1532ab9a0635c03e2f3979090aa711d348e7a4cfa252c",
+   "ticks": 3184425,
+   "jours_avec_donnees": 24
+  },
+  "2026-09": {
+   "grille_secondes": 2581200,
+   "grille_sha256": "48d1a363b630a8cb4bc197fd869238b7a898c4e5298a4127e6bea1ed4de66d74",
+   "ticks": 3381689,
+   "jours_avec_donnees": 24
+  }
+ },
+ "grilles_archivees": "non stockees dans git (empreintes ci-dessus, regenerables par ci_tools/ma068_month_pipeline.py)",
+ "modele_spread_hfm": {
+  "par_heure": {
+   "0": [
+    0.34,
+    0.4,
+    0.45
+   ],
+   "1": [
+    0.34,
+    0.36,
+    0.45
+   ],
+   "2": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "3": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "4": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "5": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "6": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "7": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "8": [
+    0.34,
+    0.34,
+    0.36
+   ],
+   "9": [
+    0.34,
+    0.34,
+    0.36
+   ],
+   "10": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "11": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "12": [
+    0.34,
+    0.34,
+    0.36
+   ],
+   "13": [
+    0.34,
+    0.34,
+    0.36
+   ],
+   "14": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "15": [
+    0.35,
+    0.36,
+    0.41
+   ],
+   "16": [
+    0.36,
+    0.36,
+    0.36
+   ],
+   "17": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "18": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "19": [
+    0.34,
+    0.36,
+    0.36
+   ],
+   "20": [
+    0.34,
+    0.34,
+    0.36
+   ],
+   "21": [
+    0.34,
+    0.34,
+    0.36
+   ],
+   "22": [
+    0.34,
+    0.36,
+    0.41
+   ],
+   "23": [
+    0.41,
+    0.41,
+    0.45
+   ]
+  },
+  "global": [
+   0.34,
+   0.36,
+   0.4
+  ],
+  "commission": "COMMISSION_UNKNOWN",
+  "swap": "SWAP_UNKNOWN"
+ }
+}
