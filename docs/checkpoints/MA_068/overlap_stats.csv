@@ -1,0 +1,14 @@
+metrique,valeur
+secondes_communes,356160.0
+ecart_mid_mediane_ext_moins_hfm,-1.475
+ecart_mid_moyenne,-3.6863
+ecart_abs_mediane,10.11
+ecart_abs_p90,29.005
+ecart_abs_p99,52.315
+spread_mediane_ext,0.67
+spread_mediane_hfm,0.34
+vol_1min_ext,0.000318
+vol_1min_hfm,0.000349
+meilleur_lag_minutes,5.0
+corr_lag0,0.0061
+corr_meilleur_lag,0.0145
