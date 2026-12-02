@@ -1,0 +1,17 @@
+{
+ "n_tirages": 1000,
+ "n_seeds_rejouees": 179,
+ "tirages_pnl_par_unite_median": 1.71,
+ "tirages_moyen": 3.217,
+ "tirages_pct_gagnants": 0.863,
+ "seeds_pnl_par_unite_median": 1.675,
+ "seeds_moyen": 1.726,
+ "seeds_pct_gagnants": 1.0,
+ "rang_median_seed_dans_tirages_pct": 46.1,
+ "features": {
+  "mvt15_seeds_median": -5.15,
+  "mvt15_tirages_median": -5.18,
+  "mvt30_contre_seeds_median": 5.57,
+  "mvt30_contre_tirages_median": 7.79
+ }
+}

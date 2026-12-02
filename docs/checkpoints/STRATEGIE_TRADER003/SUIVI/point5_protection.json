@@ -1,0 +1,168 @@
+{
+ "table_flottant_theorique": {
+  "3pos_-10usd": {
+   "par_unite_001": -20.2,
+   "lot_copieur_006": -121.0,
+   "lot_copieur_019": -383.0,
+   "positions_effectivement_ouvertes": 3
+  },
+  "3pos_-20usd": {
+   "par_unite_001": -50.2,
+   "lot_copieur_006": -301.0,
+   "lot_copieur_019": -953.0,
+   "positions_effectivement_ouvertes": 3
+  },
+  "3pos_-30usd": {
+   "par_unite_001": -80.2,
+   "lot_copieur_006": -481.0,
+   "lot_copieur_019": -1523.0,
+   "positions_effectivement_ouvertes": 3
+  },
+  "3pos_-50usd": {
+   "par_unite_001": -140.2,
+   "lot_copieur_006": -841.0,
+   "lot_copieur_019": -2663.0,
+   "positions_effectivement_ouvertes": 3
+  },
+  "5pos_-10usd": {
+   "par_unite_001": -20.3,
+   "lot_copieur_006": -122.0,
+   "lot_copieur_019": -386.0,
+   "positions_effectivement_ouvertes": 4
+  },
+  "5pos_-20usd": {
+   "par_unite_001": -67.2,
+   "lot_copieur_006": -403.0,
+   "lot_copieur_019": -1277.0,
+   "positions_effectivement_ouvertes": 5
+  },
+  "5pos_-30usd": {
+   "par_unite_001": -117.2,
+   "lot_copieur_006": -703.0,
+   "lot_copieur_019": -2227.0,
+   "positions_effectivement_ouvertes": 5
+  },
+  "5pos_-50usd": {
+   "par_unite_001": -217.2,
+   "lot_copieur_006": -1303.0,
+   "lot_copieur_019": -4127.0,
+   "positions_effectivement_ouvertes": 5
+  },
+  "7pos_-10usd": {
+   "par_unite_001": -20.3,
+   "lot_copieur_006": -122.0,
+   "lot_copieur_019": -386.0,
+   "positions_effectivement_ouvertes": 4
+  },
+  "7pos_-20usd": {
+   "par_unite_001": -71.1,
+   "lot_copieur_006": -427.0,
+   "lot_copieur_019": -1351.0,
+   "positions_effectivement_ouvertes": 7
+  },
+  "7pos_-30usd": {
+   "par_unite_001": -141.1,
+   "lot_copieur_006": -847.0,
+   "lot_copieur_019": -2681.0,
+   "positions_effectivement_ouvertes": 7
+  },
+  "7pos_-50usd": {
+   "par_unite_001": -281.1,
+   "lot_copieur_006": -1687.0,
+   "lot_copieur_019": -5341.0,
+   "positions_effectivement_ouvertes": 7
+  },
+  "10pos_-10usd": {
+   "par_unite_001": -20.3,
+   "lot_copieur_006": -122.0,
+   "lot_copieur_019": -386.0,
+   "positions_effectivement_ouvertes": 4
+  },
+  "10pos_-20usd": {
+   "par_unite_001": -71.1,
+   "lot_copieur_006": -427.0,
+   "lot_copieur_019": -1351.0,
+   "positions_effectivement_ouvertes": 7
+  },
+  "10pos_-30usd": {
+   "par_unite_001": -152.4,
+   "lot_copieur_006": -914.0,
+   "lot_copieur_019": -2896.0,
+   "positions_effectivement_ouvertes": 10
+  },
+  "10pos_-50usd": {
+   "par_unite_001": -352.4,
+   "lot_copieur_006": -2114.0,
+   "lot_copieur_019": -6696.0,
+   "positions_effectivement_ouvertes": 10
+  }
+ },
+ "paniers_longs_tests": [
+  {
+   "basket_id": 0,
+   "side": "buy",
+   "n_positions": 10,
+   "duree_min": 886.0,
+   "pnl_reel": 20.66,
+   "pire_flottant_reel_usd": -2276.5,
+   "solde_estime_au_seed": 5791.0,
+   "coupe_5pct": "coupe a -301.0 USD",
+   "coupe_10pct": "coupe a -580.0 USD"
+  },
+  {
+   "basket_id": 10,
+   "side": "sell",
+   "n_positions": 8,
+   "duree_min": 438.65,
+   "pnl_reel": 18.66,
+   "pire_flottant_reel_usd": -901.0,
+   "solde_estime_au_seed": 5963.0,
+   "coupe_5pct": "coupe a -305.0 USD",
+   "coupe_10pct": "coupe a -622.0 USD"
+  },
+  {
+   "basket_id": 40,
+   "side": "sell",
+   "n_positions": 9,
+   "duree_min": 656.7666666666667,
+   "pnl_reel": 387.52,
+   "pire_flottant_reel_usd": -1409.6,
+   "solde_estime_au_seed": 6494.0,
+   "coupe_5pct": "coupe a -335.0 USD",
+   "coupe_10pct": "coupe a -688.0 USD"
+  },
+  {
+   "basket_id": 50,
+   "side": "sell",
+   "n_positions": 8,
+   "duree_min": 928.8,
+   "pnl_reel": 263.44,
+   "pire_flottant_reel_usd": -1643.3,
+   "solde_estime_au_seed": 7127.0,
+   "coupe_5pct": "coupe a -357.0 USD",
+   "coupe_10pct": "coupe a -814.0 USD"
+  },
+  {
+   "basket_id": 60,
+   "side": "buy",
+   "n_positions": 4,
+   "duree_min": 362.23333333333335,
+   "pnl_reel": 22.41,
+   "pire_flottant_reel_usd": -308.4,
+   "solde_estime_au_seed": 7341.0,
+   "coupe_5pct": "jamais atteinte",
+   "coupe_10pct": "jamais atteinte"
+  },
+  {
+   "basket_id": 79,
+   "side": "sell",
+   "n_positions": 7,
+   "duree_min": 658.2333333333333,
+   "pnl_reel": 913.95,
+   "pire_flottant_reel_usd": -945.2,
+   "solde_estime_au_seed": 7717.0,
+   "coupe_5pct": "coupe a -414.0 USD",
+   "coupe_10pct": "coupe a -832.0 USD"
+  }
+ ]
+}

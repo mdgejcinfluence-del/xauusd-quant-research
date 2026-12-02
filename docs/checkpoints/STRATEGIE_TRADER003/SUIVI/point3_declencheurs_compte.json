@@ -33,5 +33,13 @@
  "flottant_sur_solde": {
   "mediane_seeds": 0.0,
   "mediane_minutes": 0.0
+ },
+ "toutes_seeds": {
+  "n": 179,
+  "part_panier_deja_ouvert": 0.039,
+  "flottant_median_usd": 0.0,
+  "flottant_p10_usd": 0.0,
+  "solde_median_usd": 8843.0,
+  "part_flottant_negatif": 0.039
  }
 }
