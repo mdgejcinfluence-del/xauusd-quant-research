@@ -8336,6 +8336,16 @@
     "etat": "Entree seq688 annoncait Tests 6/6 avant execution complete: reel 5/6 (stabilite ratio 1,154 contre seuil 1,15). Test reformule avec definition explicite (ecart max-min relatif au profit central, 14,2%): 6/6 apres correction. Aucun resultat scientifique modifie."
    },
    "entry_hash": "e730857eb3377a3a33e0f8ee6474a8cd2dcbda7a4e954436934204b015502416"
+  },
+  {
+   "seq": 690,
+   "prev_hash": "e730857eb3377a3a33e0f8ee6474a8cd2dcbda7a4e954436934204b015502416",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "STRATEGIE-TRADER003-SUIVI",
+    "spec": "SPEC_SUIVI.json (points 1-6 utilisateur): contraintes comportementales + robot v2 contraint, features tick a la seconde, recherche systematique de regles (famille figee, F1 octobre +-2 min, top 10 figees, test novembre), analyse des seeds ratees, plan B propre (1 panier, coupe perte flottante % capital scenario, plafond reglable, profit + pire DD flottant). Declare avant calcul."
+   },
+   "entry_hash": "b4a821133e5ddbcc90a68f461d49f2f50c58c9b791afef7ca9856587ca88d74e"
   }
  ]
 }
