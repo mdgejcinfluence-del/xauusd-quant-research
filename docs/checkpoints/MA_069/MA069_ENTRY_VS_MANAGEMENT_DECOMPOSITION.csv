@@ -1,0 +1,6 @@
+experience,realisable,resultat,lecture
+1. entrees trader + gestion trader observee,oui (observe),"188 paniers; expectancy +1,754/unite; PF 17,9; win 96,3% (MA-043/058)",reference
+"2. entrees trader + gestion META ALPHA (moteur fige, entree forcee a l instant trader)",oui (MA-058 M1),"+1,522/unite (86% du trader); win 99,5%; 1 hard stop",la gestion reconstruite ne perd que ~14% de l avantage: la gestion n est PAS le probleme principal
+3. entrees META ALPHA + gestion type trader (grille/prix moyen = mecanique MA-043 deja dans nos moteurs),"oui, par construction (P1 sur nos candidats)","novembre HFM +89,25 au total mais ~0,008/candidat (MA-064); janv-sept 2026 reconstruit negatif (MA-068)","avec nos entrees, la meme gestion ne produit presque rien: l ecart est a la DECOUVERTE"
+4. entrees META ALPHA + gestion P1,oui (MA-064),"+0,0003/candidat sur 11 027 candidats test (avant selection qualite)",idem
+5-7. entrees META ALPHA + A4/A5/A6,oui (MA-065/066/068),"ameliorent l efficacite par position (rupture 0,0077->0,0119) sans creer d avantage sur 2026 reconstruit","allocation/renforcements = multiplicateurs, pas source"

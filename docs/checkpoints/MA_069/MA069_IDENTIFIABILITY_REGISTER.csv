@@ -1,0 +1,9 @@
+objet,statut,preuve,manquant
+declencheur des 85 entrees toujours manquees,NON IDENTIFIABLE,"MA-061: structure prix AUC 0,68->0,48 hors echantillon",information exogene ou microstructure non presente dans bid/ask
+sizing du compte maitre (lots source),NON IDENTIFIABLE,compte suiveur en copie proportionnelle (MA-040/058),historique prive du maitre — a ne pas demander
+"capital, depots, retraits, levier du maitre; base du +2 373,34%",NON IDENTIFIABLE,profil public seulement; aucun flux de capital documente,releves du compte maitre
+commissions/swaps HFM du compte etudie,NON IDENTIFIABLE,"MA-066/068: COMMISSION_UNKNOWN, SWAP_UNKNOWN",specification du contrat/compte
+ratio de copie exact copieur/maitre,NON IDENTIFIABLE,MA-058/061,parametres du service de copie
+"mecanique de panier (grille ~3 USD, max 10, sortie prix moyen)",IDENTIFIE (imitation),MA-043 gele; MA-058 rejoue 86% de l avantage par unite,—
+sens et horodatage des entrees copiees (374 positions),IDENTIFIE,MA-040: identite PnL verifiee 374/374,—
+fidelite du flux externe a HFM,PARTIELLEMENT IDENTIFIE,"MA-068: decalage -3h mesure, corr 1min 0,575, spreads 0,70/0,34",ticks HFM avant le 24 sept. 2026 (inexistants chez nous)

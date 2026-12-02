@@ -8255,6 +8255,16 @@
     "resultats": "Reprise idempotente: 9/9 mois collectes (34 497 033 ticks Dukascopy 2026, grilles 1s hashees SHA-256, non stockees), chevauchement 24-30 sept: decalage serveur HFM -3h MESURE, corr 1min alignee 0,575, vol ext 0,000331/hfm 0,000350, spreads 0,70 contre 0,34. Rejeu gele P1/A4/A5/A6 (R1 mid externe +/- spread HFM horaire, 3 scenarios quasi identiques): cumul janv-sept CENTRAL TOUT NEGATIF: P1 -116,6; A4 -191,3; A5 -108,7 (moins negative); A6 -126,5; renforcements A6-A5 = -17,8 (negatifs ici). Mois positifs: janv, mai, juin, sept(reconstruit); aout tres negatif (A4 -174,6). Friction de rupture cumulee negative: avantage absent des la friction nulle sur cette serie. VERDICT: Cas C dominant, Cas B partiel (A5), limite Cas D partielle (corr 0,58). Protocoles MA-064/067 intacts, 0 scelle. Tests 9/9; CI mois 46840578585 apres correction unite ns."
    },
    "entry_hash": "43759434ae04ff74ae2a98fc4e1a024648bff022456f939aca3d327ce3110dde"
+  },
+  {
+   "seq": 682,
+   "prev_hash": "43759434ae04ff74ae2a98fc4e1a024648bff022456f939aca3d327ce3110dde",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-069-TRADER003-GAP-AUTOPSY",
+    "resultats": "Decomposition chiffree: entrees trader+gestion trader +1,754/unite; entrees trader+gestion META gelee +1,522 (86%, MA-058); entrees trader sans gestion +0,116; entrees META+meme gestion ~0 (nov HFM) et negatif (2026 reconstruit). Avantage = interaction entrees x mecanique de panier; la decouverte est la contrainte liante. 85/188 entrees (45%) sans declencheur identifiable (MA-061 AUC prix 0,68->0,48), les moins enfoncees. Renforcements: amplificateur de regime (+14 nov HFM; -31 sept reconstruit, -15 mai). +2 373,34% du profil: NON convertible (capital/depots/levier/sizing maitre non identifiables, copie proportionnelle). Reconstruction corr 0,58: suffit a refuter notre persistance, pas a expliquer son avantage. Aucune nouvelle strategie creee. Tests 7/7."
+   },
+   "entry_hash": "c33a90a4bb939be4b06bfb10e4c97bee16063d3a66dacd7192238cbfd3fde30a"
   }
  ]
 }
