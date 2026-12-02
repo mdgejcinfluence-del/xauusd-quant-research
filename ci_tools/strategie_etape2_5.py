@@ -149,7 +149,7 @@ def main():
     bid_, ask_ = G5.bid.to_numpy(), G5.ask.to_numpy(); temps = G5.index; tsec = temps.astype('int64').to_numpy() // 10**9
     eg = params['edges_sortie_par_profondeur']
     cfg_base = {'grid': params['espacement_median_usd'], 'min_add_s': int(params['delai_median_min'] * 60),
-                'max_pos': 10, 'edges': (eg.get('1', 1.5), eg.get('2-3', 1.2), eg.get('4+', 0.4)), 'hard': None, 'age_s': 86400}
+                'max_pos': 10, 'edges': (eg.get('1', 1.5), eg.get('2-3', 1.2), eg.get('4+', 0.4)), 'hard': None, 'age_s': 86400, 'ajouts': True}
     minutes = pd.date_range('2026-11-01', '2026-12-01', freq='1min', inclusive='left')
     photos_nov = []
     for t in minutes:
