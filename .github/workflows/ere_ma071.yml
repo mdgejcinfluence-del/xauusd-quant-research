@@ -13,7 +13,7 @@ jobs:
         with: { ref: arena/afe12737-xauusd-quant-research }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
-      - run: pip install -q pandas numpy pyarrow kaggle scikit-learn
+      - run: pip install -q pandas numpy pyarrow kaggle gdown six scikit-learn
       - name: Microstructure MA-071
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
