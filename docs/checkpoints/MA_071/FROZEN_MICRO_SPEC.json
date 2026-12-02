@@ -1,0 +1,47 @@
+{
+ "mission": "MA-071",
+ "statut": "PREENREGISTRE avant ouverture des ticks (features, temoins, seuils, criteres figes)",
+ "question": "Les 60 s pre-entree des 85 invisibles contiennent-elles une signature microstructurelle (contre detectables ET contre instants sans entree)?",
+ "fenetre": "[T_entry - 60 s, T_entry) strictement; aucun tick de l'entree ni posterieur; fenetre incomplete (<30 s de ticks) = observation exclue et documentee",
+ "source": "parquets tick HFM MA-048 (dataset Kaggle prive ma048-hfm-ticks-v2); timestamps convertis datetime64[ns] (piege MA-059/060); aucun decalage Dukascopy applique (source unique HFM)",
+ "features_predeclarees (16, aucune autre)": [
+  "n_ticks",
+  "n_changements_mid",
+  "n_cotations_repetees",
+  "ticks_par_s",
+  "dt_median_s",
+  "dt_std_s",
+  "ratio_freq_30s (seconde moitie / premiere)",
+  "spread_median",
+  "spread_max",
+  "spread_std",
+  "part_spread_sup_0_45",
+  "pente_mid_60s",
+  "pente_mid_10s",
+  "pente_mid_5s",
+  "part_variations_positives",
+  "plus_longue_sequence_meme_sens",
+  "vol_micro_somme_abs_dmid"
+ ],
+ "temoins": "jours de trading de la periode des entrees: heures 04-19 (serveur), minutes :07 et :37; exclusion +/-10 min autour de toute entree trader; memes features, meme source; split par la meme date que les entrees",
+ "split": "dev: entrees/temoins avant 2026-11-01; test: a partir du 2026-11-01 (deja lu par MA-048 a MA-070: jamais presente comme vierge)",
+ "modeles": "AUC univariees + logistique unique sur les 16 features (standardisation dev); seuil de decision = Youden sur dev, applique tel quel au test",
+ "baselines": [
+  "aleatoire (AUC 0,5)",
+  "frequence de cotation seule (n_ticks)",
+  "spread_median seul"
+ ],
+ "criteres_CasA (TOUS requis, preenregistres MA-070/071)": [
+  "AUC test invisibles contre temoins >= 0,70",
+  "AUC test BUY >= 0,70 ET SELL >= 0,70 (contre temoins de meme periode)",
+  "precision au taux de base reel (temoins+invisibles du test, seuil dev) superieure a 5x le taux de base et alertes <= 20/jour",
+  "superiorite aux baselines"
+ ],
+ "verdicts": "Cas A signature; Cas B partielle (une direction ou une experience seulement); Cas C piste bid/ask fermee definitivement",
+ "interdits": [
+  "aucune feature ajoutee apres lecture",
+  "aucun order flow invente (bid/ask seulement, nomme comme tel)",
+  "aucune gestion A4/A5/A6 pour embellir",
+  "aucun trading reel"
+ ]
+}
