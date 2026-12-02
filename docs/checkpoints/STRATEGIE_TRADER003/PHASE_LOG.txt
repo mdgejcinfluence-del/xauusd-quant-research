@@ -1,0 +1,103 @@
+demarrage STRATEGIE
+kaggle user: shalom5123
+parquets: 48
+  0.560         0.543             51.916               50.000
+4           rsi_os_M15        0.232         0.257             41.355               50.000
+5      dist_ema20_M5_s        0.331         0.367             -2.107                0.000
+6     pente_ema20_M5_s        0.524         0.474             -0.003                0.000
+7      dist_ema50_M5_s        0.647         0.627              2.247                0.000
+8                atr15        0.575         0.608              7.068                6.597
+9              boll_os          NaN           NaN              3.292                1.664
+10      macd_hist_M5_s        0.215         0.189             -0.761                0.000
+11       pos_range_60m        0.219         0.246              0.185                0.500
+12      pos_range_240m        0.634         0.590              0.611                0.500
+13              spread        0.285         0.324              0.340                0.360
+14         vitesse_60s        0.678         0.667              7.700                6.025
+15               heure        0.449         0.539             10.000               12.000
+16       panier_ouvert        0.936         0.992              1.000                0.000
+17  min_depuis_cloture        0.307         0.280            136.517              589.333
+|--- panier_ouvert <= 0.50
+|   |--- class: 0
+|--- panier_ouvert >  0.50
+|   |--- ret_15m_s <= 0.47
+|   |   |--- pos_range_240m <= 0.33
+|   |   |   |--- class: 0
+|   |   |--- pos_range_240m >  0.33
+|   |   |   |--- class: 1
+|   |--- ret_15m_s >  0.47
+|   |   |--- class: 0
+
+{
+ "arbre_octobre": {
+  "seeds_couvertes_pct": 100.0,
+  "fausses_entrees_temoins_pct": 3.47,
+  "n_alertes": 215
+ },
+ "arbre_novembre": {
+  "seeds_couvertes_pct": 98.9,
+  "fausses_entrees_temoins_pct": 0.68,
+  "n_alertes": 112
+ },
+ "classiques": {
+  "mouvement_15m_contre": {
+   "octobre": {
+    "seeds_couvertes_pct": 50.6,
+    "fausses_entrees_temoins_pct": 7.82
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 56.2,
+    "fausses_entrees_temoins_pct": 24.72
+   }
+  },
+  "rsi_oversold_70": {
+   "octobre": {
+    "seeds_couvertes_pct": 0.0,
+    "fausses_entrees_temoins_pct": 3.22
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 0.0,
+    "fausses_entrees_temoins_pct": 3.4
+   }
+  },
+  "rebond_bas_range_60m": {
+   "octobre": {
+    "seeds_couvertes_pct": 25.8,
+    "fausses_entrees_temoins_pct": 11.95
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 19.1,
+    "fausses_entrees_temoins_pct": 10.66
+   }
+  },
+  "apres_cloture_60min": {
+   "octobre": {
+    "seeds_couvertes_pct": 31.5,
+    "fausses_entrees_temoins_pct": 12.44
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 33.7,
+    "fausses_entrees_temoins_pct": 11.79
+   }
+  }
+ },
+ "seuil_mouvement_X_usd": -5.190000000000509,
+ "n_seeds_oct": 89,
+ "n_seeds_nov": 89
+}
+{'espacement_median_usd': 3.28, 'delai_median_min': 5.9, 'max_positions_octobre': 10, 'edges_sortie_par_profondeur': {'4+': 0.86, '1': 1.52, '2-3': 1.43}, 'n_paniers_octobre': 90}
+
+Traceback (most recent call last):
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/strategie_etape2_5.py", line 185, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/strategie_etape2_5.py", line 171, in main
+    ROB = run_robot(); ROB.to_csv(O / 'robot_novembre_paniers.csv', index=False)
+          ^^^^^^^^^^^
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/strategie_etape2_5.py", line 167, in run_robot
+    res, _ = rejouer_p(bid_, ask_, tsec, temps, i0, 1 if r.side == 'buy' else -1, cfg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/ma063_replay_engine.py", line 17, in rejouer_p
+    if cfg['ajouts'] and len(pos) < cfg['max_pos']:
+       ~~~^^^^^^^^^^
+KeyError: 'ajouts'
+

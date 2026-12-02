@@ -1,0 +1,10 @@
+|--- panier_ouvert <= 0.50
+|   |--- class: 0
+|--- panier_ouvert >  0.50
+|   |--- ret_15m_s <= 0.47
+|   |   |--- pos_range_240m <= 0.33
+|   |   |   |--- class: 0
+|   |   |--- pos_range_240m >  0.33
+|   |   |   |--- class: 1
+|   |--- ret_15m_s >  0.47
+|   |   |--- class: 0

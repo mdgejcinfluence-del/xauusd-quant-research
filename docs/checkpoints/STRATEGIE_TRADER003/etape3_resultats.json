@@ -1,0 +1,57 @@
+{
+ "arbre_octobre": {
+  "seeds_couvertes_pct": 100.0,
+  "fausses_entrees_temoins_pct": 3.47,
+  "n_alertes": 215
+ },
+ "arbre_novembre": {
+  "seeds_couvertes_pct": 98.9,
+  "fausses_entrees_temoins_pct": 0.68,
+  "n_alertes": 112
+ },
+ "classiques": {
+  "mouvement_15m_contre": {
+   "octobre": {
+    "seeds_couvertes_pct": 50.6,
+    "fausses_entrees_temoins_pct": 7.82
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 56.2,
+    "fausses_entrees_temoins_pct": 24.72
+   }
+  },
+  "rsi_oversold_70": {
+   "octobre": {
+    "seeds_couvertes_pct": 0.0,
+    "fausses_entrees_temoins_pct": 3.22
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 0.0,
+    "fausses_entrees_temoins_pct": 3.4
+   }
+  },
+  "rebond_bas_range_60m": {
+   "octobre": {
+    "seeds_couvertes_pct": 25.8,
+    "fausses_entrees_temoins_pct": 11.95
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 19.1,
+    "fausses_entrees_temoins_pct": 10.66
+   }
+  },
+  "apres_cloture_60min": {
+   "octobre": {
+    "seeds_couvertes_pct": 31.5,
+    "fausses_entrees_temoins_pct": 12.44
+   },
+   "novembre": {
+    "seeds_couvertes_pct": 33.7,
+    "fausses_entrees_temoins_pct": 11.79
+   }
+  }
+ },
+ "seuil_mouvement_X_usd": -5.190000000000509,
+ "n_seeds_oct": 89,
+ "n_seeds_nov": 89
+}

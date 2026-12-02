@@ -1,0 +1,11 @@
+{
+ "espacement_median_usd": 3.28,
+ "delai_median_min": 5.9,
+ "max_positions_octobre": 10,
+ "edges_sortie_par_profondeur": {
+  "4+": 0.86,
+  "1": 1.52,
+  "2-3": 1.43
+ },
+ "n_paniers_octobre": 90
+}
