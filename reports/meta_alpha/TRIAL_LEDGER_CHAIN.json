@@ -8265,6 +8265,16 @@
     "resultats": "Decomposition chiffree: entrees trader+gestion trader +1,754/unite; entrees trader+gestion META gelee +1,522 (86%, MA-058); entrees trader sans gestion +0,116; entrees META+meme gestion ~0 (nov HFM) et negatif (2026 reconstruit). Avantage = interaction entrees x mecanique de panier; la decouverte est la contrainte liante. 85/188 entrees (45%) sans declencheur identifiable (MA-061 AUC prix 0,68->0,48), les moins enfoncees. Renforcements: amplificateur de regime (+14 nov HFM; -31 sept reconstruit, -15 mai). +2 373,34% du profil: NON convertible (capital/depots/levier/sizing maitre non identifiables, copie proportionnelle). Reconstruction corr 0,58: suffit a refuter notre persistance, pas a expliquer son avantage. Aucune nouvelle strategie creee. Tests 7/7."
    },
    "entry_hash": "c33a90a4bb939be4b06bfb10e4c97bee16063d3a66dacd7192238cbfd3fde30a"
+  },
+  {
+   "seq": 683,
+   "prev_hash": "c33a90a4bb939be4b06bfb10e4c97bee16063d3a66dacd7192238cbfd3fde30a",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MA-070-INVISIBLE-ENTRIES",
+    "resultats": "85 entrees inventoriees (SELL 52/BUY 33). Discrimination invisible contre detectable (parmi entrees trader, distinct de MA-061): temporel NUL (logistique 0,64->0,49); dist_dense_s AUC 0,87 EXCLUE comme circulaire (definit les groupes); profil stable mais faible: invisibles moins volatils (range15 8,1 contre 10,5), moins etires (dist_ema -1,9 contre -2,9), surtout ISOLES (delai median depuis panier precedent 721 contre 151 min, AUC 0,59/0,64). Aucune signature datable; meme un classifieur parfait ne resoud pas le taux de base (precision 0,5% MA-059). VERDICT Cas C dominant + Cas B faible. Seule reanalyse nouvelle justifiee: microstructure tick deja possedee, pre-criteree. Protocoles intacts, 0 scelle. Tests 6/6."
+   },
+   "entry_hash": "8f51d8abb70338abb67f8a77c1c37681d5843cef61e8a8cc384e0f5d43d64246"
   }
  ]
 }

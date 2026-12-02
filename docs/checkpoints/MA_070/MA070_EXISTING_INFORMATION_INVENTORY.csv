@@ -1,0 +1,11 @@
+information,disponibilite,statut_test,preuve,categorie
+"temporel (heure, minute, jour, session)",disponible (timestamps MA-040/061),testee MA-070,"AUC test 0,48-0,53; logistique 0,64->0,49",E non discriminante
+sequencement entre paniers (delai depuis panier precedent meme flux),disponible (MA-061),NOUVEAU pour cette question (MA-070),"AUC 0,585 dev / 0,637 test; medianes 721 contre 151 min",B piste faible
+distance au candidat dense (dist_dense_s),disponible (MA-060/061),controle,"AUC 0,87 mais CIRCULAIRE: variable de definition des groupes","E (artefact, a exclure)"
+"volatilite passee (range 5/15m, bar range)",disponible (MA-059/061),testee MA-061/070,"invisibles MOINS volatils: AUC inverse stable 0,60-0,71","B (profil, pas declencheur)"
+"structure prix (EMA, zscore, retours, extremes)",disponible (MA-050/059/061),epuisee,"dist_ema/ret15 orientes stables 0,68 mais meme information deja rejetee pour la datation",E pour la datation
+"microstructure tick (spread seconde, frequence de cotation)","partiellement dans les parquets HFM bruts, jamais agregee en features d entree",non testee au niveau tick,inconnue; calculable sur sept-nov seulement,B/C
+inter-marche USDJPY/XAGUSD M1,"collecte MA-062 (Dukascopy, dans CI)",testee MA-062 (degrade hors echantillon),AUC test en baisse avec inter-marche,E dans la forme testee
+calendrier macro officiel (FOMC 2026),archive MA-062,teste MA-062,1 evenement exploitable; apport nul,E/C
+"profondeur de marche (DOM), trades executes, flux d ordres",ABSENTE (bid/ask seulement),non testable,aucune observation,C absente
+sizing/capital du maitre,ABSENTE (copie proportionnelle),non testable,MA-069: non identifiable,D impossible avec nos observations

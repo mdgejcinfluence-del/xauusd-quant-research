@@ -1,0 +1,13 @@
+voie,motif_cloture
+"S1/S2/S3 retournement (MA-050, MA-057)",familles et transformations rejetees comme signaux et trades
+"C1-C4 continuation (MA-051, MA-057)",rejetees apres spread
+densification DENSE_EXCURSION (MA-060),"couverture sans expectancy (-0,0140)"
+datation par features prix (MA-059/061),"AUC prix 0,68->0,48 hors echantillon"
+selecteurs SEL-VOL1/SEL-INT1 (MA-059),non promus; novembre lu
+filtre regime volatilite (MA-055),signe instable
+transformations d execution/rescue (MA-057),"degradent (-13,05)"
+breakeven anticipe et capture partielle (MA-065/066),deux variantes refutees
+stop 50 generalise (MA-064),"transfert de risque, degrade l univers"
+inter-marche M1 Dukascopy comme declencheur (MA-062),degrade l AUC test
+confirmations C2/C3 (MA-065),detruisent de la valeur hors echantillon
+martingale/renforcement aveugle (MA-063/069),"amplificateur de regime, pas une source"

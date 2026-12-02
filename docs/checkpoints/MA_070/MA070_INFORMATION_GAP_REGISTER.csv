@@ -1,0 +1,7 @@
+objet,categorie,variables,preuves,collecte,valeur_potentielle
+signature temporelle des 85,E,heure/minute/jour/session,"AUC test ~0,5, instable",collecte inutile,ferme la piste horaire
+"profil calme et isole (basse volatilite, faible etirement, longue pause)",B,"volatilite, dist_ema_oriente, delai inter-paniers","AUC stables 0,62-0,72 mais insuffisants pour dater (probleme de taux de base MA-059: precision 0,5%)",deja disponible,"decrire le contexte, pas declencher"
+microstructure tick fine autour de l entree,B/C,"frequence de cotation, sequence de spreads, micro-mouvements",jamais calculee; parquets bruts existent (sept-nov),disponible pour reanalyse,seule reanalyse nouvelle possible sans donnees externes
+"information exogene horodatee (annonces, calendrier complet)",C,calendriers officiels complets,FOMC seul archive; CPI/NFP exclus faute de source officielle (MA-062),collectable gratuitement (sources officielles),moyenne: explique rarement 45% d entrees
+profondeur/flux d ordres du serveur HFM,C,"DOM, trades",absente de tous nos exports,"incertaine (API broker limitee), aucun achat autorise",potentiellement elevee mais non demontree
+declencheur exact du trader,D,inconnu,aucune feature bid/ask ne le contient de facon transferable (MA-059 a MA-070),non identifiable avec nos observations,—
