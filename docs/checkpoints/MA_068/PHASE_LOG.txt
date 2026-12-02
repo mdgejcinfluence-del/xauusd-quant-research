@@ -2,3 +2,7 @@ demarrage MA-068
 kaggle user: shalom5123
 parquets: 48
 === ma068_collect_external
+demarrage MA-068
+kaggle user: shalom5123
+parquets: 48
+=== ma068_collect_external
