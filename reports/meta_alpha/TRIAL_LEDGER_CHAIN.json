@@ -8356,6 +8356,16 @@
     "resultats": "P1: simultanes max 2, cooldown min negatif (aucun), max 9/jour, H4 accord 96,1%; robot v2 contraint 189 paniers nov (vs 825) mais 17/89 retrouves, pire flottant -343,5. P2 tick: mvt10 inverse AUC 0,85/0,80, dist range oppose 0,80/0,77, niveaux ronds nuls, spread nul. P3: 280 regles, meilleur F1 oct 0,084 -> nov 0,054 (precision 3,8%): famille incapable de dater les seeds a +-2 min. P4: 125/178 ratees par union top10, profils medians identiques aux retrouvees (mvt15 -5,45 vs -5,56): moment indistinguishable dans les variables mesurees; news absentes des fichiers. P5 plan B (regle point3 + mecanique + coupe 10% capital scenario 5000, plafond 6, choisi octobre +532): novembre -361,11 USD lot 0,01, pire flottant -508,17, 207 paniers: ECHEC de validation, documente. Tests 8/8."
    },
    "entry_hash": "9ea01a8f7fa6c57bb29b863c303a6336ab662da18a8c48e1a0287067ae3f90c5"
+  },
+  {
+   "seq": 692,
+   "prev_hash": "9ea01a8f7fa6c57bb29b863c303a6336ab662da18a8c48e1a0287067ae3f90c5",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "STRATEGIE-TRADER003-SUIVI",
+    "etat": "Entree seq691: (a) annoncait 280 regles, reel 140 (5 fenetres x 7 seuils x 2 tendance x 2 cooldown); (b) annoncait Tests 8/8 avant execution complete, reel initial 7/8 sur ce seul comptage. Rapport et test corriges, 8/8 apres correction. Aucun resultat scientifique modifie (F1 max 0,084 inchange)."
+   },
+   "entry_hash": "af4f3a2d87055748968ba869831ae2bef044f4a361ca715ed37fa05f1af4ba24"
   }
  ]
 }

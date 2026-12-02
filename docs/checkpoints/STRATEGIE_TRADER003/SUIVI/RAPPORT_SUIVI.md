@@ -30,7 +30,7 @@ medianes quasi identiques seeds/temoins: aucun effet niveau
 rond mesurable. Le tick confirme le M1, il ne revele pas de
 declencheur plus fin.
 
-## Point 3 — Recherche systematique (280 regles, famille figee)
+## Point 3 — Recherche systematique (140 regles, famille figee)
 Les 10 meilleures d'octobre sont toutes "mouvement 30 min +
 filtre H4". Meilleure (30 min, 8 USD, H4, cooldown 0):
 octobre precision 7,2%, rappel 10,1%, F1 0,084 (125 evenements
@@ -39,7 +39,7 @@ rappel 9,0%, F1 0,054, 210 evenements. Toutes les regles de la
 famille sont mauvaises en precision AU TIMING +-2 min: l'etat
 de marche est frequent, le moment exact d'entree de cette
 famille ne date pas les seeds. Tableau complet:
-point3_toutes_regles.csv (280 regles scorees).
+point3_toutes_regles.csv (140 regles scorees).
 
 ## Point 4 — Seeds ratees par l'union des 10 meilleures regles
 125/178 seeds (70%) ne sont retrouvees par AUCUNE des 10
@@ -81,7 +81,7 @@ Ce qui est retrouve et prouve: le PROFIL (repli dans le sens
 H4, 96%), la MECANIQUE complete (grille, plafond, sortie,
 absence de stop), les CONTRAINTES (1 panier, 04-19 h, <=9/jour,
 aucun cooldown). Ce qui n'est toujours pas retrouve apres
-recherche systematique de 280 regles au tick et en M1: le
+recherche systematique de 140 regles au tick et en M1: le
 declencheur exact du moment d'entree (meilleur F1 0,084;
 70% des seeds indistinguables des retrouvees). Ce n'est pas
 "non identifiable" par principe: c'est "non retrouve dans ces
