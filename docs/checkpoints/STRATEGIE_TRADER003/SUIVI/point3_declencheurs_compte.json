@@ -1,0 +1,37 @@
+{
+ "min_depuis_cloture": {
+  "auc": 0.323,
+  "mediane_seeds": 158.7,
+  "mediane_minutes": 629.4
+ },
+ "pnl_realise_jour_usd": {
+  "auc": 0.624,
+  "mediane_seeds": 51.04,
+  "mediane_minutes": 0.0
+ },
+ "flottant_usd": {
+  "auc": 0.5,
+  "mediane_seeds": 0.0,
+  "mediane_minutes": 0.0
+ },
+ "solde_estime_usd": {
+  "auc": 0.479,
+  "mediane_seeds": 11360.88,
+  "mediane_minutes": 13878.75
+ },
+ "paniers_aujourdhui": {
+  "auc": 0.635,
+  "mediane_seeds": 2.0,
+  "mediane_minutes": 0.0
+ },
+ "part_seeds_cloture_le_15min": 0.093,
+ "part_minutes_cloture_le_15min": 0.042,
+ "part_seeds_cloture_le_60min": 0.284,
+ "part_minutes_cloture_le_60min": 0.144,
+ "part_seeds_pnl_jour_positif": 0.753,
+ "part_minutes_pnl_jour_positif": 0.481,
+ "flottant_sur_solde": {
+  "mediane_seeds": 0.0,
+  "mediane_minutes": 0.0
+ }
+}

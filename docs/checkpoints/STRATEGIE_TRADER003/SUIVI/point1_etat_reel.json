@@ -1,0 +1,24 @@
+{
+ "oct": {
+  "minutes_eligibles": 25261,
+  "seeds": 81,
+  "taux_base_par_minute": 0.0032,
+  "taux_si_regle": 0.0308,
+  "evenements_regle_verrou15": 128,
+  "precision_2min": 0.078,
+  "rappel_2min": 0.123,
+  "p_seed_si_panier_ferme_depuis_15min": 0.0074,
+  "p_seed_si_panier_ferme_depuis_60min": 0.0026
+ },
+ "nov": {
+  "minutes_eligibles": 27803,
+  "seeds": 81,
+  "taux_base_par_minute": 0.0029,
+  "taux_si_regle": 0.0229,
+  "evenements_regle_verrou15": 213,
+  "precision_2min": 0.038,
+  "rappel_2min": 0.099,
+  "p_seed_si_panier_ferme_depuis_15min": 0.0062,
+  "p_seed_si_panier_ferme_depuis_60min": 0.0025
+ }
+}

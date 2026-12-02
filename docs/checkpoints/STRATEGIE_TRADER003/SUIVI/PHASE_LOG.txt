@@ -14,3 +14,39 @@ SUIVI TERMINE
 
 
 SUIVI PHASE TERMINEE
+demarrage ETAT-REEL points 1,3,4,5
+kaggle user: shalom5123
+parquets: 48
+OPS colonnes: ['ticket', 'time', 'ref', 'montant']         ticket                 time                       ref  montant
+0   1836197651  2026-09-09 23:49:58  IDTR/F/78109540/99005018  1680.00
+1   1836336061  2026-09-12 00:18:45    IWPF/78109540/99005018    -4.03
+2   1836623450  2026-09-19 00:18:56    IWPF/78109540/99005018   -13.90
+3   1836703664  2026-09-22 08:58:20  IDTR/R/78109540/99005018  4200.00
+4   1836911736  2026-09-26 00:19:43    IWPF/78109540/99005018   -71.48
+5   1837203960  2026-10-03 00:19:56    IWPF/78109540/99005018   -61.33
+6   1837538079  2026-10-10 00:20:36    IWPF/78109540/99005018  -127.18
+7   1837800132  2026-10-17 00:22:34    IWPF/78109540/99005018  -189.44
+8   1838118645  2026-10-24 07:32:48    IWPF/78109540/99005018   -98.91
+9   1838443433  2026-10-31 00:23:27    IWPF/78109540/99005018  -246.67
+10  1838444657  2026-11-01 12:41:53  IDTR/R/78109540/99005018  5270.00
+11  1838807901  2026-11-07 00:26:06    IWPF/78109540/99005018  -204.99
+12  1838811048  2026-11-07 12:00:35          AGG;T;MM_2026-09   523.04
+13  1839120368  2026-11-14 00:27:18    IWPF/78109540/99005018  -157.08
+14  1839500397  2026-11-21 00:26:26    IWPF/78109540/99005018  -187.02
+15  1839913804  2026-11-28 00:26:15    IWPF/78109540/99005018  -207.29
+16  1840049237  2026-12-02 00:41:07  IWTR/R/78109540/99005018  -926.32
+17  1840049238  2026-12-02 00:41:07    IWPF/78109540/99005018   -73.68
+oct minutes eligibles: 25261 seeds du mois: 81
+nov minutes eligibles: 27803 seeds du mois: 81
+P1 etat reel {'oct': {'minutes_eligibles': 25261, 'seeds': 81, 'taux_base_par_minute': 0.0032, 'taux_si_regle': 0.0308, 'evenements_regle_verrou15': 128, 'precision_2min': 0.078, 'rappel_2min': 0.123, 'p_seed_si_panier_ferme_depuis_15min': 0.0074, 'p_seed_si_panier_ferme_depuis_60min': 0.0026}, 'nov': {'minutes_eligibles': 27803, 'seeds': 81, 'taux_base_par_minute': 0.0029, 'taux_si_regle': 0.0229, 'evenements_regle_verrou15': 213, 'precision_2min': 0.038, 'rappel_2min': 0.099, 'p_seed_si_panier_ferme_depuis_15min': 0.0062, 'p_seed_si_panier_ferme_depuis_60min': 0.0025}}
+P3 compte {'min_depuis_cloture': {'auc': 0.323, 'mediane_seeds': 158.7, 'mediane_minutes': 629.4}, 'pnl_realise_jour_usd': {'auc': 0.624, 'mediane_seeds': 51.04, 'mediane_minutes': 0.0}, 'flottant_usd': {'auc': 0.5, 'mediane_seeds': 0.0, 'mediane_minutes': 0.0}, 'solde_estime_usd': {'auc': 0.479, 'mediane_seeds': 11360.88, 'mediane_minutes': 13878.75}, 'paniers_aujourdhui': {'auc': 0.635, 'mediane_seeds': 2.0, 'mediane_minutes': 0.0}, 'part_seeds_cloture_le_15min': 0.093, 'part_minutes_cloture_le_15min': 0.042, 'part_seeds_cloture_le_60min': 0.284, 'part_minutes_cloture_le_60min': 0.144, 'part_seeds_pnl_jour_positif': 0.753, 'part_minutes_pnl_jour_positif': 0.481, 'flottant_sur_solde': {'mediane_seeds': 0.0, 'mediane_minutes': 0.0}}
+
+Traceback (most recent call last):
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/strategie_etat.py", line 140, in <module>
+    st = [x for x in seeds_c if d0 <= x < d1]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/xauusd-quant-research/xauusd-quant-research/ci_tools/strategie_etat.py", line 140, in <listcomp>
+    st = [x for x in seeds_c if d0 <= x < d1]
+                                ^^^^^^^^^^^^
+TypeError: '<=' not supported between instances of 'str' and 'Timestamp'
+
