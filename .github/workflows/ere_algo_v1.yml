@@ -1,0 +1,31 @@
+name: ALGO V1 PROPRE
+on:
+  push:
+    paths: ['import_trigger/ere_algo_v1.txt']
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy pyarrow kaggle gdown six scikit-learn
+      - name: Microstructure STRATEGIE
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
+        run: python3 ci_tools/algo_v1_phase.py
+      - name: Commit (toujours)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/checkpoints/STRATEGIE_TRADER003 || true
+          git diff --cached --quiet && exit 0
+          git commit -m "ALGO V1: resultats CI"
+          git pull --rebase origin arena/afe12737-xauusd-quant-research || true
+          git push origin HEAD:arena/afe12737-xauusd-quant-research

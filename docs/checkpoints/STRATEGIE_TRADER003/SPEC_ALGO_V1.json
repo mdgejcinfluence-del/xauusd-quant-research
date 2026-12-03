@@ -1,0 +1,9 @@
+{
+ "campagne": "ALGO-V1-PROPRE (objectif utilisateur: son timing abandonne, briques prouvees seulement)",
+ "briques": "Sens = tendance H4 (retour 240 min, barre fermee). Entree: excursion contre le sens sur 30 min >= X USD. 1 seul panier (XAUUSD, seule paire disponible). Ajouts grille 3,28 USD, delai min 354 s. Sortie: prix moyen pondere + cible par profondeur (1,52/1,43/0,86 USD). Heures 04-19 (profil mesure). Age max panier 24 h. Moteur tick 5 s bid/ask.",
+ "point1": "X dans {3,4,5,6} USD teste sur octobre; choix fige = X au meilleur profit USD lot 0,01 sur octobre (regle de choix declaree ici, avant calcul); novembre teste sans modification. Rapporter: profit (par unite et USD lot 0,01), pire flottant, n paniers, % paniers perdants.",
+ "point2": "Capital scenario declare: 5 000 USD, lot de base de comparaison 0,10/position (les PnL lot 0,01 sont multiplies lineairement; aucune marge broker modelisee, non documentee). Protections comparees oct+nov, X fige: (a) plafond 6 positions seul; (b) coupe perte flottante a -10% du capital, plafond 10; (c) lot reduit au plus grand lot tel qu'un panier plein (10 pos) a -50 USD adverse reste <= 30% du capital (calcule, pas choisi). Pour chacune: profit net, pire flottant % capital. Probabilite de ruine: 1 000 chemins bootstrap (graine 7) tirant avec remise les paniers oct+nov de la variante (PnL final + pire flottant intra-panier appliques dans l'ordre), ruine = equity <= 0.",
+ "point3": "Pire cas: (i) 3 fenetres de plus fort mouvement directionnel 6 h dans les ticks 24/09-30/11, algo rejoue dedans: pire flottant; (ii) mouvement adverse simule -100 USD sans retour, panier plein: perte flottante analytique par lot, capital minimum de survie (perte <= capital, hors marge) par lot.",
+ "point4": "Limites honnetes redigees dans le rapport (jours/paniers reels, fenetre 24/09-30/11 seulement).",
+ "interdits": ["look-ahead", "marge/stop-out inventes", "rentabilite annoncee", "ordre reel", "argent reel"]
+}

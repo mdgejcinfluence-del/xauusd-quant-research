@@ -8396,6 +8396,16 @@
     "resultats": "P1 etat reel novembre: regle 30/8/H4 precision 3,8% rappel 9,9% (base 0,29%/min -> 2,29% si regle, x8): injecter son etat ne date pas mieux. P2: 1 seule paire (xauusdc 397/397), par paire impossible; BUY/SELL faible (SELL rappel ~16% precision ~1%). P3: seeds apres cloture (mediane 159 vs 629 min), 75,3% apres PnL jour positif, marge libre aucun seuil (96% sans panier ouvert). P4 hasard conditionne 1000 tirages: mediane +1,71/unite vs seeds +1,68 (46e percentile), tirages 86,3% gagnants vs seeds 100%: timing non meilleur que hasard conditionne, mecanique+etat portent le resultat. P5: paniers longs pire flottant -2 277 USD (-39% du solde estime); coupe -5%/-10% aurait coupe 5/6 longs (+1 627 reel -> -1 690/-3 514); regle proposee plafond 6 + coupe -10% capital propre. Tests dans strategie_etat_tests.py."
    },
    "entry_hash": "82d116204080c973c13dd78aecb54a30228876bd1143ca1ff279d0329c9daeaf"
+  },
+  {
+   "seq": 696,
+   "prev_hash": "82d116204080c973c13dd78aecb54a30228876bd1143ca1ff279d0329c9daeaf",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "ALGO-V1-PROPRE",
+    "spec": "SPEC_ALGO_V1.json: algo propre (H4 + excursion 30 min X dans 3-6 choix octobre fige, grid 3,28, sortie prix moyen, 1 panier), 3 protections comparees (plafond 6 / coupe -10pct capital scenario 5000 lot 0,10 / lot reduit -50 USD <=30pct capital), ruine bootstrap 1000 chemins, pire cas tendances + -100 USD simule. Declare avant calcul."
+   },
+   "entry_hash": "b4edaae20778a68db0f321957301d4e7fa8852e9ffb7af1dafba5066b2a0d15a"
   }
  ]
 }
