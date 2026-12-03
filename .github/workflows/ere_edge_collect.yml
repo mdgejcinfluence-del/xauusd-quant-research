@@ -12,11 +12,9 @@ jobs:
       fail-fast: false
       max-parallel: 10
       matrix:
-        cible: ['XAUUSD 2021','XAUUSD 2022','XAUUSD 2023','XAUUSD 2024','XAUUSD 2025','XAUUSD 2026',
-                'EURUSD 2021','EURUSD 2022','EURUSD 2023','EURUSD 2024','EURUSD 2025','EURUSD 2026',
-                'GBPUSD 2021','GBPUSD 2022','GBPUSD 2023','GBPUSD 2024','GBPUSD 2025','GBPUSD 2026',
-                'USDJPY 2021','USDJPY 2022','USDJPY 2023','USDJPY 2024','USDJPY 2025','USDJPY 2026',
-                'USA500IDXUSD 2021','USA500IDXUSD 2022','USA500IDXUSD 2023','USA500IDXUSD 2024','USA500IDXUSD 2025']
+        cible: ['XAUUSD 2022','XAUUSD 2023','XAUUSD 2024','XAUUSD 2025','XAUUSD 2026',
+                'EURUSD 2022','EURUSD 2023','EURUSD 2024','EURUSD 2025','EURUSD 2026',
+                'USDJPY 2022','USDJPY 2023','USDJPY 2024','USDJPY 2025','USDJPY 2026']
     steps:
       - uses: actions/checkout@v4
         with: { ref: arena/afe12737-xauusd-quant-research }

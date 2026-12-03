@@ -1,0 +1,8 @@
+{
+ "amendement": "Reduction de perimetre decidee par l'utilisateur AVANT tout test de strategie (aucun resultat de regle n'a ete lu; le segment test reste intact).",
+ "perimetre": "XAUUSD, EURUSD, USDJPY uniquement; 2022-01-01 a 2026-08-31; bougies M1 Dukascopy (bid/ask); 8 workers; idempotent. GBPUSD et USA500IDXUSD abandonnes tant qu'aucune regle ne survit.",
+ "decoupe_recalculee_memes_proportions": "Periode totale 2022-01-01 a 2026-09-01 (1 704 jours): apprentissage 2022-01-01 a 2024-10-19 (60%), validation 2024-10-20 a 2025-09-25 (20%), test final 2025-09-26 a 2026-08-31 (20%), lu UNE fois a la fin pour les seuls survivants de validation. (La spec initiale visait 2021; le decoupage en proportions 60/20/20 demande par l'utilisateur est conserve, dates translatees au nouveau perimetre.)",
+ "couche_prop_firm": "En plus des criteres de survie initiaux inchanges: risque par trade plafonne a 1% (courbes a risque 1%), coupe-circuit journalier -4% (aucune nouvelle entree le jour ou la perte realisee+flottante du jour atteint -4% du capital de reference), et verdict prop-firm separe: drawdown max total <= 8% exige pour 'compatible challenge'. Un regle peut donc survivre academiquement et echouer prop-firm: les deux verdicts sont rapportes.",
+ "ordre": "Chaque paire est testee (apprentissage+validation) des que ses donnees 2022-2025-09 sont completes, sans attendre les autres. Le test final reste lu une seule fois, a la fin, pour les survivants.",
+ "inchange": "Familles et 34 combinaisons figees (spec b2970052), criteres de survie a frais doubles, Bonferroni 170 instances ramene aux instances reellement testees (34 x 3 paires = 102, correction recalculee declaree), interdictions (pas de grid/martingale, stop des l'entree)."
+}
