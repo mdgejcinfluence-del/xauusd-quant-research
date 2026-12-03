@@ -1,0 +1,47 @@
+{
+ "fenetres_plus_forte_tendance_6h": [
+  {
+   "fin_fenetre": "2026-11-20 05:25:00",
+   "mouvement_6h_usd": 151.0,
+   "n_paniers_algo": 7,
+   "pire_flottant_lot001": -11.09,
+   "profit_lot001": 16.11
+  },
+  {
+   "fin_fenetre": "2026-11-20 05:24:00",
+   "mouvement_6h_usd": 150.8,
+   "n_paniers_algo": 7,
+   "pire_flottant_lot001": -11.09,
+   "profit_lot001": 16.11
+  },
+  {
+   "fin_fenetre": "2026-11-20 04:33:00",
+   "mouvement_6h_usd": 148.2,
+   "n_paniers_algo": 0,
+   "pire_flottant_lot001": null,
+   "profit_lot001": 0.0
+  }
+ ],
+ "mouvement_adverse_100usd_sans_retour": {
+  "perte_par_unite_001": -852.4,
+  "par_lot": {
+   "lot_0.01": {
+    "perte_flottante_usd": 852.0,
+    "capital_minimum_survie_hors_marge_usd": 852.0
+   },
+   "lot_0.04": {
+    "perte_flottante_usd": 3410.0,
+    "capital_minimum_survie_hors_marge_usd": 3410.0
+   },
+   "lot_0.1": {
+    "perte_flottante_usd": 8524.0,
+    "capital_minimum_survie_hors_marge_usd": 8524.0
+   },
+   "lot_0.19": {
+    "perte_flottante_usd": 16196.0,
+    "capital_minimum_survie_hors_marge_usd": 16196.0
+   }
+  }
+ },
+ "lecture": "survie = perte flottante <= capital, hors marge/stop-out broker non documentes"
+}

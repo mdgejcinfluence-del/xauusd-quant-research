@@ -1,0 +1,30 @@
+{
+ "capital_scenario": 5000.0,
+ "lot_base_comparaison": 0.1,
+ "lot_reduit_calcule": 0.04,
+ "plein_panier_moins50_par_unite": -352.4,
+ "a_plafond6_seul": {
+  "n_paniers": 769,
+  "profit_net_usd": 991.9,
+  "pire_flottant_usd": -7449.3,
+  "pire_flottant_pct_capital": -149.0,
+  "pct_paniers_perdants": 0.8,
+  "probabilite_ruine_bootstrap": 0.64
+ },
+ "b_coupe_moins10pct_capital": {
+  "n_paniers": 1035,
+  "profit_net_usd": -4683.8,
+  "pire_flottant_usd": -599.6,
+  "pire_flottant_pct_capital": -12.0,
+  "pct_paniers_perdants": 5.5,
+  "probabilite_ruine_bootstrap": 0.605
+ },
+ "c_lot_reduit": {
+  "n_paniers": 831,
+  "profit_net_usd": 5788.41,
+  "pire_flottant_usd": -4375.25,
+  "pire_flottant_pct_capital": -87.5,
+  "pct_paniers_perdants": 0.4,
+  "probabilite_ruine_bootstrap": 0.067
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "grille_octobre": {
+  "3": {
+   "n_paniers": 417,
+   "profit_par_unite": 727.82,
+   "profit_usd_lot001": 917.69,
+   "pire_flottant_lot001": -619.78,
+   "pct_paniers_perdants": 0.5,
+   "pire_panier_lot001": -234.46,
+   "motifs": {
+    "CIBLE": 415,
+    "AGE": 2
+   }
+  },
+  "4": {
+   "n_paniers": 348,
+   "profit_par_unite": 614.01,
+   "profit_usd_lot001": 1009.15,
+   "pire_flottant_lot001": -619.78,
+   "pct_paniers_perdants": 0.3,
+   "pire_panier_lot001": -73.57,
+   "motifs": {
+    "CIBLE": 347,
+    "AGE": 1
+   }
+  },
+  "5": {
+   "n_paniers": 295,
+   "profit_par_unite": 533.83,
+   "profit_usd_lot001": 873.58,
+   "pire_flottant_lot001": -619.78,
+   "pct_paniers_perdants": 0.3,
+   "pire_panier_lot001": -73.57,
+   "motifs": {
+    "CIBLE": 294,
+    "AGE": 1
+   }
+  },
+  "6": {
+   "n_paniers": 267,
+   "profit_par_unite": 487.12,
+   "profit_usd_lot001": 765.37,
+   "pire_flottant_lot001": -619.78,
+   "pct_paniers_perdants": 0.4,
+   "pire_panier_lot001": -73.57,
+   "motifs": {
+    "CIBLE": 266,
+    "AGE": 1
+   }
+  }
+ },
+ "X_choisi_octobre": 4,
+ "octobre_recap": {
+  "n_paniers": 348,
+  "profit_par_unite": 614.01,
+  "profit_usd_lot001": 1009.15,
+  "pire_flottant_lot001": -619.78,
+  "pct_paniers_perdants": 0.3,
+  "pire_panier_lot001": -73.57,
+  "motifs": {
+   "CIBLE": 347,
+   "AGE": 1
+  }
+ },
+ "novembre_fige": {
+  "n_paniers": 483,
+  "profit_par_unite": 778.59,
+  "profit_usd_lot001": 352.83,
+  "pire_flottant_lot001": -1029.47,
+  "pct_paniers_perdants": 0.4,
+  "pire_panier_lot001": -679.37,
+  "motifs": {
+   "CIBLE": 481,
+   "AGE": 2
+  }
+ }
+}
