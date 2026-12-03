@@ -26,10 +26,13 @@ for m in mois_liste:
     MOIS = f'{ANNEE}-{m:02d}'; SORTIE = O / 'bars' / f'BARS_{PAIRE}_{MOIS}.csv.gz'
     if SORTIE.exists():
         print(PAIRE, MOIS, 'SKIP', flush=True); continue
+    import concurrent.futures
+    def journee(jour):
+        return jour, fetch_jour('BID', jour), fetch_jour('ASK', jour)
+    jours = [j for j in pd.date_range(f'{MOIS}-01', periods=31, freq='D') if j.strftime('%Y-%m') == MOIS]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex: resultats = list(ex.map(journee, jours))
     frames = {'bid': [], 'ask': []}; inv = []
-    for jour in pd.date_range(f'{MOIS}-01', periods=31, freq='D'):
-        if jour.strftime('%Y-%m') != MOIS: continue
-        b, a = fetch_jour('BID', jour), fetch_jour('ASK', jour)
+    for jour, b, a in resultats:
         if b is not None: frames['bid'].append(b)
         if a is not None: frames['ask'].append(a)
         inv.append({'jour': str(jour.date()), 'bid_records': 0 if b is None else len(b), 'ask_records': 0 if a is None else len(a)})
