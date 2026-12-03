@@ -8416,6 +8416,16 @@
     "resultats": "P1: X=4 fige octobre (+1 009,15 USD lot 0,01, 348 paniers); novembre fige +352,83 (483 paniers) mais pire panier -679,37 et pire flottant -1 029,47: queue dominante. P2 (capital scenario 5 000): plafond 6 seul +991,90 mais flottant -149% capital, ruine bootstrap 64%; coupe -10% borne a -12% mais profit -4 683,80, ruine 60,5% (la coupe tue la mecanique); lot reduit 0,04: flottant pire -87,5%, ruine 6,7%. Aucune protection ne rend l algo sain. P3: -100 USD sans retour = -852,40/unite (lot 0,19: -16 196); tendance forte alignee aide l algo, danger = contre-tendance apres entree. P4 limites: ~43 jours de trading, 1 regime baissier, 1 paire: pas d extrapolation annuelle. Tests 5/5. Verdict: NE PAS deployer."
    },
    "entry_hash": "706300c335639d1a1d8d20dede18f7f4e6336eff259715d92f8cd35401bcb98d"
+  },
+  {
+   "seq": 698,
+   "prev_hash": "706300c335639d1a1d8d20dede18f7f4e6336eff259715d92f8cd35401bcb98d",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "RISQUE-DEFINI-V1",
+    "spec": "SPEC_RISQUE_DEFINI.json: trade unique sans ajouts, sens H4, excursion 30 min >= 4 USD (fige ALGO V1), stop k x ATR M15 k dans {1,1.5,2}, objectif R x stop R dans {1,2,3}, choix meilleur profit octobre fige, novembre scelle, 1000 tirages conditionnes, ruine bootstrap comparable au grid. Declare avant calcul."
+   },
+   "entry_hash": "bcbacc5542b7c98345abc68381b39b4d2f39101e60717a5e904a1dabe6202637"
   }
  ]
 }

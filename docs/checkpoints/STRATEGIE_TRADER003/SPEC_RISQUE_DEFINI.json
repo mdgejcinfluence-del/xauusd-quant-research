@@ -1,0 +1,9 @@
+{
+ "campagne": "RISQUE-DEFINI-V1 (famille sans ajouts, stop fixe)",
+ "regle": "Sens = tendance H4 (retour 240 min, barres fermees). Entree: excursion 30 min contre le sens >= 4 USD (X fige de l'ALGO V1, pas re-optimise). UN SEUL trade par signal, aucun ajout. 1 trade ouvert a la fois, heures 04-19, XAUUSD seule paire disponible. Moteur tick 5 s bid/ask: entree au prix executable, sortie au premier touche du stop ou de l'objectif, sinon fermeture a 24 h au prix executable.",
+ "risque": "Stop = k_stop x ATR(14) M15 (barres fermees a l'entree), k_stop dans {1, 1.5, 2}. Objectif = R x distance du stop, R dans {1, 2, 3}. Lot 0,01 par trade (1 oz): perte au stop en USD = distance du stop; aucun risque % de capital re-optimise, capital scenario 5 000 USD pour les % (declare, pas broker).",
+ "choix": "Grille 3x3 testee sur octobre; choix fige = meilleur profit USD octobre (regle declaree avant calcul); novembre teste sans modification.",
+ "sorties": "Profit (oct/nov), taux de reussite, pire perte par trade, pire flottant, drawdown maximal de la courbe d'equity en % de 5 000 USD, nombre de trades. 1 000 tirages aleatoires conditionnes (meme protocole que point 4 ETAT: minutes eligibles compte libre, cote H4, excursion >= 4 USD, graine 42) replays avec stop/objectif choisis: distribution comparee (mediane, moyenne, % gagnants).",
+ "comparaison_grid": "Contre ALGO V1 variante lot reduit (c) et coupe (b), resultats deja scelles ALGO_V1 point 2: meme capital 5 000 USD; rendement oct+nov, pire perte, probabilite de ruine deja calculee. Pour RISQUE-DEFINI: probabilite de ruine bootstrap 1 000 chemins (graine 7, meme protocole ALGO V1: tirages avec remise des trades oct+nov, flottant intra puis PnL, ruine = equity <= 0), au lot 0,01 et au lot 0,10 pour comparabilite avec le grid.",
+ "interdits": ["look-ahead", "re-optimisation sur novembre", "marge/stop-out inventes", "rentabilite annoncee", "ordre reel"]
+}
