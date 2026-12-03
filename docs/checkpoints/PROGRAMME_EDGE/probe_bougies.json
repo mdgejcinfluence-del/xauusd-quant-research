@@ -1,0 +1,66 @@
+{
+ "EURUSD": {
+  "BID": {
+   "ok": false,
+   "err": "URLError"
+  },
+  "ASK": {
+   "ok": true,
+   "records": 1440,
+   "taille_record": 24,
+   "premier_temps_brut": 0,
+   "ohlc_brut_med": [
+    121249.0,
+    121249.0,
+    121246.0,
+    121253.0
+   ]
+  }
+ },
+ "XAUUSD": {
+  "BID": {
+   "ok": true,
+   "records": 1440,
+   "taille_record": 24,
+   "premier_temps_brut": 0,
+   "ohlc_brut_med": [
+    1862411.5,
+    1862388.0,
+    1862118.0,
+    1862658.0
+   ],
+   "prix_median_divise": 1862.658
+  },
+  "ASK": {
+   "ok": false,
+   "err": "URLError"
+  }
+ },
+ "USA500IDXUSD": {
+  "BID": {
+   "ok": true,
+   "records": 1440,
+   "taille_record": 24,
+   "premier_temps_brut": 0,
+   "ohlc_brut_med": [
+    4257133.0,
+    4256999.0,
+    4256726.5,
+    4257443.5
+   ],
+   "prix_median_divise": 4257.4435
+  },
+  "ASK": {
+   "ok": true,
+   "records": 1440,
+   "taille_record": 24,
+   "premier_temps_brut": 0,
+   "ohlc_brut_med": [
+    4257658.0,
+    4257662.5,
+    4257364.0,
+    4258150.5
+   ]
+  }
+ }
+}
