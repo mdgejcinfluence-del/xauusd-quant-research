@@ -1,0 +1,140 @@
+{
+ "par_mois": [
+  {
+   "mois": "2026-01",
+   "secondes_ok": true,
+   "jours": 23,
+   "signaux": 1914,
+   "grid_n": 340,
+   "grid_profit": 1116.94,
+   "grid_pire_panier": -43.41,
+   "grid_pire_flottant_pct5000": -11.2,
+   "rd_n": 99,
+   "rd_profit": -37.4,
+   "rd_pire_trade": -373.64,
+   "rd_pire_flottant_pct5000": -7.47
+  },
+  {
+   "mois": "2026-02",
+   "secondes_ok": false,
+   "jours": 22,
+   "signaux": 2101,
+   "grid_n": 375,
+   "grid_profit": 42.35,
+   "grid_pire_panier": -740.97,
+   "grid_pire_flottant_pct5000": -34.8,
+   "rd_n": 85,
+   "rd_profit": -270.86,
+   "rd_pire_trade": -115.94,
+   "rd_pire_flottant_pct5000": -2.32
+  },
+  {
+   "mois": "2026-03",
+   "secondes_ok": true,
+   "jours": 24,
+   "signaux": 2713,
+   "grid_n": 367,
+   "grid_profit": -749.81,
+   "grid_pire_panier": -1567.88,
+   "grid_pire_flottant_pct5000": -63.9,
+   "rd_n": 115,
+   "rd_profit": -393.46,
+   "rd_pire_trade": -182.83,
+   "rd_pire_flottant_pct5000": -3.66
+  },
+  {
+   "mois": "2026-04",
+   "secondes_ok": false,
+   "jours": 22,
+   "signaux": 2528,
+   "grid_n": 271,
+   "grid_profit": 854.98,
+   "grid_pire_panier": -141.67,
+   "grid_pire_flottant_pct5000": -14.6,
+   "rd_n": 124,
+   "rd_profit": -288.4,
+   "rd_pire_trade": -58.74,
+   "rd_pire_flottant_pct5000": -1.17
+  },
+  {
+   "mois": "2026-05",
+   "secondes_ok": false,
+   "jours": 23,
+   "signaux": 2366,
+   "grid_n": 278,
+   "grid_profit": 882.21,
+   "grid_pire_panier": -96.72,
+   "grid_pire_flottant_pct5000": -11.2,
+   "rd_n": 106,
+   "rd_profit": -113.23,
+   "rd_pire_trade": -68.81,
+   "rd_pire_flottant_pct5000": -1.38
+  },
+  {
+   "mois": "2026-06",
+   "secondes_ok": true,
+   "jours": 24,
+   "signaux": 1530,
+   "grid_n": 174,
+   "grid_profit": -696.4,
+   "grid_pire_panier": -712.06,
+   "grid_pire_flottant_pct5000": -18.9,
+   "rd_n": 68,
+   "rd_profit": -37.5,
+   "rd_pire_trade": -107.23,
+   "rd_pire_flottant_pct5000": -2.14
+  },
+  {
+   "mois": "2026-07",
+   "secondes_ok": false,
+   "jours": 22,
+   "signaux": 2023,
+   "grid_n": 240,
+   "grid_profit": -1212.02,
+   "grid_pire_panier": -702.02,
+   "grid_pire_flottant_pct5000": -16.3,
+   "rd_n": 98,
+   "rd_profit": -235.97,
+   "rd_pire_trade": -44.2,
+   "rd_pire_flottant_pct5000": -0.88
+  },
+  {
+   "mois": "2026-08",
+   "secondes_ok": false,
+   "jours": 24,
+   "signaux": 2369,
+   "grid_n": 236,
+   "grid_profit": 133.29,
+   "grid_pire_panier": -894.56,
+   "grid_pire_flottant_pct5000": -18.0,
+   "rd_n": 103,
+   "rd_profit": -32.46,
+   "rd_pire_trade": -45.95,
+   "rd_pire_flottant_pct5000": -0.92
+  }
+ ],
+ "grid_total": {
+  "n": 2281,
+  "profit": 371.55,
+  "pire_panier": -1567.88,
+  "pire_flottant": -3193.33
+ },
+ "rd_total": {
+  "n": 798,
+  "profit": -1409.28,
+  "pire_trade": -373.64,
+  "pire_flottant": -373.64
+ },
+ "hasard": {
+  "grid_mediane_tirages": 1.756,
+  "grid_mediane_algo": 1.806,
+  "grid_percentile_mediane_algo": 55.2,
+  "rd_mediane_tirages": -0.708,
+  "rd_mediane_algo": -5.81,
+  "rd_percentile_mediane_algo": 48.6,
+  "grid_moyenne_tirages": 2.604,
+  "grid_moyenne_algo": 2.101,
+  "rd_moyenne_tirages": -0.586,
+  "rd_moyenne_algo": -1.766
+ }
+}

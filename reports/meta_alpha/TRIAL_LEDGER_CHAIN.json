@@ -8446,6 +8446,16 @@
     "spec": "SPEC_HORS_ECHANTILLON.json: audit source MA-068 (Dukascopy, pas HFM, pas de trades trader), rejeu regles figees grid X=4 et risque defini k2_R1 par mois janv-aout 2026, regimes figes, 1000 tirages conditionnes, critere de verdict (avantage demontre / grid trop dangereux / non demontre) declare AVANT calcul."
    },
    "entry_hash": "23ee850cab636e02452b0a82a1e80c8b48d9423889530aeafeae5950ea0fd112"
+  },
+  {
+   "seq": 701,
+   "prev_hash": "23ee850cab636e02452b0a82a1e80c8b48d9423889530aeafeae5950ea0fd112",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "HORS-ECHANTILLON-JANV-AOUT-2026",
+    "resultats": "Source Dukascopy (pas HFM, pas de trades trader janv-aout: point 5 fait sur simules). Grid fige: 2 281 paniers, +371,55 USD lot 0,01 mais pire panier -1 567,88 et pire flottant -3 193,33 (-63,9% de 5 000); souffre en regime haussier (-2 079,65). Risque defini: 798 trades, -1 409,28, negatif les 8 mois, pire trade -373,64 (stop traverse en marche rapide). Hasard conditionne 1 000 tirages: grid mediane au 55e percentile, moyenne 2,101 < tirages 2,604; RD 49e percentile. Verdict critere c6efa00a: avantage NON demontre (2 familles), GRID TROP DANGEREUX (2 seuils franchis). Aucune reoptimisation. Tests 7/7."
+   },
+   "entry_hash": "5c01331f4669525a61c282f62d276a93e80fb9b454058be58c67052bd478427c"
   }
  ]
 }
