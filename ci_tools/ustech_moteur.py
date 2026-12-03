@@ -26,10 +26,6 @@ def indicateurs(B):
     B['ema50'] = B.c.ewm(span=50, adjust=False).mean(); B['ema200'] = B.c.ewm(span=200, adjust=False).mean()
     B['vol_ma20'] = B.vol.rolling(20).mean()
     B['ratio_regime'] = B.atr5 / B.atr50
-    # IB et prior par jour ET (sur barres TF du jour)
-    B['ib_high'] = np.nan; B['ib_low'] = np.nan; B['prior_high'] = np.nan; B['prior_low'] = np.nan; B['vwap'] = np.nan
-    for date, idx in B.groupby('date_et').groups.items():
-        ii = sorted(idx); rth = [j for j in ii if 570 <= B.min_et.iloc[B.index.get_loc(j)] < 960] if False else None
     # (boucle vectorisee ci-dessous, plus simple et sure)
     B['rth'] = (B.min_et >= 570) & (B.min_et < 960)
     ib = B[B.rth & (B.min_et < 630)].groupby('date_et').agg(ib_high=('h', 'max'), ib_low=('l', 'min'))
@@ -114,7 +110,7 @@ def executer(B, D5, sig, couts_bp=(3, 6, 9)):
         for nom, bp in zip(('R1x', 'R2x', 'R3x'), couts_bp):
             tr[nom] = float((pnl_prix - bp / 10000 * entree) / dist)
         trades.append(tr); dernier[s] = i
-        occupe_jusqua = i + 1 + int((pd.Timestamp(sortie_t) - pd.Timestamp(t0)).total_seconds() // (3600 if len(B) and (B.ts.iloc[1] - B.ts.iloc[0]).total_seconds() > 900 else 900))
+        occupe_jusqua = int(np.searchsorted(B.ts.values, np.datetime64(pd.Timestamp(sortie_t)), side='right')) - 1
     return pd.DataFrame(trades)
 def metriques(T, col='R2x', risque=0.01):
     if not len(T): return {'n': 0}

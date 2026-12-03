@@ -8516,6 +8516,17 @@
     "etat": "Collecte tick horaire USATECH: 0 mois apres 1h43 (throttling) -> bascule bougies 1 min natives Dukascopy (memes ticks agreges par la source, volume tick inclus), execution passee en 1 min. Run 47168973292 annule. Aucune regle de strategie modifiee. Aussi: entree registre 706 resume la fenetre news 13h50-14h30 en 14h15 par erreur de frappe; la spec b46e7222 (14h30) gouverne."
    },
    "entry_hash": "fcfd0b1629351388c40ce3b53bd0260cb4abef43a164ee31e088b00a32df26b3"
+  },
+  {
+   "seq": 708,
+   "prev_hash": "fcfd0b1629351388c40ce3b53bd0260cb4abef43a164ee31e088b00a32df26b3",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "USTECH-FADE",
+    "etape": "1 (1h)",
+    "resultat": "0 signal, 0 trade sur 12 mois pour les 2 variantes. Diagnostic par etages: 363 extensions, 189 cascades >3ATR, 64 epuisement/rejet, 21 retours initiaux, 0 acceptation close>close[i-3]. Bascule 15min preenregistree declenchee (cascade_window=40), comptee comme test supplementaire. Aucun resultat de performance lu."
+   },
+   "entry_hash": "6da570c7b1ea0a8fa7acb517ecf9c333f21aeed1c44374843b800de462b1d04c"
   }
  ]
 }
