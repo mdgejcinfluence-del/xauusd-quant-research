@@ -8527,6 +8527,17 @@
     "resultat": "0 signal, 0 trade sur 12 mois pour les 2 variantes. Diagnostic par etages: 363 extensions, 189 cascades >3ATR, 64 epuisement/rejet, 21 retours initiaux, 0 acceptation close>close[i-3]. Bascule 15min preenregistree declenchee (cascade_window=40), comptee comme test supplementaire. Aucun resultat de performance lu."
    },
    "entry_hash": "6da570c7b1ea0a8fa7acb517ecf9c333f21aeed1c44374843b800de462b1d04c"
+  },
+  {
+   "seq": 709,
+   "prev_hash": "6da570c7b1ea0a8fa7acb517ecf9c333f21aeed1c44374843b800de462b1d04c",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "USTECH-FADE",
+    "etape": "final",
+    "resultat": "0 signal executable en 1h et en 15min (bascule comptee), 2 variantes, 12 mois complets sans trou. Cause: filtre EMA200/50 annule 113/113 signaux survivants (la cascade >3ATR place toujours le prix des deux cotes des EMA); en 1h acceptation seule = 0/21. Verdict critere fige: PAS ASSEZ DE DONNEES (0 < 100 trades). Etapes 2-4 non executables, aucun chiffre fabrique. Rapport USTECH/RAPPORT_FINAL_USTECH.md."
+   },
+   "entry_hash": "70611e6550e0538cfac36f6861de0e046d1187761a963ad430a5d8bfca365293"
   }
  ]
 }
