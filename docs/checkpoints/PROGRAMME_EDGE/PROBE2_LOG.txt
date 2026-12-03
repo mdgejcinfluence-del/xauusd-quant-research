@@ -1,0 +1,5 @@
+connecteur origine XAUUSD 2026-08-17 10:00:00 8345
+connecteur origine XAUUSD 2021-06-15 10:00:00 6588
+EURUSD direct Mozilla/5.0 META-ALPHA-research 200 12017
+EURUSD direct Mozilla/5.0 research 200 12017
+EURUSD direct Mozilla/5.0 HTTP 503
