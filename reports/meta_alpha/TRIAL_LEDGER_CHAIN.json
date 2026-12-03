@@ -8426,6 +8426,16 @@
     "spec": "SPEC_RISQUE_DEFINI.json: trade unique sans ajouts, sens H4, excursion 30 min >= 4 USD (fige ALGO V1), stop k x ATR M15 k dans {1,1.5,2}, objectif R x stop R dans {1,2,3}, choix meilleur profit octobre fige, novembre scelle, 1000 tirages conditionnes, ruine bootstrap comparable au grid. Declare avant calcul."
    },
    "entry_hash": "bcbacc5542b7c98345abc68381b39b4d2f39101e60717a5e904a1dabe6202637"
+  },
+  {
+   "seq": 699,
+   "prev_hash": "bcbacc5542b7c98345abc68381b39b4d2f39101e60717a5e904a1dabe6202637",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "RISQUE-DEFINI-V1",
+    "resultats": "P1: 9/9 reglages stop/objectif NEGATIFS sur octobre (-22 a -289 USD lot 0,01); choix fige k2_R1 (stop 2xATR, objectif 1x): novembre +44,94, reussite 51,4%, total oct+nov +22,76/224 trades (50% gagnants). 1000 tirages conditionnes: algo au 51e percentile — aucun avantage sur hasard conditionne. P2: pire perte bornee -41,28 lot 0,01 (grid: -679), ruine bootstrap 0% lot 0,01 / 7,5% lot 0,10, contre grid ruine 60-64% hors lot reduit; mais esperance ~zero. P3: 43 jours, 1 regime, 1 paire insuffisants pour conclure une esperance; il faut 6-12 mois multi-regimes + 2e paire + forward demo. Tests 5/5. Ne pas deployer."
+   },
+   "entry_hash": "143c53ecac94e7520ff63265f9046d88ccb9623c735bb78ab006cedc997b2f0e"
   }
  ]
 }
