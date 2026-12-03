@@ -8436,6 +8436,16 @@
     "resultats": "P1: 9/9 reglages stop/objectif NEGATIFS sur octobre (-22 a -289 USD lot 0,01); choix fige k2_R1 (stop 2xATR, objectif 1x): novembre +44,94, reussite 51,4%, total oct+nov +22,76/224 trades (50% gagnants). 1000 tirages conditionnes: algo au 51e percentile — aucun avantage sur hasard conditionne. P2: pire perte bornee -41,28 lot 0,01 (grid: -679), ruine bootstrap 0% lot 0,01 / 7,5% lot 0,10, contre grid ruine 60-64% hors lot reduit; mais esperance ~zero. P3: 43 jours, 1 regime, 1 paire insuffisants pour conclure une esperance; il faut 6-12 mois multi-regimes + 2e paire + forward demo. Tests 5/5. Ne pas deployer."
    },
    "entry_hash": "143c53ecac94e7520ff63265f9046d88ccb9623c735bb78ab006cedc997b2f0e"
+  },
+  {
+   "seq": 700,
+   "prev_hash": "143c53ecac94e7520ff63265f9046d88ccb9623c735bb78ab006cedc997b2f0e",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "HORS-ECHANTILLON-JANV-AOUT-2026",
+    "spec": "SPEC_HORS_ECHANTILLON.json: audit source MA-068 (Dukascopy, pas HFM, pas de trades trader), rejeu regles figees grid X=4 et risque defini k2_R1 par mois janv-aout 2026, regimes figes, 1000 tirages conditionnes, critere de verdict (avantage demontre / grid trop dangereux / non demontre) declare AVANT calcul."
+   },
+   "entry_hash": "23ee850cab636e02452b0a82a1e80c8b48d9423889530aeafeae5950ea0fd112"
   }
  ]
 }

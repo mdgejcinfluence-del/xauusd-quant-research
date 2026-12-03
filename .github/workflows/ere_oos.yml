@@ -1,0 +1,31 @@
+name: HORS ECHANTILLON janv-aout 2026
+on:
+  push:
+    paths: ['import_trigger/ere_oos.txt']
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  mois:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        mois: ['2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08']
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy pyarrow six
+      - name: Rejeu hors echantillon du mois
+        run: python3 ci_tools/oos_mois.py ${{ matrix.mois }}
+      - name: Commit mois (toujours)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/checkpoints/STRATEGIE_TRADER003/HORS_ECHANTILLON || true
+          git diff --cached --quiet && exit 0
+          git commit -m "HE: mois ${{ matrix.mois }}"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin arena/afe12737-xauusd-quant-research && git push origin HEAD:arena/afe12737-xauusd-quant-research && break || sleep 20; done
