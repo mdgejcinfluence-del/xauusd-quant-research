@@ -8496,6 +8496,16 @@
     "etat": "Amendement 1 utilisateur AVANT tout test: perimetre reduit XAUUSD/EURUSD/USDJPY 2022-2026-08, decoupe 60/20/20 recalculee (appr. ->2024-10-19, valid. ->2025-09-25, test 2025-09-26->2026-08-31 lu une fois), couche prop-firm ajoutee (risque <=1%, coupe-circuit -4%/jour, DD total <=8% en verdict separe). Familles/combos/criteres inchanges. Ancienne matrice annulee."
    },
    "entry_hash": "e91a475432a6e943d855efbc1a6019a37bebf1e103163bb45b5c56976f2f0851"
+  },
+  {
+   "seq": 706,
+   "prev_hash": "e91a475432a6e943d855efbc1a6019a37bebf1e103163bb45b5c56976f2f0851",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "USTECH-FADE",
+    "spec": "SPEC_USTECH_FADE.json: Moteur C seul du fichier joint, regles figees + interpretations declarees (rejet 50%, stop le plus eloigne, TL1 VWAP si entre entree et TL2, entree barre suivante), corrections utilisateur (vol 1,0x variante unique, time-stop remplace par flat 16h ET, news 8h20-8h45/13h50-14h15 ET zoneinfo), couts §10 1x/2x/3x, decoupe 50/25/25 test lu une fois, seuil 100 trades avec bascule M15 comptee, challenge 60 jours. Compte comme tests supplementaires (total 104-106). Declare AVANT collecte."
+   },
+   "entry_hash": "075363e76a9e0ca83189a30d1844edf5e4363a963ea8a7b31eea22f79fe7f4a8"
   }
  ]
 }
