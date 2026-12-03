@@ -1,0 +1,86 @@
+{
+ "XAUUSD": {
+  "2021-06-15_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2019-06-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2026-08-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  }
+ },
+ "EURUSD": {
+  "2021-06-15_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2019-06-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2026-08-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  }
+ },
+ "GBPUSD": {
+  "2021-06-15_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2019-06-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2026-08-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  }
+ },
+ "USDJPY": {
+  "2021-06-15_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2019-06-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2026-08-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  }
+ },
+ "USA100IDXUSD": {
+  "2021-06-15_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2019-06-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2026-08-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  }
+ },
+ "USA500IDXUSD": {
+  "2021-06-15_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  },
+  "2019-06-17_10h": {
+   "ok": false,
+   "err": "TimeoutError"
+  },
+  "2026-08-17_10h": {
+   "ok": false,
+   "err": "HTTPError"
+  }
+ }
+}

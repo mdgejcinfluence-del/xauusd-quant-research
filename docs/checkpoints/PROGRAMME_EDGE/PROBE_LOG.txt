@@ -1,0 +1,7 @@
+XAUUSD {'2021-06-15_10h': {'ok': False, 'err': 'HTTPError'}, '2019-06-17_10h': {'ok': False, 'err': 'HTTPError'}, '2026-08-17_10h': {'ok': False, 'err': 'HTTPError'}}
+EURUSD {'2021-06-15_10h': {'ok': False, 'err': 'HTTPError'}, '2019-06-17_10h': {'ok': False, 'err': 'HTTPError'}, '2026-08-17_10h': {'ok': False, 'err': 'HTTPError'}}
+GBPUSD {'2021-06-15_10h': {'ok': False, 'err': 'HTTPError'}, '2019-06-17_10h': {'ok': False, 'err': 'HTTPError'}, '2026-08-17_10h': {'ok': False, 'err': 'HTTPError'}}
+USDJPY {'2021-06-15_10h': {'ok': False, 'err': 'HTTPError'}, '2019-06-17_10h': {'ok': False, 'err': 'HTTPError'}, '2026-08-17_10h': {'ok': False, 'err': 'HTTPError'}}
+USA100IDXUSD {'2021-06-15_10h': {'ok': False, 'err': 'HTTPError'}, '2019-06-17_10h': {'ok': False, 'err': 'HTTPError'}, '2026-08-17_10h': {'ok': False, 'err': 'HTTPError'}}
+USA500IDXUSD {'2021-06-15_10h': {'ok': False, 'err': 'HTTPError'}, '2019-06-17_10h': {'ok': False, 'err': 'TimeoutError'}, '2026-08-17_10h': {'ok': False, 'err': 'HTTPError'}}
+PROBE TERMINE
