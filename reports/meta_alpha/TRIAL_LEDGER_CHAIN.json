@@ -8476,6 +8476,16 @@
     "etat": "Probe v1: 18/18 HTTPError alors que le connecteur MA-068 fonctionne (probe2: XAUUSD 2021/2026 OK, EURUSD 200) — throttling probable (503 observe). Probe v2 avec retries/delais/codes HTTP relance; aucun test de strategie n a eu lieu."
    },
    "entry_hash": "33e995ac118a2186e44cc4b1f11025cd29df7dfa1b67918f7a0de808a771c4d5"
+  },
+  {
+   "seq": 704,
+   "prev_hash": "33e995ac118a2186e44cc4b1f11025cd29df7dfa1b67918f7a0de808a771c4d5",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "EDGE-STATISTIQUE",
+    "etat": "Collecte tick-par-tick trop lente sous throttling Dukascopy (pilote 47100170412 annule apres >1 h/mois). Bascule vers bougies M1 natives Dukascopy (BID/ASK_candles_min_1.bi5, 2 fichiers/jour): meme resolution d execution M1 pour les familles H1/H4/D1, aucune regle ni critere modifie. Probe de format lance avant collecte."
+   },
+   "entry_hash": "6ba875a89c2b890c8f6341a2e2a869b3fca265e9bf5dddd8e7ef2b761b7206d8"
   }
  ]
 }
