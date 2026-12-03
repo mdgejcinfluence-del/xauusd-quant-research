@@ -1,86 +1,108 @@
 {
  "XAUUSD": {
   "2021-06-15_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 6588,
+   "diviseur": 1000,
+   "prix_median": 1865.042
   },
   "2019-06-17_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 4933,
+   "diviseur": 1000,
+   "prix_median": 1334.115
   },
   "2026-08-17_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 8345,
+   "diviseur": 1000,
+   "prix_median": 4397.675
   }
  },
  "EURUSD": {
   "2021-06-15_10h": {
    "ok": false,
-   "err": "HTTPError"
+   "err": 503
   },
   "2019-06-17_10h": {
    "ok": false,
-   "err": "HTTPError"
+   "err": 503
   },
   "2026-08-17_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 2381,
+   "diviseur": 100000,
+   "prix_median": 1.15947
   }
  },
  "GBPUSD": {
   "2021-06-15_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 2454,
+   "diviseur": 100000,
+   "prix_median": 1.40801
   },
   "2019-06-17_10h": {
    "ok": false,
-   "err": "HTTPError"
+   "err": 503
   },
   "2026-08-17_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 3656,
+   "diviseur": 100000,
+   "prix_median": 1.35593
   }
  },
  "USDJPY": {
   "2021-06-15_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 1997,
+   "diviseur": 1000,
+   "prix_median": 110.063
   },
   "2019-06-17_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 2650,
+   "diviseur": 1000,
+   "prix_median": 108.651
   },
   "2026-08-17_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 3575,
+   "diviseur": 1000,
+   "prix_median": 159.169
   }
  },
  "USA100IDXUSD": {
   "2021-06-15_10h": {
    "ok": false,
-   "err": "HTTPError"
+   "err": 404
   },
   "2019-06-17_10h": {
    "ok": false,
-   "err": "HTTPError"
+   "err": 404
   },
   "2026-08-17_10h": {
    "ok": false,
-   "err": "HTTPError"
+   "err": 404
   }
  },
  "USA500IDXUSD": {
   "2021-06-15_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 740,
+   "diviseur": 1000,
+   "prix_median": 4257.361
   },
   "2019-06-17_10h": {
    "ok": false,
    "err": "TimeoutError"
   },
   "2026-08-17_10h": {
-   "ok": false,
-   "err": "HTTPError"
+   "ok": true,
+   "ticks": 1961,
+   "diviseur": 1000,
+   "prix_median": 7796.187
   }
  }
 }
