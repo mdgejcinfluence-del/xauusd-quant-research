@@ -1,0 +1,30 @@
+{
+ "risque_defini_octnov": {
+  "n_trades": 224,
+  "profit_usd_lot001": 22.76,
+  "taux_reussite_pct": 50.0,
+  "pire_perte_lot001": -41.28,
+  "pire_flottant_lot001": -41.28,
+  "drawdown_equity_lot001": -198.38,
+  "drawdown_pct_capital_5000_lot010": -39.68,
+  "motifs": {
+   "OBJECTIF": 110,
+   "STOP": 108,
+   "AGE": 6
+  },
+  "comparaison_capital_5000": {
+   "lot001": {
+    "profit_octnov_usd": 22.76,
+    "pire_perte_usd": -41.28,
+    "pire_flottant_usd": -41.28,
+    "probabilite_ruine_bootstrap": 0.0
+   },
+   "lot010": {
+    "profit_octnov_usd": 227.6,
+    "pire_perte_usd": -412.8,
+    "pire_flottant_usd": -412.8,
+    "probabilite_ruine_bootstrap": 0.075
+   }
+  }
+ }
+}

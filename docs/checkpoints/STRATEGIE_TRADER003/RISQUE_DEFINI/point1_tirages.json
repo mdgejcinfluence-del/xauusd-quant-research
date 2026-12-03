@@ -1,0 +1,10 @@
+{
+ "n_tirages": 1000,
+ "tirages_median": -7.37,
+ "tirages_moyen": -0.76,
+ "tirages_pct_gagnants": 49.0,
+ "algo_median": 3.19,
+ "algo_moyen": 0.1,
+ "algo_pct_gagnants": 50.0,
+ "rang_median_algo_pct": 51.2
+}
