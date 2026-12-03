@@ -24,21 +24,22 @@ def fetch_jour(kind, jour):
         except Exception:
             time.sleep(4 * (essai + 1))
     return None
-def journee(jour):
-    return jour, fetch_jour('BID', jour), fetch_jour('ASK', jour)
-jours = [j for j in pd.date_range(f'{MOIS}-01', periods=31, freq='D') if j.strftime('%Y-%m') == MOIS]
-with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex: resultats = list(ex.map(journee, jours))
-frames = {'bid': [], 'ask': []}; inv = []
-for jour, b, a in resultats:
-    if b is not None: frames['bid'].append(b)
-    if a is not None: frames['ask'].append(a)
-    inv.append({'jour': str(jour.date()), 'bid_records': 0 if b is None else len(b), 'ask_records': 0 if a is None else len(a)})
-bid = pd.concat(frames['bid']).drop_duplicates('ts').set_index('ts').sort_index()
-ask = pd.concat(frames['ask']).drop_duplicates('ts').set_index('ts').sort_index()
-J = bid.join(ask, lsuffix='_b', rsuffix='_a', how='inner').dropna()
-B = pd.DataFrame({'ts': J.index, 'o': (J.o_b + J.o_a) / 2, 'h': (J.h_b + J.h_a) / 2, 'l': (J.l_b + J.l_a) / 2,
-                  'c': (J.c_b + J.c_a) / 2, 'vol': J.vol_b})
-B.to_csv(SORTIE, index=False, compression='gzip')
-info = {'mois': MOIS, 'barres1': len(B), 'jours_avec_donnees': int(sum(1 for x in inv if x['bid_records'] > 0)), 'inventaire': inv}
-(O / f'inventory_USATECH_{MOIS}.json').write_text(json.dumps(info))
-print(MOIS, 'barres1', len(B), 'jours', info['jours_avec_donnees'], flush=True)
+if __name__ == '__main__':
+    def journee(jour):
+        return jour, fetch_jour('BID', jour), fetch_jour('ASK', jour)
+    jours = [j for j in pd.date_range(f'{MOIS}-01', periods=31, freq='D') if j.strftime('%Y-%m') == MOIS]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex: resultats = list(ex.map(journee, jours))
+    frames = {'bid': [], 'ask': []}; inv = []
+    for jour, b, a in resultats:
+        if b is not None: frames['bid'].append(b)
+        if a is not None: frames['ask'].append(a)
+        inv.append({'jour': str(jour.date()), 'bid_records': 0 if b is None else len(b), 'ask_records': 0 if a is None else len(a)})
+    bid = pd.concat(frames['bid']).drop_duplicates('ts').set_index('ts').sort_index()
+    ask = pd.concat(frames['ask']).drop_duplicates('ts').set_index('ts').sort_index()
+    J = bid.join(ask, lsuffix='_b', rsuffix='_a', how='inner').dropna()
+    B = pd.DataFrame({'ts': J.index, 'o': (J.o_b + J.o_a) / 2, 'h': (J.h_b + J.h_a) / 2, 'l': (J.l_b + J.l_a) / 2,
+                      'c': (J.c_b + J.c_a) / 2, 'vol': J.vol_b})
+    B.to_csv(SORTIE, index=False, compression='gzip')
+    info = {'mois': MOIS, 'barres1': len(B), 'jours_avec_donnees': int(sum(1 for x in inv if x['bid_records'] > 0)), 'inventaire': inv}
+    (O / f'inventory_USATECH_{MOIS}.json').write_text(json.dumps(info))
+    print(MOIS, 'barres1', len(B), 'jours', info['jours_avec_donnees'], flush=True)
