@@ -6,9 +6,9 @@ x1000, volume flottant = tick volume). Prix mid, volume somme.
 import concurrent.futures, json, lzma, pathlib, struct, sys, time, urllib.request
 import numpy as np, pandas as pd
 O = pathlib.Path('docs/checkpoints/PROGRAMME_EDGE/USTECH'); O.mkdir(parents=True, exist_ok=True)
-MOIS = sys.argv[1]
-SORTIE = O / f'BARS1_USATECH_{MOIS}.csv.gz'
-if SORTIE.exists():
+MOIS = sys.argv[1] if len(sys.argv) > 1 else None
+SORTIE = O / f'BARS1_USATECH_{MOIS}.csv.gz' if MOIS else None
+if SORTIE is not None and SORTIE.exists():
     print(MOIS, 'SKIP'); sys.exit(0)
 def fetch_jour(kind, jour):
     u = f'https://datafeed.dukascopy.com/datafeed/USATECHIDXUSD/{jour.year}/{jour.month-1:02d}/{jour.day:02d}/{kind}_candles_min_1.bi5'
