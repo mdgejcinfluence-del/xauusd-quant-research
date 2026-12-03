@@ -8538,6 +8538,16 @@
     "resultat": "0 signal executable en 1h et en 15min (bascule comptee), 2 variantes, 12 mois complets sans trou. Cause: filtre EMA200/50 annule 113/113 signaux survivants (la cascade >3ATR place toujours le prix des deux cotes des EMA); en 1h acceptation seule = 0/21. Verdict critere fige: PAS ASSEZ DE DONNEES (0 < 100 trades). Etapes 2-4 non executables, aucun chiffre fabrique. Rapport USTECH/RAPPORT_FINAL_USTECH.md."
    },
    "entry_hash": "70611e6550e0538cfac36f6861de0e046d1187761a963ad430a5d8bfca365293"
+  },
+  {
+   "seq": 710,
+   "prev_hash": "70611e6550e0538cfac36f6861de0e046d1187761a963ad430a5d8bfca365293",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "USTECH-R123",
+    "spec": "SPEC_USTECH_R123.json: R1 cassure range 30min x tendance D1, R2 RSI(2)/VWAP x D1>EMA200, R3 momentum fin de seance. Interpretations figees. 3 tests supplementaires, total 109, Bonferroni. Donnees 2022-2026, decoupe 50/25/25 test lu une fois. Critere complet fige. AVANT collecte 2022-2025 et avant tout test."
+   },
+   "entry_hash": "32b73ab65da4fc881017c1745358c4f84029e8108be060e876eaa82ec7f21fe2"
   }
  ]
 }

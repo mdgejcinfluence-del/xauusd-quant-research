@@ -7,7 +7,10 @@ import pandas as pd
 sys.path.insert(0, 'ci_tools')
 from ustech_collect import fetch_jour, O
 FERIES = {'2025-09-01','2025-11-27','2025-12-25','2026-01-01','2026-01-19','2026-02-16','2026-04-03','2026-05-25','2026-06-19','2026-07-03'}
-for MOIS in ['2025-09','2025-10','2025-11','2025-12','2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08']:
+TOUS = [f'{a}-{m:02d}' for a in range(2022, 2027) for m in range(1, 13) if '2022-01' <= f'{a}-{m:02d}' <= '2026-08']
+for MOIS in TOUS:
+    if not (O / f'inventory_USATECH_{MOIS}.json').exists():
+        print(MOIS, 'pas encore collecte'); continue
     ip = O / f'inventory_USATECH_{MOIS}.json'; info = json.load(open(ip))
     manquants = [x['jour'] for x in info['inventaire'] if x['bid_records'] == 0 and pd.Timestamp(x['jour']).weekday() < 5 and x['jour'] not in FERIES]
     if not manquants:

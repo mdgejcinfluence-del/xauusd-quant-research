@@ -1,0 +1,21 @@
+{
+ "campagne": "USTECH-R123 (fade rejete, ne plus y toucher). 3 regles figees, aucun reglage.",
+ "compte_multiplicite": "3 tests supplementaires annonces. Total programme declare: 102 (EDGE) + 4 (USTECH-FADE H1/M15 x 2 variantes) + 3 = 109 instances. Bonferroni: alpha 0,05/109 sur le test d'esperance de chaque regle (validation+test), rapporte tel quel.",
+ "donnees": "USATECHIDXUSD bougies 1 min natives Dukascopy (mid, volume tick), 2022-01-01 a 2026-08-31 en continu. Mois presents/manquants rapportes AVANT test; mois avec trou (jour de semaine hors feries US declares) = reparation ciblee, sinon mois exclu et signale; aucune interpolation. Barres 5min/15min agregees depuis 1min.",
+ "interpretations_figees": {
+  "D1": "Barres journalieres calendrier ET (cloture = dernier mid du jour ET). EMA50/EMA200 D1 et close D1 = valeur du DERNIER jour COMPLETE avant le jour de trade (aucun futur). R1: longs seulement si close D1 > EMA50 D1, sinon shorts seulement. R2: longs seulement si close D1 > EMA200 D1 (regle ecrite au long seul).",
+  "VWAP": "Session RTH du jour (9h30 ET), prix typique x volume tick, cumule jusqu'a la barre consideree.",
+  "ATR_RSI": "ATR(14) et RSI(2) sur barres 15min (Wilder, ewm alpha=1/n), valeur a la cloture de la barre signee.",
+  "R1": "Range = haut/bas 9h30-10h00 ET (barres 5min). Signal: premiere cloture 5min au-dela du range dans le sens autorise, apres 10h00. Entree = ouverture de la barre 5min SUIVANTE. Stop = cote oppose du range. Cible = 1,5R. Max 1 trade/jour. Execution 1min, flat 15h55 ET (ouverture de la barre 1min 15h55).",
+  "R2": "Signal a la cloture d'une barre 15min RTH: RSI(2) < 10 ET close > VWAP - 1xATR14(15min), si filtre D1 OK. Entree = ouverture de la barre 15min suivante. Stop = entree - 1,5xATR14. Cible = VWAP fige a l'entree (si VWAP <= entree: pas de trade). Time-stop 2h. Un trade a la fois. Flat 15h55 ET.",
+  "R3": "Rendement 9h30->10h00 ET (close 10h00 / open 9h30 - 1). Si > +0,3% ET close de la barre 15min se terminant 15h30 > VWAP(15h30): long a 15h30 (ouverture 1min 15h30). Symetrique short si < -0,3% et sous VWAP. Stop = 1xATR14(15min, valeur 15h15). Pas de cible: sortie 15h55 ET. Max 1 trade/jour.",
+  "news": "Aucune ENTREE entre 8h20-8h45 ET ni 13h50-14h30 ET (America/New_York, DST zoneinfo).",
+  "execution": "Barres 1min mid; stop touche en intrabarre = sortie au stop; cible touchee = sortie a la cible; si stop et cible dans la meme barre 1min: stop d'abord (prudent). Entrees interdites a partir de 15h30 sauf R3."
+ },
+ "couts": "Base campagne precedente: spread+slippage+commission = 3bp aller-retour a 1x; testes 1x/2x/3x (3/6/9bp du prix d'entree par trade). Spread HFM USTECH non fourni: modele prudent declare, pas de spread Dukascopy ajoute (mid).",
+ "decoupe": "Temps sur 2022-01-01 a 2026-08-31: 50% developpement, 25% validation, 25% test final lu UNE fois. Resultats dev+validation montres avant l'unique lecture du test; aucun changement entre les deux.",
+ "rapports": "Par regle et par annee 2022-2026 (+segments): n trades, taux reussite, PF, esperance R a frais 2x, pire trade, drawdown a risque 0,5% puis 1%. 2022 (baissiere) separee. Aucun mois/annee cache (JSON machine par mois).",
+ "references": "Buy & hold meme periode (mid). 1 000 tirages d'entrees aleatoires conditionnees par regle (graine figee 20260901): meme sens autorise, meme fenetre d'heure que les vrais trades, memes distances stop/cible en points que le trade reel apparie, meme execution/flat; percentile de l'esperance reelle (frais 2x). Seuil: > p90.",
+ "challenge": "Trades validation+test uniquement. Fenetres glissantes 60 jours calendaires, objectif +15%, DD total max 8%, perte jour max 4%, risque 0,5% puis 1%: P(reussite), P(echec DD total), P(echec perte journaliere), P(delai depasse), duree mediane des fenetres conclues.",
+ "critere_decision": "Regle retenue seulement si TOUT: >= 150 trades; PF >= 1,3 a frais 2x; esperance positive en validation ET test final; 2022 positive ou >= -0,05R; > p90 hasard; Bonferroni 109 (p esperance < 0,05/109 sur val+test); challenge >= 50% reussite et < 10% echecs journaliers. Sinon rejetee avec les chiffres. Dependance aux seules annees haussieres = rejet meme si total positif."
+}
