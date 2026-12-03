@@ -1,41 +1,44 @@
 #!/usr/bin/env python3
-"""USTECH-FADE collecte 1 mois: ticks USATECHIDXUSD .bi5 -> barres
-5 min (mid OHLC + tick volume). 8 workers, retries anti-503,
-idempotent. Inventaire jour par jour (aucun trou tolere ensuite)."""
-import concurrent.futures, json, lzma, pathlib, sys, time, urllib.request
+"""USTECH collecte v2 (deviation declaree): bougies 1 min natives
+Dukascopy BID/ASK_candles_min_1.bi5 (records 24 octets: sec, O,H,L,C
+x1000, volume flottant = tick volume). Prix mid, volume somme.
+-> BARS1_USATECH_{MOIS}.csv.gz (barres 1 min). Idempotent."""
+import concurrent.futures, json, lzma, pathlib, struct, sys, time, urllib.request
 import numpy as np, pandas as pd
 O = pathlib.Path('docs/checkpoints/PROGRAMME_EDGE/USTECH'); O.mkdir(parents=True, exist_ok=True)
-MOIS = sys.argv[1]; DIV = 1000
-SORTIE = O / f'BARS5_USATECH_{MOIS}.csv.gz'
+MOIS = sys.argv[1]
+SORTIE = O / f'BARS1_USATECH_{MOIS}.csv.gz'
 if SORTIE.exists():
     print(MOIS, 'SKIP'); sys.exit(0)
-def fetch(h):
-    u = f'https://datafeed.dukascopy.com/datafeed/USATECHIDXUSD/{h.year}/{h.month-1:02d}/{h.day:02d}/{h.hour:02d}h_ticks.bi5'
-    for essai in range(5):
+def fetch_jour(kind, jour):
+    u = f'https://datafeed.dukascopy.com/datafeed/USATECHIDXUSD/{jour.year}/{jour.month-1:02d}/{jour.day:02d}/{kind}_candles_min_1.bi5'
+    for essai in range(6):
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 META-ALPHA-research'}), timeout=60) as r: brut = r.read()
-            if not brut: return None
-            dec = lzma.decompress(brut); n = len(dec) // 20
-            arr = np.frombuffer(dec[:n*20], dtype='>u4').reshape(n, 5)
-            ts = pd.Timestamp(h) + pd.to_timedelta(arr[:, 0].astype(np.int64), unit='ms')
-            return pd.DataFrame({'ts': ts, 'mid': (arr[:, 1] + arr[:, 2]) / (2 * DIV)})
+            dec = lzma.decompress(brut); n = len(dec) // 24
+            arr = np.frombuffer(dec[:n*24], dtype='>u4').reshape(n, 6)
+            vol = arr[:, 5].copy().view('>f4').astype(float) if False else np.frombuffer(dec[:n*24], dtype='>f4').reshape(n, 6)[:, 5]
+            ts = pd.Timestamp(jour) + pd.to_timedelta(arr[:, 0].astype(np.int64), unit='s')
+            return pd.DataFrame({'ts': ts, 'o': arr[:, 1] / 1000, 'h': arr[:, 2] / 1000, 'l': arr[:, 3] / 1000,
+                                 'c': arr[:, 4] / 1000, 'vol': vol})
         except Exception:
-            time.sleep(3 * (essai + 1))
+            time.sleep(4 * (essai + 1))
     return None
-morceaux, inv = [], []
-for jour in pd.date_range(f'{MOIS}-01', periods=31, freq='D'):
-    if jour.strftime('%Y-%m') != MOIS: continue
-    heures = [jour + pd.Timedelta(hours=hh) for hh in range(24)]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex: res = list(ex.map(fetch, heures))
-    m = [d for d in res if d is not None and len(d)]
-    if m: morceaux.append(pd.concat(m))
-    inv.append({'jour': str(jour.date()), 'ticks': int(sum(len(x) for x in m)), 'heures_ok': len(m)})
-D = pd.concat(morceaux).sort_values('ts')
-g = D.set_index('ts').mid
-B = pd.DataFrame({'o': g.resample('5min').first(), 'h': g.resample('5min').max(), 'l': g.resample('5min').min(),
-                  'c': g.resample('5min').last(), 'vol': g.resample('5min').count()}).dropna().reset_index()
+def journee(jour):
+    return jour, fetch_jour('BID', jour), fetch_jour('ASK', jour)
+jours = [j for j in pd.date_range(f'{MOIS}-01', periods=31, freq='D') if j.strftime('%Y-%m') == MOIS]
+with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex: resultats = list(ex.map(journee, jours))
+frames = {'bid': [], 'ask': []}; inv = []
+for jour, b, a in resultats:
+    if b is not None: frames['bid'].append(b)
+    if a is not None: frames['ask'].append(a)
+    inv.append({'jour': str(jour.date()), 'bid_records': 0 if b is None else len(b), 'ask_records': 0 if a is None else len(a)})
+bid = pd.concat(frames['bid']).drop_duplicates('ts').set_index('ts').sort_index()
+ask = pd.concat(frames['ask']).drop_duplicates('ts').set_index('ts').sort_index()
+J = bid.join(ask, lsuffix='_b', rsuffix='_a', how='inner').dropna()
+B = pd.DataFrame({'ts': J.index, 'o': (J.o_b + J.o_a) / 2, 'h': (J.h_b + J.h_a) / 2, 'l': (J.l_b + J.l_a) / 2,
+                  'c': (J.c_b + J.c_a) / 2, 'vol': J.vol_b})
 B.to_csv(SORTIE, index=False, compression='gzip')
-info = {'mois': MOIS, 'ticks_total': int(sum(x['ticks'] for x in inv)), 'barres5': len(B),
-        'jours_avec_donnees': int(sum(1 for x in inv if x['ticks'] > 0)), 'inventaire': inv}
+info = {'mois': MOIS, 'barres1': len(B), 'jours_avec_donnees': int(sum(1 for x in inv if x['bid_records'] > 0)), 'inventaire': inv}
 (O / f'inventory_USATECH_{MOIS}.json').write_text(json.dumps(info))
-print(MOIS, 'ticks', info['ticks_total'], 'barres5', len(B), 'jours', info['jours_avec_donnees'], flush=True)
+print(MOIS, 'barres1', len(B), 'jours', info['jours_avec_donnees'], flush=True)

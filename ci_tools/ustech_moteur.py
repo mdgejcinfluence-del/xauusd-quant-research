@@ -7,7 +7,7 @@ import numpy as np, pandas as pd
 O = pathlib.Path('docs/checkpoints/PROGRAMME_EDGE/USTECH')
 FERIES_US_2025_26 = {'2025-09-01','2025-11-27','2025-12-25','2026-01-01','2026-01-19','2026-02-16','2026-04-03','2026-05-25','2026-06-19','2026-07-03'}
 def charger():
-    fichiers = sorted(glob.glob(str(O / 'BARS5_USATECH_*.csv.gz')))
+    fichiers = sorted(glob.glob(str(O / 'BARS1_USATECH_*.csv.gz')))
     D = pd.concat([pd.read_csv(f, parse_dates=['ts']) for f in fichiers]).sort_values('ts').drop_duplicates('ts').reset_index(drop=True)
     D['et'] = D.ts.dt.tz_localize('UTC').dt.tz_convert('America/New_York')
     D['date_et'] = D.et.dt.date.astype(str); D['min_et'] = D.et.dt.hour * 60 + D.et.dt.minute

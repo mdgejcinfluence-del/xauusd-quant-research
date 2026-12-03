@@ -8506,6 +8506,16 @@
     "spec": "SPEC_USTECH_FADE.json: Moteur C seul du fichier joint, regles figees + interpretations declarees (rejet 50%, stop le plus eloigne, TL1 VWAP si entre entree et TL2, entree barre suivante), corrections utilisateur (vol 1,0x variante unique, time-stop remplace par flat 16h ET, news 8h20-8h45/13h50-14h15 ET zoneinfo), couts §10 1x/2x/3x, decoupe 50/25/25 test lu une fois, seuil 100 trades avec bascule M15 comptee, challenge 60 jours. Compte comme tests supplementaires (total 104-106). Declare AVANT collecte."
    },
    "entry_hash": "075363e76a9e0ca83189a30d1844edf5e4363a963ea8a7b31eea22f79fe7f4a8"
+  },
+  {
+   "seq": 707,
+   "prev_hash": "075363e76a9e0ca83189a30d1844edf5e4363a963ea8a7b31eea22f79fe7f4a8",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "USTECH-FADE",
+    "etat": "Collecte tick horaire USATECH: 0 mois apres 1h43 (throttling) -> bascule bougies 1 min natives Dukascopy (memes ticks agreges par la source, volume tick inclus), execution passee en 1 min. Run 47168973292 annule. Aucune regle de strategie modifiee. Aussi: entree registre 706 resume la fenetre news 13h50-14h30 en 14h15 par erreur de frappe; la spec b46e7222 (14h30) gouverne."
+   },
+   "entry_hash": "fcfd0b1629351388c40ce3b53bd0260cb4abef43a164ee31e088b00a32df26b3"
   }
  ]
 }
