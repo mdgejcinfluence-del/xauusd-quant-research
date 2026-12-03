@@ -8406,6 +8406,16 @@
     "spec": "SPEC_ALGO_V1.json: algo propre (H4 + excursion 30 min X dans 3-6 choix octobre fige, grid 3,28, sortie prix moyen, 1 panier), 3 protections comparees (plafond 6 / coupe -10pct capital scenario 5000 lot 0,10 / lot reduit -50 USD <=30pct capital), ruine bootstrap 1000 chemins, pire cas tendances + -100 USD simule. Declare avant calcul."
    },
    "entry_hash": "b4edaae20778a68db0f321957301d4e7fa8852e9ffb7af1dafba5066b2a0d15a"
+  },
+  {
+   "seq": 697,
+   "prev_hash": "b4edaae20778a68db0f321957301d4e7fa8852e9ffb7af1dafba5066b2a0d15a",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ALGO-V1-PROPRE",
+    "resultats": "P1: X=4 fige octobre (+1 009,15 USD lot 0,01, 348 paniers); novembre fige +352,83 (483 paniers) mais pire panier -679,37 et pire flottant -1 029,47: queue dominante. P2 (capital scenario 5 000): plafond 6 seul +991,90 mais flottant -149% capital, ruine bootstrap 64%; coupe -10% borne a -12% mais profit -4 683,80, ruine 60,5% (la coupe tue la mecanique); lot reduit 0,04: flottant pire -87,5%, ruine 6,7%. Aucune protection ne rend l algo sain. P3: -100 USD sans retour = -852,40/unite (lot 0,19: -16 196); tendance forte alignee aide l algo, danger = contre-tendance apres entree. P4 limites: ~43 jours de trading, 1 regime baissier, 1 paire: pas d extrapolation annuelle. Tests 5/5. Verdict: NE PAS deployer."
+   },
+   "entry_hash": "706300c335639d1a1d8d20dede18f7f4e6336eff259715d92f8cd35401bcb98d"
   }
  ]
 }
