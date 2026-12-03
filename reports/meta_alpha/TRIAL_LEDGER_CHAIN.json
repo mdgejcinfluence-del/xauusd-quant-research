@@ -8466,6 +8466,16 @@
     "spec": "SPEC_PROGRAMME.json: 5 paires Dukascopy 2021-2026 M1 executable, decoupe 60/20/20 figee (test lu une fois), 4 familles 34 combos fermes, criteres de survie couts doubles (esperance>0, PF>=1,3, >=300 trades, >=60% mois, 2 regimes, DD<=20% a risque 1%, stabilite +-20%, >p90 de 1000 aleatoires, Bonferroni 170 tests). Declare AVANT collecte et avant tout test."
    },
    "entry_hash": "7dd765b88743226bbe1037a0cd73f59cd9a12d2be05c7029b9c0009dc1ad326f"
+  },
+  {
+   "seq": 703,
+   "prev_hash": "7dd765b88743226bbe1037a0cd73f59cd9a12d2be05c7029b9c0009dc1ad326f",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "EDGE-STATISTIQUE",
+    "etat": "Probe v1: 18/18 HTTPError alors que le connecteur MA-068 fonctionne (probe2: XAUUSD 2021/2026 OK, EURUSD 200) — throttling probable (503 observe). Probe v2 avec retries/delais/codes HTTP relance; aucun test de strategie n a eu lieu."
+   },
+   "entry_hash": "33e995ac118a2186e44cc4b1f11025cd29df7dfa1b67918f7a0de808a771c4d5"
   }
  ]
 }
