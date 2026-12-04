@@ -1,0 +1,9 @@
+{"lectures": [
+ {"instrument": "XAUUSD", "periode": "2010-2026 corpus + 34 mois depot", "segment": "historique", "lu_par": "campagnes MA/TRADER_003/FIBO-126", "sha256_donnees": ""},
+ {"instrument": "USTECH", "periode": "2022-2026 1min", "segment": "historique", "lu_par": "R123/CAL/TREND/PROPFIRM/AB/LIBRE/CLASSIQUES/OVERNIGHT/ORB/CHALLENGE", "sha256_donnees": ""},
+ {"instrument": "US500/DAX (D1)", "periode": "2012-2026", "segment": "historique", "lu_par": "PORTEFEUILLE/AB/CLASSIQUES/ETUDE", "sha256_donnees": ""},
+ {"instrument": "USDJPY", "periode": "2022-2026", "segment": "historique", "lu_par": "PORTEFEUILLE/AB/ETUDE-INTRA", "sha256_donnees": ""}
+],
+ "segments_scelles": {
+  "EDGE-TEST-2025-09-26_2026-08-31": {"instruments": ["XAUUSD", "EURUSD", "USDJPY"], "statut": "SCELLE - usage unique, une seule hypothese (PHASE2: ne pas bruler maintenant; EURUSD seul encore propre)", "lu_par": null}
+ }}

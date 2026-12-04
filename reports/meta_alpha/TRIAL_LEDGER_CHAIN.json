@@ -9033,6 +9033,17 @@
     "resultat": "PHASE2_HYPOTHESES.md. Conclusion point 4: aucune hypothese justifiee EN TEST tant que cout reel non mesure (export MT5 attendu). H1 nocturne indices: brut +5,68bp/nuit, filtre 2x si cout <=2,84bp, impossible a prouver en forward (~5600 nuits). H2 ORB transpose a indice jamais lu (US500/DAX 1min via CI): mieux testable sur historique vierge ~2500 trades. H3 RSI2 tendance D1: meilleur ratio effet/cout, pire puissance (~800 trades). Segment scelle EDGE: virginite deja entamee (XAUUSD lu par FIBO-126, USDJPY lu), seul EURUSD propre; recommandation NE PAS BRULER (detectable 0,24R >> effet attendu). Point 5: recalculs ORB-125 et nocturne au spread reel prets, sans modification."
    },
    "entry_hash": "58388e6a2ce0284b8ff8e5430a52c6867536ddf87b3c6e663b3ae431060aa6e8"
+  },
+  {
+   "seq": 755,
+   "prev_hash": "58388e6a2ce0284b8ff8e5430a52c6867536ddf87b3c6e663b3ae431060aa6e8",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "EDGE-FINDER-PHASE1",
+    "etape": "architecture outil, aucun test de marche (compteur reste 127)",
+    "resultat": "ci_tools/edge_finder/: 6 modules (data decoupe 60/20/20 + registre lectures; signals bibliotheque fermee 7 signaux avec raisons economiques; evaluator couts 1x/2x/3x + filtre effet>2x cout; multiplicity compteur herite 127, Bonferroni/FDR/Deflated Sharpe/White/hasard conditionne; vault lecture unique journalisee du verrou; report tableau + effet minimal detectable) + pipeline. Registres initialises (compteur 127, inventaire donnees lues, segment EDGE scelle declare). Compilation OK. Phase 2 auto-validation obligatoire avant usage."
+   },
+   "entry_hash": "acf8ef1f18a4fc6caab502d09bf0f21fb32e47ddbef46c876ad75cac326ef5c5"
   }
  ]
 }
