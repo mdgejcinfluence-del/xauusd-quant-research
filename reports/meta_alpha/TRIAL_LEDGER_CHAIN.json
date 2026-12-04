@@ -8706,6 +8706,16 @@
     "resultat": "Vol choisie moitie 1: 30% (P max 14,4% EQ3). Seconde moitie EQ3: P=21,7/21,4/20,3% (swap 3/5/7), trailing 18,1%, bootstrap 21,6%, echec jour 60,7%, duree mediane 23j. References: B&H 15,6%, hasard 18,9%. Stabilite MA150/250 OK mais niveau insuffisant. Seuil economique: PRIX/Gain < 0,26 (swap 7%). Critere: P>=50% et echecs jour<10% NON remplis. Verdict: REJETEE. Rapport RAPPORT_FINAL_PROPFIRM.md."
    },
    "entry_hash": "bf5c81517b844114bc24691a716644ba8ba40d64ee562bd7f9add811dff1b23b"
+  },
+  {
+   "seq": 726,
+   "prev_hash": "bf5c81517b844114bc24691a716644ba8ba40d64ee562bd7f9add811dff1b23b",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "PORTEFEUILLE-115",
+    "spec": "SPEC_PORTFOLIO_115.json: etape 0 faite (4 marches utilisables: USTECH/US500/DAX/USDJPY; XAUUSD/EURUSD exclus pour trous avant test; or/petrole indisponibles). A MA200 (indices long/plat, USDJPY long/short), B Donchian 55 stop 2ATR20 sortie 20j, C MA50>MA200. Memes parametres partout, couts 2x 6bp + swap 5%. Portefeuille poids inverse-vol moitie 1, versions (i) toutes paires et (ii) positives moitie 1 annoncees. Challenge 63j, levier 1-3x choisi moitie 1, seconde moitie lue une fois. Tests 115-117, total 117."
+   },
+   "entry_hash": "d29435749c1a0f7a265aa273ead9361d29031d11cff4862f74d1ab5fa1d66d34"
   }
  ]
 }
