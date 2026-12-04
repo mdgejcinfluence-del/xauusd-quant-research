@@ -8964,6 +8964,19 @@
     "statut_officiel": "REFERENCE RETENUE, PAS un edge valide; profitable_edge=False maintenu. Recalcul controle +87,7% segments enchaines, DD intra-segments -26,5% (borne optimiste, 34 mois discontinus sur 65). Usage eventuel: suivi demo uniquement, aucun argent reel. Incompatible prop firm (perte journaliere). Toute variante = nouvelle strategie a preenregistrer."
    },
    "entry_hash": "29cafe66600ab07a55ed9cd42ea6d3c87f511e7bcaccd4cea229c0bd73588e62"
+  },
+  {
+   "seq": 749,
+   "prev_hash": "29cafe66600ab07a55ed9cd42ea6d3c87f511e7bcaccd4cea229c0bd73588e62",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "CHALLENGE-127",
+    "test": 127,
+    "spec": "SPEC_CHALLENGE_127.json",
+    "spec_sha256": "e41810e48e83014f09f2375a17ddd2bc84b8e912899ae75d964fc0aa7859a87c",
+    "regle": "ORB-125 inchangee simulee challenge: trades orb125_trades.csv a 2bp, risque 0,5%/R fixe; reglements FTMO 2-Step (10/5, jour -5, DD -10 statique) et The5ers pause (cible 10, DD -6 statique); fenetres chevauchantes chaque jour; critere passage >=40% et mediane <=12 mois"
+   },
+   "entry_hash": "6a1f0ee481fe69bbe166314ec397bc67fceaf8e40285a6276b38c31fc00b7ae5"
   }
  ]
 }

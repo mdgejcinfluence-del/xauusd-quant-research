@@ -1,0 +1,24 @@
+{
+  "test_id": "CHALLENGE-127",
+  "titre": "Simulation challenge prop firm de la regle ORB-125 inchangee, sous reglements FTMO 2-Step et The5ers (pause journaliere)",
+  "contexte": "ORB-125 a ete REJETEE comme edge (p=0,035, registre 744) mais presente le meilleur profil risque du projet: +0,074R/trade a 2bp, positif 4/5 ans, 1 trade/jour, DD compte -10,2% a risque 0,5%. L'etude firmes (registre 741 + recherche 2026-11-13) montre que 71-79% des echecs viennent de la perte journaliere et que certains reglements la neutralisent: The5ers Hyper Growth = pause journaliere 3% (fermeture + reprise le lendemain, PAS une elimination), DD max 6% statique; FTMO 2-Step = perte jour 5% depuis balance 00:00, DD max 10% statique, cibles 10%/5%, temps illimite. Question unique de ce test: la regle ORB-125 inchangee, dimensionnee a 0,5% nominal par R (risque reel max ~1,1%/jour mesure au test 125, tres loin des limites), passe-t-elle ces challenges dans les fenetres historiques 2022-2026?",
+  "entrees_figées": {
+    "trades": "orb125_trades.csv (1 045 trades, regle ORB-125 inchangee, aucune re-optimisation)",
+    "cout": "2 bp aller-retour par trade (scenario principal du test 125), R_net = (ret_brut - 0,0002) / risque_fraction",
+    "risque_par_trade": "0,5% du capital initial par R nominal, fixe, ni adapte ni compose",
+    "agregation": "P&L journalier = somme des R du jour (1 trade/jour par construction); perte journaliere simulee = P&L du jour (le stop intrajournalier EST la perte du jour, borne par construction)"
+  },
+  "reglements_simules_declares": {
+    "FTMO_2Step": {"phase1_cible": "+10%", "phase2_cible": "+5%", "perte_jour_max": "-5% (jamais atteignable ici: pire jour mesure -1,13% au risque choisi)", "dd_max_statique": "-10%", "temps": "illimite, on rapporte passe en <=12 mois et sans limite"},
+    "The5ers_pause": {"cible": "+10%", "perte_jour": "pause a -3% (jamais declenchee ici), pas d'elimination journaliere", "dd_max_statique": "-6%", "temps": "illimite, memes rapports"},
+    "note_honnete": "reglements relus sur comparateurs publics le 2026-11-13, a re-verifier sur les pages officielles avant tout achat; aucun prix de challenge invente, aucun achat recommande par ce test"
+  },
+  "methode": "Fenetres de depart: chaque jour de trade de la serie comme debut de challenge (chevauchantes, declarees comme telles). Pour chaque fenetre: marche aleatoire NON, parcours reel chronologique des P&L journaliers jusqu'a cible atteinte (succes), DD max franchi (echec), ou fin de serie (inacheve). Phases FTMO enchainees (phase 2 repart du capital initial simule apres succes phase 1, compteur DD reinitialise).",
+  "criteres_figes_avant_calcul": {
+    "succes": "probabilite de passage complet (FTMO 2 phases ou cible The5ers) >= 40% des fenetres terminees",
+    "duree": "mediane des passages <= 12 mois",
+    "verdicts": {"deux_criteres_sur_un_reglement": "CANDIDAT CHALLENGE RETENU (pas un edge valide: forward demo sur compte d'evaluation simulee requis avant tout achat eventuel, decision utilisateur)", "sinon": "REJETE comme vehicule challenge"}
+  },
+  "interdits": ["aucun changement de la regle ORB-125 ni du risque apres calcul", "une seule execution", "aucun achat de challenge, aucun argent reel: simulation historique uniquement"],
+  "compteur_multiplicite": 127
+}
