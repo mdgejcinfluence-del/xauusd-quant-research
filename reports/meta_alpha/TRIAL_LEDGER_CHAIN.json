@@ -8663,6 +8663,16 @@
     "spec": "SPEC_USTECH_TREND inchangee au simulateur challenge 4 mois/+15%/DD8%/jour4%. L=2 declare, swap 3/5/7% sur notionnel, plus bas intra synchrone prudent, DD statique ET trailing, 5000 bootstraps blocs 10j, vols 10-30%, choix de vol sur moitie 1 (P max, swap 5% central), moitie 2 lue une fois sur la seule vol choisie. Economie parametree PRIX/CAPITAL/PART. Critere: P>=50% 2e moitie, echecs jour <10%, esperance positive aux 3 swaps, stabilite MA150/250 +-20% sur P. Test n.114. AVANT collecte et avant tout calcul."
    },
    "entry_hash": "14e07bbade42495e0f22d6bbc018af049d5617666d8302d48b85abee234119a4"
+  },
+  {
+   "seq": 722,
+   "prev_hash": "14e07bbade42495e0f22d6bbc018af049d5617666d8302d48b85abee234119a4",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "PROPFIRM-114",
+    "etat": "Precision declaree AVANT calcul (pas un changement de regle): le choix de la vol cible sur la premiere moitie se fait sur le portefeuille equipondere 3 indices; la vol retenue est ensuite evaluee sur chaque portefeuille en seconde moitie."
+   },
+   "entry_hash": "19949df4c51f306db77a20ecc94932de0b458085e0183e41970d22eaf3f74005"
   }
  ]
 }
