@@ -1,0 +1,22 @@
+{
+ "campagne": "AB-118 (numerotee 115 par l'utilisateur; compteur cumule reel du projet: 118e test declare. Seuil corrige applique: 0,05/118, le plus strict des deux). Aucun reglage.",
+ "raison_economique": "A: prime de risque actions portee dans la tendance (le marche paie qui porte le risque). B: apres une vente de panique de tres court terme (RSI2 < 10) a l'interieur d'une tendance haussiere intacte (close > MA200), les vendeurs forces cedent de la liquidite a prix casse; l'acheteur qui fournit cette liquidite est remunere par le rebond vers la moyenne courte (MA5). Qui paie: vendeurs de panique et flux contraints; qui est paye: fournisseur de liquidite patient, risque borne par stop 3 ATR.",
+ "donnees": "USTECH, US500, DAX en D1 (collecte existante), jours de bourse reels, 2012/2013 -> 2026-08. Aucun telechargement.",
+ "moteur_A_fige": "MA200 D1, long/plat, taille min(1; 0,15/vol20), rebalancement si |delta w| >= 0,10, decision cloture t -> rendement t+1 (repris du test 113, inchange).",
+ "moteur_B_fige": {
+  "signal": "A la cloture t: close(t) > MA200(t) ET RSI(2, Wilder, sur closes)(t) < 10. Achat a l'OUVERTURE de t+1. ATR(14) Wilder D1 et MA5 sur closes, valeurs connues au moment de l'entree (ATR de t, MA5 recalculee chaque jour).",
+  "sorties": "Premiere des trois: (1) stop = entree - 3 x ATR14(t), touche en intrajournalier (low du jour <= stop) -> sortie au stop, SAUF si l'ouverture du jour est deja sous le stop -> sortie a l'ouverture (gap execute); (2) premiere cloture > MA5 -> sortie a l'ouverture du lendemain; (3) 7 jours de bourse tenus -> sortie a l'ouverture du 8e jour.",
+  "taille": "Risque 0,5% du capital par trade: notionnel/capital = 0,005 / (distance_stop/prix_entree). Resultats en R (1R = 0,5%). Une position par indice. Risque B simultane plafonne a 1%: au plus 2 positions concurrentes; un 3e signal le meme jour est ignore (ordre de priorite fige: USTECH, US500, DAX). Aucun ajout en perte.",
+  "couts": "Par cote (entree et sortie separement): 1x = 2bp, 2x = 4bp (niveau du critere), robustesse = 6bp (=3x). En R: bp/10000 x entree/distance_stop par cote. Swap 5%/an (teste 3 et 7): par nuit tenue, swap/252 x entree/distance_stop en R. Le stop gappe a l'ouverture ne rajoute aucun slippage au-dela du prix d'ouverture (declare)."
+ },
+ "decoupe": "Sur la timeline USTECH (la plus longue): 50% developpement, 25% validation, 25% test final lu UNE fois. Resultats dev+validation montres avant l'unique lecture du test. Segments attribues par date d'entree.",
+ "stabilite_robustesse_seulement": "V1 RSI<5; V2 RSI<15; V3 sortie MA10 au lieu de MA5; V4 stop 2 ATR; V5 stop 4 ATR. Une modification a la fois, jamais un choix. Stabilite declaree: esperance en R a 2x (periode complete) > 0 pour chacune des 5 variantes.",
+ "references": "1 000 tirages d'entrees aleatoires conditionnees (graine 20260901), calcules sur validation+test: jours tires parmi les jours close > MA200 du meme indice, memes mecaniques de sortie/stop/taille/couts 2x; percentile de l'esperance reelle (validation+test, 2x). Buy & hold par indice et portefeuille A+B vs A seul vs B&H (poids egaux indices, D1).",
+ "rapport_B": "Par indice et par annee (2015-16, 2018, 2020, 2022 separees dans le rapport): n trades, taux de reussite, PF, esperance R (2x), pire trade, drawdown (sur la courbe R cumulee des trades de l'indice), duree moyenne en jours.",
+ "criteres_figes": {
+  "B": "Retenue seulement si TOUT: >= 150 trades (total 3 indices); PF >= 1,3 a 2x les couts (4bp/cote + swap 5%); esperance > 0 en developpement ET validation ET test final; esperance >= -0,05R en 2018, en 2020 et en 2022 (positif ou proche de zero, seuil declare); > p90 du hasard (validation+test); stabilite: esperance > 0 pour les 5 variantes. Significativite rapportee contre le seuil corrige 0,05/118 (test t sur les R validation+test).",
+  "AB": "A+B retenu seulement si Sharpe(A+B) > Sharpe(A seul) sur la periode complete (rendements quotidiens, A aux couts 2x par changement, B en % du capital risque 0,5%/trade ajoute a A, declare: notionnel B par-dessus A sans contrainte de marge).",
+  "si_B_survit": "Challenge 4 mois (84j) sur A+B: fenetres glissantes + bootstraps blocs 10j, DD statique et trailing, perte jour 4% au pire intrajournalier, levier choisi sur premiere moitie, evalue une fois sur la seconde; P(reussite) et seuil PRIX/Gain publies.",
+  "si_B_echoue": "Aucune variante supplementaire testee. Verdict ecrit avec les chiffres."
+ }
+}

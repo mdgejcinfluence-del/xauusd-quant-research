@@ -8738,6 +8738,16 @@
     "resultat": "Etape 1: A indices US fort (USTECH +201%), B negatif partout, USDJPY negatif, DAX ~0. Etape 2: version (ii)=USTECH-A+US500-A; USDJPY poids nul par construction (declare); corr indices 0,92-0,94 en DD. Etape 3 levier choisi 3x: seconde moitie P(i)=5,2% P(ii)=12,7% (swap 3/5/7: 12,9/12,7/12,4), echecs jour 61-71%, B&H reference 14,4% superieur. Etape 4: Sharpe (ii) 0,61 vs 2,17 requis. Stabilite B hors bande. Verdict critere fige: REJETE, rien ne passe. Rapport RAPPORT_FINAL_PORTEFEUILLE.md."
    },
    "entry_hash": "5fed40ebfd9d63dde8730a2d4477e9e0d9ccc65e804a01791ad8023db06c130e"
+  },
+  {
+   "seq": 729,
+   "prev_hash": "5fed40ebfd9d63dde8730a2d4477e9e0d9ccc65e804a01791ad8023db06c130e",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "AB-118",
+    "spec": "SPEC_AB_118.json (utilisateur: test 115; compteur projet reel: 118, seuil 0,05/118 applique): A = MA200 test 113 inchange; B = achat ouverture t+1 si close>MA200 et RSI2<10, sortie ouverture apres cloture>MA5 ou 7 jours, stop 3ATR gappe a ouverture, risque 0,5%/trade, max 2 positions (priorite USTECH>US500>DAX). Couts par cote 2/4/6bp, swap 5% (3/7). Decoupe 50/25/25 timeline USTECH, test lu une fois. Criteres B complets + A+B Sharpe>A + stabilite 5 variantes + hasard p90 val+test. AVANT tout calcul."
+   },
+   "entry_hash": "b402eefaddf20263eb70311fcfddddf5a0a40d9b7357168c846a1a5f59344e28"
   }
  ]
 }
