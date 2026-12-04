@@ -8801,6 +8801,16 @@
     "resultat": "Meme strategie A+B, horizon 126j: levier choisi moitie 1 = 2,5x (P 17,4%). Seconde moitie: P=10,2% statique, 8,8% trailing, bootstrap 13,8%, echecs jour 76,8% (mediane 13j), B&H ref 15,0%. Quasi identique au 3 mois (10,4%): la limite journaliere tue les fenetres dans les premieres semaines, allonger le delai ajoute autant de jours a risque quotidien quil nexige moins de derive. Verdict: horizon 6 mois ne change rien avec ce cahier des charges."
    },
    "entry_hash": "26d672594cb2a612f5ff70a4d8e6e2b5b08df12e0a31c6d3a69958c004be2bd5"
+  },
+  {
+   "seq": 735,
+   "prev_hash": "26d672594cb2a612f5ff70a4d8e6e2b5b08df12e0a31c6d3a69958c004be2bd5",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "CLASSIQUES-121",
+    "spec": "SPEC_CLASSIQUES_121.json: S1 momentum temporel 252j signe (Moskowitz), S2 dual momentum mensuel (Antonacci), S3 paires USTECH/US500 z60 seuils 2/0/3,5 (Gatev). Parametres des publications, aucun reglage. Decoupe test 118, test lu une fois, critere complet (segments>0, PF>=1,3, Sharpe>B&H, DD<B&H, p<0,05/123). Tests 121-123, total 123. AVANT tout calcul."
+   },
+   "entry_hash": "b73d7295030258dfe6257e8b462006c635d6f0042e5fc87bc26f625a9b043662"
   }
  ]
 }
