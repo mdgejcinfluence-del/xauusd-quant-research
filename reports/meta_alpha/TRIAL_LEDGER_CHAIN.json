@@ -8953,6 +8953,17 @@
     "resultat": "194 trades or M45 spread reel inclus: esperance +0,139R total +27R PF 1,21 win 32% compte risque0,5% +13,7% DD -11,5% p=0,130 vs 0,000397. Buy&hold memes segments +88,3% (strategie = ~1/6 du beta or). Annees R: 2021 0, 2022 +10,3, 2023 +4,1, 2024 +3,8, 2025 +10,3, 2026 -1,4. Criteres significativite et superiorite B&H echouent -> REJETEE. Reserve: traduction mecanique fractal5, pas son scanner proprietaire. Aucune variante."
    },
    "entry_hash": "6aaba0264225f56f563ac29ec4c447f2345b596dbe0ff7474daf6302ea72a9c9"
+  },
+  {
+   "seq": 748,
+   "prev_hash": "6aaba0264225f56f563ac29ec4c447f2345b596dbe0ff7474daf6302ea72a9c9",
+   "entry": {
+    "type": "DECISION",
+    "campaign": "REFERENCE-RETENUE",
+    "decision_utilisateur": "Retenir le buy_and_hold or (+88,3% FIBO-126) comme reference du projet",
+    "statut_officiel": "REFERENCE RETENUE, PAS un edge valide; profitable_edge=False maintenu. Recalcul controle +87,7% segments enchaines, DD intra-segments -26,5% (borne optimiste, 34 mois discontinus sur 65). Usage eventuel: suivi demo uniquement, aucun argent reel. Incompatible prop firm (perte journaliere). Toute variante = nouvelle strategie a preenregistrer."
+   },
+   "entry_hash": "29cafe66600ab07a55ed9cd42ea6d3c87f511e7bcaccd4cea229c0bd73588e62"
   }
  ]
 }
