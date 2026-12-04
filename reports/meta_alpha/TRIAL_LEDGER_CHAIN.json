@@ -8989,6 +8989,17 @@
     "resultat": "ORB-125 inchangee risque 0,5%/R, pire jour -1,13%. FTMO 2-Step: 758/783 fenetres terminees passees (96,8%) mais mediane 13,2 mois > critere 12. The5ers-type (cible 10, DD -6): 799/900 (88,8%), mediane 7,5 mois, 92% <=12 mois -> criteres figes remplis. Limites consignees: esperance ORB non significative (p=0,035), fenetres chevauchantes, temps illimite, couts 2bp modelises, reglement The5ers reel a re-verifier (modele a paliers). Pas edge valide; prochaine etape = forward demo 8 semaines, aucun achat recommande."
    },
    "entry_hash": "f68ba7c7d8f08e5c613d1667517adbe64b0455999db49ed308cb269bb4510814"
+  },
+  {
+   "seq": 751,
+   "prev_hash": "f68ba7c7d8f08e5c613d1667517adbe64b0455999db49ed308cb269bb4510814",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VERIF-127",
+    "etape": "verifications sans reglage (ORB-125 figee)",
+    "resultat": "VERIF_127.md. (1) ORB-125 preenregistree seq 742 avant calcul; famille breakout choisie APRES etude gagnants (declare), parametres standards non ajustes. Diff R1: filtre EMA50, cible 1,5R, 5min, news. (2) Hasard conditionne 1000 series (bug stop corrige): P(passe)=21,0% mediane 128j vs ORB 88,8%/158j; decomposition: ~21 structure, ~23 trajectoire 2022-26 (esperance 0 meme trajectoire=43,7%), ~45 esperance. (3) Sensibilite: tient <=4bp (77,3%), 5bp=54,9%, 6bp effondre (10,9%). (4) Puissance: sd 1,317R, il faut ~1960 trades (alpha 5%) ou ~5590 (Bonferroni) pour prouver +0,074R; 8 semaines=40 trades ne teste que execution/couts. (5) Protocole forward + journal + EA MQL5 fournis, arret si cout reel >3bp. (6) Formule EV posee, en attente prix/taille/partage utilisateur."
+   },
+   "entry_hash": "d53c5f3c3ca8319f2cd0976f91c7912d30820303559a9896550ec205a93821d9"
   }
  ]
 }

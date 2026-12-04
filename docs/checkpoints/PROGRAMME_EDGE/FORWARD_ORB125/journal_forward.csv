@@ -1,0 +1,1 @@
+date,range_haut,range_bas,heure_entree_ref,prix_entree_ref,prix_entree_reel,prix_sortie_ref,prix_sortie_reel,spread_points,slippage_entree_bp,slippage_sortie_bp,commission_bp,cout_total_reel_bp,R_ref,R_reel,pause_respectee,dd_statique_pct,signal_ref_oui_non,trade_execute_oui_non,commentaire
