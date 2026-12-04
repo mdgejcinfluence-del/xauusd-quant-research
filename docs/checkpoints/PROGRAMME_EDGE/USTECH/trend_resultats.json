@@ -1,0 +1,203 @@
+{
+ "jours": 1087,
+ "periode": "2022-01-03 -> 2026-08-31",
+ "buy_hold": {
+  "rendement_total_pct": 57.02,
+  "vol_ann_pct": 24.23,
+  "dd_max_pct": -37.36,
+  "ratio_rdt_dd": 1.53,
+  "par_annee": {
+   "2022": {
+    "rendement_pct": -37.12,
+    "vol_ann_pct": 34.13,
+    "dd_max_pct": -37.36,
+    "ratio": -0.99
+   },
+   "2023": {
+    "rendement_pct": 51.0,
+    "vol_ann_pct": 19.01,
+    "dd_max_pct": -10.84,
+    "ratio": 4.71
+   },
+   "2024": {
+    "rendement_pct": 22.99,
+    "vol_ann_pct": 18.61,
+    "dd_max_pct": -13.54,
+    "ratio": 1.7
+   },
+   "2025": {
+    "rendement_pct": 16.92,
+    "vol_ann_pct": 23.79,
+    "dd_max_pct": -24.81,
+    "ratio": 0.68
+   },
+   "2026": {
+    "rendement_pct": 15.0,
+    "vol_ann_pct": 21.48,
+    "dd_max_pct": -11.82,
+    "ratio": 1.27
+   }
+  },
+  "changements": 0
+ },
+ "MA200_2bp": {
+  "rendement_total_pct": 70.17,
+  "vol_ann_pct": 12.6,
+  "dd_max_pct": -10.44,
+  "ratio_rdt_dd": 6.72,
+  "par_annee": {
+   "2022": {
+    "rendement_pct": 0.0,
+    "vol_ann_pct": 0.0,
+    "dd_max_pct": 0.0,
+    "ratio": null
+   },
+   "2023": {
+    "rendement_pct": 21.85,
+    "vol_ann_pct": 13.74,
+    "dd_max_pct": -9.31,
+    "ratio": 2.35
+   },
+   "2024": {
+    "rendement_pct": 18.49,
+    "vol_ann_pct": 15.55,
+    "dd_max_pct": -10.44,
+    "ratio": 1.77
+   },
+   "2025": {
+    "rendement_pct": 10.41,
+    "vol_ann_pct": 12.35,
+    "dd_max_pct": -9.02,
+    "ratio": 1.15
+   },
+   "2026": {
+    "rendement_pct": 6.74,
+    "vol_ann_pct": 15.21,
+    "dd_max_pct": -8.73,
+    "ratio": 0.77
+   }
+  },
+  "changements": 56,
+  "exposition_moyenne": 0.587
+ },
+ "MA200_6bp": {
+  "rendement_total_pct": 69.25,
+  "vol_ann_pct": 12.6,
+  "dd_max_pct": -10.45,
+  "ratio_rdt_dd": 6.63,
+  "par_annee": {
+   "2022": {
+    "rendement_pct": 0.0,
+    "vol_ann_pct": 0.0,
+    "dd_max_pct": 0.0,
+    "ratio": null
+   },
+   "2023": {
+    "rendement_pct": 21.58,
+    "vol_ann_pct": 13.74,
+    "dd_max_pct": -9.33,
+    "ratio": 2.31
+   },
+   "2024": {
+    "rendement_pct": 18.43,
+    "vol_ann_pct": 15.55,
+    "dd_max_pct": -10.45,
+    "ratio": 1.76
+   },
+   "2025": {
+    "rendement_pct": 10.28,
+    "vol_ann_pct": 12.35,
+    "dd_max_pct": -9.08,
+    "ratio": 1.13
+   },
+   "2026": {
+    "rendement_pct": 6.6,
+    "vol_ann_pct": 15.21,
+    "dd_max_pct": -8.81,
+    "ratio": 0.75
+   }
+  },
+  "changements": 56,
+  "exposition_moyenne": 0.587
+ },
+ "MA150_2bp": {
+  "rendement_total_pct": 61.65,
+  "vol_ann_pct": 12.47,
+  "dd_max_pct": -12.35,
+  "ratio_rdt_dd": 4.99,
+  "par_annee": {
+   "2022": {
+    "rendement_pct": 0.0,
+    "vol_ann_pct": 0.0,
+    "dd_max_pct": 0.0,
+    "ratio": null
+   },
+   "2023": {
+    "rendement_pct": 24.16,
+    "vol_ann_pct": 14.03,
+    "dd_max_pct": -9.15,
+    "ratio": 2.64
+   },
+   "2024": {
+    "rendement_pct": 14.73,
+    "vol_ann_pct": 15.35,
+    "dd_max_pct": -11.46,
+    "ratio": 1.28
+   },
+   "2025": {
+    "rendement_pct": 10.41,
+    "vol_ann_pct": 12.35,
+    "dd_max_pct": -9.02,
+    "ratio": 1.15
+   },
+   "2026": {
+    "rendement_pct": 2.78,
+    "vol_ann_pct": 14.37,
+    "dd_max_pct": -11.56,
+    "ratio": 0.24
+   }
+  },
+  "changements": 67,
+  "exposition_moyenne": 0.579
+ },
+ "MA250_2bp": {
+  "rendement_total_pct": 66.74,
+  "vol_ann_pct": 12.79,
+  "dd_max_pct": -14.07,
+  "ratio_rdt_dd": 4.74,
+  "par_annee": {
+   "2022": {
+    "rendement_pct": 0.0,
+    "vol_ann_pct": 0.0,
+    "dd_max_pct": 0.0,
+    "ratio": null
+   },
+   "2023": {
+    "rendement_pct": 22.99,
+    "vol_ann_pct": 13.27,
+    "dd_max_pct": -9.31,
+    "ratio": 2.47
+   },
+   "2024": {
+    "rendement_pct": 18.49,
+    "vol_ann_pct": 15.55,
+    "dd_max_pct": -10.44,
+    "ratio": 1.77
+   },
+   "2025": {
+    "rendement_pct": 6.65,
+    "vol_ann_pct": 13.08,
+    "dd_max_pct": -13.71,
+    "ratio": 0.48
+   },
+   "2026": {
+    "rendement_pct": 7.28,
+    "vol_ann_pct": 15.98,
+    "dd_max_pct": -11.51,
+    "ratio": 0.63
+   }
+  },
+  "changements": 59,
+  "exposition_moyenne": 0.588
+ }
+}

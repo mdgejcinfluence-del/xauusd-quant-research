@@ -8642,6 +8642,17 @@
     "spec": "SPEC_USTECH_TREND.json (test 113, dernier): long/flat D1 close>MA200, taille min(1, 0.15/vol20 annualisee), rebalancement seuil 0.10, couts 2bp (robustesse 6bp), aucune anticipation (decision cloture t appliquee a t->t+1). References: buy&hold, MA150/MA250 stabilite seule. Critere: DD reduit >=30%, rendement >=60% du B&H, 2022 >= -2%, stabilite +-20% sur MA150/250. AVANT tout calcul."
    },
    "entry_hash": "a9f8d795802c1140fcc9c6f88271eca333a2130c466aa8bd1a04ebe2d60a8a18"
+  },
+  {
+   "seq": 720,
+   "prev_hash": "a9f8d795802c1140fcc9c6f88271eca333a2130c466aa8bd1a04ebe2d60a8a18",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "USTECH-TREND",
+    "etape": "final (test 113)",
+    "resultat": "MA200/vol-target: rendement +70,2% vs B&H +57,0%, DD -10,4% vs -37,4% (reduction 72,1%), ratio 6,72 vs 1,53, 56 changements, robustesse 6bp +69,3%. Criteres DD/rendement/2022 formellement remplis (2022 = 0% a plat par construction MA200 sans historique 2021: non probant, declare). Stabilite: MA150 OK (-12,1%/+18,3%), MA250 DD +34,8% hors bande +-20%. Verdict critere fige: REJETEE sur la stabilite MA250. Rapport USTECH/RAPPORT_FINAL_TREND.md."
+   },
+   "entry_hash": "d96267a11f8129bd45dcfc5fb7af518efa7f0e9c9a91327c9745ca08bc80cd54"
   }
  ]
 }
