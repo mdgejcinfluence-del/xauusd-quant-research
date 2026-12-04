@@ -1,0 +1,24 @@
+name: Probe 114 disponibilite
+on:
+  push:
+    paths: ['import_trigger/ere_probe114.txt']
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: python3 ci_tools/probe114.py
+      - name: Commit probe
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/checkpoints/PROGRAMME_EDGE/probe114.json || true
+          git diff --cached --quiet && exit 0
+          git commit -m "PROPFIRM 114: probe disponibilite instruments"
+          for i in 1 2 3 4 5; do git pull --rebase origin arena/afe12737-xauusd-quant-research && git push origin HEAD:arena/afe12737-xauusd-quant-research && break || sleep 15; done
