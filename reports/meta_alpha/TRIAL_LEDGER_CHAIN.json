@@ -8632,6 +8632,16 @@
     "resultat": "C1 223 trades: dev -0,040 val -0,544 test -0,229 PF 0,80 hasard 19,7e pct. C2 247: -0,390/-0,717/-0,424 PF 0,64 hasard 8,1e. C3 1087: -0,122/-0,076/-0,322 PF 0,71 hasard 72,7e. Bonferroni 112: aucune significativite positive. Verdict: C1 C2 C3 REJETEES. Conclusion finale du projet en 10 lignes dans USTECH/RAPPORT_FINAL_CAL.md. Arret: aucune variante, aucune reoptimisation."
    },
    "entry_hash": "e59f4c98e368b60186f905785b0b8a25a0d89af432b385be098488514ffbf098"
+  },
+  {
+   "seq": 719,
+   "prev_hash": "e59f4c98e368b60186f905785b0b8a25a0d89af432b385be098488514ffbf098",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "USTECH-TREND",
+    "spec": "SPEC_USTECH_TREND.json (test 113, dernier): long/flat D1 close>MA200, taille min(1, 0.15/vol20 annualisee), rebalancement seuil 0.10, couts 2bp (robustesse 6bp), aucune anticipation (decision cloture t appliquee a t->t+1). References: buy&hold, MA150/MA250 stabilite seule. Critere: DD reduit >=30%, rendement >=60% du B&H, 2022 >= -2%, stabilite +-20% sur MA150/250. AVANT tout calcul."
+   },
+   "entry_hash": "a9f8d795802c1140fcc9c6f88271eca333a2130c466aa8bd1a04ebe2d60a8a18"
   }
  ]
 }

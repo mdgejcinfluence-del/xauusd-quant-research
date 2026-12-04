@@ -1,0 +1,15 @@
+{
+ "campagne": "USTECH-TREND (test n.113, dernier). UNE regle figee, aucune variante de choix.",
+ "raison_economique": "Prime de risque actions: le marche paie celui qui porte le risque actions dans la duree. Le filtre de tendance lent ne cherche pas a battre le marche en rendement: il cede une partie de la prime pendant les marches baissiers prolonges (ou le filtre sort) en echange d'une reduction des pires baisses. Qui paie: les vendeurs forces et les porteurs paniques en marche baissier transferent la prime a qui reste expose hors des regimes casses; le ciblage de volatilite reduit l'exposition quand le risque realise explose.",
+ "regle_figee": {
+  "barres": "D1: jours de bourse reels seulement (seance RTH avec volume > 0 et amplitude > 0; week-ends/feries plats de la source exclus). Close D1 = dernier prix mid du jour ET.",
+  "signal": "A la cloture du jour t: si close(t) > MA200(t) (moyenne des 200 derniers closes, t inclus, connu a la cloture) alors exposition cible sinon 0. Aucun short. Tant que MA200 ou la volatilite 20j est indisponible: a plat.",
+  "taille": "w_cible = min(1, 0,15 / vol_realisee_annualisee_20j) si signal actif, sinon 0. Vol = ecart-type des 20 derniers rendements log quotidiens x racine(252). Aucun levier > 1.",
+  "execution_sans_futur": "La decision prise a la cloture t s'applique au rendement close(t) -> close(t+1). Rebalancement quotidien seulement si |w_cible - w_actuel| >= 0,10 (seuil absolu en poids).",
+  "couts": "2 bp par changement de position, proportionnel a la fraction echangée: cout du jour = taux x |delta w| x capital. Robustesse: meme calcul a 6 bp. References MA150/MA250 a 2 bp (stabilite seulement, jamais un choix)."
+ },
+ "references": "Buy & hold USTECH (poids 1 en permanence, sans frais, memes jours) et meme regle avec MA150 puis MA250 (stabilite uniquement).",
+ "rapport": "Par annee 2022-2026 et au total: rendement, volatilite annualisee, drawdown maximum, ratio rendement total/|DD max|, nombre de changements de position (rebalancements executes). 2022 montree separement. Dire clairement si la regle fait moins bien que le buy & hold en rendement ET en ratio. Pas de challenge (regle non concue pour +15%/60j).",
+ "critere_decision": "Retenue seulement si TOUT (a couts 2bp): (1) DD max reduit d'au moins 30% vs buy & hold; (2) rendement total >= 60% de celui du buy & hold; (3) rendement 2022 >= -2% (positif ou proche de zero, seuil declare ici); (4) stabilite: rendement total et DD max des variantes MA150 et MA250 chacun a +-20% relatif de la regle MA200. Robustesse 6bp rapportee (le critere est juge a 2bp comme annonce, le 6bp est un test de sensibilite declare). Sinon rejetee avec les chiffres.",
+ "multiplicite": "Test n.113 du compteur declare (112 + 1). Aucune correction de significativite applicable a ce critere de risque (pas de test d'esperance): le comptage est consigne pour tracabilite."
+}
