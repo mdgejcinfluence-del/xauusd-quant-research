@@ -8759,6 +8759,16 @@
     "resultat": "B: 262 trades, dev +0,089R PF1,47, val +0,044R PF1,18, test +0,115R PF2,04; total PF 1,508 esp +0,088R. MAIS 2018 -0,178R, 2022 -0,450R, hasard 80,9e pct (<p90), stabilite RSI5 -0,001, p=0,040 vs seuil corrige 0,00042. Verdict: B REJETE (4 conditions). A+B Sharpe 0,546 > A 0,494 (condition formelle remplie) mais ensemble non valide car B rejete; B&H Sharpe 0,692 au-dessus. Challenge non lance (conditionne a la survie de B). Rapport RAPPORT_FINAL_AB.md."
    },
    "entry_hash": "df476f8429d66e27a828130231b070948fca0e5496d5c69f4cb3ea58f15517a3"
+  },
+  {
+   "seq": 731,
+   "prev_hash": "df476f8429d66e27a828130231b070948fca0e5496d5c69f4cb3ea58f15517a3",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "LIBRE-119",
+    "spec": "SPEC_LIBRE_119.json: strategie de l agent (demande utilisateur): A (MA200, test 113) + B (RSI2, test 118) combines tels quels, levier unique {1..3} choisi sur premiere moitie, challenge 63j evalue une fois sur seconde moitie. Avis pre-enregistre: P>=50% improbable; meilleur candidat disponible. Critere candidat serieux: P>=40%, echecs jour<10%, > references. Aucune variante ensuite."
+   },
+   "entry_hash": "53627837f207a320d0e3ca469a1bb7359a17184d72dbdfd61f067771605b1745"
   }
  ]
 }

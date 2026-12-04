@@ -1,0 +1,11 @@
+{
+ "campagne": "LIBRE-119 (test n.119). Strategie formulee par l'agent a la demande explicite de l'utilisateur, a partir des seuls composants deja testes. Aucun parametre nouveau, aucun reglage sur donnees nouvelles.",
+ "avis_agent_pre_enregistre": "Aucune strategie prix-seulement testee dans ce projet n'a approche P(reussite) >= 50% a un challenge +15%/DD8%/jour4% (max constate: 21,7%). Le candidat le moins mauvais est A+B: deux moteurs a esperance positive independante (A: Sharpe 0,494; B: 0,668, vol 1,4%), Sharpe combine 0,546 au test 118. Le levier ne cree pas de Sharpe: le choix se fait sur la premiere moitie et le verdict est accepte quel qu'il soit.",
+ "strategie_figee": {
+  "moteur_A": "Identique au test 113/118: MA200 D1 long/plat par indice (USTECH, US500, DAX), taille min(1; 0,15/vol20), rebalancement seuil 0,10. Portefeuille A = moyenne des 3 sleeves.",
+  "moteur_B": "Identique au test 118: achat ouverture t+1 si close>MA200 et RSI(2)<10, sortie ouverture apres cloture>MA5 ou 7 jours, stop entree-3xATR14 gappe a l'ouverture, risque 0,5%/trade, max 2 positions, priorite USTECH>US500>DAX. Rendement quotidien B en % du capital, ajoute a A (notionnel par-dessus, declare).",
+  "combinaison": "Serie quotidienne A+B (couts 4bp par changement/cote, swap 5%/an), multipliee par un levier unique L choisi parmi {1; 1,5; 2; 2,5; 3} sur la PREMIERE MOITIE de la serie (P fenetres DD statique maximale, departage par le levier le plus faible). Seconde moitie evaluee UNE fois a ce levier."
+ },
+ "challenge": "Fenetres 63 jours de bourse glissantes + 5 000 bootstraps blocs 10 jours (graine 20260901). Objectif +15%, DD total 8% statique ET trailing, perte journaliere 4% au pire intrajournalier (plus bas D1 ponderes, hypothese synchrone declaree). P(reussite), echecs DD/jour/delai, duree mediane.",
+ "critere": "Le profil est dit 'candidat serieux' seulement si, seconde moitie: P(reussite) >= 40% (statique), echecs jour < 10%, et P superieure aux references buy & hold et hasard dans le meme simulateur. Sinon: conclusion ecrite que le challenge n'est pas validable avec ces donnees et ces familles de regles. Aucune variante, aucun second essai sous un autre nom."
+}
