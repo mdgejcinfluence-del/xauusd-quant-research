@@ -8684,6 +8684,17 @@
     "resultat": "USTECH et USA500: 2012-01-19 a 2026-08-31, aucun mois manquant dans la plage. DAX (DEUIDXEUR): absent a la source 2012-01 a 2013-09 (jobs exhaustifs sans aucune donnee), present 2013-10 a 2026-08. Series tronquees a 2026-08-31 comme specifie. Jours reels (RTH volume>0, amplitude>0): USTECH 3019, USA500 2962, DAX 2802 (avant troncature dec.). Declare AVANT le simulateur."
    },
    "entry_hash": "3da3a0283d5f7ddee91637daa22552be772d70cf49fffd03d7ac6bec6777c803"
+  },
+  {
+   "seq": 724,
+   "prev_hash": "3da3a0283d5f7ddee91637daa22552be772d70cf49fffd03d7ac6bec6777c803",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "PROPFIRM-114",
+    "etape": "moitie 1 (choix de vol)",
+    "resultat": "EQ3 fenetres DD statique swap 5%: vol10 P=1,9% (echec jour 7,9%), vol15 9,0% (30,0%), vol20 13,1% (42,2%), vol25 12,8% (53,4%), vol30 14,4% (62,1%). Vol choisie selon regle figee (P max, departage vol faible): 30%. P maximale trouvee sur moitie 1, tous portefeuilles/vols: 14,4%. Seconde moitie pas encore lue."
+   },
+   "entry_hash": "dc4d917fcdf4d0273af50aa24cec688e11ff256a88746a9a5076c01f98a543e3"
   }
  ]
 }
