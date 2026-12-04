@@ -1,0 +1,337 @@
+{
+ "levier": 3.0,
+ "positifs_moitie1": [
+  "USTECH_A",
+  "US500_A"
+ ],
+ "principal_swap5_i_toutes": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 5.19,
+   "echec_dd": 4.94,
+   "echec_jour": 61.02,
+   "delai": 28.85,
+   "duree_mediane_j": 22.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 5.19,
+   "echec_dd": 8.91,
+   "echec_jour": 58.83,
+   "delai": 27.07,
+   "duree_mediane_j": 21.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 9.3,
+   "echec_dd": 6.42,
+   "echec_jour": 65.56,
+   "delai": 18.72,
+   "duree_mediane_j": 23.0
+  }
+ },
+ "arithmetique_i_toutes": {
+  "rendement_annuel_pct": 0.73,
+  "vol_pct": 6.02,
+  "sharpe": 0.151,
+  "rendement_total_pct": 12.4,
+  "dd_max_pct": -19.97,
+  "sharpe_requis_pour_+15%_en_63j": 3.32,
+  "vol_au_levier_pct": 18.1
+ },
+ "principal_swap5_ii_positifs": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 12.67,
+   "echec_dd": 4.07,
+   "echec_jour": 71.25,
+   "delai": 12.01,
+   "duree_mediane_j": 12.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 12.42,
+   "echec_dd": 5.19,
+   "echec_jour": 70.38,
+   "delai": 12.01,
+   "duree_mediane_j": 12.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 15.62,
+   "echec_dd": 2.22,
+   "echec_jour": 80.86,
+   "delai": 1.3,
+   "duree_mediane_j": 13.0
+  }
+ },
+ "arithmetique_ii_positifs": {
+  "rendement_annuel_pct": 5.31,
+  "vol_pct": 9.21,
+  "sharpe": 0.608,
+  "rendement_total_pct": 130.0,
+  "dd_max_pct": -17.95,
+  "sharpe_requis_pour_+15%_en_63j": 2.17,
+  "vol_au_levier_pct": 27.6
+ },
+ "swap3_ii": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 12.93,
+   "echec_dd": 3.77,
+   "echec_jour": 71.3,
+   "delai": 12.01,
+   "duree_mediane_j": 12.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 12.67,
+   "echec_dd": 5.14,
+   "echec_jour": 70.18,
+   "delai": 12.01,
+   "duree_mediane_j": 12.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 16.0,
+   "echec_dd": 1.98,
+   "echec_jour": 80.72,
+   "delai": 1.3,
+   "duree_mediane_j": 13.0
+  }
+ },
+ "swap7_ii": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 12.37,
+   "echec_dd": 4.12,
+   "echec_jour": 71.5,
+   "delai": 12.01,
+   "duree_mediane_j": 12.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 12.11,
+   "echec_dd": 5.24,
+   "echec_jour": 70.64,
+   "delai": 12.01,
+   "duree_mediane_j": 12.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 15.06,
+   "echec_dd": 2.32,
+   "echec_jour": 81.28,
+   "delai": 1.34,
+   "duree_mediane_j": 13.0
+  }
+ },
+ "stabilite_A160_i": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 5.09,
+   "echec_dd": 4.07,
+   "echec_jour": 61.02,
+   "delai": 29.82,
+   "duree_mediane_j": 21.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 5.09,
+   "echec_dd": 8.19,
+   "echec_jour": 58.78,
+   "delai": 27.94,
+   "duree_mediane_j": 21.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 9.38,
+   "echec_dd": 6.3,
+   "echec_jour": 65.76,
+   "delai": 18.56,
+   "duree_mediane_j": 23.0
+  }
+ },
+ "stabilite_A240_i": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 6.06,
+   "echec_dd": 4.48,
+   "echec_jour": 61.88,
+   "delai": 27.58,
+   "duree_mediane_j": 22.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 6.06,
+   "echec_dd": 9.06,
+   "echec_jour": 59.34,
+   "delai": 25.55,
+   "duree_mediane_j": 22.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 9.36,
+   "echec_dd": 5.88,
+   "echec_jour": 66.36,
+   "delai": 18.4,
+   "duree_mediane_j": 23.0
+  }
+ },
+ "stabilite_Cbas_i": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 4.58,
+   "echec_dd": 4.27,
+   "echec_jour": 61.83,
+   "delai": 29.31,
+   "duree_mediane_j": 21.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 4.58,
+   "echec_dd": 7.43,
+   "echec_jour": 61.02,
+   "delai": 26.97,
+   "duree_mediane_j": 21.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 8.6,
+   "echec_dd": 5.48,
+   "echec_jour": 68.8,
+   "delai": 17.12,
+   "duree_mediane_j": 22.0
+  }
+ },
+ "stabilite_Chaut_i": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 5.9,
+   "echec_dd": 5.29,
+   "echec_jour": 64.94,
+   "delai": 23.87,
+   "duree_mediane_j": 21.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 5.9,
+   "echec_dd": 10.59,
+   "echec_jour": 62.7,
+   "delai": 20.81,
+   "duree_mediane_j": 22.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 9.02,
+   "echec_dd": 6.6,
+   "echec_jour": 68.34,
+   "delai": 16.04,
+   "duree_mediane_j": 22.0
+  }
+ },
+ "stabilite_Bbas_i": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 8.35,
+   "echec_dd": 7.33,
+   "echec_jour": 53.23,
+   "delai": 31.09,
+   "duree_mediane_j": 24.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 8.35,
+   "echec_dd": 14.76,
+   "echec_jour": 50.84,
+   "delai": 26.06,
+   "duree_mediane_j": 24.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 9.32,
+   "echec_dd": 6.84,
+   "echec_jour": 61.92,
+   "delai": 21.92,
+   "duree_mediane_j": 24.0
+  }
+ },
+ "stabilite_Bhaut_i": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 6.41,
+   "echec_dd": 4.22,
+   "echec_jour": 62.34,
+   "delai": 27.02,
+   "duree_mediane_j": 21.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 6.41,
+   "echec_dd": 7.28,
+   "echec_jour": 59.95,
+   "delai": 26.36,
+   "duree_mediane_j": 21.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 9.54,
+   "echec_dd": 5.72,
+   "echec_jour": 68.96,
+   "delai": 15.78,
+   "duree_mediane_j": 22.0
+  }
+ },
+ "reference_buyhold": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 14.4,
+   "echec_dd": 3.87,
+   "echec_jour": 80.81,
+   "delai": 0.92,
+   "duree_mediane_j": 13.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 14.25,
+   "echec_dd": 8.91,
+   "echec_jour": 75.93,
+   "delai": 0.92,
+   "duree_mediane_j": 13.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 15.16,
+   "echec_dd": 2.52,
+   "echec_jour": 81.76,
+   "delai": 0.56,
+   "duree_mediane_j": 12.0
+  }
+ },
+ "reference_hasard_ii": {
+  "fenetres_statique": {
+   "fenetres": 1965,
+   "reussite": 8.6,
+   "echec_dd": 3.16,
+   "echec_jour": 77.56,
+   "delai": 10.69,
+   "duree_mediane_j": 16.0
+  },
+  "fenetres_trailing": {
+   "fenetres": 1965,
+   "reussite": 7.74,
+   "echec_dd": 6.16,
+   "echec_jour": 75.78,
+   "delai": 10.33,
+   "duree_mediane_j": 16.0
+  },
+  "bootstrap_statique": {
+   "tirages": 5000,
+   "reussite": 12.12,
+   "echec_dd": 2.26,
+   "echec_jour": 81.1,
+   "delai": 4.52,
+   "duree_mediane_j": 17.0
+  }
+ }
+}

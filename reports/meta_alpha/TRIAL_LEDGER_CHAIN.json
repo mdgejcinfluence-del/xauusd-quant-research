@@ -8727,6 +8727,17 @@
     "resultat": "Positifs moitie 1: USTECH_A et US500_A seulement (version ii = ces 2 sleeves). P fenetres 63j moitie 1: version (i) lev1 0,0% lev1,5 0,1% lev2 1,9% lev3 5,9%; version (ii) lev1 0,0% lev1,5 3,3% lev2 10,2% lev3 14,7%. Levier choisi (P max, departage faible): 3x pour les deux versions. Frontiere 2020-05-05. Seconde moitie pas encore lue."
    },
    "entry_hash": "32aa8332485a13c128a6c8f18a3ac823c1333297ab73e2a4f4d63511a222088b"
+  },
+  {
+   "seq": 728,
+   "prev_hash": "32aa8332485a13c128a6c8f18a3ac823c1333297ab73e2a4f4d63511a222088b",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "PORTEFEUILLE-115",
+    "etape": "final (seconde moitie lue une fois)",
+    "resultat": "Etape 1: A indices US fort (USTECH +201%), B negatif partout, USDJPY negatif, DAX ~0. Etape 2: version (ii)=USTECH-A+US500-A; USDJPY poids nul par construction (declare); corr indices 0,92-0,94 en DD. Etape 3 levier choisi 3x: seconde moitie P(i)=5,2% P(ii)=12,7% (swap 3/5/7: 12,9/12,7/12,4), echecs jour 61-71%, B&H reference 14,4% superieur. Etape 4: Sharpe (ii) 0,61 vs 2,17 requis. Stabilite B hors bande. Verdict critere fige: REJETE, rien ne passe. Rapport RAPPORT_FINAL_PORTEFEUILLE.md."
+   },
+   "entry_hash": "5fed40ebfd9d63dde8730a2d4477e9e0d9ccc65e804a01791ad8023db06c130e"
   }
  ]
 }
