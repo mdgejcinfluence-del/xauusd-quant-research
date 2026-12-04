@@ -8548,6 +8548,17 @@
     "spec": "SPEC_USTECH_R123.json: R1 cassure range 30min x tendance D1, R2 RSI(2)/VWAP x D1>EMA200, R3 momentum fin de seance. Interpretations figees. 3 tests supplementaires, total 109, Bonferroni. Donnees 2022-2026, decoupe 50/25/25 test lu une fois. Critere complet fige. AVANT collecte 2022-2025 et avant tout test."
    },
    "entry_hash": "32b73ab65da4fc881017c1745358c4f84029e8108be060e876eaa82ec7f21fe2"
+  },
+  {
+   "seq": 711,
+   "prev_hash": "32b73ab65da4fc881017c1745358c4f84029e8108be060e876eaa82ec7f21fe2",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "USTECH-R123",
+    "etape": "inventaire donnees",
+    "resultat": "56/56 mois presents 2022-01 a 2026-08, 0 mois manquant, 0 trou (jour de semaine hors feries US) apres collectes + 2 campagnes de reparation ciblees (100 jours puis 5 jours recuperes). Aucune interpolation. Periode retenue complete, aucun mois exclu. Declare AVANT le premier calcul de regle."
+   },
+   "entry_hash": "0ddbdb18a92d26c1d7903d585d52a8961a80753149fe1579daa6f811dde648da"
   }
  ]
 }

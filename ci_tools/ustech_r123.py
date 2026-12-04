@@ -150,3 +150,32 @@ def metriques(T, col='R2x'):
     for nom, risque in (('dd_05', 0.005), ('dd_1', 0.01)):
         eq = (1 + R * risque).cumprod(); out[nom] = round(float((eq / eq.cummax() - 1).min() * 100), 2)
     return out
+
+def blocs_arrays(D):
+    out = {}
+    for d, g in D.groupby('date_et'):
+        g = g.reset_index(drop=True)
+        out[d] = {'ts': g.ts.values, 'min_et': g.min_et.values, 'o': g.o.values.astype(float), 'h': g.h.values.astype(float),
+                  'l': g.l.values.astype(float), 'c': g.c.values.astype(float)}
+    return out
+def executer_np(A, min_entree, side, stop_dist, cible_dist, flat_min=955, duree_max_min=None):
+    pos = np.where(A['min_et'] == min_entree)[0]
+    if len(pos) == 0: return None
+    j0 = int(pos[0]); entree = float(A['o'][j0])
+    stop = entree - side * stop_dist
+    cible = entree + side * cible_dist if cible_dist is not None else None
+    posf = np.where(A['min_et'] == flat_min)[0]
+    jfin = int(posf[0]) if len(posf) else len(A['o']) - 1
+    if duree_max_min is not None: jfin = min(jfin, j0 + duree_max_min)
+    if jfin <= j0: return None
+    h, l = A['h'][j0:jfin], A['l'][j0:jfin]
+    touche_stop = (l <= stop) if side > 0 else (h >= stop)
+    i_stop = int(np.argmax(touche_stop)) if touche_stop.any() else None
+    i_cib = None
+    if cible is not None:
+        touche_c = (h >= cible) if side > 0 else (l <= cible)
+        i_cib = int(np.argmax(touche_c)) if touche_c.any() else None
+    if i_stop is not None and (i_cib is None or i_stop <= i_cib): pnl = side * (stop - entree)
+    elif i_cib is not None: pnl = side * (cible - entree)
+    else: pnl = side * (float(A['o'][jfin]) - entree)
+    return float((pnl - 6 / 10000 * entree) / stop_dist)
