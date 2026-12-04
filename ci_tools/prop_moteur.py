@@ -10,7 +10,7 @@ def charger_D1(instr):
     fichiers = sorted(glob.glob(str(D1D / f'D1_{instr}_*.csv')))
     if not fichiers: return None
     D = pd.concat([pd.read_csv(f) for f in fichiers]).drop_duplicates('date_et').sort_values('date_et').reset_index(drop=True)
-    D = D[(D.vol_rth > 0) & (D.amp_rth > 0)].reset_index(drop=True)  # jours de bourse reels
+    D = D[(D.vol_rth > 0) & (D.amp_rth > 0) & (D.date_et <= '2026-08-31')].reset_index(drop=True)  # jours reels, periode figee -> 2026-08-31
     return D
 def sleeve(D, vol_cible, taux_bp, swap, L_ma=200, poids_permutes=None):
     """Retourne DataFrame date_et, ret, ret_low (rendements de la

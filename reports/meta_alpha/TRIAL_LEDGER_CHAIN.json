@@ -8673,6 +8673,17 @@
     "etat": "Precision declaree AVANT calcul (pas un changement de regle): le choix de la vol cible sur la premiere moitie se fait sur le portefeuille equipondere 3 indices; la vol retenue est ensuite evaluee sur chaque portefeuille en seconde moitie."
    },
    "entry_hash": "19949df4c51f306db77a20ecc94932de0b458085e0183e41970d22eaf3f74005"
+  },
+  {
+   "seq": 723,
+   "prev_hash": "19949df4c51f306db77a20ecc94932de0b458085e0183e41970d22eaf3f74005",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "PROPFIRM-114",
+    "etape": "inventaire donnees",
+    "resultat": "USTECH et USA500: 2012-01-19 a 2026-08-31, aucun mois manquant dans la plage. DAX (DEUIDXEUR): absent a la source 2012-01 a 2013-09 (jobs exhaustifs sans aucune donnee), present 2013-10 a 2026-08. Series tronquees a 2026-08-31 comme specifie. Jours reels (RTH volume>0, amplitude>0): USTECH 3019, USA500 2962, DAX 2802 (avant troncature dec.). Declare AVANT le simulateur."
+   },
+   "entry_hash": "3da3a0283d5f7ddee91637daa22552be772d70cf49fffd03d7ac6bec6777c803"
   }
  ]
 }
