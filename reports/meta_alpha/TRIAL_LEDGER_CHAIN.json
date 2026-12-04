@@ -8748,6 +8748,17 @@
     "spec": "SPEC_AB_118.json (utilisateur: test 115; compteur projet reel: 118, seuil 0,05/118 applique): A = MA200 test 113 inchange; B = achat ouverture t+1 si close>MA200 et RSI2<10, sortie ouverture apres cloture>MA5 ou 7 jours, stop 3ATR gappe a ouverture, risque 0,5%/trade, max 2 positions (priorite USTECH>US500>DAX). Couts par cote 2/4/6bp, swap 5% (3/7). Decoupe 50/25/25 timeline USTECH, test lu une fois. Criteres B complets + A+B Sharpe>A + stabilite 5 variantes + hasard p90 val+test. AVANT tout calcul."
    },
    "entry_hash": "b402eefaddf20263eb70311fcfddddf5a0a40d9b7357168c846a1a5f59344e28"
+  },
+  {
+   "seq": 730,
+   "prev_hash": "b402eefaddf20263eb70311fcfddddf5a0a40d9b7357168c846a1a5f59344e28",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "AB-118",
+    "etape": "final (test lu une fois)",
+    "resultat": "B: 262 trades, dev +0,089R PF1,47, val +0,044R PF1,18, test +0,115R PF2,04; total PF 1,508 esp +0,088R. MAIS 2018 -0,178R, 2022 -0,450R, hasard 80,9e pct (<p90), stabilite RSI5 -0,001, p=0,040 vs seuil corrige 0,00042. Verdict: B REJETE (4 conditions). A+B Sharpe 0,546 > A 0,494 (condition formelle remplie) mais ensemble non valide car B rejete; B&H Sharpe 0,692 au-dessus. Challenge non lance (conditionne a la survie de B). Rapport RAPPORT_FINAL_AB.md."
+   },
+   "entry_hash": "df476f8429d66e27a828130231b070948fca0e5496d5c69f4cb3ea58f15517a3"
   }
  ]
 }

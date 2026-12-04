@@ -1,0 +1,82 @@
+{
+ "dev": {
+  "tous": {
+   "n": 112,
+   "taux_reussite": 67.0,
+   "profit_factor": 1.473,
+   "esperance_R": 0.0885,
+   "pire_trade_R": -1.41,
+   "dd_R": -5.76,
+   "duree_moy_j": 3.79
+  },
+  "par_indice": {
+   "DAX": {
+    "n": 19,
+    "taux_reussite": 57.9,
+    "profit_factor": 1.282,
+    "esperance_R": 0.0565,
+    "pire_trade_R": -1.03,
+    "dd_R": -1.1,
+    "duree_moy_j": 4.05
+   },
+   "US500": {
+    "n": 46,
+    "taux_reussite": 71.7,
+    "profit_factor": 1.945,
+    "esperance_R": 0.1517,
+    "pire_trade_R": -1.05,
+    "dd_R": -2.09,
+    "duree_moy_j": 3.41
+   },
+   "USTECH": {
+    "n": 47,
+    "taux_reussite": 66.0,
+    "profit_factor": 1.19,
+    "esperance_R": 0.0395,
+    "pire_trade_R": -1.41,
+    "dd_R": -3.36,
+    "duree_moy_j": 4.04
+   }
+  }
+ },
+ "val": {
+  "tous": {
+   "n": 58,
+   "taux_reussite": 69.0,
+   "profit_factor": 1.18,
+   "esperance_R": 0.044,
+   "pire_trade_R": -1.04,
+   "dd_R": -4.55,
+   "duree_moy_j": 3.72
+  },
+  "par_indice": {
+   "DAX": {
+    "n": 20,
+    "taux_reussite": 70.0,
+    "profit_factor": 0.995,
+    "esperance_R": -0.0012,
+    "pire_trade_R": -1.04,
+    "dd_R": -3.16,
+    "duree_moy_j": 3.6
+   },
+   "US500": {
+    "n": 22,
+    "taux_reussite": 72.7,
+    "profit_factor": 1.777,
+    "esperance_R": 0.1611,
+    "pire_trade_R": -1.04,
+    "dd_R": -2.41,
+    "duree_moy_j": 4.05
+   },
+   "USTECH": {
+    "n": 16,
+    "taux_reussite": 62.5,
+    "profit_factor": 0.817,
+    "esperance_R": -0.0604,
+    "pire_trade_R": -1.04,
+    "dd_R": -2.03,
+    "duree_moy_j": 3.44
+   }
+  }
+ }
+}
