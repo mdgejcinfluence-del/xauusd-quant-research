@@ -1,0 +1,38 @@
+{
+ "test": "CHALLENGE-127",
+ "jours_de_trade": 1045,
+ "periode": "2022-01-03 -> 2026-08-31",
+ "pire_jour_pct": -1.125,
+ "meilleur_jour_pct": 4.238,
+ "ftmo_2step": {
+  "reglement": "FTMO 2-Step 10/5, DD -10 statique",
+  "fenetres": 1045,
+  "terminees": 783,
+  "passe": 758,
+  "echec_dd": 25,
+  "inachevees": 262,
+  "p_passe_sur_terminees_pct": 96.8,
+  "p_passe_sur_toutes_pct": 72.5,
+  "duree_mediane_jours_ouvres": 278,
+  "duree_mediane_mois_approx": 13.2,
+  "passe_en_12_mois_pct_des_passages": 34.7,
+  "critere_passage_40pct": true,
+  "critere_duree_12_mois": false
+ },
+ "the5ers_pause": {
+  "reglement": "The5ers cible 10, DD -6 statique, pause jour",
+  "fenetres": 1045,
+  "terminees": 900,
+  "passe": 799,
+  "echec_dd": 101,
+  "inachevees": 145,
+  "p_passe_sur_terminees_pct": 88.8,
+  "p_passe_sur_toutes_pct": 76.5,
+  "duree_mediane_jours_ouvres": 158,
+  "duree_mediane_mois_approx": 7.5,
+  "passe_en_12_mois_pct_des_passages": 92.0,
+  "critere_passage_40pct": true,
+  "critere_duree_12_mois": true
+ },
+ "verdict": "CANDIDAT CHALLENGE RETENU"
+}

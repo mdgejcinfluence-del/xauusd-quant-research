@@ -8977,6 +8977,18 @@
     "regle": "ORB-125 inchangee simulee challenge: trades orb125_trades.csv a 2bp, risque 0,5%/R fixe; reglements FTMO 2-Step (10/5, jour -5, DD -10 statique) et The5ers pause (cible 10, DD -6 statique); fenetres chevauchantes chaque jour; critere passage >=40% et mediane <=12 mois"
    },
    "entry_hash": "6a1f0ee481fe69bbe166314ec397bc67fceaf8e40285a6276b38c31fc00b7ae5"
+  },
+  {
+   "seq": 750,
+   "prev_hash": "6a1f0ee481fe69bbe166314ec397bc67fceaf8e40285a6276b38c31fc00b7ae5",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "CHALLENGE-127",
+    "test": 127,
+    "verdict": "CANDIDAT CHALLENGE RETENU (reglement The5ers-type)",
+    "resultat": "ORB-125 inchangee risque 0,5%/R, pire jour -1,13%. FTMO 2-Step: 758/783 fenetres terminees passees (96,8%) mais mediane 13,2 mois > critere 12. The5ers-type (cible 10, DD -6): 799/900 (88,8%), mediane 7,5 mois, 92% <=12 mois -> criteres figes remplis. Limites consignees: esperance ORB non significative (p=0,035), fenetres chevauchantes, temps illimite, couts 2bp modelises, reglement The5ers reel a re-verifier (modele a paliers). Pas edge valide; prochaine etape = forward demo 8 semaines, aucun achat recommande."
+   },
+   "entry_hash": "f68ba7c7d8f08e5c613d1667517adbe64b0455999db49ed308cb269bb4510814"
   }
  ]
 }
