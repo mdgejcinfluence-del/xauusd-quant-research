@@ -8611,6 +8611,16 @@
     "etat": "2e correction pre-test: la source ATR retenait la barre dimanche soir (reouverture futures, ATR ecrase par barres plates du week-end, 1,5e-08). Source ATR desormais limitee aux barres RTH lun-ven. Toujours 1xATR(14) 15min, regles economiques inchangees. Test final toujours non lu; resultats devval C1 precedents nuls et remplaces."
    },
    "entry_hash": "b95c43d0c19d34e161d094d7ad97a7ccbb2650e09c5f5e7d3da476efb1ca9351"
+  },
+  {
+   "seq": 717,
+   "prev_hash": "b95c43d0c19d34e161d094d7ad97a7ccbb2650e09c5f5e7d3da476efb1ca9351",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "USTECH-CAL",
+    "etat": "3e correction pre-test: la source emet des barres plates week-ends/feries comptee comme jours de bourse (2024-03-30 samedi dans C1). Jour de bourse redefini: seance RTH avec volume>0 et amplitude>0; source ATR limitee a ces jours. Regles economiques inchangees. Test toujours non lu."
+   },
+   "entry_hash": "9378637428ce5d08e060f6de3f1bca2c3d52774c4a28f823ffa0e2bc26903047"
   }
  ]
 }

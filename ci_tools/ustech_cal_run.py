@@ -8,10 +8,13 @@ from ustech_r123 import charger, tf, ajouter_indicateurs, blocs_jour, executer, 
 MODE = sys.argv[1]
 D = charger(); B15 = ajouter_indicateurs(tf(D, '15min'), D)
 blocs = blocs_jour(D)
-jours = sorted(blocs.keys())
+rth_D = D[(D.min_et >= 570) & (D.min_et < 960)]
+stats = rth_D.groupby('date_et').agg(vol=('vol', 'sum'), amp=('h', 'max'), bas=('l', 'min'))
+jours_reels = set(stats[(stats.vol > 0) & (stats.amp > stats.bas)].index)  # CORRECTION pre-test 3: exclut jours plats week-end/feries emis par la source
+jours = sorted(j for j in blocs.keys() if j in jours_reels)
 # ATR 15min: derniere barre terminee avant un instant donne
 B15rth = B15[(B15.min_et >= 570) & (B15.min_et < 960)]
-B15s = B15rth[pd.to_datetime(B15rth.date_et).dt.weekday < 5].sort_values('ts').reset_index(drop=True)  # CORRECTIONS pre-test declarees: ATR sur barres RTH de semaine seulement (dimanche soir/pre-marche -> ATR ~0)
+B15s = B15rth[B15rth.date_et.isin(jours_reels)].sort_values('ts').reset_index(drop=True)  # ATR: vrais jours de bourse seulement
 def atr_avant(t):
     k = B15s.ts.searchsorted(t, side='left') - 1
     return float(B15s.atr14.iloc[k]) if k >= 0 and np.isfinite(B15s.atr14.iloc[k]) else np.nan
