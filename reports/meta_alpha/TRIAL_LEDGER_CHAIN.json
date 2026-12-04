@@ -8653,6 +8653,16 @@
     "resultat": "MA200/vol-target: rendement +70,2% vs B&H +57,0%, DD -10,4% vs -37,4% (reduction 72,1%), ratio 6,72 vs 1,53, 56 changements, robustesse 6bp +69,3%. Criteres DD/rendement/2022 formellement remplis (2022 = 0% a plat par construction MA200 sans historique 2021: non probant, declare). Stabilite: MA150 OK (-12,1%/+18,3%), MA250 DD +34,8% hors bande +-20%. Verdict critere fige: REJETEE sur la stabilite MA250. Rapport USTECH/RAPPORT_FINAL_TREND.md."
    },
    "entry_hash": "d96267a11f8129bd45dcfc5fb7af518efa7f0e9c9a91327c9745ca08bc80cd54"
+  },
+  {
+   "seq": 721,
+   "prev_hash": "d96267a11f8129bd45dcfc5fb7af518efa7f0e9c9a91327c9745ca08bc80cd54",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "PROPFIRM-114",
+    "spec": "SPEC_USTECH_TREND inchangee au simulateur challenge 4 mois/+15%/DD8%/jour4%. L=2 declare, swap 3/5/7% sur notionnel, plus bas intra synchrone prudent, DD statique ET trailing, 5000 bootstraps blocs 10j, vols 10-30%, choix de vol sur moitie 1 (P max, swap 5% central), moitie 2 lue une fois sur la seule vol choisie. Economie parametree PRIX/CAPITAL/PART. Critere: P>=50% 2e moitie, echecs jour <10%, esperance positive aux 3 swaps, stabilite MA150/250 +-20% sur P. Test n.114. AVANT collecte et avant tout calcul."
+   },
+   "entry_hash": "14e07bbade42495e0f22d6bbc018af049d5617666d8302d48b85abee234119a4"
   }
  ]
 }
