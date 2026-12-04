@@ -1,0 +1,79 @@
+{
+ "levier_choisi": 2.5,
+ "choix_moitie1": {
+  "1.0": {
+   "fenetres": 1698,
+   "reussite": 7.6,
+   "echec_dd": 9.42,
+   "echec_jour": 26.38,
+   "delai": 56.6,
+   "duree_mediane_j": 66.0
+  },
+  "1.5": {
+   "fenetres": 1698,
+   "reussite": 12.37,
+   "echec_dd": 11.6,
+   "echec_jour": 46.76,
+   "delai": 29.27,
+   "duree_mediane_j": 49.0
+  },
+  "2.0": {
+   "fenetres": 1698,
+   "reussite": 15.55,
+   "echec_dd": 11.01,
+   "echec_jour": 63.66,
+   "delai": 9.78,
+   "duree_mediane_j": 29.0
+  },
+  "2.5": {
+   "fenetres": 1698,
+   "reussite": 17.37,
+   "echec_dd": 7.3,
+   "echec_jour": 66.02,
+   "delai": 9.31,
+   "duree_mediane_j": 20.0
+  },
+  "3.0": {
+   "fenetres": 1698,
+   "reussite": 15.19,
+   "echec_dd": 2.71,
+   "echec_jour": 74.56,
+   "delai": 7.54,
+   "duree_mediane_j": 12.0
+  }
+ },
+ "frontiere": "2019-07-17",
+ "moitie2_statique": {
+  "fenetres": 1699,
+  "reussite": 10.24,
+  "echec_dd": 4.12,
+  "echec_jour": 76.75,
+  "delai": 8.89,
+  "duree_mediane_j": 13.0
+ },
+ "moitie2_trailing": {
+  "fenetres": 1699,
+  "reussite": 8.83,
+  "echec_dd": 13.18,
+  "echec_jour": 69.45,
+  "delai": 8.53,
+  "duree_mediane_j": 12.0
+ },
+ "moitie2_bootstrap": {
+  "tirages": 5000,
+  "reussite": 13.8,
+  "echec_dd": 3.68,
+  "echec_jour": 82.52,
+  "delai": 0.0,
+  "duree_mediane_j": 13.0
+ },
+ "ref_buyhold": {
+  "fenetres": 1699,
+  "reussite": 15.01,
+  "echec_dd": 1.59,
+  "echec_jour": 83.4,
+  "delai": 0.0,
+  "duree_mediane_j": 9.0
+ },
+ "seuil_PRIX_Gain": 0.114
+}
