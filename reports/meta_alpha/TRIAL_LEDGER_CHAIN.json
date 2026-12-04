@@ -8822,6 +8822,17 @@
     "resultat": "S1 TSMOM: total -8,4% Sharpe -0,05 (USDJPY -31% au test), rejete. S2 Dual: positif dev/val/test mais Sharpe 0,25 < B&H 0,69, p=0,41, rejete. S3 Paires: -32,9% Sharpe -1,01 (spread non stationnaire, Nasdaq surperforme structurellement), rejetee. Aucun classique ne survit; aucune variante testee. Rapport RAPPORT_FINAL_CLASSIQUES.md."
    },
    "entry_hash": "591387281973b5d5e6a8625aff45567a289edd05272c936a3bd5d65f7c69a216"
+  },
+  {
+   "seq": 737,
+   "prev_hash": "591387281973b5d5e6a8625aff45567a289edd05272c936a3bd5d65f7c69a216",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ETUDE-MARCHES",
+    "etape": "etude descriptive (aucun test)",
+    "resultat": "ETUDE_MARCHES.md + etude_marches.json. Faits: indices US prime de risque (55% jours haussiers, VR20 0,72-0,81 reversion douce, autocorr J1 negative); USTECH 2022-2026: gain cumule hors seance +104% vs seance cash -25%; signal RSI2 descriptif fort sur US500 (+0,90% 5j vs +0,33%), nul sur DAX, inverse sur USDJPY; DAX DD -42% regimes courts; USDJPY quasi marche aleatoire, role diversifiant (-0,13). 4 hypotheses a preenregistrer eventuellement, aucune strategie validee par cette etude."
+   },
+   "entry_hash": "7bd04a69f64e1dd9dd71daefb4b552b975e36a4c691e5645fcdd00fbec276c97"
   }
  ]
 }
