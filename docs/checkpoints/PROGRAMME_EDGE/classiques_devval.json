@@ -1,0 +1,96 @@
+{
+ "buy_hold": {
+  "S1_TSMOM": {
+   "n": 4054,
+   "esperance_j": 0.000276,
+   "sharpe": 0.664,
+   "dd_pct": -25.32,
+   "total_pct": 180.12,
+   "vol_pct": 10.46
+  },
+  "S2_DUAL": {
+   "n": 3647,
+   "esperance_j": 0.000401,
+   "sharpe": 0.692,
+   "dd_pct": -32.42,
+   "total_pct": 269.52,
+   "vol_pct": 14.6
+  },
+  "S3_PAIRES": {
+   "n": 2334,
+   "esperance_j": 0.000624,
+   "sharpe": 0.84,
+   "dd_pct": -32.69,
+   "total_pct": 264.56,
+   "vol_pct": 18.71
+  }
+ },
+ "strategies": {
+  "S1_TSMOM": {
+   "dev": {
+    "n": 1785,
+    "esperance_j": -3.8e-05,
+    "sharpe": -0.168,
+    "dd_pct": -23.96,
+    "total_pct": -7.55,
+    "vol_pct": 5.64,
+    "pf_episodes": 0.873,
+    "n_episodes": 78
+   },
+   "val": {
+    "n": 1008,
+    "esperance_j": -1e-05,
+    "sharpe": -0.031,
+    "dd_pct": -19.07,
+    "total_pct": -2.14,
+    "vol_pct": 7.71,
+    "pf_episodes": 1.007,
+    "n_episodes": 93
+   }
+  },
+  "S2_DUAL": {
+   "dev": {
+    "n": 1785,
+    "esperance_j": 9.9e-05,
+    "sharpe": 0.197,
+    "dd_pct": -29.33,
+    "total_pct": 12.75,
+    "vol_pct": 12.71,
+    "pf_episodes": 2.597,
+    "n_episodes": 2
+   },
+   "val": {
+    "n": 922,
+    "esperance_j": 6.6e-05,
+    "sharpe": 0.114,
+    "dd_pct": -23.6,
+    "total_pct": 2.17,
+    "vol_pct": 14.63,
+    "pf_episodes": 1.547,
+    "n_episodes": 2
+   }
+  },
+  "S3_PAIRES": {
+   "dev": {
+    "n": 1145,
+    "esperance_j": -0.000138,
+    "sharpe": -1.099,
+    "dd_pct": -15.69,
+    "total_pct": -14.82,
+    "vol_pct": 3.17,
+    "pf_episodes": 0.224,
+    "n_episodes": 16
+   },
+   "val": {
+    "n": 584,
+    "esperance_j": -0.000248,
+    "sharpe": -1.081,
+    "dd_pct": -14.88,
+    "total_pct": -13.83,
+    "vol_pct": 5.79,
+    "pf_episodes": 0.264,
+    "n_episodes": 9
+   }
+  }
+ }
+}

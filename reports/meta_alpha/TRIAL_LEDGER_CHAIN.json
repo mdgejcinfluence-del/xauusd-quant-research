@@ -8811,6 +8811,17 @@
     "spec": "SPEC_CLASSIQUES_121.json: S1 momentum temporel 252j signe (Moskowitz), S2 dual momentum mensuel (Antonacci), S3 paires USTECH/US500 z60 seuils 2/0/3,5 (Gatev). Parametres des publications, aucun reglage. Decoupe test 118, test lu une fois, critere complet (segments>0, PF>=1,3, Sharpe>B&H, DD<B&H, p<0,05/123). Tests 121-123, total 123. AVANT tout calcul."
    },
    "entry_hash": "b73d7295030258dfe6257e8b462006c635d6f0042e5fc87bc26f625a9b043662"
+  },
+  {
+   "seq": 736,
+   "prev_hash": "b73d7295030258dfe6257e8b462006c635d6f0042e5fc87bc26f625a9b043662",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "CLASSIQUES-121",
+    "etape": "final (test lu une fois)",
+    "resultat": "S1 TSMOM: total -8,4% Sharpe -0,05 (USDJPY -31% au test), rejete. S2 Dual: positif dev/val/test mais Sharpe 0,25 < B&H 0,69, p=0,41, rejete. S3 Paires: -32,9% Sharpe -1,01 (spread non stationnaire, Nasdaq surperforme structurellement), rejetee. Aucun classique ne survit; aucune variante testee. Rapport RAPPORT_FINAL_CLASSIQUES.md."
+   },
+   "entry_hash": "591387281973b5d5e6a8625aff45567a289edd05272c936a3bd5d65f7c69a216"
   }
  ]
 }
