@@ -11,6 +11,8 @@ def explorer(df_prix, signal_id, marche, cout_base_bp, colonne_prix='c'):
     """A n'utiliser que sur le segment RECHERCHE ou VALIDATION (jamais le verrou)."""
     numero = M.consommer(f'{signal_id}@{marche}', 'exploration edge_finder')
     sig = S.obtenir(signal_id)
+    if not S.verifier_aucun_futur(sig['gen'], df_prix):
+        raise PermissionError(f'{signal_id}: FUITE detectee (le signal regarde le futur), refuse')
     positions = sig['gen'](df_prix)
     if positions is None: raise ValueError(f'{signal_id}: donnees requises absentes (carry?)')
     ev = E.evaluer_avec_couts(df_prix[colonne_prix], positions, cout_base_bp)

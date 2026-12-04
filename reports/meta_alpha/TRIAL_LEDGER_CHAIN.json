@@ -9044,6 +9044,17 @@
     "resultat": "ci_tools/edge_finder/: 6 modules (data decoupe 60/20/20 + registre lectures; signals bibliotheque fermee 7 signaux avec raisons economiques; evaluator couts 1x/2x/3x + filtre effet>2x cout; multiplicity compteur herite 127, Bonferroni/FDR/Deflated Sharpe/White/hasard conditionne; vault lecture unique journalisee du verrou; report tableau + effet minimal detectable) + pipeline. Registres initialises (compteur 127, inventaire donnees lues, segment EDGE scelle declare). Compilation OK. Phase 2 auto-validation obligatoire avant usage."
    },
    "entry_hash": "acf8ef1f18a4fc6caab502d09bf0f21fb32e47ddbef46c876ad75cac326ef5c5"
+  },
+  {
+   "seq": 756,
+   "prev_hash": "acf8ef1f18a4fc6caab502d09bf0f21fb32e47ddbef46c876ad75cac326ef5c5",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "EDGE-FINDER-PHASE2",
+    "etape": "auto-validation outil (compteur reel intact, verrou non lu)",
+    "resultat": "PHASE2_VALIDATION.md. (a) Puissance: detection fiable seulement +0,2R a 20 ans de trades (91,5%); +0,05/+0,1R quasi invisibles au seuil Bonferroni herite 127 + DSR. (b) Faux positifs: 0/1000 repetitions bibliotheque entiere, IC95 [0;0,38]% <= 5% PASS. (c) Fuite: detecteur par troncature ajoute (construction, avant rejeu), signal piege refuse, bibliotheque propre. (d) Rejeu: ORB/FIBO/B rejetes, fade insuffisant, MA200 USTECH/US500 NON CONCLUANT (DSR 0,78/0,54) - aucun reglage apres verdicts, non probant. Verdict outil: UTILISABLE AVEC LIMITES (specificite excellente, puissance faible petits effets)."
+   },
+   "entry_hash": "384007049b22784665322500869c03fc785909e9548e30cf6fa12a2f79652a44"
   }
  ]
 }

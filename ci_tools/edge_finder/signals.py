@@ -41,3 +41,19 @@ def obtenir(signal_id):
     for s in BIBLIOTHEQUE:
         if s['id'] == signal_id: return s
     raise KeyError(f'signal hors bibliotheque fermee: {signal_id}')
+
+def verifier_aucun_futur(gen, df, points=(0.5, 0.7, 0.9)):
+    """Test de fuite par troncature: les positions calculees sur les donnees
+    tronquees a k doivent etre identiques a celles des donnees completes
+    sur la partie commune. Un signal qui regarde le futur echoue ici."""
+    import pandas as pd
+    complet = gen(df)
+    if complet is None: return True
+    for frac in points:
+        k = int(len(df) * frac)
+        partiel = gen(df.iloc[:k])
+        if partiel is None: continue
+        a = pd.Series(complet).iloc[:k].fillna(0).values
+        b = pd.Series(partiel).fillna(0).values
+        if len(a) != len(b) or not (a == b).all(): return False
+    return True

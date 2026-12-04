@@ -1,0 +1,123 @@
+{
+ "phase": 2,
+ "seuil_bonferroni_validation": 0.00039370078740157485,
+ "puissance": {
+  "2ans_+0.05R": {
+   "n_trades": 80,
+   "taux_detection_pct": 0.0
+  },
+  "2ans_+0.1R": {
+   "n_trades": 80,
+   "taux_detection_pct": 0.0
+  },
+  "2ans_+0.2R": {
+   "n_trades": 80,
+   "taux_detection_pct": 0.0
+  },
+  "5ans_+0.05R": {
+   "n_trades": 200,
+   "taux_detection_pct": 0.0
+  },
+  "5ans_+0.1R": {
+   "n_trades": 200,
+   "taux_detection_pct": 0.0
+  },
+  "5ans_+0.2R": {
+   "n_trades": 200,
+   "taux_detection_pct": 5.5
+  },
+  "10ans_+0.05R": {
+   "n_trades": 400,
+   "taux_detection_pct": 0.0
+  },
+  "10ans_+0.1R": {
+   "n_trades": 400,
+   "taux_detection_pct": 2.5
+  },
+  "10ans_+0.2R": {
+   "n_trades": 400,
+   "taux_detection_pct": 30.5
+  },
+  "20ans_+0.05R": {
+   "n_trades": 800,
+   "taux_detection_pct": 0.0
+  },
+  "20ans_+0.1R": {
+   "n_trades": 800,
+   "taux_detection_pct": 6.5
+  },
+  "20ans_+0.2R": {
+   "n_trades": 800,
+   "taux_detection_pct": 91.5
+  }
+ },
+ "faux_positifs": {
+  "repetitions": 1000,
+  "par_signal_pct": {
+   "TEND_MA200": 0.0,
+   "MOM_TSMOM252": 0.0,
+   "REV_RSI2_TEND": 0.0,
+   "REV_Z20": 0.0,
+   "VOL_BREAKOUT20": 0.0
+  },
+  "famille_au_moins_un_pct": 0.0,
+  "ic95_famille_pct": [
+   0.0,
+   0.38
+  ]
+ },
+ "fuite": {
+  "signaux_bibliotheque_tous_propres": true,
+  "piege_detecte": true,
+  "construction": "evaluateur execute les positions decalees d une barre (shift(1)); pipeline refuse tout signal qui echoue au test de troncature"
+ },
+ "rejeu": {
+  "MA200_USTECH": {
+   "bilan_2bp": {
+    "n": 2956,
+    "valide": true,
+    "moyenne_bp": 6.634,
+    "total_pct": 610.69,
+    "sharpe": 0.994,
+    "dd_pct": -23.25,
+    "t": 3.403,
+    "p": 0.000337217720012874
+   },
+   "dsr": 0.784,
+   "verdict_outil": "NON CONCLUANT"
+  },
+  "MA200_US500": {
+   "bilan_2bp": {
+    "n": 2906,
+    "valide": true,
+    "moyenne_bp": 4.069,
+    "total_pct": 226.2,
+    "sharpe": 0.802,
+    "dd_pct": -22.06,
+    "t": 2.725,
+    "p": 0.0032376840764515432
+   },
+   "dsr": 0.543,
+   "verdict_outil": "NON CONCLUANT"
+  },
+  "ORB-125": {
+   "n": 1045,
+   "esperance_R": 0.074,
+   "verdict_outil": "REJETE"
+  },
+  "FIBO-126": {
+   "n": 194,
+   "esperance_R": 0.1394,
+   "verdict_outil": "REJETE"
+  },
+  "MOTEUR_B_RSI2": {
+   "n": 262,
+   "verdict_outil": "REJETE"
+  },
+  "FADE_USTECH": {
+   "n": 0,
+   "verdict_outil": "INSUFFISANT (0 signal: rejete par absence de matiere, comme a l epoque)"
+  },
+  "note": "Rejeu NON utilise comme preuve de validite. Aucun reglage de l outil apres ces verdicts, hormis le detecteur de fuite (construction, ajoute avant le rejeu)."
+ }
+}
