@@ -9055,6 +9055,17 @@
     "resultat": "PHASE2_VALIDATION.md. (a) Puissance: detection fiable seulement +0,2R a 20 ans de trades (91,5%); +0,05/+0,1R quasi invisibles au seuil Bonferroni herite 127 + DSR. (b) Faux positifs: 0/1000 repetitions bibliotheque entiere, IC95 [0;0,38]% <= 5% PASS. (c) Fuite: detecteur par troncature ajoute (construction, avant rejeu), signal piege refuse, bibliotheque propre. (d) Rejeu: ORB/FIBO/B rejetes, fade insuffisant, MA200 USTECH/US500 NON CONCLUANT (DSR 0,78/0,54) - aucun reglage apres verdicts, non probant. Verdict outil: UTILISABLE AVEC LIMITES (specificite excellente, puissance faible petits effets)."
    },
    "entry_hash": "384007049b22784665322500869c03fc785909e9548e30cf6fa12a2f79652a44"
+  },
+  {
+   "seq": 757,
+   "prev_hash": "384007049b22784665322500869c03fc785909e9548e30cf6fa12a2f79652a44",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "EDGE-FINDER-PHASE3",
+    "etape": "plan d usage, rien execute (compteur reste 127)",
+    "resultat": "PHASE3_PLAN.md. Inventaire D1 >=15 ans par classe (FX majeures et indices monde en tete; taux/agricoles incertains; crypto <15 ans exclue; carry/swap et roll futures manquants). Puissance: tendance D1 MDE Sharpe seul 1,09/0,94 (15/20 ans, seuil herite), panel N=30 rho0,25: 0,57/0,49; RSI2 panel N=30: MDE 0,06R (seul design compatible avec nos effets); nocturne non prouvable. Seuil: options A herite / B famille separee (risque projet ~9,8%) / C hierarchique panel-puis-FDR presentees SANS application, choix utilisateur requis. Couts plausibles par marche et filtre 2x. Conclusion: certifiable au mieux = tendance/carry en panel Sharpe ~0,4-0,5; intraday, marche unique petit effet, crypto: ne pas lancer. Plan de lecture en 5 etapes, marches vierges preserves. NOTE: sandbox reset pendant la redaction, etat restaure depuis origin (756 entrees) avant consignation."
+   },
+   "entry_hash": "357c8aa9d057df2711dbda03411214fda37592aff7638c780ccd6ee898478d7c"
   }
  ]
 }
