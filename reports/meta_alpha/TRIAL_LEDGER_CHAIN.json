@@ -9022,6 +9022,17 @@
     "resultat": "PHASE1_BILAN.md: tableau des 127 tests par famille avec decomposition entree/structure/couts/regime/trajectoire; faits etablis (perte journaliere tue 61-82%, intraday 1min mort a >=3bp, B&H imbattu sauf MA200 en rendement/DD, effets bruts reels sous le seuil); seuils (ORB survit <=5bp, Sharpe requis 2,17 vs 0,61, hasard Hyper Growth 21%/13,5%/9,2% a 2/3/4bp); biais et inventaire: USTECH 1min et D1 indices surexploites, jamais lus = segment test EDGE scelle, packs exogenes, tout le futur. Conclusion 10 lignes: hypotheses sur vierge/forward seulement, ou rien."
    },
    "entry_hash": "9b851c8aac33443dcd07ab9df6983c77feb00a81272931d321c568782ca03095"
+  },
+  {
+   "seq": 754,
+   "prev_hash": "9b851c8aac33443dcd07ab9df6983c77feb00a81272931d321c568782ca03095",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "PHASE2-HYPOTHESES",
+    "etape": "hypotheses classees, aucune lancee (compteur reste 127)",
+    "resultat": "PHASE2_HYPOTHESES.md. Conclusion point 4: aucune hypothese justifiee EN TEST tant que cout reel non mesure (export MT5 attendu). H1 nocturne indices: brut +5,68bp/nuit, filtre 2x si cout <=2,84bp, impossible a prouver en forward (~5600 nuits). H2 ORB transpose a indice jamais lu (US500/DAX 1min via CI): mieux testable sur historique vierge ~2500 trades. H3 RSI2 tendance D1: meilleur ratio effet/cout, pire puissance (~800 trades). Segment scelle EDGE: virginite deja entamee (XAUUSD lu par FIBO-126, USDJPY lu), seul EURUSD propre; recommandation NE PAS BRULER (detectable 0,24R >> effet attendu). Point 5: recalculs ORB-125 et nocturne au spread reel prets, sans modification."
+   },
+   "entry_hash": "58388e6a2ce0284b8ff8e5430a52c6867536ddf87b3c6e663b3ae431060aa6e8"
   }
  ]
 }
