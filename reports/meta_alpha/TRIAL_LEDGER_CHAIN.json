@@ -8601,6 +8601,16 @@
     "etat": "Avant lecture du test et avant references: ATR C1 pris sur barre 15min pre-marche illiquide -> 60/203 stops < 1 point, esperance absurde -1,6M R (artefact, pas un resultat). Correction dimplementation declaree: ATR(14) calcule sur la derniere barre 15min RTH terminee. Regle economique inchangee (jours, entree 9h30, stop 1xATR, flat 15h55). Resultats devval precedents declares nuls et remplaces."
    },
    "entry_hash": "e73abf5bce980141b14c88dad50f343f5281d48aa4df7d0420ed2ac8e71a22a0"
+  },
+  {
+   "seq": 716,
+   "prev_hash": "e73abf5bce980141b14c88dad50f343f5281d48aa4df7d0420ed2ac8e71a22a0",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "USTECH-CAL",
+    "etat": "2e correction pre-test: la source ATR retenait la barre dimanche soir (reouverture futures, ATR ecrase par barres plates du week-end, 1,5e-08). Source ATR desormais limitee aux barres RTH lun-ven. Toujours 1xATR(14) 15min, regles economiques inchangees. Test final toujours non lu; resultats devval C1 precedents nuls et remplaces."
+   },
+   "entry_hash": "b95c43d0c19d34e161d094d7ad97a7ccbb2650e09c5f5e7d3da476efb1ca9351"
   }
  ]
 }

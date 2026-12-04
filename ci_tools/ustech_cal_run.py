@@ -10,7 +10,8 @@ D = charger(); B15 = ajouter_indicateurs(tf(D, '15min'), D)
 blocs = blocs_jour(D)
 jours = sorted(blocs.keys())
 # ATR 15min: derniere barre terminee avant un instant donne
-B15s = B15[(B15.min_et >= 570) & (B15.min_et < 960)].sort_values('ts').reset_index(drop=True)  # CORRECTION pre-test: ATR sur barres RTH seulement (barre pre-marche illiquide -> ATR ~0, stops degeneres)
+B15rth = B15[(B15.min_et >= 570) & (B15.min_et < 960)]
+B15s = B15rth[pd.to_datetime(B15rth.date_et).dt.weekday < 5].sort_values('ts').reset_index(drop=True)  # CORRECTIONS pre-test declarees: ATR sur barres RTH de semaine seulement (dimanche soir/pre-marche -> ATR ~0)
 def atr_avant(t):
     k = B15s.ts.searchsorted(t, side='left') - 1
     return float(B15s.atr14.iloc[k]) if k >= 0 and np.isfinite(B15s.atr14.iloc[k]) else np.nan
