@@ -61,7 +61,7 @@ def executer(jour_bars, t_entree, side, stop, cible, duree_max_min=None):
     if pnl is None:
         px = float(jour_bars.o.iloc[jfin]) if motif == 'FLAT1555' and jfin < len(jour_bars) else float(jour_bars.c.iloc[jfin - 1])
         pnl = side * (px - entree); motif = 'TIME' if duree_max_min is not None and jfin == j0 + duree_max_min else 'FLAT1555'
-    tr = {'t_entree': t_entree, 't_sortie': t_sortie, 'side': side, 'entree': entree, 'stop_dist': dist,
+    tr = {'t_entree': t_entree, 't_sortie': t_sortie, 'side': side, 'entree': entree, 'stop_dist': dist, 'stop_prix': stop, 'cible_prix': cible,
           'pnl_prix': float(pnl), 'pire_R': float(pire / dist), 'motif': motif}
     for nom, bp in (('R1x', 3), ('R2x', 6), ('R3x', 9)):
         tr[nom] = float((pnl - bp / 10000 * entree) / dist)

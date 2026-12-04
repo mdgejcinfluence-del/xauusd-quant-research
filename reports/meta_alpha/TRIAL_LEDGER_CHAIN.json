@@ -8559,6 +8559,17 @@
     "resultat": "56/56 mois presents 2022-01 a 2026-08, 0 mois manquant, 0 trou (jour de semaine hors feries US) apres collectes + 2 campagnes de reparation ciblees (100 jours puis 5 jours recuperes). Aucune interpolation. Periode retenue complete, aucun mois exclu. Declare AVANT le premier calcul de regle."
    },
    "entry_hash": "0ddbdb18a92d26c1d7903d585d52a8961a80753149fe1579daa6f811dde648da"
+  },
+  {
+   "seq": 712,
+   "prev_hash": "0ddbdb18a92d26c1d7903d585d52a8961a80753149fe1579daa6f811dde648da",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "USTECH-R123",
+    "etape": "final (test lu une fois)",
+    "resultat": "R1 694 trades: dev -0,042R val -0,026R test -0,094R PF 0,775, hasard 89,1e pct, challenge 0%. R2 470: -0,486/-0,359/-0,320 PF 0,311, hasard 30,2e, challenge 0% (echec jour 17,7% a 1%). R3 295: -0,272/-0,511/-0,304 PF 0,440, hasard 0,6e, challenge 0%. Negatives chaque annee 2022-2026. Bonferroni 109: rien de positif. Verdict critere fige: R1 R2 R3 REJETEES. Rapport USTECH/RAPPORT_FINAL_R123.md."
+   },
+   "entry_hash": "624d59796c43c5752d5c3fe5a660c31f310071d6e86addda1833efca896dc288"
   }
  ]
 }

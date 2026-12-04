@@ -1,0 +1,209 @@
+{
+ "R1": {
+  "dev": {
+   "n": 338,
+   "esperance_R": -0.0415,
+   "profit_factor": 0.909,
+   "taux_reussite": 49.7,
+   "pire_trade_R": -1.69,
+   "dd_05": -12.61,
+   "dd_1": -24.09
+  },
+  "val": {
+   "n": 185,
+   "esperance_R": -0.0262,
+   "profit_factor": 0.941,
+   "taux_reussite": 48.1,
+   "pire_trade_R": -1.47,
+   "dd_05": -6.56,
+   "dd_1": -12.76
+  },
+  "dev_par_annee": {
+   "2022": {
+    "n": 131,
+    "esperance_R": -0.0139,
+    "profit_factor": 0.967,
+    "taux_reussite": 48.9,
+    "pire_trade_R": -1.26,
+    "dd_05": -6.11,
+    "dd_1": -11.94
+   },
+   "2023": {
+    "n": 149,
+    "esperance_R": -0.0395,
+    "profit_factor": 0.914,
+    "taux_reussite": 52.3,
+    "pire_trade_R": -1.69,
+    "dd_05": -5.79,
+    "dd_1": -11.37
+   },
+   "2024": {
+    "n": 58,
+    "esperance_R": -0.1091,
+    "profit_factor": 0.793,
+    "taux_reussite": 44.8,
+    "pire_trade_R": -1.29,
+    "dd_05": -6.15,
+    "dd_1": -12.01
+   }
+  },
+  "val_par_annee": {
+   "2024": {
+    "n": 104,
+    "esperance_R": -0.0613,
+    "profit_factor": 0.873,
+    "taux_reussite": 46.2,
+    "pire_trade_R": -1.47,
+    "dd_05": -6.56,
+    "dd_1": -12.76
+   },
+   "2025": {
+    "n": 81,
+    "esperance_R": 0.0189,
+    "profit_factor": 1.048,
+    "taux_reussite": 50.6,
+    "pire_trade_R": -1.2,
+    "dd_05": -3.39,
+    "dd_1": -6.7
+   }
+  }
+ },
+ "R2": {
+  "dev": {
+   "n": 164,
+   "esperance_R": -0.4864,
+   "profit_factor": 0.154,
+   "taux_reussite": 40.2,
+   "pire_trade_R": -1.4,
+   "dd_05": -32.65,
+   "dd_1": -54.78
+  },
+  "val": {
+   "n": 155,
+   "esperance_R": -0.3585,
+   "profit_factor": 0.269,
+   "taux_reussite": 45.8,
+   "pire_trade_R": -2.5,
+   "dd_05": -24.47,
+   "dd_1": -43.1
+  },
+  "dev_par_annee": {
+   "2022": {
+    "n": 8,
+    "esperance_R": -0.5616,
+    "profit_factor": 0.137,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.33,
+    "dd_05": -1.93,
+    "dd_1": -3.83
+   },
+   "2023": {
+    "n": 106,
+    "esperance_R": -0.5163,
+    "profit_factor": 0.136,
+    "taux_reussite": 35.8,
+    "pire_trade_R": -1.4,
+    "dd_05": -24.01,
+    "dd_1": -42.36
+   },
+   "2024": {
+    "n": 50,
+    "esperance_R": -0.4109,
+    "profit_factor": 0.2,
+    "taux_reussite": 48.0,
+    "pire_trade_R": -1.39,
+    "dd_05": -10.03,
+    "dd_1": -19.12
+   }
+  },
+  "val_par_annee": {
+   "2024": {
+    "n": 101,
+    "esperance_R": -0.31,
+    "profit_factor": 0.305,
+    "taux_reussite": 49.5,
+    "pire_trade_R": -2.5,
+    "dd_05": -14.4,
+    "dd_1": -26.84
+   },
+   "2025": {
+    "n": 54,
+    "esperance_R": -0.4492,
+    "profit_factor": 0.217,
+    "taux_reussite": 38.9,
+    "pire_trade_R": -1.45,
+    "dd_05": -12.14,
+    "dd_1": -22.88
+   }
+  }
+ },
+ "R3": {
+  "dev": {
+   "n": 149,
+   "esperance_R": -0.2724,
+   "profit_factor": 0.502,
+   "taux_reussite": 39.6,
+   "pire_trade_R": -1.5,
+   "dd_05": -21.86,
+   "dd_1": -39.12
+  },
+  "val": {
+   "n": 75,
+   "esperance_R": -0.5114,
+   "profit_factor": 0.286,
+   "taux_reussite": 28.0,
+   "pire_trade_R": -1.6,
+   "dd_05": -17.33,
+   "dd_1": -31.78
+  },
+  "dev_par_annee": {
+   "2022": {
+    "n": 78,
+    "esperance_R": -0.0957,
+    "profit_factor": 0.796,
+    "taux_reussite": 46.2,
+    "pire_trade_R": -1.35,
+    "dd_05": -8.19,
+    "dd_1": -15.81
+   },
+   "2023": {
+    "n": 55,
+    "esperance_R": -0.4237,
+    "profit_factor": 0.281,
+    "taux_reussite": 34.5,
+    "pire_trade_R": -1.5,
+    "dd_05": -11.51,
+    "dd_1": -21.79
+   },
+   "2024": {
+    "n": 16,
+    "esperance_R": -0.6137,
+    "profit_factor": 0.214,
+    "taux_reussite": 25.0,
+    "pire_trade_R": -1.38,
+    "dd_05": -4.53,
+    "dd_1": -8.88
+   }
+  },
+  "val_par_annee": {
+   "2024": {
+    "n": 38,
+    "esperance_R": -0.6547,
+    "profit_factor": 0.166,
+    "taux_reussite": 21.1,
+    "pire_trade_R": -1.6,
+    "dd_05": -11.9,
+    "dd_1": -22.46
+   },
+   "2025": {
+    "n": 37,
+    "esperance_R": -0.3643,
+    "profit_factor": 0.436,
+    "taux_reussite": 35.1,
+    "pire_trade_R": -1.45,
+    "dd_05": -5.92,
+    "dd_1": -11.58
+   }
+  }
+ }
+}

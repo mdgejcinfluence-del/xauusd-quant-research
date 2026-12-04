@@ -1,0 +1,1748 @@
+{
+ "R1": {
+  "total": {
+   "n": 694,
+   "esperance_R": -0.0503,
+   "profit_factor": 0.887,
+   "taux_reussite": 49.4,
+   "pire_trade_R": -1.69,
+   "dd_05": -20.14,
+   "dd_1": -37.1
+  },
+  "dev": {
+   "n": 338,
+   "esperance_R": -0.0415,
+   "profit_factor": 0.909,
+   "taux_reussite": 49.7,
+   "pire_trade_R": -1.69,
+   "dd_05": -12.61,
+   "dd_1": -24.09
+  },
+  "val": {
+   "n": 185,
+   "esperance_R": -0.0262,
+   "profit_factor": 0.941,
+   "taux_reussite": 48.1,
+   "pire_trade_R": -1.47,
+   "dd_05": -6.56,
+   "dd_1": -12.76
+  },
+  "test": {
+   "n": 171,
+   "esperance_R": -0.0939,
+   "profit_factor": 0.775,
+   "taux_reussite": 50.3,
+   "pire_trade_R": -1.25,
+   "dd_05": -9.23,
+   "dd_1": -17.68
+  },
+  "par_annee": {
+   "2022": {
+    "n": 131,
+    "esperance_R": -0.0139,
+    "profit_factor": 0.967,
+    "taux_reussite": 48.9,
+    "pire_trade_R": -1.26,
+    "dd_05": -6.11,
+    "dd_1": -11.94
+   },
+   "2023": {
+    "n": 149,
+    "esperance_R": -0.0395,
+    "profit_factor": 0.914,
+    "taux_reussite": 52.3,
+    "pire_trade_R": -1.69,
+    "dd_05": -5.79,
+    "dd_1": -11.37
+   },
+   "2024": {
+    "n": 162,
+    "esperance_R": -0.0784,
+    "profit_factor": 0.843,
+    "taux_reussite": 45.7,
+    "pire_trade_R": -1.47,
+    "dd_05": -9.91,
+    "dd_1": -19.12
+   },
+   "2025": {
+    "n": 157,
+    "esperance_R": -0.0228,
+    "profit_factor": 0.942,
+    "taux_reussite": 52.9,
+    "pire_trade_R": -1.25,
+    "dd_05": -6.28,
+    "dd_1": -12.31
+   },
+   "2026": {
+    "n": 95,
+    "esperance_R": -0.1151,
+    "profit_factor": 0.739,
+    "taux_reussite": 46.3,
+    "pire_trade_R": -1.2,
+    "dd_05": -9.23,
+    "dd_1": -17.68
+   }
+  },
+  "par_mois": {
+   "2022-01": {
+    "n": 14,
+    "esperance_R": -0.0706,
+    "profit_factor": 0.854,
+    "taux_reussite": 42.9,
+    "pire_trade_R": -1.06,
+    "dd_05": -2.07,
+    "dd_1": -4.11
+   },
+   "2022-02": {
+    "n": 9,
+    "esperance_R": 0.0255,
+    "profit_factor": 1.057,
+    "taux_reussite": 55.6,
+    "pire_trade_R": -1.1,
+    "dd_05": -1.09,
+    "dd_1": -2.18
+   },
+   "2022-03": {
+    "n": 15,
+    "esperance_R": 0.0502,
+    "profit_factor": 1.112,
+    "taux_reussite": 46.7,
+    "pire_trade_R": -1.13,
+    "dd_05": -2.1,
+    "dd_1": -4.16
+   },
+   "2022-04": {
+    "n": 15,
+    "esperance_R": 0.244,
+    "profit_factor": 1.685,
+    "taux_reussite": 60.0,
+    "pire_trade_R": -1.08,
+    "dd_05": -1.54,
+    "dd_1": -3.07
+   },
+   "2022-05": {
+    "n": 8,
+    "esperance_R": 0.2284,
+    "profit_factor": 1.604,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.08,
+    "dd_05": -0.81,
+    "dd_1": -1.62
+   },
+   "2022-06": {
+    "n": 11,
+    "esperance_R": 0.1257,
+    "profit_factor": 1.33,
+    "taux_reussite": 54.5,
+    "pire_trade_R": -1.06,
+    "dd_05": -1.11,
+    "dd_1": -2.23
+   },
+   "2022-07": {
+    "n": 9,
+    "esperance_R": 0.0147,
+    "profit_factor": 1.039,
+    "taux_reussite": 66.7,
+    "pire_trade_R": -1.26,
+    "dd_05": -1.06,
+    "dd_1": -2.12
+   },
+   "2022-08": {
+    "n": 15,
+    "esperance_R": -0.1532,
+    "profit_factor": 0.608,
+    "taux_reussite": 53.3,
+    "pire_trade_R": -1.09,
+    "dd_05": -1.87,
+    "dd_1": -3.72
+   },
+   "2022-09": {
+    "n": 11,
+    "esperance_R": -0.2313,
+    "profit_factor": 0.523,
+    "taux_reussite": 27.3,
+    "pire_trade_R": -1.09,
+    "dd_05": -1.71,
+    "dd_1": -3.4
+   },
+   "2022-10": {
+    "n": 7,
+    "esperance_R": -0.1295,
+    "profit_factor": 0.69,
+    "taux_reussite": 42.9,
+    "pire_trade_R": -1.07,
+    "dd_05": -0.8,
+    "dd_1": -1.59
+   },
+   "2022-11": {
+    "n": 11,
+    "esperance_R": -0.3395,
+    "profit_factor": 0.425,
+    "taux_reussite": 27.3,
+    "pire_trade_R": -1.13,
+    "dd_05": -2.11,
+    "dd_1": -4.19
+   },
+   "2022-12": {
+    "n": 6,
+    "esperance_R": 0.1109,
+    "profit_factor": 1.383,
+    "taux_reussite": 66.7,
+    "pire_trade_R": -1.08,
+    "dd_05": -0.87,
+    "dd_1": -1.73
+   },
+   "2023-01": {
+    "n": 12,
+    "esperance_R": 0.3385,
+    "profit_factor": 2.512,
+    "taux_reussite": 66.7,
+    "pire_trade_R": -1.09,
+    "dd_05": -0.55,
+    "dd_1": -1.09
+   },
+   "2023-02": {
+    "n": 10,
+    "esperance_R": -0.2591,
+    "profit_factor": 0.57,
+    "taux_reussite": 40.0,
+    "pire_trade_R": -1.15,
+    "dd_05": -1.54,
+    "dd_1": -3.07
+   },
+   "2023-03": {
+    "n": 16,
+    "esperance_R": -0.0414,
+    "profit_factor": 0.925,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.18,
+    "dd_05": -2.26,
+    "dd_1": -4.51
+   },
+   "2023-04": {
+    "n": 12,
+    "esperance_R": 0.1745,
+    "profit_factor": 1.378,
+    "taux_reussite": 58.3,
+    "pire_trade_R": -1.13,
+    "dd_05": -1.02,
+    "dd_1": -2.03
+   },
+   "2023-05": {
+    "n": 14,
+    "esperance_R": -0.0277,
+    "profit_factor": 0.939,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.24,
+    "dd_05": -1.16,
+    "dd_1": -2.31
+   },
+   "2023-06": {
+    "n": 13,
+    "esperance_R": -0.0677,
+    "profit_factor": 0.864,
+    "taux_reussite": 46.2,
+    "pire_trade_R": -1.69,
+    "dd_05": -2.23,
+    "dd_1": -4.43
+   },
+   "2023-07": {
+    "n": 11,
+    "esperance_R": -0.1525,
+    "profit_factor": 0.645,
+    "taux_reussite": 54.5,
+    "pire_trade_R": -1.16,
+    "dd_05": -1.08,
+    "dd_1": -2.15
+   },
+   "2023-08": {
+    "n": 12,
+    "esperance_R": -0.3101,
+    "profit_factor": 0.44,
+    "taux_reussite": 41.7,
+    "pire_trade_R": -1.26,
+    "dd_05": -1.59,
+    "dd_1": -3.16
+   },
+   "2023-09": {
+    "n": 13,
+    "esperance_R": 0.2061,
+    "profit_factor": 1.741,
+    "taux_reussite": 69.2,
+    "pire_trade_R": -1.15,
+    "dd_05": -1.48,
+    "dd_1": -2.94
+   },
+   "2023-10": {
+    "n": 14,
+    "esperance_R": -0.2184,
+    "profit_factor": 0.629,
+    "taux_reussite": 35.7,
+    "pire_trade_R": -1.16,
+    "dd_05": -2.23,
+    "dd_1": -4.44
+   },
+   "2023-11": {
+    "n": 11,
+    "esperance_R": -0.0662,
+    "profit_factor": 0.831,
+    "taux_reussite": 54.5,
+    "pire_trade_R": -1.17,
+    "dd_05": -0.85,
+    "dd_1": -1.69
+   },
+   "2023-12": {
+    "n": 11,
+    "esperance_R": -0.0921,
+    "profit_factor": 0.792,
+    "taux_reussite": 63.6,
+    "pire_trade_R": -1.36,
+    "dd_05": -1.17,
+    "dd_1": -2.34
+   },
+   "2024-01": {
+    "n": 15,
+    "esperance_R": 0.0253,
+    "profit_factor": 1.054,
+    "taux_reussite": 53.3,
+    "pire_trade_R": -1.24,
+    "dd_05": -1.19,
+    "dd_1": -2.38
+   },
+   "2024-02": {
+    "n": 16,
+    "esperance_R": -0.3414,
+    "profit_factor": 0.451,
+    "taux_reussite": 37.5,
+    "pire_trade_R": -1.24,
+    "dd_05": -3.24,
+    "dd_1": -6.39
+   },
+   "2024-03": {
+    "n": 14,
+    "esperance_R": -0.3494,
+    "profit_factor": 0.505,
+    "taux_reussite": 35.7,
+    "pire_trade_R": -1.29,
+    "dd_05": -3.01,
+    "dd_1": -5.97
+   },
+   "2024-04": {
+    "n": 12,
+    "esperance_R": 0.4014,
+    "profit_factor": 2.942,
+    "taux_reussite": 58.3,
+    "pire_trade_R": -1.09,
+    "dd_05": -0.55,
+    "dd_1": -1.09
+   },
+   "2024-05": {
+    "n": 17,
+    "esperance_R": -0.153,
+    "profit_factor": 0.722,
+    "taux_reussite": 41.2,
+    "pire_trade_R": -1.26,
+    "dd_05": -1.28,
+    "dd_1": -2.56
+   },
+   "2024-06": {
+    "n": 13,
+    "esperance_R": -0.0473,
+    "profit_factor": 0.908,
+    "taux_reussite": 38.5,
+    "pire_trade_R": -1.24,
+    "dd_05": -1.86,
+    "dd_1": -3.71
+   },
+   "2024-07": {
+    "n": 14,
+    "esperance_R": 0.0293,
+    "profit_factor": 1.069,
+    "taux_reussite": 42.9,
+    "pire_trade_R": -1.23,
+    "dd_05": -2.33,
+    "dd_1": -4.62
+   },
+   "2024-08": {
+    "n": 10,
+    "esperance_R": 0.0587,
+    "profit_factor": 1.126,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.13,
+    "dd_05": -1.47,
+    "dd_1": -2.93
+   },
+   "2024-09": {
+    "n": 12,
+    "esperance_R": -0.6154,
+    "profit_factor": 0.205,
+    "taux_reussite": 16.7,
+    "pire_trade_R": -1.47,
+    "dd_05": -3.79,
+    "dd_1": -7.46
+   },
+   "2024-10": {
+    "n": 15,
+    "esperance_R": -0.1831,
+    "profit_factor": 0.704,
+    "taux_reussite": 46.7,
+    "pire_trade_R": -1.31,
+    "dd_05": -2.68,
+    "dd_1": -5.32
+   },
+   "2024-11": {
+    "n": 10,
+    "esperance_R": 0.1704,
+    "profit_factor": 1.616,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.02,
+    "dd_05": -0.6,
+    "dd_1": -1.2
+   },
+   "2024-12": {
+    "n": 14,
+    "esperance_R": 0.2213,
+    "profit_factor": 1.855,
+    "taux_reussite": 78.6,
+    "pire_trade_R": -1.34,
+    "dd_05": -1.05,
+    "dd_1": -2.1
+   },
+   "2025-01": {
+    "n": 10,
+    "esperance_R": -0.3836,
+    "profit_factor": 0.273,
+    "taux_reussite": 30.0,
+    "pire_trade_R": -1.1,
+    "dd_05": -1.8,
+    "dd_1": -3.58
+   },
+   "2025-02": {
+    "n": 14,
+    "esperance_R": 0.2004,
+    "profit_factor": 1.914,
+    "taux_reussite": 64.3,
+    "pire_trade_R": -1.16,
+    "dd_05": -0.58,
+    "dd_1": -1.16
+   },
+   "2025-03": {
+    "n": 13,
+    "esperance_R": -0.0653,
+    "profit_factor": 0.859,
+    "taux_reussite": 46.2,
+    "pire_trade_R": -1.07,
+    "dd_05": -1.93,
+    "dd_1": -3.84
+   },
+   "2025-04": {
+    "n": 14,
+    "esperance_R": 0.3738,
+    "profit_factor": 2.175,
+    "taux_reussite": 64.3,
+    "pire_trade_R": -1.08,
+    "dd_05": -0.76,
+    "dd_1": -1.53
+   },
+   "2025-05": {
+    "n": 17,
+    "esperance_R": 0.0697,
+    "profit_factor": 1.201,
+    "taux_reussite": 52.9,
+    "pire_trade_R": -1.2,
+    "dd_05": -1.12,
+    "dd_1": -2.23
+   },
+   "2025-06": {
+    "n": 13,
+    "esperance_R": -0.2312,
+    "profit_factor": 0.569,
+    "taux_reussite": 38.5,
+    "pire_trade_R": -1.16,
+    "dd_05": -2.64,
+    "dd_1": -5.23
+   },
+   "2025-07": {
+    "n": 14,
+    "esperance_R": -0.3781,
+    "profit_factor": 0.226,
+    "taux_reussite": 42.9,
+    "pire_trade_R": -1.25,
+    "dd_05": -2.73,
+    "dd_1": -5.41
+   },
+   "2025-08": {
+    "n": 13,
+    "esperance_R": -0.0253,
+    "profit_factor": 0.935,
+    "taux_reussite": 53.8,
+    "pire_trade_R": -1.22,
+    "dd_05": -1.96,
+    "dd_1": -3.9
+   },
+   "2025-09": {
+    "n": 15,
+    "esperance_R": 0.1281,
+    "profit_factor": 1.507,
+    "taux_reussite": 66.7,
+    "pire_trade_R": -1.22,
+    "dd_05": -0.97,
+    "dd_1": -1.93
+   },
+   "2025-10": {
+    "n": 13,
+    "esperance_R": 0.1911,
+    "profit_factor": 1.681,
+    "taux_reussite": 69.2,
+    "pire_trade_R": -1.16,
+    "dd_05": -1.13,
+    "dd_1": -2.25
+   },
+   "2025-11": {
+    "n": 11,
+    "esperance_R": -0.4205,
+    "profit_factor": 0.228,
+    "taux_reussite": 36.4,
+    "pire_trade_R": -1.11,
+    "dd_05": -2.42,
+    "dd_1": -4.8
+   },
+   "2025-12": {
+    "n": 10,
+    "esperance_R": 0.0728,
+    "profit_factor": 1.17,
+    "taux_reussite": 60.0,
+    "pire_trade_R": -1.11,
+    "dd_05": -0.56,
+    "dd_1": -1.11
+   },
+   "2026-01": {
+    "n": 10,
+    "esperance_R": 0.0411,
+    "profit_factor": 1.188,
+    "taux_reussite": 60.0,
+    "pire_trade_R": -1.18,
+    "dd_05": -0.59,
+    "dd_1": -1.18
+   },
+   "2026-02": {
+    "n": 6,
+    "esperance_R": 0.3661,
+    "profit_factor": 2.66,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -0.71,
+    "dd_05": -0.36,
+    "dd_1": -0.71
+   },
+   "2026-03": {
+    "n": 11,
+    "esperance_R": 0.0347,
+    "profit_factor": 1.095,
+    "taux_reussite": 54.5,
+    "pire_trade_R": -1.15,
+    "dd_05": -1.28,
+    "dd_1": -2.54
+   },
+   "2026-04": {
+    "n": 16,
+    "esperance_R": 0.2626,
+    "profit_factor": 1.805,
+    "taux_reussite": 68.8,
+    "pire_trade_R": -1.2,
+    "dd_05": -0.6,
+    "dd_1": -1.2
+   },
+   "2026-05": {
+    "n": 16,
+    "esperance_R": -0.1112,
+    "profit_factor": 0.717,
+    "taux_reussite": 43.8,
+    "pire_trade_R": -1.17,
+    "dd_05": -1.46,
+    "dd_1": -2.91
+   },
+   "2026-06": {
+    "n": 13,
+    "esperance_R": -0.1357,
+    "profit_factor": 0.727,
+    "taux_reussite": 53.8,
+    "pire_trade_R": -1.12,
+    "dd_05": -2.42,
+    "dd_1": -4.8
+   },
+   "2026-07": {
+    "n": 13,
+    "esperance_R": -0.613,
+    "profit_factor": 0.145,
+    "taux_reussite": 23.1,
+    "pire_trade_R": -1.14,
+    "dd_05": -3.46,
+    "dd_1": -6.82
+   },
+   "2026-08": {
+    "n": 10,
+    "esperance_R": -0.6614,
+    "profit_factor": 0.061,
+    "taux_reussite": 10.0,
+    "pire_trade_R": -1.17,
+    "dd_05": -3.22,
+    "dd_1": -6.36
+   }
+  },
+  "esperance_1x_test": -0.0313,
+  "esperance_3x_test": -0.1564,
+  "bonferroni": {
+   "t": -1.21,
+   "p_approx_normale": 0.2256690182243532,
+   "seuil_0.05/109": 0.00045871559633027525,
+   "significatif": false
+  },
+  "challenge_05": {
+   "fenetres": 852,
+   "reussite": 0.0,
+   "echec_dd": 0.0,
+   "echec_jour": 0.0,
+   "delai": 100.0,
+   "duree_mediane_j": null
+  },
+  "challenge_1": {
+   "fenetres": 852,
+   "reussite": 0.0,
+   "echec_dd": 14.7,
+   "echec_jour": 0.0,
+   "delai": 85.3,
+   "duree_mediane_j": 39.0
+  }
+ },
+ "R2": {
+  "total": {
+   "n": 470,
+   "esperance_R": -0.3907,
+   "profit_factor": 0.236,
+   "taux_reussite": 44.3,
+   "pire_trade_R": -2.5,
+   "dd_05": -60.24,
+   "dd_1": -84.32
+  },
+  "dev": {
+   "n": 164,
+   "esperance_R": -0.4864,
+   "profit_factor": 0.154,
+   "taux_reussite": 40.2,
+   "pire_trade_R": -1.4,
+   "dd_05": -32.65,
+   "dd_1": -54.78
+  },
+  "val": {
+   "n": 155,
+   "esperance_R": -0.3585,
+   "profit_factor": 0.269,
+   "taux_reussite": 45.8,
+   "pire_trade_R": -2.5,
+   "dd_05": -24.47,
+   "dd_1": -43.1
+  },
+  "test": {
+   "n": 151,
+   "esperance_R": -0.3198,
+   "profit_factor": 0.311,
+   "taux_reussite": 47.0,
+   "pire_trade_R": -1.61,
+   "dd_05": -22.35,
+   "dd_1": -39.86
+  },
+  "par_annee": {
+   "2022": {
+    "n": 8,
+    "esperance_R": -0.5616,
+    "profit_factor": 0.137,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.33,
+    "dd_05": -1.93,
+    "dd_1": -3.83
+   },
+   "2023": {
+    "n": 106,
+    "esperance_R": -0.5163,
+    "profit_factor": 0.136,
+    "taux_reussite": 35.8,
+    "pire_trade_R": -1.4,
+    "dd_05": -24.01,
+    "dd_1": -42.36
+   },
+   "2024": {
+    "n": 151,
+    "esperance_R": -0.3434,
+    "profit_factor": 0.267,
+    "taux_reussite": 49.0,
+    "pire_trade_R": -2.5,
+    "dd_05": -23.22,
+    "dd_1": -41.2
+   },
+   "2025": {
+    "n": 122,
+    "esperance_R": -0.4644,
+    "profit_factor": 0.204,
+    "taux_reussite": 39.3,
+    "pire_trade_R": -1.61,
+    "dd_05": -24.86,
+    "dd_1": -43.68
+   },
+   "2026": {
+    "n": 83,
+    "esperance_R": -0.1915,
+    "profit_factor": 0.469,
+    "taux_reussite": 53.0,
+    "pire_trade_R": -1.34,
+    "dd_05": -7.99,
+    "dd_1": -15.42
+   }
+  },
+  "par_mois": {
+   "2022-01": {
+    "n": 1,
+    "esperance_R": -1.3232,
+    "profit_factor": 0.0,
+    "taux_reussite": 0.0,
+    "pire_trade_R": -1.32,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2022-08": {
+    "n": 7,
+    "esperance_R": -0.4528,
+    "profit_factor": 0.184,
+    "taux_reussite": 57.1,
+    "pire_trade_R": -1.33,
+    "dd_05": -1.27,
+    "dd_1": -2.54
+   },
+   "2023-01": {
+    "n": 1,
+    "esperance_R": -0.5965,
+    "profit_factor": 0.0,
+    "taux_reussite": 0.0,
+    "pire_trade_R": -0.6,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2023-02": {
+    "n": 11,
+    "esperance_R": -0.3573,
+    "profit_factor": 0.291,
+    "taux_reussite": 54.5,
+    "pire_trade_R": -1.21,
+    "dd_05": -1.7,
+    "dd_1": -3.39
+   },
+   "2023-03": {
+    "n": 9,
+    "esperance_R": -0.7377,
+    "profit_factor": 0.057,
+    "taux_reussite": 22.2,
+    "pire_trade_R": -1.23,
+    "dd_05": -3.16,
+    "dd_1": -6.24
+   },
+   "2023-04": {
+    "n": 14,
+    "esperance_R": -0.577,
+    "profit_factor": 0.117,
+    "taux_reussite": 28.6,
+    "pire_trade_R": -1.33,
+    "dd_05": -4.17,
+    "dd_1": -8.2
+   },
+   "2023-05": {
+    "n": 16,
+    "esperance_R": -0.2117,
+    "profit_factor": 0.338,
+    "taux_reussite": 56.2,
+    "pire_trade_R": -1.28,
+    "dd_05": -2.33,
+    "dd_1": -4.62
+   },
+   "2023-06": {
+    "n": 8,
+    "esperance_R": -0.5511,
+    "profit_factor": 0.017,
+    "taux_reussite": 12.5,
+    "pire_trade_R": -1.25,
+    "dd_05": -1.61,
+    "dd_1": -3.2
+   },
+   "2023-07": {
+    "n": 9,
+    "esperance_R": -0.682,
+    "profit_factor": 0.031,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.32,
+    "dd_05": -2.98,
+    "dd_1": -5.88
+   },
+   "2023-08": {
+    "n": 13,
+    "esperance_R": -0.7185,
+    "profit_factor": 0.094,
+    "taux_reussite": 23.1,
+    "pire_trade_R": -1.34,
+    "dd_05": -4.34,
+    "dd_1": -8.52
+   },
+   "2023-09": {
+    "n": 12,
+    "esperance_R": -0.6903,
+    "profit_factor": 0.084,
+    "taux_reussite": 25.0,
+    "pire_trade_R": -1.36,
+    "dd_05": -3.52,
+    "dd_1": -6.95
+   },
+   "2023-10": {
+    "n": 6,
+    "esperance_R": -0.5115,
+    "profit_factor": 0.189,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.27,
+    "dd_05": -1.76,
+    "dd_1": -3.51
+   },
+   "2023-11": {
+    "n": 4,
+    "esperance_R": -0.3594,
+    "profit_factor": 0.264,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.4,
+    "dd_05": -0.98,
+    "dd_1": -1.95
+   },
+   "2023-12": {
+    "n": 3,
+    "esperance_R": 0.1942,
+    "profit_factor": null,
+    "taux_reussite": 100.0,
+    "pire_trade_R": 0.02,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2024-01": {
+    "n": 16,
+    "esperance_R": -0.2084,
+    "profit_factor": 0.424,
+    "taux_reussite": 56.2,
+    "pire_trade_R": -1.26,
+    "dd_05": -1.75,
+    "dd_1": -3.48
+   },
+   "2024-02": {
+    "n": 9,
+    "esperance_R": -0.2047,
+    "profit_factor": 0.321,
+    "taux_reussite": 77.8,
+    "pire_trade_R": -1.38,
+    "dd_05": -1.35,
+    "dd_1": -2.7
+   },
+   "2024-03": {
+    "n": 12,
+    "esperance_R": -0.6125,
+    "profit_factor": 0.086,
+    "taux_reussite": 25.0,
+    "pire_trade_R": -1.36,
+    "dd_05": -3.63,
+    "dd_1": -7.16
+   },
+   "2024-04": {
+    "n": 12,
+    "esperance_R": -0.6957,
+    "profit_factor": 0.086,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.39,
+    "dd_05": -4.44,
+    "dd_1": -8.71
+   },
+   "2024-05": {
+    "n": 13,
+    "esperance_R": -0.3745,
+    "profit_factor": 0.224,
+    "taux_reussite": 46.2,
+    "pire_trade_R": -1.45,
+    "dd_05": -2.57,
+    "dd_1": -5.1
+   },
+   "2024-06": {
+    "n": 7,
+    "esperance_R": 0.2184,
+    "profit_factor": 8.391,
+    "taux_reussite": 85.7,
+    "pire_trade_R": -0.21,
+    "dd_05": -0.1,
+    "dd_1": -0.21
+   },
+   "2024-07": {
+    "n": 18,
+    "esperance_R": -0.6283,
+    "profit_factor": 0.108,
+    "taux_reussite": 38.9,
+    "pire_trade_R": -2.5,
+    "dd_05": -5.68,
+    "dd_1": -11.09
+   },
+   "2024-08": {
+    "n": 9,
+    "esperance_R": -0.0185,
+    "profit_factor": 0.942,
+    "taux_reussite": 66.7,
+    "pire_trade_R": -1.32,
+    "dd_05": -1.31,
+    "dd_1": -2.62
+   },
+   "2024-09": {
+    "n": 12,
+    "esperance_R": -0.451,
+    "profit_factor": 0.129,
+    "taux_reussite": 41.7,
+    "pire_trade_R": -1.33,
+    "dd_05": -2.87,
+    "dd_1": -5.67
+   },
+   "2024-10": {
+    "n": 20,
+    "esperance_R": -0.1663,
+    "profit_factor": 0.43,
+    "taux_reussite": 45.0,
+    "pire_trade_R": -1.33,
+    "dd_05": -2.0,
+    "dd_1": -3.97
+   },
+   "2024-11": {
+    "n": 16,
+    "esperance_R": -0.4484,
+    "profit_factor": 0.262,
+    "taux_reussite": 37.5,
+    "pire_trade_R": -1.45,
+    "dd_05": -3.27,
+    "dd_1": -6.47
+   },
+   "2024-12": {
+    "n": 7,
+    "esperance_R": -0.0362,
+    "profit_factor": 0.799,
+    "taux_reussite": 85.7,
+    "pire_trade_R": -1.26,
+    "dd_05": -0.63,
+    "dd_1": -1.26
+   },
+   "2025-01": {
+    "n": 16,
+    "esperance_R": -0.276,
+    "profit_factor": 0.379,
+    "taux_reussite": 43.8,
+    "pire_trade_R": -1.27,
+    "dd_05": -2.33,
+    "dd_1": -4.62
+   },
+   "2025-02": {
+    "n": 16,
+    "esperance_R": -0.912,
+    "profit_factor": 0.032,
+    "taux_reussite": 12.5,
+    "pire_trade_R": -1.45,
+    "dd_05": -7.25,
+    "dd_1": -14.02
+   },
+   "2025-03": {
+    "n": 3,
+    "esperance_R": -0.5143,
+    "profit_factor": 0.339,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.22,
+    "dd_05": -0.56,
+    "dd_1": -1.12
+   },
+   "2025-05": {
+    "n": 7,
+    "esperance_R": -0.4116,
+    "profit_factor": 0.223,
+    "taux_reussite": 57.1,
+    "pire_trade_R": -1.26,
+    "dd_05": -0.95,
+    "dd_1": -1.9
+   },
+   "2025-06": {
+    "n": 11,
+    "esperance_R": -0.107,
+    "profit_factor": 0.572,
+    "taux_reussite": 54.5,
+    "pire_trade_R": -1.24,
+    "dd_05": -1.21,
+    "dd_1": -2.41
+   },
+   "2025-07": {
+    "n": 15,
+    "esperance_R": -0.431,
+    "profit_factor": 0.198,
+    "taux_reussite": 53.3,
+    "pire_trade_R": -1.56,
+    "dd_05": -3.75,
+    "dd_1": -7.39
+   },
+   "2025-08": {
+    "n": 7,
+    "esperance_R": -0.5619,
+    "profit_factor": 0.126,
+    "taux_reussite": 28.6,
+    "pire_trade_R": -1.43,
+    "dd_05": -1.37,
+    "dd_1": -2.73
+   },
+   "2025-09": {
+    "n": 15,
+    "esperance_R": -0.421,
+    "profit_factor": 0.191,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.61,
+    "dd_05": -3.1,
+    "dd_1": -6.13
+   },
+   "2025-10": {
+    "n": 10,
+    "esperance_R": -0.4074,
+    "profit_factor": 0.266,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.38,
+    "dd_05": -1.89,
+    "dd_1": -3.76
+   },
+   "2025-11": {
+    "n": 14,
+    "esperance_R": -0.3724,
+    "profit_factor": 0.285,
+    "taux_reussite": 42.9,
+    "pire_trade_R": -1.32,
+    "dd_05": -2.64,
+    "dd_1": -5.24
+   },
+   "2025-12": {
+    "n": 8,
+    "esperance_R": -0.756,
+    "profit_factor": 0.136,
+    "taux_reussite": 25.0,
+    "pire_trade_R": -1.48,
+    "dd_05": -3.31,
+    "dd_1": -6.53
+   },
+   "2026-01": {
+    "n": 14,
+    "esperance_R": -0.1851,
+    "profit_factor": 0.493,
+    "taux_reussite": 57.1,
+    "pire_trade_R": -1.32,
+    "dd_05": -1.21,
+    "dd_1": -2.41
+   },
+   "2026-02": {
+    "n": 10,
+    "esperance_R": -0.0349,
+    "profit_factor": 0.79,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.34,
+    "dd_05": -0.72,
+    "dd_1": -1.43
+   },
+   "2026-03": {
+    "n": 5,
+    "esperance_R": -0.5308,
+    "profit_factor": 0.174,
+    "taux_reussite": 40.0,
+    "pire_trade_R": -1.24,
+    "dd_05": -1.6,
+    "dd_1": -3.18
+   },
+   "2026-04": {
+    "n": 10,
+    "esperance_R": -0.0035,
+    "profit_factor": 0.98,
+    "taux_reussite": 60.0,
+    "pire_trade_R": -1.23,
+    "dd_05": -0.62,
+    "dd_1": -1.23
+   },
+   "2026-05": {
+    "n": 7,
+    "esperance_R": -0.2624,
+    "profit_factor": 0.264,
+    "taux_reussite": 57.1,
+    "pire_trade_R": -1.27,
+    "dd_05": -1.16,
+    "dd_1": -2.31
+   },
+   "2026-06": {
+    "n": 5,
+    "esperance_R": 0.057,
+    "profit_factor": 1.231,
+    "taux_reussite": 80.0,
+    "pire_trade_R": -1.23,
+    "dd_05": -0.62,
+    "dd_1": -1.23
+   },
+   "2026-07": {
+    "n": 18,
+    "esperance_R": -0.3464,
+    "profit_factor": 0.328,
+    "taux_reussite": 44.4,
+    "pire_trade_R": -1.25,
+    "dd_05": -3.76,
+    "dd_1": -7.41
+   },
+   "2026-08": {
+    "n": 14,
+    "esperance_R": -0.1768,
+    "profit_factor": 0.527,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.32,
+    "dd_05": -2.28,
+    "dd_1": -4.53
+   }
+  },
+  "esperance_1x_test": -0.1842,
+  "esperance_3x_test": -0.4554,
+  "bonferroni": {
+   "t": -8.02,
+   "p_approx_normale": 1.0637967984541908e-15,
+   "seuil_0.05/109": 0.00045871559633027525,
+   "significatif": false
+  },
+  "challenge_05": {
+   "fenetres": 846,
+   "reussite": 0.0,
+   "echec_dd": 3.9,
+   "echec_jour": 0.0,
+   "delai": 96.1,
+   "duree_mediane_j": 48.0
+  },
+  "challenge_1": {
+   "fenetres": 846,
+   "reussite": 0.0,
+   "echec_dd": 30.5,
+   "echec_jour": 17.7,
+   "delai": 51.8,
+   "duree_mediane_j": 42.0
+  }
+ },
+ "R3": {
+  "total": {
+   "n": 295,
+   "esperance_R": -0.3407,
+   "profit_factor": 0.421,
+   "taux_reussite": 37.3,
+   "pire_trade_R": -1.63,
+   "dd_05": -42.19,
+   "dd_1": -66.79
+  },
+  "dev": {
+   "n": 149,
+   "esperance_R": -0.2724,
+   "profit_factor": 0.502,
+   "taux_reussite": 39.6,
+   "pire_trade_R": -1.5,
+   "dd_05": -21.86,
+   "dd_1": -39.12
+  },
+  "val": {
+   "n": 75,
+   "esperance_R": -0.5114,
+   "profit_factor": 0.286,
+   "taux_reussite": 28.0,
+   "pire_trade_R": -1.6,
+   "dd_05": -17.33,
+   "dd_1": -31.78
+  },
+  "test": {
+   "n": 71,
+   "esperance_R": -0.3036,
+   "profit_factor": 0.44,
+   "taux_reussite": 42.3,
+   "pire_trade_R": -1.63,
+   "dd_05": -10.57,
+   "dd_1": -20.13
+  },
+  "par_annee": {
+   "2022": {
+    "n": 78,
+    "esperance_R": -0.0957,
+    "profit_factor": 0.796,
+    "taux_reussite": 46.2,
+    "pire_trade_R": -1.35,
+    "dd_05": -8.19,
+    "dd_1": -15.81
+   },
+   "2023": {
+    "n": 55,
+    "esperance_R": -0.4237,
+    "profit_factor": 0.281,
+    "taux_reussite": 34.5,
+    "pire_trade_R": -1.5,
+    "dd_05": -11.51,
+    "dd_1": -21.79
+   },
+   "2024": {
+    "n": 54,
+    "esperance_R": -0.6425,
+    "profit_factor": 0.18,
+    "taux_reussite": 22.2,
+    "pire_trade_R": -1.6,
+    "dd_05": -16.1,
+    "dd_1": -29.7
+   },
+   "2025": {
+    "n": 65,
+    "esperance_R": -0.317,
+    "profit_factor": 0.443,
+    "taux_reussite": 40.0,
+    "pire_trade_R": -1.6,
+    "dd_05": -9.24,
+    "dd_1": -17.74
+   },
+   "2026": {
+    "n": 43,
+    "esperance_R": -0.3355,
+    "profit_factor": 0.432,
+    "taux_reussite": 39.5,
+    "pire_trade_R": -1.63,
+    "dd_05": -7.17,
+    "dd_1": -13.91
+   }
+  },
+  "par_mois": {
+   "2022-01": {
+    "n": 2,
+    "esperance_R": 0.7827,
+    "profit_factor": 2.4,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.12,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2022-02": {
+    "n": 3,
+    "esperance_R": 0.6422,
+    "profit_factor": 2.705,
+    "taux_reussite": 66.7,
+    "pire_trade_R": -1.13,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2022-03": {
+    "n": 6,
+    "esperance_R": 0.8287,
+    "profit_factor": 21.904,
+    "taux_reussite": 83.3,
+    "pire_trade_R": -0.24,
+    "dd_05": -0.12,
+    "dd_1": -0.24
+   },
+   "2022-04": {
+    "n": 11,
+    "esperance_R": -0.4313,
+    "profit_factor": 0.342,
+    "taux_reussite": 36.4,
+    "pire_trade_R": -1.25,
+    "dd_05": -2.1,
+    "dd_1": -4.17
+   },
+   "2022-05": {
+    "n": 9,
+    "esperance_R": -0.4903,
+    "profit_factor": 0.361,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.26,
+    "dd_05": -2.77,
+    "dd_1": -5.49
+   },
+   "2022-06": {
+    "n": 6,
+    "esperance_R": 0.3794,
+    "profit_factor": 1.998,
+    "taux_reussite": 66.7,
+    "pire_trade_R": -1.16,
+    "dd_05": -0.56,
+    "dd_1": -1.12
+   },
+   "2022-07": {
+    "n": 7,
+    "esperance_R": -0.596,
+    "profit_factor": 0.162,
+    "taux_reussite": 14.3,
+    "pire_trade_R": -1.24,
+    "dd_05": -2.25,
+    "dd_1": -4.45
+   },
+   "2022-08": {
+    "n": 6,
+    "esperance_R": -0.1928,
+    "profit_factor": 0.517,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.35,
+    "dd_05": -0.81,
+    "dd_1": -1.62
+   },
+   "2022-09": {
+    "n": 8,
+    "esperance_R": -0.3535,
+    "profit_factor": 0.232,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.21,
+    "dd_05": -1.35,
+    "dd_1": -2.68
+   },
+   "2022-10": {
+    "n": 8,
+    "esperance_R": -0.1255,
+    "profit_factor": 0.563,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.2,
+    "dd_05": -0.55,
+    "dd_1": -1.1
+   },
+   "2022-11": {
+    "n": 7,
+    "esperance_R": 0.2549,
+    "profit_factor": 1.803,
+    "taux_reussite": 57.1,
+    "pire_trade_R": -1.22,
+    "dd_05": -1.11,
+    "dd_1": -2.21
+   },
+   "2022-12": {
+    "n": 5,
+    "esperance_R": -0.3352,
+    "profit_factor": 0.222,
+    "taux_reussite": 40.0,
+    "pire_trade_R": -1.23,
+    "dd_05": -1.07,
+    "dd_1": -2.14
+   },
+   "2023-01": {
+    "n": 3,
+    "esperance_R": -0.2247,
+    "profit_factor": 0.524,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.29,
+    "dd_05": -0.65,
+    "dd_1": -1.29
+   },
+   "2023-02": {
+    "n": 2,
+    "esperance_R": -0.4065,
+    "profit_factor": 0.323,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.2,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2023-03": {
+    "n": 5,
+    "esperance_R": -0.6254,
+    "profit_factor": 0.164,
+    "taux_reussite": 20.0,
+    "pire_trade_R": -1.39,
+    "dd_05": -1.49,
+    "dd_1": -2.96
+   },
+   "2023-04": {
+    "n": 3,
+    "esperance_R": -0.5032,
+    "profit_factor": 0.063,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.27,
+    "dd_05": -0.64,
+    "dd_1": -1.27
+   },
+   "2023-05": {
+    "n": 6,
+    "esperance_R": -0.2751,
+    "profit_factor": 0.57,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.41,
+    "dd_05": -1.01,
+    "dd_1": -2.02
+   },
+   "2023-06": {
+    "n": 4,
+    "esperance_R": 0.2135,
+    "profit_factor": 2.057,
+    "taux_reussite": 75.0,
+    "pire_trade_R": -0.81,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2023-07": {
+    "n": 5,
+    "esperance_R": -0.5977,
+    "profit_factor": 0.037,
+    "taux_reussite": 20.0,
+    "pire_trade_R": -1.32,
+    "dd_05": -0.89,
+    "dd_1": -1.77
+   },
+   "2023-08": {
+    "n": 12,
+    "esperance_R": -0.4102,
+    "profit_factor": 0.319,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.38,
+    "dd_05": -2.33,
+    "dd_1": -4.62
+   },
+   "2023-09": {
+    "n": 5,
+    "esperance_R": -0.435,
+    "profit_factor": 0.098,
+    "taux_reussite": 40.0,
+    "pire_trade_R": -1.23,
+    "dd_05": -1.2,
+    "dd_1": -2.4
+   },
+   "2023-10": {
+    "n": 4,
+    "esperance_R": -0.6337,
+    "profit_factor": 0.113,
+    "taux_reussite": 25.0,
+    "pire_trade_R": -1.3,
+    "dd_05": -1.42,
+    "dd_1": -2.83
+   },
+   "2023-11": {
+    "n": 4,
+    "esperance_R": -1.0499,
+    "profit_factor": 0.0,
+    "taux_reussite": 0.0,
+    "pire_trade_R": -1.5,
+    "dd_05": -1.6,
+    "dd_1": -3.18
+   },
+   "2023-12": {
+    "n": 2,
+    "esperance_R": 0.2184,
+    "profit_factor": null,
+    "taux_reussite": 100.0,
+    "pire_trade_R": 0.2,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2024-01": {
+    "n": 3,
+    "esperance_R": -0.5123,
+    "profit_factor": 0.329,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.35,
+    "dd_05": -0.47,
+    "dd_1": -0.94
+   },
+   "2024-02": {
+    "n": 2,
+    "esperance_R": 0.2985,
+    "profit_factor": 2.613,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -0.37,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2024-03": {
+    "n": 5,
+    "esperance_R": -0.9952,
+    "profit_factor": 0.0,
+    "taux_reussite": 0.0,
+    "pire_trade_R": -1.35,
+    "dd_05": -1.8,
+    "dd_1": -3.58
+   },
+   "2024-04": {
+    "n": 6,
+    "esperance_R": -0.6506,
+    "profit_factor": 0.197,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.38,
+    "dd_05": -2.23,
+    "dd_1": -4.42
+   },
+   "2024-05": {
+    "n": 5,
+    "esperance_R": -1.1953,
+    "profit_factor": 0.0,
+    "taux_reussite": 0.0,
+    "pire_trade_R": -1.52,
+    "dd_05": -2.71,
+    "dd_1": -5.36
+   },
+   "2024-06": {
+    "n": 2,
+    "esperance_R": -1.2048,
+    "profit_factor": 0.0,
+    "taux_reussite": 0.0,
+    "pire_trade_R": -1.4,
+    "dd_05": -0.7,
+    "dd_1": -1.4
+   },
+   "2024-07": {
+    "n": 5,
+    "esperance_R": -0.7493,
+    "profit_factor": 0.045,
+    "taux_reussite": 20.0,
+    "pire_trade_R": -1.35,
+    "dd_05": -1.94,
+    "dd_1": -3.85
+   },
+   "2024-08": {
+    "n": 6,
+    "esperance_R": -0.6627,
+    "profit_factor": 0.052,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.41,
+    "dd_05": -1.52,
+    "dd_1": -3.02
+   },
+   "2024-09": {
+    "n": 2,
+    "esperance_R": 0.9144,
+    "profit_factor": null,
+    "taux_reussite": 100.0,
+    "pire_trade_R": 0.56,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2024-10": {
+    "n": 5,
+    "esperance_R": -0.3959,
+    "profit_factor": 0.215,
+    "taux_reussite": 20.0,
+    "pire_trade_R": -1.34,
+    "dd_05": -0.67,
+    "dd_1": -1.35
+   },
+   "2024-11": {
+    "n": 6,
+    "esperance_R": -0.6376,
+    "profit_factor": 0.112,
+    "taux_reussite": 16.7,
+    "pire_trade_R": -1.06,
+    "dd_05": -1.58,
+    "dd_1": -3.15
+   },
+   "2024-12": {
+    "n": 7,
+    "esperance_R": -0.6846,
+    "profit_factor": 0.261,
+    "taux_reussite": 14.3,
+    "pire_trade_R": -1.6,
+    "dd_05": -2.11,
+    "dd_1": -4.18
+   },
+   "2025-01": {
+    "n": 5,
+    "esperance_R": -1.0737,
+    "profit_factor": 0.0,
+    "taux_reussite": 0.0,
+    "pire_trade_R": -1.37,
+    "dd_05": -1.99,
+    "dd_1": -3.95
+   },
+   "2025-02": {
+    "n": 6,
+    "esperance_R": 0.0891,
+    "profit_factor": 1.225,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.45,
+    "dd_05": -1.18,
+    "dd_1": -2.36
+   },
+   "2025-03": {
+    "n": 10,
+    "esperance_R": -0.3485,
+    "profit_factor": 0.471,
+    "taux_reussite": 40.0,
+    "pire_trade_R": -1.29,
+    "dd_05": -1.69,
+    "dd_1": -3.37
+   },
+   "2025-04": {
+    "n": 9,
+    "esperance_R": 0.0364,
+    "profit_factor": 1.103,
+    "taux_reussite": 55.6,
+    "pire_trade_R": -1.22,
+    "dd_05": -1.59,
+    "dd_1": -3.15
+   },
+   "2025-05": {
+    "n": 4,
+    "esperance_R": -0.7638,
+    "profit_factor": 0.225,
+    "taux_reussite": 25.0,
+    "pire_trade_R": -1.39,
+    "dd_05": -1.27,
+    "dd_1": -2.54
+   },
+   "2025-06": {
+    "n": 3,
+    "esperance_R": -0.8101,
+    "profit_factor": 0.0,
+    "taux_reussite": 0.0,
+    "pire_trade_R": -1.21,
+    "dd_05": -0.61,
+    "dd_1": -1.22
+   },
+   "2025-07": {
+    "n": 2,
+    "esperance_R": 0.2396,
+    "profit_factor": 3.38,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -0.2,
+    "dd_05": 0.0,
+    "dd_1": 0.0
+   },
+   "2025-08": {
+    "n": 8,
+    "esperance_R": -0.1074,
+    "profit_factor": 0.671,
+    "taux_reussite": 62.5,
+    "pire_trade_R": -1.6,
+    "dd_05": -0.8,
+    "dd_1": -1.6
+   },
+   "2025-09": {
+    "n": 2,
+    "esperance_R": 0.38,
+    "profit_factor": 14.292,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -0.06,
+    "dd_05": -0.03,
+    "dd_1": -0.06
+   },
+   "2025-10": {
+    "n": 4,
+    "esperance_R": -0.5361,
+    "profit_factor": 0.109,
+    "taux_reussite": 25.0,
+    "pire_trade_R": -1.42,
+    "dd_05": -1.2,
+    "dd_1": -2.39
+   },
+   "2025-11": {
+    "n": 6,
+    "esperance_R": -0.4709,
+    "profit_factor": 0.257,
+    "taux_reussite": 33.3,
+    "pire_trade_R": -1.43,
+    "dd_05": -1.67,
+    "dd_1": -3.32
+   },
+   "2025-12": {
+    "n": 6,
+    "esperance_R": -0.4234,
+    "profit_factor": 0.368,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.5,
+    "dd_05": -0.75,
+    "dd_1": -1.5
+   },
+   "2026-01": {
+    "n": 5,
+    "esperance_R": -0.9335,
+    "profit_factor": 0.068,
+    "taux_reussite": 20.0,
+    "pire_trade_R": -1.63,
+    "dd_05": -2.48,
+    "dd_1": -4.92
+   },
+   "2026-02": {
+    "n": 6,
+    "esperance_R": 0.0182,
+    "profit_factor": 1.055,
+    "taux_reussite": 66.7,
+    "pire_trade_R": -1.22,
+    "dd_05": -0.61,
+    "dd_1": -1.22
+   },
+   "2026-03": {
+    "n": 9,
+    "esperance_R": -0.0014,
+    "profit_factor": 0.995,
+    "taux_reussite": 55.6,
+    "pire_trade_R": -1.25,
+    "dd_05": -0.98,
+    "dd_1": -1.96
+   },
+   "2026-04": {
+    "n": 4,
+    "esperance_R": 0.1823,
+    "profit_factor": 1.495,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.3,
+    "dd_05": -0.74,
+    "dd_1": -1.47
+   },
+   "2026-05": {
+    "n": 6,
+    "esperance_R": -0.3116,
+    "profit_factor": 0.56,
+    "taux_reussite": 50.0,
+    "pire_trade_R": -1.63,
+    "dd_05": -0.81,
+    "dd_1": -1.63
+   },
+   "2026-06": {
+    "n": 3,
+    "esperance_R": 0.2875,
+    "profit_factor": 2.992,
+    "taux_reussite": 66.7,
+    "pire_trade_R": -0.43,
+    "dd_05": -0.22,
+    "dd_1": -0.43
+   },
+   "2026-07": {
+    "n": 6,
+    "esperance_R": -0.842,
+    "profit_factor": 0.0,
+    "taux_reussite": 0.0,
+    "pire_trade_R": -1.34,
+    "dd_05": -1.84,
+    "dd_1": -3.66
+   },
+   "2026-08": {
+    "n": 4,
+    "esperance_R": -1.1314,
+    "profit_factor": 0.0,
+    "taux_reussite": 0.0,
+    "pire_trade_R": -1.49,
+    "dd_05": -1.91,
+    "dd_1": -3.8
+   }
+  },
+  "esperance_1x_test": -0.1218,
+  "esperance_3x_test": -0.4854,
+  "bonferroni": {
+   "t": -5.58,
+   "p_approx_normale": 2.4429893016040726e-08,
+   "seuil_0.05/109": 0.00045871559633027525,
+   "significatif": false
+  },
+  "challenge_05": {
+   "fenetres": 841,
+   "reussite": 0.0,
+   "echec_dd": 0.0,
+   "echec_jour": 0.0,
+   "delai": 100.0,
+   "duree_mediane_j": null
+  },
+  "challenge_1": {
+   "fenetres": 841,
+   "reussite": 0.0,
+   "echec_dd": 12.5,
+   "echec_jour": 0.0,
+   "delai": 87.5,
+   "duree_mediane_j": 50.0
+  }
+ }
+}

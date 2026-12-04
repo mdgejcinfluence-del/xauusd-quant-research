@@ -1,0 +1,29 @@
+{
+ "R1": {
+  "esperance_val_reelle": -0.0262,
+  "p90_hasard": -0.0221,
+  "percentile_reelle": 89.1,
+  "n_val": 185,
+  "jours_pool": 1657
+ },
+ "R2": {
+  "esperance_val_reelle": -0.3585,
+  "p90_hasard": -0.2703,
+  "percentile_reelle": 30.2,
+  "n_val": 155,
+  "jours_pool": 1182
+ },
+ "R3": {
+  "esperance_val_reelle": -0.5114,
+  "p90_hasard": -0.0377,
+  "percentile_reelle": 0.6,
+  "n_val": 75,
+  "jours_pool": 510
+ },
+ "buy_hold": {
+  "debut": 16343.68,
+  "fin": 29486.794,
+  "variation_pct": 80.42,
+  "periode": "2022-01-02 -> 2026-08-31"
+ }
+}
