@@ -1,0 +1,125 @@
+{
+ "test": "OVERNIGHT-124",
+ "jours_RTH": 1485,
+ "periode": "2022-01-02 -> 2026-08-30",
+ "scenarios": {
+  "0bp": {
+   "n": 1485,
+   "moy_bp_par_nuit": 5.681,
+   "total_pct": 132.48,
+   "pf": 1.251,
+   "sharpe": 1.088,
+   "dd_max_pct": -20.85,
+   "pct_nuits_positives": 46.9,
+   "t": 2.641,
+   "p_unilateral": 0.004178591340738726
+  },
+  "1bp": {
+   "n": 1485,
+   "moy_bp_par_nuit": 4.681,
+   "total_pct": 100.4,
+   "pf": 1.202,
+   "sharpe": 0.896,
+   "dd_max_pct": -22.72,
+   "pct_nuits_positives": 45.5,
+   "t": 2.176,
+   "p_unilateral": 0.014857397326347761
+  },
+  "2bp": {
+   "n": 1485,
+   "moy_bp_par_nuit": 3.681,
+   "total_pct": 72.74,
+   "pf": 1.155,
+   "sharpe": 0.705,
+   "dd_max_pct": -24.54,
+   "pct_nuits_positives": 44.6,
+   "t": 1.711,
+   "p_unilateral": 0.04363456981986898
+  },
+  "5bp": {
+   "n": 1485,
+   "moy_bp_par_nuit": 0.681,
+   "total_pct": 10.64,
+   "pf": 1.027,
+   "sharpe": 0.13,
+   "dd_max_pct": -29.84,
+   "pct_nuits_positives": 42.2,
+   "t": 0.317,
+   "p_unilateral": 0.37581735228091206
+  },
+  "10bp": {
+   "n": 1485,
+   "moy_bp_par_nuit": -4.319,
+   "total_pct": -47.34,
+   "pf": 0.848,
+   "sharpe": -0.827,
+   "dd_max_pct": -55.95,
+   "pct_nuits_positives": 37.6,
+   "t": -2.008,
+   "p_unilateral": 0.9775740681122566
+  }
+ },
+ "comparateurs_bruts_0bp": {
+  "buy_and_hold": {
+   "n": 1485,
+   "moy_bp_par_nuit": 3.974,
+   "total_pct": 80.42,
+   "pf": 1.1,
+   "sharpe": 0.485,
+   "dd_max_pct": -35.21,
+   "pct_nuits_positives": 45.7,
+   "t": 1.178,
+   "p_unilateral": 0.11946959994930295
+  },
+  "jambe_seance_seule": {
+   "n": 1485,
+   "moy_bp_par_nuit": -1.721,
+   "total_pct": -22.55,
+   "pf": 0.946,
+   "sharpe": -0.267,
+   "dd_max_pct": -26.17,
+   "pct_nuits_positives": 37.7,
+   "t": -0.648,
+   "p_unilateral": 0.7414198464518197
+  }
+ },
+ "par_annee_5bp": {
+  "2022": {
+   "n": 314,
+   "moy_bp": -8.852,
+   "total_pct": -24.27
+  },
+  "2023": {
+   "n": 312,
+   "moy_bp": 2.193,
+   "total_pct": 7.08
+  },
+  "2024": {
+   "n": 320,
+   "moy_bp": 3.64,
+   "total_pct": 12.35
+  },
+  "2025": {
+   "n": 325,
+   "moy_bp": 2.025,
+   "total_pct": 6.8
+  },
+  "2026": {
+   "n": 214,
+   "moy_bp": 5.999,
+   "total_pct": 13.7
+  }
+ },
+ "cout_equilibre_bp_par_nuit": 5.681,
+ "criteres": {
+  "n>=800": true,
+  "moy>0": true,
+  "total>0": true,
+  "pf>1": true,
+  "sharpe>0": true,
+  "dd>-30%": true,
+  "annees_positives>=3/5": true,
+  "p<0.000403": false
+ },
+ "verdict": "REJETEE"
+}
