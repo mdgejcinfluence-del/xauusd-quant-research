@@ -1,0 +1,31 @@
+name: PROPFIRM collecte D1 2012-2026
+on:
+  push:
+    paths: ['import_trigger/ere_prop_collect.txt']
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        instr: [USATECHIDXUSD, USA500IDXUSD, DEUIDXEUR]
+        annee: [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q pandas numpy
+      - run: python3 ci_tools/prop_collect.py ${{ matrix.instr }} ${{ matrix.annee }}
+      - name: Commit D1 (toujours)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/checkpoints/PROGRAMME_EDGE/D1 || true
+          git diff --cached --quiet && exit 0
+          git commit -m "PROP D1 ${{ matrix.instr }} ${{ matrix.annee }}"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin arena/afe12737-xauusd-quant-research && git push origin HEAD:arena/afe12737-xauusd-quant-research && break || sleep 20; done
