@@ -1,0 +1,62 @@
+{
+ "C1": {
+  "dev": {
+   "n": 102,
+   "esperance_R": -1613557.5167,
+   "profit_factor": 0.0,
+   "taux_reussite": 9.8,
+   "pire_trade_R": -106465451.35,
+   "dd_05": -53232725.68,
+   "dd_1": -106465451.35
+  },
+  "val": {
+   "n": 53,
+   "esperance_R": -9505.2193,
+   "profit_factor": 0.0,
+   "taux_reussite": 7.5,
+   "pire_trade_R": -231687.61,
+   "dd_05": -27763.88,
+   "dd_1": -60548.18
+  }
+ },
+ "C2": {
+  "dev": {
+   "n": 121,
+   "esperance_R": -0.3896,
+   "profit_factor": 0.651,
+   "taux_reussite": 15.7,
+   "pire_trade_R": -1.9,
+   "dd_05": -24.44,
+   "dd_1": -43.69
+  },
+  "val": {
+   "n": 59,
+   "esperance_R": -0.7173,
+   "profit_factor": 0.404,
+   "taux_reussite": 16.9,
+   "pire_trade_R": -2.64,
+   "dd_05": -22.05,
+   "dd_1": -39.49
+  }
+ },
+ "C3": {
+  "dev": {
+   "n": 535,
+   "esperance_R": -0.1222,
+   "profit_factor": 0.888,
+   "taux_reussite": 18.5,
+   "pire_trade_R": -2.22,
+   "dd_05": -54.61,
+   "dd_1": -80.74
+  },
+  "val": {
+   "n": 277,
+   "esperance_R": -0.0759,
+   "profit_factor": 0.932,
+   "taux_reussite": 21.3,
+   "pire_trade_R": -3.07,
+   "dd_05": -22.57,
+   "dd_1": -42.02
+  }
+ }
+}

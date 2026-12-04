@@ -8591,6 +8591,16 @@
     "spec": "SPEC_USTECH_CAL.json (dernier tour borne): C1 tournant de mois long 9h30 (flux fonds de pension/indiciels), C2 retournement du matin semaine OPEX (couverture gamma des dealers), C3 continuation du mouvement douverture (flux institutionnel informe). Regles figees signe seul, stop 1xATR15, flat 15h55, couts 2x/3x, decoupe habituelle, test lu une fois. Total 112 tests, Bonferroni 0,05/112. Critere inchange annonce."
    },
    "entry_hash": "13ba95d189139c63510b3b092b08a76be4fb98e20800d01cacec636bf967b3ab"
+  },
+  {
+   "seq": 715,
+   "prev_hash": "13ba95d189139c63510b3b092b08a76be4fb98e20800d01cacec636bf967b3ab",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "USTECH-CAL",
+    "etat": "Avant lecture du test et avant references: ATR C1 pris sur barre 15min pre-marche illiquide -> 60/203 stops < 1 point, esperance absurde -1,6M R (artefact, pas un resultat). Correction dimplementation declaree: ATR(14) calcule sur la derniere barre 15min RTH terminee. Regle economique inchangee (jours, entree 9h30, stop 1xATR, flat 15h55). Resultats devval precedents declares nuls et remplaces."
+   },
+   "entry_hash": "e73abf5bce980141b14c88dad50f343f5281d48aa4df7d0420ed2ac8e71a22a0"
   }
  ]
 }
