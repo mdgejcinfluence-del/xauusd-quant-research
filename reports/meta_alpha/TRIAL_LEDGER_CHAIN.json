@@ -8716,6 +8716,17 @@
     "spec": "SPEC_PORTFOLIO_115.json: etape 0 faite (4 marches utilisables: USTECH/US500/DAX/USDJPY; XAUUSD/EURUSD exclus pour trous avant test; or/petrole indisponibles). A MA200 (indices long/plat, USDJPY long/short), B Donchian 55 stop 2ATR20 sortie 20j, C MA50>MA200. Memes parametres partout, couts 2x 6bp + swap 5%. Portefeuille poids inverse-vol moitie 1, versions (i) toutes paires et (ii) positives moitie 1 annoncees. Challenge 63j, levier 1-3x choisi moitie 1, seconde moitie lue une fois. Tests 115-117, total 117."
    },
    "entry_hash": "d29435749c1a0f7a265aa273ead9361d29031d11cff4862f74d1ab5fa1d66d34"
+  },
+  {
+   "seq": 727,
+   "prev_hash": "d29435749c1a0f7a265aa273ead9361d29031d11cff4862f74d1ab5fa1d66d34",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "PORTEFEUILLE-115",
+    "etape": "moitie 1 (portefeuilles + choix levier)",
+    "resultat": "Positifs moitie 1: USTECH_A et US500_A seulement (version ii = ces 2 sleeves). P fenetres 63j moitie 1: version (i) lev1 0,0% lev1,5 0,1% lev2 1,9% lev3 5,9%; version (ii) lev1 0,0% lev1,5 3,3% lev2 10,2% lev3 14,7%. Levier choisi (P max, departage faible): 3x pour les deux versions. Frontiere 2020-05-05. Seconde moitie pas encore lue."
+   },
+   "entry_hash": "32aa8332485a13c128a6c8f18a3ac823c1333297ab73e2a4f4d63511a222088b"
   }
  ]
 }

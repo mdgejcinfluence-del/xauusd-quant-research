@@ -1,0 +1,202 @@
+{
+ "frontiere": "2020-05-05",
+ "vols_moitie1": {
+  "USTECH_A": 0.1145,
+  "USTECH_B": 0.0829,
+  "USTECH_C": 0.0966,
+  "US500_A": 0.0984,
+  "US500_B": 0.099,
+  "US500_C": 0.0809,
+  "DAX_A": 0.085,
+  "DAX_B": 0.0935,
+  "DAX_C": 0.0613,
+  "USDJPY_A": 0.0,
+  "USDJPY_B": 0.0,
+  "USDJPY_C": 0.0
+ },
+ "rendements_moitie1_par_sleeve_pct": {
+  "USTECH_A": 49.77,
+  "USTECH_B": -26.4,
+  "USTECH_C": -6.01,
+  "US500_A": 11.83,
+  "US500_B": -33.33,
+  "US500_C": -14.81,
+  "DAX_A": -9.38,
+  "DAX_B": -23.13,
+  "DAX_C": -12.08,
+  "USDJPY_A": 0.0,
+  "USDJPY_B": 0.0,
+  "USDJPY_C": 0.0
+ },
+ "positifs_moitie1": [
+  "USTECH_A",
+  "US500_A"
+ ],
+ "i_toutes": {
+  "poids": {
+   "USTECH_A": 0.0852,
+   "USTECH_B": 0.1176,
+   "USTECH_C": 0.101,
+   "US500_A": 0.0992,
+   "US500_B": 0.0985,
+   "US500_C": 0.1205,
+   "DAX_A": 0.1147,
+   "DAX_B": 0.1043,
+   "DAX_C": 0.159,
+   "USDJPY_A": 0.0,
+   "USDJPY_B": 0.0,
+   "USDJPY_C": 0.0
+  },
+  "positions_simultanees_moy": 4.03,
+  "positions_max": 9,
+  "exposition_max": 1.0,
+  "pire_jour_cloture_pct_moitie1": -2.61,
+  "pire_jour_intra_pct_moitie1": -3.5,
+  "fenetre_pire_dd_moitie1": [
+   "2014-09-18",
+   "2019-10-08"
+  ],
+  "leviers_moitie1": {
+   "1.0": {
+    "fenetres": 1965,
+    "reussite": 0.0,
+    "echec_dd": 0.25,
+    "echec_jour": 0.0,
+    "delai": 99.75,
+    "duree_mediane_j": 60.0
+   },
+   "1.5": {
+    "fenetres": 1965,
+    "reussite": 0.1,
+    "echec_dd": 0.92,
+    "echec_jour": 12.82,
+    "delai": 86.16,
+    "duree_mediane_j": 34.0
+   },
+   "2.0": {
+    "fenetres": 1965,
+    "reussite": 1.93,
+    "echec_dd": 7.74,
+    "echec_jour": 22.09,
+    "delai": 68.24,
+    "duree_mediane_j": 38.0
+   },
+   "3.0": {
+    "fenetres": 1965,
+    "reussite": 5.9,
+    "echec_dd": 6.62,
+    "echec_jour": 47.68,
+    "delai": 39.8,
+    "duree_mediane_j": 28.0
+   }
+  },
+  "levier_choisi": 3.0,
+  "ret": "[ 0.         0.         0.        ...  0.         0.        -0.0009662]",
+  "low": "[ 0.          0.          0.         ...  0.          0.\n -0.00219247]"
+ },
+ "ii_positifs_moitie1": {
+  "poids": {
+   "USTECH_A": 0.4621,
+   "US500_A": 0.5379
+  },
+  "positions_simultanees_moy": 1.23,
+  "positions_max": 2,
+  "exposition_max": 1.0,
+  "pire_jour_cloture_pct_moitie1": -5.01,
+  "pire_jour_intra_pct_moitie1": -5.22,
+  "fenetre_pire_dd_moitie1": [
+   "2015-07-20",
+   "2016-06-28"
+  ],
+  "leviers_moitie1": {
+   "1.0": {
+    "fenetres": 1965,
+    "reussite": 0.0,
+    "echec_dd": 3.36,
+    "echec_jour": 12.82,
+    "delai": 83.82,
+    "duree_mediane_j": 31.0
+   },
+   "1.5": {
+    "fenetres": 1965,
+    "reussite": 3.31,
+    "echec_dd": 9.97,
+    "echec_jour": 20.36,
+    "delai": 66.36,
+    "duree_mediane_j": 33.0
+   },
+   "2.0": {
+    "fenetres": 1965,
+    "reussite": 10.23,
+    "echec_dd": 4.48,
+    "echec_jour": 52.47,
+    "delai": 32.82,
+    "duree_mediane_j": 28.0
+   },
+   "3.0": {
+    "fenetres": 1965,
+    "reussite": 14.66,
+    "echec_dd": 1.27,
+    "echec_jour": 71.09,
+    "delai": 12.98,
+    "duree_mediane_j": 16.0
+   }
+  },
+  "levier_choisi": 3.0,
+  "ret": "[ 0.         0.         0.        ...  0.         0.        -0.0016811]",
+  "low": "[ 0.          0.          0.         ...  0.          0.\n -0.00531322]"
+ },
+ "correlations_total": {
+  "USTECH": {
+   "USTECH": 1.0,
+   "US500": 0.941,
+   "DAX": 0.63,
+   "USDJPY": -0.094
+  },
+  "US500": {
+   "USTECH": 0.941,
+   "US500": 1.0,
+   "DAX": 0.727,
+   "USDJPY": -0.132
+  },
+  "DAX": {
+   "USTECH": 0.63,
+   "US500": 0.727,
+   "DAX": 1.0,
+   "USDJPY": -0.123
+  },
+  "USDJPY": {
+   "USTECH": -0.094,
+   "US500": -0.132,
+   "DAX": -0.123,
+   "USDJPY": 1.0
+  }
+ },
+ "correlations_moitie1": {
+  "USTECH": {
+   "USTECH": NaN,
+   "US500": NaN,
+   "DAX": NaN,
+   "USDJPY": NaN
+  },
+  "US500": {
+   "USTECH": NaN,
+   "US500": NaN,
+   "DAX": NaN,
+   "USDJPY": NaN
+  },
+  "DAX": {
+   "USTECH": NaN,
+   "US500": NaN,
+   "DAX": NaN,
+   "USDJPY": NaN
+  },
+  "USDJPY": {
+   "USTECH": NaN,
+   "US500": NaN,
+   "DAX": NaN,
+   "USDJPY": NaN
+  }
+ },
+ "correlations_pire_dd_moitie1": "fenetre trop courte"
+}
