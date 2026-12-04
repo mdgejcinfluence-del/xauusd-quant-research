@@ -8918,6 +8918,17 @@
     "resultat": "1045 trades. A 2bp: esperance +0,074R total +77,3R PF 1,15 Sharpe 0,75 DD -10,2% p=0,0349 vs 0,0004 exige -> REJETEE. Brut +0,116R p=0,0022; 5bp +0,010R (fragile aux couts). Annees 2bp: 2022 +14,9R 2023 +23,2 2024 +26,9 2025 +16,8 2026 -4,5. Shorts +59,5R vs longs +17,9R. Defaut consigne: pire jour -1,13% au risque nominal 0,5% car distance entree-stop > largeur range (entree au-dela du range). Aucune variante."
    },
    "entry_hash": "84483681574d0a7a7b64e4e4db739792da8681ac7e46a18e3326998838a3dceb"
+  },
+  {
+   "seq": 745,
+   "prev_hash": "84483681574d0a7a7b64e4e4db739792da8681ac7e46a18e3326998838a3dceb",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ETUDE-DELEUZE",
+    "etape": "extraction documentaire (aucun test, compteur reste 125)",
+    "resultat": "ETUDE_DELEUZE.md. Deleuze (229k, vendeur formation + partenaire ProTradingLabs): 1M EUR payouts eleves auto-declares non verifies, aucun track record tiers public. Strategies extraites: S1 Fibonacci 38,2 or M45 long seul RR3 (seule mecanisable telle que devoilee; confusion possible avec beta or haussier); S2 croisement MA (800 trades DD14% selon blog partenaire), S3 divergence RSI (343 trades DD6%), S4 VWAP: parametres non publics donc non testables sans invention; S5 double structure discretionnaire 9 confirmations H4/M30 break-retest, BE +1R. Defaut central: top5/100 backtests sans segment vierge = biais de selection. Piste: tester S1 vs buy&hold or = eventuel test 126."
+   },
+   "entry_hash": "d50a502de520fdde245942f9f849a083a51bbef048558c6dc163e4ec87c80511"
   }
  ]
 }
