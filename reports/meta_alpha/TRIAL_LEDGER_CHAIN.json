@@ -8695,6 +8695,17 @@
     "resultat": "EQ3 fenetres DD statique swap 5%: vol10 P=1,9% (echec jour 7,9%), vol15 9,0% (30,0%), vol20 13,1% (42,2%), vol25 12,8% (53,4%), vol30 14,4% (62,1%). Vol choisie selon regle figee (P max, departage vol faible): 30%. P maximale trouvee sur moitie 1, tous portefeuilles/vols: 14,4%. Seconde moitie pas encore lue."
    },
    "entry_hash": "dc4d917fcdf4d0273af50aa24cec688e11ff256a88746a9a5076c01f98a543e3"
+  },
+  {
+   "seq": 725,
+   "prev_hash": "dc4d917fcdf4d0273af50aa24cec688e11ff256a88746a9a5076c01f98a543e3",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "PROPFIRM-114",
+    "etape": "final (seconde moitie lue une fois)",
+    "resultat": "Vol choisie moitie 1: 30% (P max 14,4% EQ3). Seconde moitie EQ3: P=21,7/21,4/20,3% (swap 3/5/7), trailing 18,1%, bootstrap 21,6%, echec jour 60,7%, duree mediane 23j. References: B&H 15,6%, hasard 18,9%. Stabilite MA150/250 OK mais niveau insuffisant. Seuil economique: PRIX/Gain < 0,26 (swap 7%). Critere: P>=50% et echecs jour<10% NON remplis. Verdict: REJETEE. Rapport RAPPORT_FINAL_PROPFIRM.md."
+   },
+   "entry_hash": "bf5c81517b844114bc24691a716644ba8ba40d64ee562bd7f9add811dff1b23b"
   }
  ]
 }

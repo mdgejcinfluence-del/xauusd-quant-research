@@ -1,0 +1,761 @@
+{
+ "vol_choisie": 0.3,
+ "par_swap": {
+  "0.03": {
+   "USTECH": {
+    "n_jours": 1478,
+    "debut": "2019-05-24",
+    "fin": "2026-08-31",
+    "fenetres_statique": {
+     "fenetres": 1395,
+     "reussite": 23.8,
+     "echec_dd": 1.86,
+     "echec_jour": 64.37,
+     "delai": 9.96,
+     "duree_mediane_j": 14.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1395,
+     "reussite": 22.8,
+     "echec_dd": 4.01,
+     "echec_jour": 63.23,
+     "delai": 9.96,
+     "duree_mediane_j": 14.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 18.52,
+     "echec_dd": 3.04,
+     "echec_jour": 77.98,
+     "delai": 0.46,
+     "duree_mediane_j": 15.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 17.32,
+     "echec_dd": 9.26,
+     "echec_jour": 73.26,
+     "delai": 0.16,
+     "duree_mediane_j": 14.0
+    }
+   },
+   "US500": {
+    "n_jours": 1453,
+    "debut": "2019-08-27",
+    "fin": "2026-08-31",
+    "fenetres_statique": {
+     "fenetres": 1370,
+     "reussite": 16.35,
+     "echec_dd": 4.82,
+     "echec_jour": 70.58,
+     "delai": 8.25,
+     "duree_mediane_j": 20.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1370,
+     "reussite": 16.35,
+     "echec_dd": 14.82,
+     "echec_jour": 60.73,
+     "delai": 8.1,
+     "duree_mediane_j": 19.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 17.44,
+     "echec_dd": 4.22,
+     "echec_jour": 76.36,
+     "delai": 1.98,
+     "duree_mediane_j": 20.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 16.42,
+     "echec_dd": 12.98,
+     "echec_jour": 69.68,
+     "delai": 0.92,
+     "duree_mediane_j": 20.0
+    }
+   },
+   "DAX": {
+    "n_jours": 1375,
+    "debut": "2020-05-01",
+    "fin": "2026-08-28",
+    "fenetres_statique": {
+     "fenetres": 1292,
+     "reussite": 10.6,
+     "echec_dd": 6.35,
+     "echec_jour": 73.53,
+     "delai": 9.52,
+     "duree_mediane_j": 17.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1292,
+     "reussite": 10.6,
+     "echec_dd": 13.78,
+     "echec_jour": 66.41,
+     "delai": 9.21,
+     "duree_mediane_j": 16.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 13.3,
+     "echec_dd": 6.94,
+     "echec_jour": 77.48,
+     "delai": 2.28,
+     "duree_mediane_j": 19.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 12.3,
+     "echec_dd": 18.2,
+     "echec_jour": 68.64,
+     "delai": 0.86,
+     "duree_mediane_j": 18.0
+    }
+   },
+   "EQ3": {
+    "n_jours": 1823,
+    "debut": "2019-07-18",
+    "fin": "2026-08-31",
+    "fenetres_statique": {
+     "fenetres": 1740,
+     "reussite": 21.67,
+     "echec_dd": 9.48,
+     "echec_jour": 60.8,
+     "delai": 8.05,
+     "duree_mediane_j": 23.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1740,
+     "reussite": 18.56,
+     "echec_dd": 20.34,
+     "echec_jour": 53.45,
+     "delai": 7.64,
+     "duree_mediane_j": 21.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 22.9,
+     "echec_dd": 8.84,
+     "echec_jour": 65.26,
+     "delai": 3.0,
+     "duree_mediane_j": 23.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 20.36,
+     "echec_dd": 21.38,
+     "echec_jour": 57.24,
+     "delai": 1.02,
+     "duree_mediane_j": 21.0
+    }
+   }
+  },
+  "0.05": {
+   "USTECH": {
+    "n_jours": 1478,
+    "debut": "2019-05-24",
+    "fin": "2026-08-31",
+    "fenetres_statique": {
+     "fenetres": 1395,
+     "reussite": 22.8,
+     "echec_dd": 1.94,
+     "echec_jour": 65.16,
+     "delai": 10.11,
+     "duree_mediane_j": 14.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1395,
+     "reussite": 22.01,
+     "echec_dd": 4.01,
+     "echec_jour": 63.87,
+     "delai": 10.11,
+     "duree_mediane_j": 14.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 17.58,
+     "echec_dd": 3.32,
+     "echec_jour": 78.56,
+     "delai": 0.54,
+     "duree_mediane_j": 15.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 16.48,
+     "echec_dd": 9.5,
+     "echec_jour": 73.86,
+     "delai": 0.16,
+     "duree_mediane_j": 14.0
+    }
+   },
+   "US500": {
+    "n_jours": 1453,
+    "debut": "2019-08-27",
+    "fin": "2026-08-31",
+    "fenetres_statique": {
+     "fenetres": 1370,
+     "reussite": 15.26,
+     "echec_dd": 4.96,
+     "echec_jour": 71.53,
+     "delai": 8.25,
+     "duree_mediane_j": 20.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1370,
+     "reussite": 15.26,
+     "echec_dd": 14.82,
+     "echec_jour": 61.82,
+     "delai": 8.1,
+     "duree_mediane_j": 19.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 16.22,
+     "echec_dd": 4.66,
+     "echec_jour": 77.0,
+     "delai": 2.12,
+     "duree_mediane_j": 20.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 15.3,
+     "echec_dd": 13.48,
+     "echec_jour": 70.2,
+     "delai": 1.02,
+     "duree_mediane_j": 20.0
+    }
+   },
+   "DAX": {
+    "n_jours": 1375,
+    "debut": "2020-05-01",
+    "fin": "2026-08-28",
+    "fenetres_statique": {
+     "fenetres": 1292,
+     "reussite": 10.14,
+     "echec_dd": 6.73,
+     "echec_jour": 73.53,
+     "delai": 9.6,
+     "duree_mediane_j": 17.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1292,
+     "reussite": 10.14,
+     "echec_dd": 17.11,
+     "echec_jour": 63.31,
+     "delai": 9.44,
+     "duree_mediane_j": 16.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 12.54,
+     "echec_dd": 7.64,
+     "echec_jour": 77.52,
+     "delai": 2.3,
+     "duree_mediane_j": 19.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 11.5,
+     "echec_dd": 19.14,
+     "echec_jour": 68.46,
+     "delai": 0.9,
+     "duree_mediane_j": 18.0
+    }
+   },
+   "EQ3": {
+    "n_jours": 1823,
+    "debut": "2019-07-18",
+    "fin": "2026-08-31",
+    "fenetres_statique": {
+     "fenetres": 1740,
+     "reussite": 21.38,
+     "echec_dd": 10.06,
+     "echec_jour": 60.69,
+     "delai": 7.87,
+     "duree_mediane_j": 23.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1740,
+     "reussite": 18.1,
+     "echec_dd": 20.75,
+     "echec_jour": 53.45,
+     "delai": 7.7,
+     "duree_mediane_j": 21.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 21.56,
+     "echec_dd": 9.42,
+     "echec_jour": 65.72,
+     "delai": 3.3,
+     "duree_mediane_j": 23.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 19.2,
+     "echec_dd": 22.48,
+     "echec_jour": 57.18,
+     "delai": 1.14,
+     "duree_mediane_j": 21.0
+    }
+   }
+  },
+  "0.07": {
+   "USTECH": {
+    "n_jours": 1478,
+    "debut": "2019-05-24",
+    "fin": "2026-08-31",
+    "fenetres_statique": {
+     "fenetres": 1395,
+     "reussite": 22.15,
+     "echec_dd": 2.08,
+     "echec_jour": 65.66,
+     "delai": 10.11,
+     "duree_mediane_j": 14.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1395,
+     "reussite": 21.43,
+     "echec_dd": 4.01,
+     "echec_jour": 64.44,
+     "delai": 10.11,
+     "duree_mediane_j": 14.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 16.94,
+     "echec_dd": 3.56,
+     "echec_jour": 78.92,
+     "delai": 0.58,
+     "duree_mediane_j": 15.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 15.88,
+     "echec_dd": 9.8,
+     "echec_jour": 74.16,
+     "delai": 0.16,
+     "duree_mediane_j": 14.0
+    }
+   },
+   "US500": {
+    "n_jours": 1453,
+    "debut": "2019-08-27",
+    "fin": "2026-08-31",
+    "fenetres_statique": {
+     "fenetres": 1370,
+     "reussite": 14.38,
+     "echec_dd": 5.04,
+     "echec_jour": 72.34,
+     "delai": 8.25,
+     "duree_mediane_j": 20.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1370,
+     "reussite": 14.38,
+     "echec_dd": 15.11,
+     "echec_jour": 62.41,
+     "delai": 8.1,
+     "duree_mediane_j": 19.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 15.28,
+     "echec_dd": 4.98,
+     "echec_jour": 77.44,
+     "delai": 2.3,
+     "duree_mediane_j": 20.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 14.32,
+     "echec_dd": 14.82,
+     "echec_jour": 69.74,
+     "delai": 1.12,
+     "duree_mediane_j": 20.0
+    }
+   },
+   "DAX": {
+    "n_jours": 1375,
+    "debut": "2020-05-01",
+    "fin": "2026-08-28",
+    "fenetres_statique": {
+     "fenetres": 1292,
+     "reussite": 9.91,
+     "echec_dd": 6.97,
+     "echec_jour": 73.53,
+     "delai": 9.6,
+     "duree_mediane_j": 17.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1292,
+     "reussite": 9.91,
+     "echec_dd": 18.27,
+     "echec_jour": 62.31,
+     "delai": 9.52,
+     "duree_mediane_j": 16.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 11.52,
+     "echec_dd": 8.3,
+     "echec_jour": 77.82,
+     "delai": 2.36,
+     "duree_mediane_j": 19.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 10.6,
+     "echec_dd": 19.32,
+     "echec_jour": 69.12,
+     "delai": 0.96,
+     "duree_mediane_j": 18.0
+    }
+   },
+   "EQ3": {
+    "n_jours": 1823,
+    "debut": "2019-07-18",
+    "fin": "2026-08-31",
+    "fenetres_statique": {
+     "fenetres": 1740,
+     "reussite": 20.34,
+     "echec_dd": 10.52,
+     "echec_jour": 61.21,
+     "delai": 7.93,
+     "duree_mediane_j": 23.0
+    },
+    "fenetres_trailing": {
+     "fenetres": 1740,
+     "reussite": 17.01,
+     "echec_dd": 21.49,
+     "echec_jour": 53.74,
+     "delai": 7.76,
+     "duree_mediane_j": 21.0
+    },
+    "bootstrap_statique": {
+     "tirages": 5000,
+     "reussite": 20.38,
+     "echec_dd": 9.92,
+     "echec_jour": 66.26,
+     "delai": 3.44,
+     "duree_mediane_j": 23.0
+    },
+    "bootstrap_trailing": {
+     "tirages": 5000,
+     "reussite": 18.02,
+     "echec_dd": 23.56,
+     "echec_jour": 57.28,
+     "delai": 1.14,
+     "duree_mediane_j": 21.0
+    }
+   }
+  }
+ },
+ "couts_6bp_swap5": {
+  "EQ3": {
+   "n_jours": 1823,
+   "debut": "2019-07-18",
+   "fin": "2026-08-31",
+   "fenetres_statique": {
+    "fenetres": 1740,
+    "reussite": 21.26,
+    "echec_dd": 10.4,
+    "echec_jour": 60.69,
+    "delai": 7.64,
+    "duree_mediane_j": 23.0
+   },
+   "fenetres_trailing": {
+    "fenetres": 1740,
+    "reussite": 17.99,
+    "echec_dd": 21.09,
+    "echec_jour": 53.45,
+    "delai": 7.47,
+    "duree_mediane_j": 21.0
+   },
+   "bootstrap_statique": {
+    "tirages": 5000,
+    "reussite": 21.42,
+    "echec_dd": 9.54,
+    "echec_jour": 65.74,
+    "delai": 3.3,
+    "duree_mediane_j": 23.0
+   },
+   "bootstrap_trailing": {
+    "tirages": 5000,
+    "reussite": 19.08,
+    "echec_dd": 22.64,
+    "echec_jour": 57.12,
+    "delai": 1.16,
+    "duree_mediane_j": 21.0
+   }
+  }
+ },
+ "stabilite_MA150": {
+  "EQ3": {
+   "n_jours": 1823,
+   "debut": "2019-07-18",
+   "fin": "2026-08-31",
+   "fenetres_statique": {
+    "fenetres": 1740,
+    "reussite": 21.21,
+    "echec_dd": 8.97,
+    "echec_jour": 60.57,
+    "delai": 9.25,
+    "duree_mediane_j": 23.0
+   },
+   "fenetres_trailing": {
+    "fenetres": 1740,
+    "reussite": 17.87,
+    "echec_dd": 20.92,
+    "echec_jour": 52.47,
+    "delai": 8.74,
+    "duree_mediane_j": 21.0
+   },
+   "bootstrap_statique": {
+    "tirages": 5000,
+    "reussite": 21.38,
+    "echec_dd": 9.3,
+    "echec_jour": 65.5,
+    "delai": 3.82,
+    "duree_mediane_j": 23.0
+   },
+   "bootstrap_trailing": {
+    "tirages": 5000,
+    "reussite": 19.06,
+    "echec_dd": 22.8,
+    "echec_jour": 56.74,
+    "delai": 1.4,
+    "duree_mediane_j": 22.0
+   }
+  }
+ },
+ "stabilite_MA250": {
+  "EQ3": {
+   "n_jours": 1823,
+   "debut": "2019-07-18",
+   "fin": "2026-08-31",
+   "fenetres_statique": {
+    "fenetres": 1740,
+    "reussite": 22.53,
+    "echec_dd": 8.85,
+    "echec_jour": 59.2,
+    "delai": 9.43,
+    "duree_mediane_j": 23.0
+   },
+   "fenetres_trailing": {
+    "fenetres": 1740,
+    "reussite": 19.31,
+    "echec_dd": 18.91,
+    "echec_jour": 52.47,
+    "delai": 9.31,
+    "duree_mediane_j": 21.0
+   },
+   "bootstrap_statique": {
+    "tirages": 5000,
+    "reussite": 22.32,
+    "echec_dd": 8.84,
+    "echec_jour": 65.7,
+    "delai": 3.14,
+    "duree_mediane_j": 22.0
+   },
+   "bootstrap_trailing": {
+    "tirages": 5000,
+    "reussite": 19.92,
+    "echec_dd": 22.76,
+    "echec_jour": 56.3,
+    "delai": 1.02,
+    "duree_mediane_j": 21.0
+   }
+  }
+ },
+ "reference_buyhold_swap5": {
+  "USTECH": {
+   "n_jours": 1478,
+   "debut": "2019-05-24",
+   "fin": "2026-08-31",
+   "fenetres_statique": {
+    "fenetres": 1395,
+    "reussite": 28.82,
+    "echec_dd": 11.68,
+    "echec_jour": 55.2,
+    "delai": 4.3,
+    "duree_mediane_j": 29.0
+   },
+   "fenetres_trailing": {
+    "fenetres": 1395,
+    "reussite": 24.95,
+    "echec_dd": 23.51,
+    "echec_jour": 50.61,
+    "delai": 0.93,
+    "duree_mediane_j": 26.0
+   },
+   "bootstrap_statique": {
+    "tirages": 5000,
+    "reussite": 23.7,
+    "echec_dd": 8.58,
+    "echec_jour": 64.18,
+    "delai": 3.54,
+    "duree_mediane_j": 24.0
+   },
+   "bootstrap_trailing": {
+    "tirages": 5000,
+    "reussite": 21.36,
+    "echec_dd": 22.2,
+    "echec_jour": 55.3,
+    "delai": 1.14,
+    "duree_mediane_j": 23.0
+   }
+  },
+  "US500": {
+   "n_jours": 1453,
+   "debut": "2019-08-27",
+   "fin": "2026-08-31",
+   "fenetres_statique": {
+    "fenetres": 1370,
+    "reussite": 6.42,
+    "echec_dd": 7.37,
+    "echec_jour": 50.44,
+    "delai": 35.77,
+    "duree_mediane_j": 28.0
+   },
+   "fenetres_trailing": {
+    "fenetres": 1370,
+    "reussite": 5.84,
+    "echec_dd": 22.7,
+    "echec_jour": 47.15,
+    "delai": 24.31,
+    "duree_mediane_j": 30.0
+   },
+   "bootstrap_statique": {
+    "tirages": 5000,
+    "reussite": 17.2,
+    "echec_dd": 6.74,
+    "echec_jour": 60.46,
+    "delai": 15.6,
+    "duree_mediane_j": 31.0
+   },
+   "bootstrap_trailing": {
+    "tirages": 5000,
+    "reussite": 16.28,
+    "echec_dd": 17.98,
+    "echec_jour": 55.32,
+    "delai": 10.42,
+    "duree_mediane_j": 31.0
+   }
+  },
+  "DAX": {
+   "n_jours": 1375,
+   "debut": "2020-05-01",
+   "fin": "2026-08-28",
+   "fenetres_statique": {
+    "fenetres": 1292,
+    "reussite": 10.53,
+    "echec_dd": 11.61,
+    "echec_jour": 37.54,
+    "delai": 40.33,
+    "duree_mediane_j": 31.0
+   },
+   "fenetres_trailing": {
+    "fenetres": 1292,
+    "reussite": 10.29,
+    "echec_dd": 19.81,
+    "echec_jour": 35.37,
+    "delai": 34.52,
+    "duree_mediane_j": 30.0
+   },
+   "bootstrap_statique": {
+    "tirages": 5000,
+    "reussite": 18.28,
+    "echec_dd": 11.66,
+    "echec_jour": 46.06,
+    "delai": 24.0,
+    "duree_mediane_j": 36.0
+   },
+   "bootstrap_trailing": {
+    "tirages": 5000,
+    "reussite": 17.62,
+    "echec_dd": 26.34,
+    "echec_jour": 41.24,
+    "delai": 14.8,
+    "duree_mediane_j": 35.0
+   }
+  },
+  "EQ3": {
+   "n_jours": 1823,
+   "debut": "2019-07-18",
+   "fin": "2026-08-31",
+   "fenetres_statique": {
+    "fenetres": 1740,
+    "reussite": 15.63,
+    "echec_dd": 18.56,
+    "echec_jour": 26.49,
+    "delai": 39.31,
+    "duree_mediane_j": 33.0
+   },
+   "fenetres_trailing": {
+    "fenetres": 1740,
+    "reussite": 15.46,
+    "echec_dd": 34.66,
+    "echec_jour": 21.21,
+    "delai": 28.68,
+    "duree_mediane_j": 33.0
+   },
+   "bootstrap_statique": {
+    "tirages": 5000,
+    "reussite": 24.52,
+    "echec_dd": 13.02,
+    "echec_jour": 43.86,
+    "delai": 18.6,
+    "duree_mediane_j": 34.0
+   },
+   "bootstrap_trailing": {
+    "tirages": 5000,
+    "reussite": 22.9,
+    "echec_dd": 31.56,
+    "echec_jour": 36.56,
+    "delai": 8.98,
+    "duree_mediane_j": 33.0
+   }
+  }
+ },
+ "reference_hasard_swap5": {
+  "EQ3": {
+   "n_jours": 1823,
+   "debut": "2019-07-18",
+   "fin": "2026-08-31",
+   "fenetres_statique": {
+    "fenetres": 1740,
+    "reussite": 18.85,
+    "echec_dd": 4.66,
+    "echec_jour": 69.14,
+    "delai": 7.36,
+    "duree_mediane_j": 18.0
+   },
+   "fenetres_trailing": {
+    "fenetres": 1740,
+    "reussite": 16.49,
+    "echec_dd": 19.43,
+    "echec_jour": 57.59,
+    "delai": 6.49,
+    "duree_mediane_j": 18.0
+   },
+   "bootstrap_statique": {
+    "tirages": 5000,
+    "reussite": 18.5,
+    "echec_dd": 5.78,
+    "echec_jour": 74.56,
+    "delai": 1.16,
+    "duree_mediane_j": 17.0
+   },
+   "bootstrap_trailing": {
+    "tirages": 5000,
+    "reussite": 17.34,
+    "echec_dd": 16.02,
+    "echec_jour": 66.32,
+    "delai": 0.32,
+    "duree_mediane_j": 16.0
+   }
+  }
+ }
+}
