@@ -8581,6 +8581,16 @@
     "resultat": "Rapport final unique docs/checkpoints/RAPPORT_FINAL_PROJET.md. Decomposition R1: signal brut +0,068R total (PF 1,177), +0,031R test; couts 2x = -0,118R/trade; seuil de survie 3,4bp total / 1,5bp test tout compris; 2026 negative meme a cout nul; PF brut sous le critere 1,3. Compteur Bonferroni formel: 109 instances (102 EDGE declarees jamais executees + 4 fade + 3 R123). Aucune regle retouchee, aucune relance. Sources testables/non testables et donnees requises documentees."
    },
    "entry_hash": "82cc530f717cde6b10db123e944981531b82925272a0101272cc9f1ddc5ff87c"
+  },
+  {
+   "seq": 714,
+   "prev_hash": "82cc530f717cde6b10db123e944981531b82925272a0101272cc9f1ddc5ff87c",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "USTECH-CAL",
+    "spec": "SPEC_USTECH_CAL.json (dernier tour borne): C1 tournant de mois long 9h30 (flux fonds de pension/indiciels), C2 retournement du matin semaine OPEX (couverture gamma des dealers), C3 continuation du mouvement douverture (flux institutionnel informe). Regles figees signe seul, stop 1xATR15, flat 15h55, couts 2x/3x, decoupe habituelle, test lu une fois. Total 112 tests, Bonferroni 0,05/112. Critere inchange annonce."
+   },
+   "entry_hash": "13ba95d189139c63510b3b092b08a76be4fb98e20800d01cacec636bf967b3ab"
   }
  ]
 }
