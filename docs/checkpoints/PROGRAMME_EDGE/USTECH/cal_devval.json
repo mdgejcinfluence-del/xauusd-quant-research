@@ -1,22 +1,22 @@
 {
  "C1": {
   "dev": {
-   "n": 102,
-   "esperance_R": -14.4462,
-   "profit_factor": 0.041,
-   "taux_reussite": 14.7,
-   "pire_trade_R": -485.49,
-   "dd_05": -242.75,
-   "dd_1": -485.49
+   "n": 112,
+   "esperance_R": -0.0399,
+   "profit_factor": 0.961,
+   "taux_reussite": 21.4,
+   "pire_trade_R": -3.21,
+   "dd_05": -9.46,
+   "dd_1": -18.65
   },
   "val": {
-   "n": 53,
-   "esperance_R": -4.9653,
-   "profit_factor": 0.078,
-   "taux_reussite": 11.3,
-   "pire_trade_R": -239.16,
-   "dd_05": -117.78,
-   "dd_1": -214.4
+   "n": 56,
+   "esperance_R": -0.5438,
+   "profit_factor": 0.514,
+   "taux_reussite": 19.6,
+   "pire_trade_R": -4.15,
+   "dd_05": -15.42,
+   "dd_1": -28.65
   }
  },
  "C2": {

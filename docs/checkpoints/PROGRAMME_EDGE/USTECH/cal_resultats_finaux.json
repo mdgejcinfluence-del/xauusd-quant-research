@@ -1,0 +1,302 @@
+{
+ "C1": {
+  "total": {
+   "n": 223,
+   "esperance_R": -0.213,
+   "profit_factor": 0.802,
+   "taux_reussite": 21.5,
+   "pire_trade_R": -4.73,
+   "dd_05": -33.83,
+   "dd_1": -56.92
+  },
+  "dev": {
+   "n": 112,
+   "esperance_R": -0.0399,
+   "profit_factor": 0.961,
+   "taux_reussite": 21.4,
+   "pire_trade_R": -3.21,
+   "dd_05": -9.46,
+   "dd_1": -18.65
+  },
+  "val": {
+   "n": 56,
+   "esperance_R": -0.5438,
+   "profit_factor": 0.514,
+   "taux_reussite": 19.6,
+   "pire_trade_R": -4.15,
+   "dd_05": -15.42,
+   "dd_1": -28.65
+  },
+  "test": {
+   "n": 55,
+   "esperance_R": -0.2288,
+   "profit_factor": 0.799,
+   "taux_reussite": 23.6,
+   "pire_trade_R": -4.73,
+   "dd_05": -16.05,
+   "dd_1": -29.68
+  },
+  "test_3x": {
+   "n": 55,
+   "esperance_R": -0.4671,
+   "profit_factor": 0.653,
+   "taux_reussite": 23.6,
+   "pire_trade_R": -6.6,
+   "dd_05": -19.54,
+   "dd_1": -35.5
+  },
+  "par_annee": {
+   "2022": {
+    "n": 47,
+    "esperance_R": -0.0123,
+    "profit_factor": 0.987,
+    "taux_reussite": 19.1,
+    "pire_trade_R": -2.24,
+    "dd_05": -6.21,
+    "dd_1": -12.2
+   },
+   "2023": {
+    "n": 48,
+    "esperance_R": 0.1644,
+    "profit_factor": 1.163,
+    "taux_reussite": 27.1,
+    "pire_trade_R": -3.21,
+    "dd_05": -7.92,
+    "dd_1": -15.27
+   },
+   "2024": {
+    "n": 48,
+    "esperance_R": -0.7933,
+    "profit_factor": 0.35,
+    "taux_reussite": 16.7,
+    "pire_trade_R": -4.15,
+    "dd_05": -17.19,
+    "dd_1": -31.64
+   },
+   "2025": {
+    "n": 48,
+    "esperance_R": -0.6278,
+    "profit_factor": 0.48,
+    "taux_reussite": 16.7,
+    "pire_trade_R": -4.73,
+    "dd_05": -16.41,
+    "dd_1": -30.32
+   },
+   "2026": {
+    "n": 32,
+    "esperance_R": 0.4185,
+    "profit_factor": 1.448,
+    "taux_reussite": 31.2,
+    "pire_trade_R": -1.73,
+    "dd_05": -3.43,
+    "dd_1": -6.79
+   }
+  },
+  "bonferroni": {
+   "t": -1.75,
+   "p_approx": 0.08030948952198483,
+   "seuil_0.05/112": 0.00044642857142857147,
+   "significatif_positif": false
+  }
+ },
+ "C2": {
+  "total": {
+   "n": 247,
+   "esperance_R": -0.4772,
+   "profit_factor": 0.587,
+   "taux_reussite": 16.2,
+   "pire_trade_R": -2.64,
+   "dd_05": -47.55,
+   "dd_1": -73.43
+  },
+  "dev": {
+   "n": 121,
+   "esperance_R": -0.3896,
+   "profit_factor": 0.651,
+   "taux_reussite": 15.7,
+   "pire_trade_R": -1.9,
+   "dd_05": -24.44,
+   "dd_1": -43.69
+  },
+  "val": {
+   "n": 59,
+   "esperance_R": -0.7173,
+   "profit_factor": 0.404,
+   "taux_reussite": 16.9,
+   "pire_trade_R": -2.64,
+   "dd_05": -22.05,
+   "dd_1": -39.49
+  },
+  "test": {
+   "n": 67,
+   "esperance_R": -0.424,
+   "profit_factor": 0.64,
+   "taux_reussite": 16.4,
+   "pire_trade_R": -1.83,
+   "dd_05": -15.51,
+   "dd_1": -29.67
+  },
+  "test_3x": {
+   "n": 67,
+   "esperance_R": -0.6266,
+   "profit_factor": 0.536,
+   "taux_reussite": 16.4,
+   "pire_trade_R": -2.24,
+   "dd_05": -20.98,
+   "dd_1": -38.53
+  },
+  "par_annee": {
+   "2022": {
+    "n": 53,
+    "esperance_R": -0.23,
+    "profit_factor": 0.77,
+    "taux_reussite": 18.9,
+    "pire_trade_R": -1.55,
+    "dd_05": -11.66,
+    "dd_1": -22.03
+   },
+   "2023": {
+    "n": 51,
+    "esperance_R": -0.5019,
+    "profit_factor": 0.589,
+    "taux_reussite": 11.8,
+    "pire_trade_R": -1.72,
+    "dd_05": -14.1,
+    "dd_1": -26.33
+   },
+   "2024": {
+    "n": 50,
+    "esperance_R": -0.4774,
+    "profit_factor": 0.603,
+    "taux_reussite": 20.0,
+    "pire_trade_R": -2.64,
+    "dd_05": -13.32,
+    "dd_1": -25.31
+   },
+   "2025": {
+    "n": 56,
+    "esperance_R": -0.5824,
+    "profit_factor": 0.528,
+    "taux_reussite": 12.5,
+    "pire_trade_R": -1.83,
+    "dd_05": -21.79,
+    "dd_1": -38.99
+   },
+   "2026": {
+    "n": 37,
+    "esperance_R": -0.6376,
+    "profit_factor": 0.421,
+    "taux_reussite": 18.9,
+    "pire_trade_R": -1.58,
+    "dd_05": -10.61,
+    "dd_1": -20.35
+   }
+  },
+  "bonferroni": {
+   "t": -2.34,
+   "p_approx": 0.019117908606006345,
+   "seuil_0.05/112": 0.00044642857142857147,
+   "significatif_positif": false
+  }
+ },
+ "C3": {
+  "total": {
+   "n": 1087,
+   "esperance_R": -0.1609,
+   "profit_factor": 0.854,
+   "taux_reussite": 19.9,
+   "pire_trade_R": -3.07,
+   "dd_05": -70.86,
+   "dd_1": -92.89
+  },
+  "dev": {
+   "n": 535,
+   "esperance_R": -0.1222,
+   "profit_factor": 0.888,
+   "taux_reussite": 18.5,
+   "pire_trade_R": -2.22,
+   "dd_05": -54.61,
+   "dd_1": -80.74
+  },
+  "val": {
+   "n": 277,
+   "esperance_R": -0.0759,
+   "profit_factor": 0.932,
+   "taux_reussite": 21.3,
+   "pire_trade_R": -3.07,
+   "dd_05": -22.57,
+   "dd_1": -42.02
+  },
+  "test": {
+   "n": 275,
+   "esperance_R": -0.3216,
+   "profit_factor": 0.708,
+   "taux_reussite": 21.1,
+   "pire_trade_R": -1.99,
+   "dd_05": -38.16,
+   "dd_1": -63.2
+  },
+  "test_3x": {
+   "n": 275,
+   "esperance_R": -0.5358,
+   "profit_factor": 0.578,
+   "taux_reussite": 20.7,
+   "pire_trade_R": -2.49,
+   "dd_05": -53.76,
+   "dd_1": -79.46
+  },
+  "par_annee": {
+   "2022": {
+    "n": 228,
+    "esperance_R": 0.0388,
+    "profit_factor": 1.039,
+    "taux_reussite": 19.3,
+    "pire_trade_R": -1.68,
+    "dd_05": -22.13,
+    "dd_1": -40.24
+   },
+   "2023": {
+    "n": 227,
+    "esperance_R": -0.2846,
+    "profit_factor": 0.757,
+    "taux_reussite": 17.2,
+    "pire_trade_R": -2.22,
+    "dd_05": -30.13,
+    "dd_1": -53.12
+   },
+   "2024": {
+    "n": 238,
+    "esperance_R": 0.0304,
+    "profit_factor": 1.027,
+    "taux_reussite": 22.7,
+    "pire_trade_R": -3.07,
+    "dd_05": -19.96,
+    "dd_1": -36.4
+   },
+   "2025": {
+    "n": 238,
+    "esperance_R": -0.2248,
+    "profit_factor": 0.798,
+    "taux_reussite": 21.4,
+    "pire_trade_R": -1.99,
+    "dd_05": -32.7,
+    "dd_1": -56.16
+   },
+   "2026": {
+    "n": 156,
+    "esperance_R": -0.4668,
+    "profit_factor": 0.573,
+    "taux_reussite": 17.9,
+    "pire_trade_R": -1.65,
+    "dd_05": -30.66,
+    "dd_1": -52.8
+   }
+  },
+  "bonferroni": {
+   "t": -1.67,
+   "p_approx": 0.09582688221857784,
+   "seuil_0.05/112": 0.00044642857142857147,
+   "significatif_positif": false
+  }
+ }
+}

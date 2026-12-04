@@ -1,0 +1,20 @@
+{
+ "C1": {
+  "esperance_val_reelle": -0.5438,
+  "p90_hasard": 0.3161,
+  "percentile_reelle": 19.7,
+  "n_val": 56
+ },
+ "C2": {
+  "esperance_val_reelle": -0.7173,
+  "p90_hasard": 0.5862,
+  "percentile_reelle": 8.1,
+  "n_val": 59
+ },
+ "C3": {
+  "esperance_val_reelle": -0.0759,
+  "p90_hasard": 0.0634,
+  "percentile_reelle": 72.7,
+  "n_val": 277
+ }
+}

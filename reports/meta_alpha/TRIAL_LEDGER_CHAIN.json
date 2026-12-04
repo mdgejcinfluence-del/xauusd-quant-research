@@ -8621,6 +8621,17 @@
     "etat": "3e correction pre-test: la source emet des barres plates week-ends/feries comptee comme jours de bourse (2024-03-30 samedi dans C1). Jour de bourse redefini: seance RTH avec volume>0 et amplitude>0; source ATR limitee a ces jours. Regles economiques inchangees. Test toujours non lu."
    },
    "entry_hash": "9378637428ce5d08e060f6de3f1bca2c3d52774c4a28f823ffa0e2bc26903047"
+  },
+  {
+   "seq": 718,
+   "prev_hash": "9378637428ce5d08e060f6de3f1bca2c3d52774c4a28f823ffa0e2bc26903047",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "USTECH-CAL",
+    "etape": "final (test lu une fois) + cloture projet",
+    "resultat": "C1 223 trades: dev -0,040 val -0,544 test -0,229 PF 0,80 hasard 19,7e pct. C2 247: -0,390/-0,717/-0,424 PF 0,64 hasard 8,1e. C3 1087: -0,122/-0,076/-0,322 PF 0,71 hasard 72,7e. Bonferroni 112: aucune significativite positive. Verdict: C1 C2 C3 REJETEES. Conclusion finale du projet en 10 lignes dans USTECH/RAPPORT_FINAL_CAL.md. Arret: aucune variante, aucune reoptimisation."
+   },
+   "entry_hash": "e59f4c98e368b60186f905785b0b8a25a0d89af432b385be098488514ffbf098"
   }
  ]
 }
