@@ -8906,6 +8906,18 @@
     "note": "verifie par sha256sum avant tout calcul"
    },
    "entry_hash": "88b7ee503160d85b41ab4ab1af7050911177ab147b70d756856483bfc990bb12"
+  },
+  {
+   "seq": 744,
+   "prev_hash": "88b7ee503160d85b41ab4ab1af7050911177ab147b70d756856483bfc990bb12",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ORB-125",
+    "test": 125,
+    "verdict": "REJETEE",
+    "resultat": "1045 trades. A 2bp: esperance +0,074R total +77,3R PF 1,15 Sharpe 0,75 DD -10,2% p=0,0349 vs 0,0004 exige -> REJETEE. Brut +0,116R p=0,0022; 5bp +0,010R (fragile aux couts). Annees 2bp: 2022 +14,9R 2023 +23,2 2024 +26,9 2025 +16,8 2026 -4,5. Shorts +59,5R vs longs +17,9R. Defaut consigne: pire jour -1,13% au risque nominal 0,5% car distance entree-stop > largeur range (entree au-dela du range). Aucune variante."
+   },
+   "entry_hash": "84483681574d0a7a7b64e4e4db739792da8681ac7e46a18e3326998838a3dceb"
   }
  ]
 }
