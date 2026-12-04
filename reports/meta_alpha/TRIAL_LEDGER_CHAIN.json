@@ -8780,6 +8780,16 @@
     "resultat": "Strategie de l agent A+B: levier choisi moitie 1 = 2,5x (P 11,5%). Seconde moitie: P=10,4% statique, 9,0% trailing, bootstrap 14,0%, echecs jour 72,9%, duree mediane 12j. Reference B&H meme simulateur: 16,0% (superieure). Critere candidat serieux non rempli. Conclusion de l agent: challenge non validable avec ces donnees/familles (119 tests); aucune variante 120e proposee. Rapport RAPPORT_FINAL_LIBRE.md."
    },
    "entry_hash": "23d7480f3f424e46618b48a93138593c960e3979b5cb236b1aea6e7d1cda1a14"
+  },
+  {
+   "seq": 733,
+   "prev_hash": "23d7480f3f424e46618b48a93138593c960e3979b5cb236b1aea6e7d1cda1a14",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "LIBRE-120",
+    "spec": "Test 120 (question utilisateur: horizon 6 mois): strategie LIBRE-119 A+B strictement inchangee, meme choix de levier {1;1,5;2;2,5;3} sur premiere moitie, challenge horizon 126 jours de bourse (+15%, DD 8% statique/trailing, jour 4% intrajournalier), seconde moitie evaluee une fois. Meme critere de lecture: P>=40% et echecs jour<10% = candidat serieux. Aucune autre modification."
+   },
+   "entry_hash": "08cbd13fec29303628b0c5bda5d2e8588abd654d2349c9122961d5af2a5432b0"
   }
  ]
 }
