@@ -8833,6 +8833,31 @@
     "resultat": "ETUDE_MARCHES.md + etude_marches.json. Faits: indices US prime de risque (55% jours haussiers, VR20 0,72-0,81 reversion douce, autocorr J1 negative); USTECH 2022-2026: gain cumule hors seance +104% vs seance cash -25%; signal RSI2 descriptif fort sur US500 (+0,90% 5j vs +0,33%), nul sur DAX, inverse sur USDJPY; DAX DD -42% regimes courts; USDJPY quasi marche aleatoire, role diversifiant (-0,13). 4 hypotheses a preenregistrer eventuellement, aucune strategie validee par cette etude."
    },
    "entry_hash": "7bd04a69f64e1dd9dd71daefb4b552b975e36a4c691e5645fcdd00fbec276c97"
+  },
+  {
+   "seq": 738,
+   "prev_hash": "7bd04a69f64e1dd9dd71daefb4b552b975e36a4c691e5645fcdd00fbec276c97",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "OVERNIGHT-124",
+    "test": 124,
+    "spec": "SPEC_OVERNIGHT_124.json",
+    "spec_sha256": "PLACEHOLDER",
+    "regle": "USTECH long cloture RTH -> ouverture RTH suivante, 1x, aucun parametre; cout principal 5bp/nuit modelise; critere t-test p<0.05/124; contamination declaree: hypothese inspiree de la decomposition descriptive des memes donnees, survie != validation, forward demo requis"
+   },
+   "entry_hash": "880623ac2cb2dfeeb73b661d1c092b859e4bbcc888c6f4811d63663f0843f0ee"
+  },
+  {
+   "seq": 739,
+   "prev_hash": "880623ac2cb2dfeeb73b661d1c092b859e4bbcc888c6f4811d63663f0843f0ee",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "OVERNIGHT-124",
+    "corrige": "entree 738: le champ spec_sha256 disait PLACEHOLDER par erreur de saisie",
+    "spec_sha256_reel": "ee50fdede7ccc70c8483ace455ac6ce5b7f37294a9cadd90a2b53df22e618ef6",
+    "note": "SHA verifie par sha256sum sur SPEC_OVERNIGHT_124.json avant tout calcul du test 124"
+   },
+   "entry_hash": "37ee2d34a10d1d7488aa12a442ee5a05cafc01338f7c0378d0732f90c4f8b84d"
   }
  ]
 }

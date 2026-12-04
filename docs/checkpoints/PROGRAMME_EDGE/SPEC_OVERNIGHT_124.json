@@ -1,0 +1,28 @@
+{
+  "test_id": "OVERNIGHT-124",
+  "titre": "Exposition nocturne USTECH: achat cloture RTH, vente ouverture RTH suivante",
+  "raison_economique": "L'etude descriptive (ETUDE_MARCHES, registre 737) a mesure sur USTECH 2022-2026 que le rendement cumule hors seance etait de +103,6% contre -25,4% pendant la seance cash 9h30-16h ET. Raison economique ecrite AVANT ce test: les flux d'information et de couverture se concentrent hors seance (resultats d'entreprises publies apres cloture, futures ouverts quasi 24h, demande d'exposition des investisseurs non-US pendant leurs heures), tandis que la seance cash concentre la prise de profit et le rebalancement. Si cette asymétrie est structurelle, etre long uniquement de la cloture a l'ouverture suivante capte la prime nocturne sans payer le risque intrajournalier de seance.",
+  "avertissement_contamination": "L'hypothese a ete INSPIREE par la decomposition descriptive calculee sur ces memes donnees 2022-2026. Ce test n'est donc PAS une validation independante, meme s'il reussit: un verdict SURVIT signifiera uniquement 'coherent avec les couts modelises, a confirmer en forward demo'. Aucun segment vierge n'existe pour cette hypothese.",
+  "regle_unique": {
+    "instrument": "USTECH (USATECHIDXUSD, barres 1 min Dukascopy, 2022-01 -> 2026-08)",
+    "entree": "chaque jour de bourse, prix de cloture de la derniere barre 1min dans la seance RTH (9h30 <= heure ET < 16h00) du jour J",
+    "sortie": "prix de cloture de la premiere barre 1min de la seance RTH du jour de bourse suivant J+1 (proxy de l'ouverture 9h30 ET)",
+    "direction": "LONG uniquement, exposition 1x, aucun levier, aucun parametre",
+    "position": "une nuit a la fois, flat pendant la seance"
+  },
+  "couts_modelises_declares": {
+    "note": "Spread/commission HFM reels jamais recus: couts MODELISES, deduits par nuit (aller-retour complet)",
+    "scenarios_bp_par_nuit": [0, 1, 2, 5, 10],
+    "scenario_principal_figé": 5
+  },
+  "comparateurs_non_strategies": ["buy_and_hold_close_to_close_meme_periode", "jambe_seance_seule_ouverture_vers_cloture"],
+  "criteres_figes_avant_calcul": {
+    "n_nuits_min": 800,
+    "au_scenario_principal_5bp": ["rendement_moyen_par_nuit > 0", "rendement_total_net > 0", "profit_factor > 1", "Sharpe_annualise > 0", "drawdown_max > -30%"],
+    "annees_positives_min_sur_5": 3,
+    "significativite": "t-test unilateral moyenne des rendements nets (5bp) > 0, p < 0,05/124 = 0,000403 (Bonferroni, compteur de multiplicite du projet)",
+    "verdicts": {"tous_criteres": "SURVIT (non valide: confirmation forward demo requise)", "sinon": "REJETEE"}
+  },
+  "interdits": ["aucun parametre a regler", "aucune variante (pas d'heure d'entree/sortie alternative, pas de filtre jour de semaine, pas de stop)", "une seule execution du calcul final", "aucun trading reel, demo uniquement"],
+  "compteur_multiplicite": 124
+}
