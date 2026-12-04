@@ -8929,6 +8929,18 @@
     "resultat": "ETUDE_DELEUZE.md. Deleuze (229k, vendeur formation + partenaire ProTradingLabs): 1M EUR payouts eleves auto-declares non verifies, aucun track record tiers public. Strategies extraites: S1 Fibonacci 38,2 or M45 long seul RR3 (seule mecanisable telle que devoilee; confusion possible avec beta or haussier); S2 croisement MA (800 trades DD14% selon blog partenaire), S3 divergence RSI (343 trades DD6%), S4 VWAP: parametres non publics donc non testables sans invention; S5 double structure discretionnaire 9 confirmations H4/M30 break-retest, BE +1R. Defaut central: top5/100 backtests sans segment vierge = biais de selection. Piste: tester S1 vs buy&hold or = eventuel test 126."
    },
    "entry_hash": "d50a502de520fdde245942f9f849a083a51bbef048558c6dc163e4ec87c80511"
+  },
+  {
+   "seq": 746,
+   "prev_hash": "d50a502de520fdde245942f9f849a083a51bbef048558c6dc163e4ec87c80511",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "FIBO-126",
+    "test": 126,
+    "spec": "SPEC_FIBO_126.json",
+    "regle": "Deleuze S1 mecanisee figee: or M45, jambe pivot fractal5, entree touche 38,2 + cloture au-dessus, long seul, stop bas de jambe, objectif 3R, spread reel bid/ask, comparateur buy&hold memes segments, p<0,05/126. Interpretation scanner declaree dans la spec."
+   },
+   "entry_hash": "b272bd2cafd2bb8b75059199e1b7019eed281750a477645d96b4b274aa65d6d2"
   }
  ]
 }

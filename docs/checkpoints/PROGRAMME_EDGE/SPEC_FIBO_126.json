@@ -1,0 +1,25 @@
+{
+  "test_id": "FIBO-126",
+  "titre": "Strategie Fibonacci 38,2 de Benjamin Deleuze, traduction mecanique figée, or M45 long seul RR3",
+  "source": "Video YouTube wf1q_e01ZQ8 (4 oct. 2026) + ETUDE_DELEUZE (registre 745). Regles devoilees: or, M45, achats seuls en tendance haussiere, entree quand une bougie touche le retracement 38,2 du dernier mouvement et cloture au-dessus, objectif 3R a chaque trade.",
+  "declaration_interpretation": "Les parametres exacts de son scanner automatique (detection des swings) et son stop exact ne sont PAS publics. Nous figeons AVANT calcul une traduction mecanique standard, declaree ici: swing = pivot fractal 5 barres M45; stop = plus bas de la jambe (origine du Fibonacci). Ce test juge donc notre traduction fidele des regles devoilees, pas son outil proprietaire. Aucun parametre ne sera ajuste apres calcul.",
+  "regle_figée": {
+    "donnees": "XAUUSD M1 bid/ask Dukascopy (34 mois discontinus 2021-2026, segments contigus traites separement, position forcee a plat en fin de segment), agregees en barres M45 (mid pour signaux, bid/ask pour executions)",
+    "jambe": "pivot bas fractal(5) suivi d'un pivot haut fractal(5) superieur: jambe haussiere; niveau 38,2 = haut - 0,382*(haut-bas)",
+    "entree": "premiere barre M45 apres confirmation du pivot haut qui touche le niveau 38,2 (low <= niveau) et cloture au-dessus; achat a l'ask de cloture de cette barre; une seule position a la fois, un seul trade par jambe",
+    "stop": "plus bas de la jambe (bid touche en intrabougie)",
+    "objectif": "entree + 3*(entree - stop) (ask/bid coherents: objectif touche sur bid); si stop et objectif touches dans la meme bougie M45: stop compte d'abord (conservateur)",
+    "couts": "spread reel inclus par construction (achat ask, vente bid); slippage supplementaire scenarios 0/2/5 bp, principal 0 (spread seul)"
+  },
+  "comparateur_obligatoire": "buy_and_hold or sur les memes segments contigus (mid), rendement total et par annee: la question centrale est de separer l'effet strategie de l'effet marche haussier de l'or",
+  "criteres_figes_avant_calcul": {
+    "n_trades_min": 100,
+    "au_scenario_principal_spread_seul": ["esperance_R > 0", "profit_factor > 1", "rendement total compte (risque 0,5%/trade) > 0", "Sharpe journalier > 0"],
+    "superiorite_beta": "rendement total du compte (risque 0,5%/trade) > rendement buy_and_hold sur les memes segments",
+    "annees": "R cumule positif sur au moins la moitie des annees ayant >= 20 trades",
+    "significativite": "t-test unilateral esperance R > 0, p < 0,05/126 = 0,000397",
+    "verdicts": {"tous": "SURVIT (non valide: forward demo requis)", "sinon": "REJETEE"}
+  },
+  "interdits": ["aucune variante (autre niveau Fibo, autre timeframe, short, autre fractal) apres calcul", "une seule execution finale", "demo uniquement"],
+  "compteur_multiplicite": 126
+}
