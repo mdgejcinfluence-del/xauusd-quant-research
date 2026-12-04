@@ -1,0 +1,53 @@
+{
+ "USATECHIDXUSD": {
+  "2012": 1440,
+  "2013": 1440,
+  "2014": 1440,
+  "2015": 1440,
+  "2016": 1440,
+  "2017": 1440,
+  "2018": 1440,
+  "2019": 1440,
+  "2020": 1440,
+  "2021": "ERR HTTPError",
+  "2022": "ERR HTTPError",
+  "2023": "ERR HTTPError",
+  "2024": 1440,
+  "2025": 1440,
+  "2026": "ERR HTTPError"
+ },
+ "USA500IDXUSD": {
+  "2012": "ERR HTTPError",
+  "2013": "ERR HTTPError",
+  "2014": "ERR HTTPError",
+  "2015": "ERR HTTPError",
+  "2016": 1440,
+  "2017": 1440,
+  "2018": 1440,
+  "2019": 1440,
+  "2020": 1440,
+  "2021": 1440,
+  "2022": 1440,
+  "2023": 1440,
+  "2024": 1440,
+  "2025": "ERR HTTPError",
+  "2026": 1440
+ },
+ "DEUIDXEUR": {
+  "2012": "ERR HTTPError",
+  "2013": "ERR HTTPError",
+  "2014": "ERR HTTPError",
+  "2015": "ERR HTTPError",
+  "2016": "ERR HTTPError",
+  "2017": "ERR HTTPError",
+  "2018": "ERR HTTPError",
+  "2019": 1440,
+  "2020": 1440,
+  "2021": "ERR HTTPError",
+  "2022": "ERR HTTPError",
+  "2023": "ERR TimeoutError",
+  "2024": "ERR HTTPError",
+  "2025": "ERR HTTPError",
+  "2026": "ERR HTTPError"
+ }
+}
