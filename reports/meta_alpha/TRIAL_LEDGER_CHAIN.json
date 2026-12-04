@@ -9000,6 +9000,17 @@
     "resultat": "VERIF_127.md. (1) ORB-125 preenregistree seq 742 avant calcul; famille breakout choisie APRES etude gagnants (declare), parametres standards non ajustes. Diff R1: filtre EMA50, cible 1,5R, 5min, news. (2) Hasard conditionne 1000 series (bug stop corrige): P(passe)=21,0% mediane 128j vs ORB 88,8%/158j; decomposition: ~21 structure, ~23 trajectoire 2022-26 (esperance 0 meme trajectoire=43,7%), ~45 esperance. (3) Sensibilite: tient <=4bp (77,3%), 5bp=54,9%, 6bp effondre (10,9%). (4) Puissance: sd 1,317R, il faut ~1960 trades (alpha 5%) ou ~5590 (Bonferroni) pour prouver +0,074R; 8 semaines=40 trades ne teste que execution/couts. (5) Protocole forward + journal + EA MQL5 fournis, arret si cout reel >3bp. (6) Formule EV posee, en attente prix/taille/partage utilisateur."
    },
    "entry_hash": "d53c5f3c3ca8319f2cd0976f91c7912d30820303559a9896550ec205a93821d9"
+  },
+  {
+   "seq": 752,
+   "prev_hash": "d53c5f3c3ca8319f2cd0976f91c7912d30820303559a9896550ec205a93821d9",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VERIF-127-DUREES",
+    "etape": "probabilites par horizon, ORB-125 inchangee",
+    "resultat": "verif127_durees.json. Hyper Growth (cible 10, DD -6, pause -3). P(passe <=3/6/9/12 mois, % de toutes fenetres) et P(echec DD): (a) ORB 3bp: 7,6/15,7/32,3/55,6 et DD 12,7%; ORB 4bp: 3,9/9,2/14,8/26,3 DD 19,2%. (b) Hasard 3bp: 3,2/7,0/8,8/10,0 DD 72,5%; 4bp: 2,6/5,4/6,5/7,2 DD 78,3%. (c) Avantage/2 3bp: 4,0/9,0/13,8/23,4 DD 22,2%; 4bp: 2,6/6,1/10,1/15,5 DD 30,4%. Lecture: meme ORB passe surtout apres 9-12 mois; le hasard meurt par DD (72-78%)."
+   },
+   "entry_hash": "358af265cb351cc1b38d4b4f2c0c81d63676e0385900cf13b4680d930b9e2b91"
   }
  ]
 }

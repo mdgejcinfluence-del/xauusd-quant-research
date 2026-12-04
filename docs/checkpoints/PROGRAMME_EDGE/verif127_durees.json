@@ -1,0 +1,66 @@
+{
+ "test": "VERIF-127-DUREES",
+ "reglement": "Hyper Growth: cible +10%, DD statique -6%, pause -3%, temps illimite; mois=21 jours de trading; fenetres historiques: depart chaque jour; hasard: 1000 series x departs espaces 63j",
+ "cas": {
+  "a_orb_historique_3bp": {
+   "fenetres": 1045,
+   "p_passe_le_3_mois_pct_toutes": 7.6,
+   "p_passe_le_6_mois_pct_toutes": 15.7,
+   "p_passe_le_9_mois_pct_toutes": 32.3,
+   "p_passe_le_12_mois_pct_toutes": 55.6,
+   "p_echec_dd_pct_toutes": 12.7,
+   "p_inacheve_pct": 14.1,
+   "p_passe_sur_terminees_pct": 85.2
+  },
+  "c_avantage_div2_3bp": {
+   "fenetres": 1045,
+   "p_passe_le_3_mois_pct_toutes": 4.0,
+   "p_passe_le_6_mois_pct_toutes": 9.0,
+   "p_passe_le_9_mois_pct_toutes": 13.8,
+   "p_passe_le_12_mois_pct_toutes": 23.4,
+   "p_echec_dd_pct_toutes": 22.2,
+   "p_inacheve_pct": 16.7,
+   "p_passe_sur_terminees_pct": 73.3
+  },
+  "a_orb_historique_4bp": {
+   "fenetres": 1045,
+   "p_passe_le_3_mois_pct_toutes": 3.9,
+   "p_passe_le_6_mois_pct_toutes": 9.2,
+   "p_passe_le_9_mois_pct_toutes": 14.8,
+   "p_passe_le_12_mois_pct_toutes": 26.3,
+   "p_echec_dd_pct_toutes": 19.2,
+   "p_inacheve_pct": 15.1,
+   "p_passe_sur_terminees_pct": 77.3
+  },
+  "c_avantage_div2_4bp": {
+   "fenetres": 1045,
+   "p_passe_le_3_mois_pct_toutes": 2.6,
+   "p_passe_le_6_mois_pct_toutes": 6.1,
+   "p_passe_le_9_mois_pct_toutes": 10.1,
+   "p_passe_le_12_mois_pct_toutes": 15.5,
+   "p_echec_dd_pct_toutes": 30.4,
+   "p_inacheve_pct": 20.2,
+   "p_passe_sur_terminees_pct": 61.9
+  },
+  "b_hasard_3bp": {
+   "fenetres": 17000,
+   "p_passe_le_3_mois_pct_toutes": 3.2,
+   "p_passe_le_6_mois_pct_toutes": 7.0,
+   "p_passe_le_9_mois_pct_toutes": 8.8,
+   "p_passe_le_12_mois_pct_toutes": 10.0,
+   "p_echec_dd_pct_toutes": 72.5,
+   "p_inacheve_pct": 16.1,
+   "p_passe_sur_terminees_pct": 13.5
+  },
+  "b_hasard_4bp": {
+   "fenetres": 17000,
+   "p_passe_le_3_mois_pct_toutes": 2.6,
+   "p_passe_le_6_mois_pct_toutes": 5.4,
+   "p_passe_le_9_mois_pct_toutes": 6.5,
+   "p_passe_le_12_mois_pct_toutes": 7.2,
+   "p_echec_dd_pct_toutes": 78.3,
+   "p_inacheve_pct": 13.7,
+   "p_passe_sur_terminees_pct": 9.2
+  }
+ }
+}
