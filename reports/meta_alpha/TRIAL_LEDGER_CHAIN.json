@@ -9011,6 +9011,17 @@
     "resultat": "verif127_durees.json. Hyper Growth (cible 10, DD -6, pause -3). P(passe <=3/6/9/12 mois, % de toutes fenetres) et P(echec DD): (a) ORB 3bp: 7,6/15,7/32,3/55,6 et DD 12,7%; ORB 4bp: 3,9/9,2/14,8/26,3 DD 19,2%. (b) Hasard 3bp: 3,2/7,0/8,8/10,0 DD 72,5%; 4bp: 2,6/5,4/6,5/7,2 DD 78,3%. (c) Avantage/2 3bp: 4,0/9,0/13,8/23,4 DD 22,2%; 4bp: 2,6/6,1/10,1/15,5 DD 30,4%. Lecture: meme ORB passe surtout apres 9-12 mois; le hasard meurt par DD (72-78%)."
    },
    "entry_hash": "358af265cb351cc1b38d4b4f2c0c81d63676e0385900cf13b4680d930b9e2b91"
+  },
+  {
+   "seq": 753,
+   "prev_hash": "358af265cb351cc1b38d4b4f2c0c81d63676e0385900cf13b4680d930b9e2b91",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "PHASE1-BILAN",
+    "etape": "bilan complet, aucun nouveau test (compteur reste 127)",
+    "resultat": "PHASE1_BILAN.md: tableau des 127 tests par famille avec decomposition entree/structure/couts/regime/trajectoire; faits etablis (perte journaliere tue 61-82%, intraday 1min mort a >=3bp, B&H imbattu sauf MA200 en rendement/DD, effets bruts reels sous le seuil); seuils (ORB survit <=5bp, Sharpe requis 2,17 vs 0,61, hasard Hyper Growth 21%/13,5%/9,2% a 2/3/4bp); biais et inventaire: USTECH 1min et D1 indices surexploites, jamais lus = segment test EDGE scelle, packs exogenes, tout le futur. Conclusion 10 lignes: hypotheses sur vierge/forward seulement, ou rien."
+   },
+   "entry_hash": "9b851c8aac33443dcd07ab9df6983c77feb00a81272931d321c568782ca03095"
   }
  ]
 }
