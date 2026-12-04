@@ -1,0 +1,28 @@
+{
+  "test_id": "ORB-125",
+  "titre": "Opening Range Breakout 30min USTECH, concu perte-journaliere-d-abord",
+  "raison_economique": "L'etude ETUDE_STRATEGIES_GAGNANTES (registre 741) montre: (1) 71-79% des echecs prop firm viennent de la perte journaliere, pas de la strategie; (2) les familles breakout/continuation sont celles qui tiennent le mieux hors-echantillon dans la litterature et les tests a spread reel, les rebonds s'effondrant; (3) les traders payes durablement risquent 0,25-1%/trade, 1-3 trades/jour, sur 1 marche/1 session. L'opening range breakout est un classique publie (range des 30 premieres minutes de seance cash, cassure = flux institutionnel du jour). Ce test mecanise cette famille avec le risque journalier comme contrainte de conception premiere: un seul trade par jour, stop = cote oppose du range, donc perte journaliere maximale bornee par construction.",
+  "avertissement": "Parametres = standards publies (30 min, stop oppose, sortie a la cloture), aucun reglage sur nos donnees. Les donnees USTECH 2022-2026 ont deja servi a des etudes descriptives (jamais a cette regle): resultat non assimilable a une validation independante. Couts = scenarios modelises (spread HFM reel jamais recu).",
+  "regle_unique": {
+    "instrument": "USTECH barres 1min, 2022-01 -> 2026-08, seance RTH 9h30-16h00 ET",
+    "range": "plus haut / plus bas des barres 9h30-9h59 ET",
+    "garde_fou": "si largeur du range > 1,5% du prix d'ouverture, jour saute (borne de risque figée avant calcul)",
+    "entree": "premiere barre apres 10h00 dont la cloture depasse le haut (LONG) ou passe sous le bas (SHORT) du range; une seule entree par jour",
+    "stop": "cote oppose du range (largeur du range = 1R); touche intrajournaliere sur les barres 1min (low/high), execution au niveau du stop",
+    "sortie": "stop touche, sinon cloture de la derniere barre RTH (15h59)",
+    "risque_compte_figé": "0,5% du compte par trade (perte journaliere max theorique 0,5% + slippage, tres inferieure a la limite firme 4%)",
+    "aucun": "pas de take-profit, pas de second trade, pas de filtre de tendance, pas de jour de semaine, pas de tenue overnight"
+  },
+  "couts_modelises_bp_aller_retour": [0, 2, 5, 10],
+  "scenario_principal_figé_bp": 2,
+  "criteres_figes_avant_calcul": {
+    "n_trades_min": 300,
+    "au_scenario_principal_2bp": ["esperance_en_R > 0", "profit_factor > 1", "rendement_total > 0", "Sharpe > 0 (rendements journaliers comptes, jours sans trade = 0)"],
+    "annees_positives_min": "3 sur 5 (a 2bp, en R cumule)",
+    "significativite": "t-test unilateral esperance R nette (2bp) > 0, p < 0,05/125 = 0,0004 (Bonferroni, compteur projet)",
+    "verdicts": {"tous": "SURVIT (non valide: forward demo requis)", "sinon": "REJETEE"}
+  },
+  "resultats_exiges": ["global par scenario de cout", "par annee", "par direction (long/short)", "distribution des R, pire jour en % compte au risque 0,5%"],
+  "interdits": ["aucune variante (duree de range, stop, heure) apres calcul", "une seule execution finale", "demo uniquement"],
+  "compteur_multiplicite": 125
+}

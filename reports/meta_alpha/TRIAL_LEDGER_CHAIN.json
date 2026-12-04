@@ -8881,6 +8881,31 @@
     "resultat": "ETUDE_STRATEGIES_GAGNANTES.md. Faits A: passage 5-20%/tentative, 7% payout (FPFX 300k comptes), 1-2% clients payes (TFT); echec dominant = perte journaliere 71-79% (converge avec nos simulateurs); payes CFD win rate median 50%; academique: <1% day traders predictiblement profitables, concentration sur peu instruments; trend following diversifie seule famille 1 siecle de preuves (Sharpe 0,4); 56% finfluenceurs anti-competents. B: gagnants = risque 0,25-1%, limite perso moitie firme, 1-3 setups, 1-2 marches, sessions Londres/NY, ralentissent apres funding; plaintes = refus payout gros montants et regles retroactives -> strategie ennuyeuse conforme. Pistes ordonnees, aucune validee."
    },
    "entry_hash": "d81afeff9eadcb037cc6dcf13d2da400498d2a55993a937df7d00937b32dd26e"
+  },
+  {
+   "seq": 742,
+   "prev_hash": "d81afeff9eadcb037cc6dcf13d2da400498d2a55993a937df7d00937b32dd26e",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "ORB-125",
+    "test": 125,
+    "spec": "SPEC_ORB_125.json",
+    "spec_sha256": "a completer entree suivante si besoin",
+    "regle": "USTECH ORB 30min RTH: range 9h30-9h59, saut si range>1,5%, 1ere cloture apres 10h au-dela du range, stop cote oppose (1R), sortie stop ou 15h59, 1 trade/jour, risque 0,5%; principal 2bp; criteres figes p<0,05/125"
+   },
+   "entry_hash": "ef679054afb4bfbc205819dbafcd24e86127f88b5a121929fc821bfa93433733"
+  },
+  {
+   "seq": 743,
+   "prev_hash": "ef679054afb4bfbc205819dbafcd24e86127f88b5a121929fc821bfa93433733",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "ORB-125",
+    "corrige": "entree 742 champ spec_sha256 incomplet",
+    "spec_sha256_reel": "1be2640926b657522022072b052447f2bc3c1273cb250ab67aecafc274025182",
+    "note": "verifie par sha256sum avant tout calcul"
+   },
+   "entry_hash": "88b7ee503160d85b41ab4ab1af7050911177ab147b70d756856483bfc990bb12"
   }
  ]
 }
