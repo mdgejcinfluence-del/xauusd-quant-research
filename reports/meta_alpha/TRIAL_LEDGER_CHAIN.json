@@ -8941,6 +8941,18 @@
     "regle": "Deleuze S1 mecanisee figee: or M45, jambe pivot fractal5, entree touche 38,2 + cloture au-dessus, long seul, stop bas de jambe, objectif 3R, spread reel bid/ask, comparateur buy&hold memes segments, p<0,05/126. Interpretation scanner declaree dans la spec."
    },
    "entry_hash": "b272bd2cafd2bb8b75059199e1b7019eed281750a477645d96b4b274aa65d6d2"
+  },
+  {
+   "seq": 747,
+   "prev_hash": "b272bd2cafd2bb8b75059199e1b7019eed281750a477645d96b4b274aa65d6d2",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "FIBO-126",
+    "test": 126,
+    "verdict": "REJETEE",
+    "resultat": "194 trades or M45 spread reel inclus: esperance +0,139R total +27R PF 1,21 win 32% compte risque0,5% +13,7% DD -11,5% p=0,130 vs 0,000397. Buy&hold memes segments +88,3% (strategie = ~1/6 du beta or). Annees R: 2021 0, 2022 +10,3, 2023 +4,1, 2024 +3,8, 2025 +10,3, 2026 -1,4. Criteres significativite et superiorite B&H echouent -> REJETEE. Reserve: traduction mecanique fractal5, pas son scanner proprietaire. Aucune variante."
+   },
+   "entry_hash": "6aaba0264225f56f563ac29ec4c447f2345b596dbe0ff7474daf6302ea72a9c9"
   }
  ]
 }

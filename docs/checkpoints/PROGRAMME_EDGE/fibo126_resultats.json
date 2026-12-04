@@ -1,0 +1,143 @@
+{
+ "test": "FIBO-126",
+ "trades": 194,
+ "motifs": {
+  "stop": 127,
+  "objectif": 46,
+  "fin_segment": 21
+ },
+ "scenarios_slippage": {
+  "0bp": {
+   "n": 194,
+   "esperance_R": 0.1394,
+   "total_R": 27.0,
+   "pf": 1.211,
+   "win_pct": 32.0,
+   "total_pct_compte_risque0.5": 13.67,
+   "dd_pct_compte_risque0.5": -11.49,
+   "t": 1.131,
+   "p": 0.12964412600608693,
+   "sharpe_annuel_approx": 0.462
+  },
+  "2bp": {
+   "n": 194,
+   "esperance_R": 0.0954,
+   "total_R": 18.5,
+   "pf": 1.138,
+   "win_pct": 32.0,
+   "total_pct_compte_risque0.5": 8.92,
+   "dd_pct_compte_risque0.5": -12.29,
+   "t": 0.773,
+   "p": 0.2201248418750836,
+   "sharpe_annuel_approx": 0.316
+  },
+  "5bp": {
+   "n": 194,
+   "esperance_R": 0.0294,
+   "total_R": 5.7,
+   "pf": 1.04,
+   "win_pct": 31.4,
+   "total_pct_compte_risque0.5": 2.16,
+   "dd_pct_compte_risque0.5": -13.48,
+   "t": 0.238,
+   "p": 0.40618428644686244,
+   "sharpe_annuel_approx": 0.097
+  }
+ },
+ "par_annee_0bp": {
+  "2021": {
+   "n": 25,
+   "esperance_R": -0.0002,
+   "total_R": -0.0,
+   "pf": 1.0,
+   "win_pct": 24.0,
+   "total_pct_compte_risque0.5": -0.09,
+   "dd_pct_compte_risque0.5": -4.41,
+   "t": -0.001,
+   "p": 0.5002308735724765,
+   "sharpe_annuel_approx": -0.001
+  },
+  "2022": {
+   "n": 19,
+   "esperance_R": 0.5418,
+   "total_R": 10.3,
+   "pf": 2.029,
+   "win_pct": 47.4,
+   "total_pct_compte_risque0.5": 5.2,
+   "dd_pct_compte_risque0.5": -1.99,
+   "t": 1.288,
+   "p": 0.10710750347177184,
+   "sharpe_annuel_approx": 1.288
+  },
+  "2023": {
+   "n": 69,
+   "esperance_R": 0.0587,
+   "total_R": 4.1,
+   "pf": 1.087,
+   "win_pct": 30.4,
+   "total_pct_compte_risque0.5": 1.81,
+   "dd_pct_compte_risque0.5": -11.49,
+   "t": 0.293,
+   "p": 0.3852548374103717,
+   "sharpe_annuel_approx": 0.293
+  },
+  "2024": {
+   "n": 22,
+   "esperance_R": 0.1733,
+   "total_R": 3.8,
+   "pf": 1.267,
+   "win_pct": 31.8,
+   "total_pct_compte_risque0.5": 1.84,
+   "dd_pct_compte_risque0.5": -1.99,
+   "t": 0.456,
+   "p": 0.3265691556796249,
+   "sharpe_annuel_approx": 0.456
+  },
+  "2025": {
+   "n": 36,
+   "esperance_R": 0.2864,
+   "total_R": 10.3,
+   "pf": 1.452,
+   "win_pct": 36.1,
+   "total_pct_compte_risque0.5": 5.14,
+   "dd_pct_compte_risque0.5": -2.48,
+   "t": 0.948,
+   "p": 0.17473140485347263,
+   "sharpe_annuel_approx": 0.948
+  },
+  "2026": {
+   "n": 23,
+   "esperance_R": -0.0618,
+   "total_R": -1.4,
+   "pf": 0.916,
+   "win_pct": 26.1,
+   "total_pct_compte_risque0.5": -0.78,
+   "dd_pct_compte_risque0.5": -5.26,
+   "t": -0.18,
+   "p": 0.5704140187952382,
+   "sharpe_annuel_approx": -0.18
+  }
+ },
+ "buy_and_hold_memes_segments": {
+  "total_pct": 88.27,
+  "par_annee_pct": {
+   "2021": 6.65,
+   "2022": 5.75,
+   "2023": 12.52,
+   "2024": 12.45,
+   "2025": 25.36,
+   "2026": 5.24
+  }
+ },
+ "criteres": {
+  "n>=100": true,
+  "esperance_R>0": true,
+  "pf>1": true,
+  "compte>0": true,
+  "sharpe>0": true,
+  "compte>buy_and_hold": false,
+  "annees_positives>=moitie": true,
+  "p<0.000397": false
+ },
+ "verdict": "REJETEE"
+}
