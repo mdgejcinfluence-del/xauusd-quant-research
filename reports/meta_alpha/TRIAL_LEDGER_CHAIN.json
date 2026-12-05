@@ -9146,6 +9146,17 @@
     "resultat": "Capture MetaEditor utilisateur: 2 erreurs ligne 268 (MqlInfoInteger -> MQLInfoInteger, casse) et 1 warning ligne 71 (conversion long->datetime dans VersNY). Corriges dans ORB125_EA.mq5. Aucun changement de logique, de regle ni de parametre. Recompilation par l utilisateur requise."
    },
    "entry_hash": "2f2ce47a2b16b9c54624ad5ef77f089d3d596a3fb6d5538ddbb295ad84d315bf"
+  },
+  {
+   "seq": 765,
+   "prev_hash": "2f2ce47a2b16b9c54624ad5ef77f089d3d596a3fb6d5538ddbb295ad84d315bf",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ORB125-REFERENCE-ROBOT-3MOIS",
+    "nature": "execution de la logique EA en Python sur donnees projet, regle figee, aucun parametre modifie",
+    "resultat": "3 derniers mois complets (2026-06 a 2026-08, USTECH M1 Dukascopy): 83 jours, 58 trades, 24 sans signal, 1 saute range>1.5pct, total -11.25R brut, R moyen -0.194, solde simule 4712.41 sur 5000 (hypothese lots 1USD/point declaree, spread broker non inclus). Fichier reference_robot_2026-06_08.csv + REFERENCE_ROBOT_2026-06_08.md dans EA_FINAL. Sert de reference de comparaison Strategy Tester; pas un forward, pas une validation."
+   },
+   "entry_hash": "cd7890d22399d97e8b2cb97a1a2ec0c9816094e7b06956ed83091f75d75f4ecf"
   }
  ]
 }
