@@ -68,7 +68,8 @@ datetime VersNY(datetime serveur){
       int dec = ete ? InpDecalageManuelEteMin : InpDecalageManuelHiverMin;
       return serveur - dec*60;
    }
-   datetime gmt = serveur - (long)(serveur - TimeGMT());
+   long decalageServeurGMT = (long)serveur - (long)TimeGMT();
+   datetime gmt = (datetime)((long)serveur - decalageServeurGMT);
    datetime ny = gmt + (EstEteUS(gmt) ? -4*3600 : -5*3600);
    return ny + InpCorrectionMinutes*60;
 }
@@ -265,7 +266,7 @@ void OnTradeTransaction(const MqlTradeTransaction& trans, const MqlTradeRequest&
 //---------------- boucle principale ----------------------------------
 void OnTick(){
    // --- reconnexion ---
-   if(!TerminalInfoInteger(TERMINAL_CONNECTED) || !MqlInfoInteger(MQL_TRADE_ALLOWED)){
+   if(!TerminalInfoInteger(TERMINAL_CONNECTED) || !MQLInfoInteger(MQL_TRADE_ALLOWED)){
       if(!g_deconnecteSignale){ JournalEvenement("DECONNEXION_OU_TRADING_NON_AUTORISE","aucun ordre envoye"); g_deconnecteSignale=true; }
       return;
    }

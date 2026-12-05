@@ -9135,6 +9135,17 @@
     "resultat": "Livrables EA_FINAL/: ORB125_EA.mq5 (lot via OrderCalcProfit controle tick value, arrondi dessous, saut journalise si < lot min, plafond dur risque 1pct refus INIT, specs symbole imprimees/controlees a l INIT, decalage serveur->NY auto GMT+DST US ou manuel + auto-controle volume tolerance 15min declaree: incoherence = pas de trade + alerte, reprise lendemain, arret total apres 3 jours consecutifs, garde-fous perte jour 2pct et DD initial 4pct persistants, etat persistant variables globales, reconnexion resynchronisee, journal CSV avec ecart distance reelle vs largeur range par trade), README (tableau lots CORRIGE range max 375 pts: 500USD saute au range max, seuil aucun saut ~750-800USD sous hypotheses, reference forward demo 5000USD capital courant = convention backtest), journal_modele.csv. Feries US: VERIFIE backtest sans calendrier (CFD cote les feries, 16 trades feries, aucune seance ecourtee dans 1486 jours) donc EA aligne sans calendrier. Compilation MT5 et Strategy Tester a faire par l utilisateur (procedure dans README), comparaison Python prevue a reception."
    },
    "entry_hash": "f9e224ed836c9a80a8bfa7fc5c33cf40ed88122749f514e2390c9b99abf7613a"
+  },
+  {
+   "seq": 764,
+   "prev_hash": "f9e224ed836c9a80a8bfa7fc5c33cf40ed88122749f514e2390c9b99abf7613a",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ORB125-EA-CORRECTION-COMPILATION",
+    "nature": "correction de code uniquement, regle figee inchangee",
+    "resultat": "Capture MetaEditor utilisateur: 2 erreurs ligne 268 (MqlInfoInteger -> MQLInfoInteger, casse) et 1 warning ligne 71 (conversion long->datetime dans VersNY). Corriges dans ORB125_EA.mq5. Aucun changement de logique, de regle ni de parametre. Recompilation par l utilisateur requise."
+   },
+   "entry_hash": "2f2ce47a2b16b9c54624ad5ef77f089d3d596a3fb6d5538ddbb295ad84d315bf"
   }
  ]
 }
