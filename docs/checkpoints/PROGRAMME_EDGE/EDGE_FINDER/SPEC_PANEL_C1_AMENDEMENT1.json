@@ -1,0 +1,6 @@
+{
+  "amendement_a": "SPEC_PANEL_C1.json (sha 7a62cd38...), inscrit AVANT tout calcul et avant tout telechargement",
+  "1_ponderation_panel": "Le rendement quotidien du panel n'est plus la moyenne equiponderee des rendements des marches: chaque marche est pondere par l'inverse de sa volatilite realisee 60 jours (calculee sur les rendements passes seulement, fenetre close a J-1, aucun futur). Poids normalises a somme 1 chaque jour. Meme regle TSMOM252 figée, meme test numero 128, meme alpha 0,000390625, meme t-test unilateral sur la serie du panel ainsi construite.",
+  "2_swap": "Des reception de l'export MT5 utilisateur: swap long et swap short reels par marche integres au rendement quotidien selon le signe de la position. Sans export: deux scenarios rapportes (sans swap; swap prudent declare par classe: FX maj. 1,0 bp/jour de detention en valeur absolue contre la position, indices 1,5 bp/jour, XAGUSD 2,0 bp/jour - valeurs prudentes declarees, pas mesurees) et le rapport conclura 'conditionnel au swap' sans conclusion ferme.",
+  "inchangé": "question principale, seuil, etapes A/B/C, panel candidats, porte qualite (min 8 marches), secondaire RSI2 etiquetee, detail FDR exploratoire, interdits"
+}
