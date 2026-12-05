@@ -1,0 +1,164 @@
+{
+ "instrument": "AUDUSD",
+ "code_dukascopy": "AUDUSD",
+ "annee": 2022,
+ "mois": {
+  "2022-01": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2022-02": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2022-03": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2022-04": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2022-05": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2022-06": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2022-07": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2022-08": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2022-09": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "non_confirme",
+     "erreur": "HTTPError"
+    }
+   ]
+  },
+  "2022-10": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2022-11": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2022-12": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  }
+ },
+ "mois_presents": 12
+}
