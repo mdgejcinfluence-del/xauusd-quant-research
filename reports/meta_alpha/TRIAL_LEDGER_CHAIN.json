@@ -9179,6 +9179,17 @@
     "resultat": "Separation: (a) juin-aout 2026 dans le backtest 58 trades -11,25R; (b) hors echantillon sept-dec 52 trades -1,32R brut (-0,026/trade; -0,067 a 2bp), IC95 [-0,343;+0,292], ni edge ni absence prouvables, effet detectable ~0,31R. Nature: rejeu Python prix Dukascopy cout 0bp, PAS execution MT5 (spread jamais mesure). P(passage) Hyper Growth bootstrap 20000 chemins avec avantage (b): 9,3pct a 2bp, 5,8pct a 3bp, EV -470/-510 USD (prix 540 illustratif); avantage backtest donnerait 70,6pct/+2732 (rejete: donnees deja lues). Critere pre-fixe echoue sur les 2 volets (cout reel non mesure, EV negative). VERDICT: NE PAS ACHETER. Piste ORB-125 CLOSEE, dossier deplace sous ARCHIVE/FORWARD_ORB125, retest interdit."
    },
    "entry_hash": "b6eff003aebe4a407f1c18cba3c70f29f4cdf2786b6aea4861151a9e153ad4f2"
+  },
+  {
+   "seq": 768,
+   "prev_hash": "b6eff003aebe4a407f1c18cba3c70f29f4cdf2786b6aea4861151a9e153ad4f2",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "TENDANCE-LENTE-FICHE",
+    "question": "Tendance lente MA200 + vol cible 10pct (compte personnel) bat-elle le buy and hold nette de financement CFD 3/5/7pct, couts 2/6bp, sur USTECH puis US500 2012-2026?",
+    "spec": "SPEC.md docs/checkpoints/TENDANCE_LENTE/ (regle figee, seuil de rebalancement relatif 10pct declare avant calcul, signal cloture t applique t+1). AVERTISSEMENT: donnees deja lues (TREND-113 etc.), resultat au mieux NON CONCLUANT, jamais valide. Aucune optimisation."
+   },
+   "entry_hash": "0ceb978021c17fafed07b6a08953925d04b845ae8c05c1d44fb35f6e607eacad"
   }
  ]
 }
