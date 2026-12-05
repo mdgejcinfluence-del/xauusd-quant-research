@@ -1,0 +1,164 @@
+{
+ "instrument": "GBPUSD",
+ "code_dukascopy": "GBPUSD",
+ "annee": 2017,
+ "mois": {
+  "2017-01": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-02": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-03": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-04": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-05": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-06": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-07": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-08": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-09": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-10": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-11": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2017-12": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  }
+ },
+ "mois_presents": 12
+}
