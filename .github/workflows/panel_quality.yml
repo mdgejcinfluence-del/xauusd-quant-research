@@ -1,0 +1,29 @@
+name: PANEL-C1 qualite (inventaire mois, aucun signal)
+on:
+  push:
+    paths: ['import_trigger/panel_quality.txt']
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  qualite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        cible: ['GBPUSD 2007','GBPUSD 2012','GBPUSD 2017','GBPUSD 2022','AUDUSD 2007','AUDUSD 2012','AUDUSD 2017','AUDUSD 2022','USDCAD 2007','USDCAD 2012','USDCAD 2017','USDCAD 2022','JPN225 2007','JPN225 2012','JPN225 2017','JPN225 2022','XAGUSD 2007','XAGUSD 2012','XAGUSD 2017','XAGUSD 2022','USDCHF 2007','USDCHF 2012','USDCHF 2017','USDCHF 2022','NZDUSD 2007','NZDUSD 2012','NZDUSD 2017','NZDUSD 2022','UK100 2007','UK100 2012','UK100 2017','UK100 2022','FRA40 2007','FRA40 2012','FRA40 2017','FRA40 2022','AUS200 2007','AUS200 2012','AUS200 2017','AUS200 2022']
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: python3 ci_tools/panel_quality.py ${{ matrix.cible }}
+      - name: Commit (toujours)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/checkpoints/PROGRAMME_EDGE/EDGE_FINDER/quality || true
+          git diff --cached --quiet && exit 0
+          git commit -m "PANEL-C1 qualite ${{ matrix.cible }}"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin arena/afe12737-xauusd-quant-research && git push origin HEAD:arena/afe12737-xauusd-quant-research && break || sleep 20; done
