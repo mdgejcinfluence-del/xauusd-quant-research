@@ -1,0 +1,164 @@
+{
+ "instrument": "USDCAD",
+ "code_dukascopy": "USDCAD",
+ "annee": 2007,
+ "mois": {
+  "2007-01": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-02": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-03": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-04": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-05": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-06": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-07": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-08": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-09": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-10": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-11": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2007-12": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  }
+ },
+ "mois_presents": 12
+}
