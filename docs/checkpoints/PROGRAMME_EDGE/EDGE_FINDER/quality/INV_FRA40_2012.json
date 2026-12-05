@@ -1,0 +1,164 @@
+{
+ "instrument": "FRA40",
+ "code_dukascopy": "FRAIDXEUR",
+ "annee": 2012,
+ "mois": {
+  "2012-01": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2012-02": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2012-03": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2012-04": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2012-05": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2012-06": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2012-07": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "non_confirme",
+     "erreur": "HTTPError"
+    }
+   ]
+  },
+  "2012-08": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2012-09": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2012-10": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2012-11": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  },
+  "2012-12": {
+   "present": true,
+   "tests": [
+    {
+     "statut": "present",
+     "records": 1440
+    },
+    {
+     "statut": "present",
+     "records": 1440
+    }
+   ]
+  }
+ },
+ "mois_presents": 12
+}
