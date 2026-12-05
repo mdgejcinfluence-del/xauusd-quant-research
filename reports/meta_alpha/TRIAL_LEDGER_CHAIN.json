@@ -9102,6 +9102,17 @@
     "resultat": "RAPPORT_QUALITE.md. Blocage direct rapporte tel quel (HTTP 000, TLS coupe) puis contournement CI declare. Sondes 2 jours/mois, annees temoins: FX majeures 12/12 partout 2007-2022, XAGUSD 12/12 sauf 11/12 en 2022, JPN225 0/12 en 2007 puis 12/12 des 2012, UK100/FRA40/AUS200 ancres 2007 (et AUS 2012) jobs en cours = non confirme. Porte >=15 ans provisoire: FX+XAG OK, indices a confirmer par premier mois reel (debut apres 2011 = echec porte, regle min 8 marches). Convention fuseaux: FX cloture 17h New York, indices seance locale. Test principal NON lance."
    },
    "entry_hash": "9949c572b18e58c3b2f0e4660a7f7a3185cc0d3a9afe7211691229c078e28578"
+  },
+  {
+   "seq": 761,
+   "prev_hash": "9949c572b18e58c3b2f0e4660a7f7a3185cc0d3a9afe7211691229c078e28578",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "RAPPORT-FINAL-PROJET",
+    "etape": "rapport final, aucun nouveau test ni calcul",
+    "resultat": "RAPPORT_FINAL_PROJET_2026.md (docs/checkpoints/): Partie A tableau de toutes les campagnes (copieur/grid, risque defini, MA, fade, R123, CAL, MA200, portefeuille, AB, simulateurs, classiques, overnight, ORB, FIBO, edge_finder, PANEL-C1 non execute) avec questions/donnees/resultats/hasard/verdicts/temps; B etabli/non etabli/impossible avec seuils (survie ORB ~5bp, Sharpe requis 2,17 vs 0,61, decomposition 88,8% = 21 structure + 23 trajectoire + 45 esperance, P sans avantage selon reglement); C pistes fermees detaillees avec preuves et temps economise; D pistes ouvertes classees (PANEL-C1 25-40% de SURVIT estime, cout reel MT5, forward ORB, regles firme, segment scelle, B&H reference); E donnees manquantes et ce qu elles debloquent. profitable_edge=False, aucun modele VALIDATED, demo uniquement."
+   },
+   "entry_hash": "983eb0a252a61df1e5544a5db16f4def0e5c3001d91e8f13a9b2cbb2288f9a4b"
   }
  ]
 }
