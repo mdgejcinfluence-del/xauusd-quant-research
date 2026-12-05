@@ -9091,6 +9091,17 @@
     "contenu": "(1) Panel pondere par inverse de volatilite realisee 60j (passe seulement, fenetre close a J-1) au lieu d equiponderation; meme seuil, meme test 128, TSMOM252 inchangee. (2) Swap long/short reel par marche des reception export MT5; sans export, scenario swap prudent declare et conclusion conditionnelle. Inscrit AVANT tout calcul et tout telechargement."
    },
    "entry_hash": "608bd604ad74d9245b8503d0450715f92ed404899d1f4b24dc1c3b495a7e4f8e"
+  },
+  {
+   "seq": 760,
+   "prev_hash": "608bd604ad74d9245b8503d0450715f92ed404899d1f4b24dc1c3b495a7e4f8e",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "PANEL-C1-QUALITE",
+    "etape": "etape qualite, aucun signal calcule",
+    "resultat": "RAPPORT_QUALITE.md. Blocage direct rapporte tel quel (HTTP 000, TLS coupe) puis contournement CI declare. Sondes 2 jours/mois, annees temoins: FX majeures 12/12 partout 2007-2022, XAGUSD 12/12 sauf 11/12 en 2022, JPN225 0/12 en 2007 puis 12/12 des 2012, UK100/FRA40/AUS200 ancres 2007 (et AUS 2012) jobs en cours = non confirme. Porte >=15 ans provisoire: FX+XAG OK, indices a confirmer par premier mois reel (debut apres 2011 = echec porte, regle min 8 marches). Convention fuseaux: FX cloture 17h New York, indices seance locale. Test principal NON lance."
+   },
+   "entry_hash": "9949c572b18e58c3b2f0e4660a7f7a3185cc0d3a9afe7211691229c078e28578"
   }
  ]
 }
