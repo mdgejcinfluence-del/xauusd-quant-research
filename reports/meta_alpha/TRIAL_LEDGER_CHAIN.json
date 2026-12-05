@@ -9168,6 +9168,17 @@
     "resultat": "110 trades 2026-06-01 a 2026-12-04, total -12,57R brut, solde 5000->4657,48 (-6,85pct). Plancher challenge -6pct (4700USD) franchi le 2026-09-01 (4688,99): compte elimine sans garde-fou. Garde-fou EA -4pct (4800) aurait arrete avant. Cible +10pct jamais approchee (max +3,54pct le 2026-06-18). Pire jour -0,5pct. Sep-dec: 52 trades -1,32R. Spread broker toujours non inclus (franchissements reels plus precoces). reference_robot_2026-06_aujourdhui.csv committe."
    },
    "entry_hash": "926d65d2746db2c4c61bba8198ce6ffe401a8057a0570f655b13d175baf4a65f"
+  },
+  {
+   "seq": 767,
+   "prev_hash": "926d65d2746db2c4c61bba8198ce6ffe401a8057a0570f655b13d175baf4a65f",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ORB125-CLOTURE",
+    "nature": "calculs finaux demandes, regle inchangee, aucune nouvelle fenetre",
+    "resultat": "Separation: (a) juin-aout 2026 dans le backtest 58 trades -11,25R; (b) hors echantillon sept-dec 52 trades -1,32R brut (-0,026/trade; -0,067 a 2bp), IC95 [-0,343;+0,292], ni edge ni absence prouvables, effet detectable ~0,31R. Nature: rejeu Python prix Dukascopy cout 0bp, PAS execution MT5 (spread jamais mesure). P(passage) Hyper Growth bootstrap 20000 chemins avec avantage (b): 9,3pct a 2bp, 5,8pct a 3bp, EV -470/-510 USD (prix 540 illustratif); avantage backtest donnerait 70,6pct/+2732 (rejete: donnees deja lues). Critere pre-fixe echoue sur les 2 volets (cout reel non mesure, EV negative). VERDICT: NE PAS ACHETER. Piste ORB-125 CLOSEE, dossier deplace sous ARCHIVE/FORWARD_ORB125, retest interdit."
+   },
+   "entry_hash": "b6eff003aebe4a407f1c18cba3c70f29f4cdf2786b6aea4861151a9e153ad4f2"
   }
  ]
 }
