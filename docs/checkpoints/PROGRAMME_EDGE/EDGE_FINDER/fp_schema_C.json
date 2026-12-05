@@ -1,0 +1,12 @@
+{
+ "schema": "C",
+ "repetitions": 300,
+ "marches_panel": 10,
+ "jours": 3750,
+ "alpha_main": 0.000390625,
+ "alpha_secondaire": 0.0003875968992248062,
+ "faux_positifs_question_principale_pct": 0.0,
+ "faux_positifs_secondaire_pct": 0.0,
+ "detail_FDR_au_moins_une_decouverte_pct (exploratoire, hors erreur famille)": 1.67,
+ "criteres": "question principale <= 5% exigee pour continuer"
+}

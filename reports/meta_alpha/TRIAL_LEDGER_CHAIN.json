@@ -9066,6 +9066,19 @@
     "resultat": "PHASE3_PLAN.md. Inventaire D1 >=15 ans par classe (FX majeures et indices monde en tete; taux/agricoles incertains; crypto <15 ans exclue; carry/swap et roll futures manquants). Puissance: tendance D1 MDE Sharpe seul 1,09/0,94 (15/20 ans, seuil herite), panel N=30 rho0,25: 0,57/0,49; RSI2 panel N=30: MDE 0,06R (seul design compatible avec nos effets); nocturne non prouvable. Seuil: options A herite / B famille separee (risque projet ~9,8%) / C hierarchique panel-puis-FDR presentees SANS application, choix utilisateur requis. Couts plausibles par marche et filtre 2x. Conclusion: certifiable au mieux = tendance/carry en panel Sharpe ~0,4-0,5; intraday, marche unique petit effet, crypto: ne pas lancer. Plan de lecture en 5 etapes, marches vierges preserves. NOTE: sandbox reset pendant la redaction, etat restaure depuis origin (756 entrees) avant consignation."
    },
    "entry_hash": "357c8aa9d057df2711dbda03411214fda37592aff7638c780ccd6ee898478d7c"
+  },
+  {
+   "seq": 758,
+   "prev_hash": "357c8aa9d057df2711dbda03411214fda37592aff7638c780ccd6ee898478d7c",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "PANEL-C1",
+    "test": "128 (principal) / 129 (secondaire) a consommer avant calcul",
+    "spec": "SPEC_PANEL_C1.json",
+    "spec_sha256": "7a62cd38d27ebb7384b0266cf3bb6319e107bdfbbe1c534c088f3502c0afbca8",
+    "regle": "Schema C: question principale unique MOM_TSMOM252 panel vierges (10 candidats, min 8, min 15 ans D1), alpha 0,05/128=0,000390625, etapes recherche->validation->verrou une lecture chacune; secondaire REV_RSI2_TEND alpha 0,05/129 etiquetee inspiree de donnees lues, jamais principale; detail FDR q5% exploratoire si survie. Faux positifs schema C remesures: principale 0,0%, secondaire 0,0% (300 panels nuls). Verification point 7: registre restaure 757 entrees chaine valide tete 357c8aa9 = commit 2623b043. Aucune donnee lue par ce preenregistrement."
+   },
+   "entry_hash": "f5b9b0d549d0de13d12881153fd79cd3851348b3c07458d0f325363b39aabe6f"
   }
  ]
 }

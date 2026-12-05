@@ -1,0 +1,34 @@
+{
+  "test_id": "PANEL-C1",
+  "schema_seuil": "C hierarchique (decision utilisateur, Phase 3 edge_finder)",
+  "question_principale_unique": "La regle de tendance figée MOM_TSMOM252 (bibliotheque edge_finder: position quotidienne = signe du rendement 252 jours, +1/-1, aucun parametre) a-t-elle un rendement moyen quotidien de panel positif, net des couts prudents, sur les marches vierges du panel?",
+  "seuil_numerique_exact": {
+    "compteur_avant_test": 127,
+    "question_principale": "test numero 128 consomme AVANT calcul; alpha = 0,05/128 = 0,000390625; t-test unilateral sur la serie quotidienne du panel (moyenne equiponderee des rendements quotidiens de la strategie par marche); survie exige AUSSI moyenne nette > 0 ET filtre 2x au niveau panel (effet brut > 2x cout moyen pondere par la rotation)",
+    "secondaire": "test numero 129; alpha = 0,05/129 = 0,000387597; meme construction",
+    "detail_par_marche": "uniquement si la question principale SURVIT a l'etape en cours; Benjamini-Hochberg q=0,05 sur les marches du panel, etiquete EXPLORATOIRE, jamais decisionnel",
+    "etapes": "A: segment recherche (60%) au seuil ci-dessus. B (seulement si A survit): segment validation (20%), une seule lecture, meme seuil recalcule sur le numero consomme. C (seulement si B survit): verrou (20%), une seule lecture via vault.ouvrir_verrou('PANEL-C1'), journalisee. Echec a une etape = arret definitif de l'hypothese."
+  },
+  "hypothese_secondaire": {
+    "signal": "REV_RSI2_TEND (bibliotheque figée)",
+    "etiquette_obligatoire": "INSPIREE DE DONNEES DEJA LUES (moteur B, test 118, rejete)",
+    "statut": "comptee dans la meme famille (test 129), meme protocole d'etapes, ne peut JAMAIS etre promue en conclusion principale, meme si elle survit et que la principale echoue"
+  },
+  "panel": {
+    "candidats": ["GBPUSD", "AUDUSD", "USDCAD", "JPN225", "XAGUSD", "USDCHF", "NZDUSD", "UK100", "FRA40", "AUS200"],
+    "premiers_5_qualite": ["GBPUSD", "AUDUSD", "USDCAD", "JPN225", "XAGUSD"],
+    "regle_panel": "le test principal porte sur les marches passant la porte qualite (>= 15 ans de D1, trous expliques, fuseau verifie); minimum 8 marches sinon verdict INSUFFISANT et arret; aucune substitution apres lecture des resultats",
+    "correlation": "inconnue avant lecture (vierges); scenario de planification rho=0,25 (Phase 3); la correlation moyenne reelle du segment recherche sera rapportee mais ne changera ni le seuil ni le panel",
+    "effet_minimal_detectable_planification": "Sharpe annualise du panel ~0,62 (15 ans, N=10, rho=0,25) a ~0,54 (20 ans), puissance 80%, alpha principal; en dessous, l'outil repondra INSUFFISANT ou REJETE sans recours"
+  },
+  "donnees": {
+    "source": "Dukascopy D1 si disponible, sinon agrege depuis M1/ticks; telechargement direct dans l'environnement si le reseau le permet, sinon le blocage sera rapporte tel quel avant tout contournement (aucune methode de collecte ne sera changee sans l'ecrire ici par amendement)",
+    "ordre": "5 marches qualite d'abord (mois presents/manquants rapportes AVANT tout calcul), extension aux 5 autres seulement si la qualite passe",
+    "decoupe": "60/20/20 par temps par marche, figee avant recherche (module data.edge_finder)"
+  },
+  "couts_prudents_par_marche_bp_aller_retour": {"GBPUSD": 1.5, "AUDUSD": 1.5, "USDCAD": 1.5, "USDCHF": 1.5, "NZDUSD": 2.0, "JPN225": 3.0, "UK100": 3.0, "FRA40": 3.0, "AUS200": 3.0, "XAGUSD": 4.0},
+  "couts_regle": "remplaces par le spread reel des la reception de l'export MT5 utilisateur (amendement consigne, avant calcul si l'export arrive avant); chaque signal filtre a 2x (effet brut > 2x cout); un marche dont le cout prudent rend le filtre impossible pour la tendance (rotation faible: non attendu) serait signale, pas retire silencieusement",
+  "faux_positifs_schema_C_remesures": {"repetitions": 300, "panels_nuls": "10 marches correlees rho~0,25, 3750 jours", "question_principale": "0,0%", "secondaire": "0,0%", "detail_FDR_au_moins_une_decouverte": "1,67% (exploratoire)", "fichier": "fp_schema_C.json"},
+  "interdits": ["aucune modification de MOM_TSMOM252 ni REV_RSI2_TEND", "aucun marche ajoute/retire apres resultats", "aucune lecture du segment scelle EDGE (hors sujet)", "detail FDR jamais utilise pour un achat de challenge", "demo uniquement"],
+  "marches_restant_vierges_apres_cette_etape": "le preenregistrement ne lit aucune donnee: les 10 candidats restent vierges; le restent aussi: autres indices Dukascopy non listes, energie, agricoles, taux, crypto, et le segment scelle EDGE (EURUSD seul propre)"
+}
