@@ -9190,6 +9190,17 @@
     "spec": "SPEC.md docs/checkpoints/TENDANCE_LENTE/ (regle figee, seuil de rebalancement relatif 10pct declare avant calcul, signal cloture t applique t+1). AVERTISSEMENT: donnees deja lues (TREND-113 etc.), resultat au mieux NON CONCLUANT, jamais valide. Aucune optimisation."
    },
    "entry_hash": "0ceb978021c17fafed07b6a08953925d04b845ae8c05c1d44fb35f6e607eacad"
+  },
+  {
+   "seq": 769,
+   "prev_hash": "0ceb978021c17fafed07b6a08953925d04b845ae8c05c1d44fb35f6e607eacad",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "TENDANCE-LENTE-FICHE",
+    "nature": "test demande, regle figee SPEC inscrite avant calcul (registre 768), donnees deja lues declarees",
+    "resultat": "USTECH 2012-2026: strategie nette fin5/cout2 +121,0pct DD -17,6pct Sharpe 0,72 vs B&H net +503,9pct DD -38,3pct; fin3 +149,2 vs +668,4; fin7cout6 +91,0 vs +374,5. US500 fin5 +55,9 DD -17,9 vs B&H +228,9 DD -32,6. Elle ne bat le B&H qu en drawdown (~moitie), jamais en rendement (3 a 5x moins), y compris par unite de DD. 403 changements USTECH (28 entrees), pire sous l eau ~30 mois USTECH, ~59 mois US500 pire scenario. 2022: -6,5 vs -35,6. 3 derniers mois = 7 changements, ne prouvent rien. Preuve NON CONCLUANTE (famille deja testee TREND-113/edge_finder). FICHE.md + resultats.json commits; dimensionnement 500-10000 USD et forward demo 3 mois avec arret DD>8pct inscrits."
+   },
+   "entry_hash": "d6f8506c8f7d47f7f1d33fff0bbe63499865b5d35c4113e44a477dbab1dacffc"
   }
  ]
 }
