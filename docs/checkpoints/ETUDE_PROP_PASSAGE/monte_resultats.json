@@ -1,0 +1,349 @@
+{
+ "passage": {
+  "HyperGrowth_pause": {
+   "sans_avantage_net_-0.05R": {
+    "0.25": {
+     "P_passage": 0.015,
+     "dont_mort_jour": 0.0
+    },
+    "0.5": {
+     "P_passage": 0.0937,
+     "dont_mort_jour": 0.0
+    },
+    "1.0": {
+     "P_passage": 0.2108,
+     "dont_mort_jour": 0.0
+    },
+    "2.0": {
+     "P_passage": 0.2857,
+     "dont_mort_jour": 0.0
+    },
+    "5.0": {
+     "P_passage": 0.3485,
+     "dont_mort_jour": 0.0
+    }
+   },
+   "petit_+0.05R": {
+    "0.25": {
+     "P_passage": 0.9183,
+     "dont_mort_jour": 0.0
+    },
+    "0.5": {
+     "P_passage": 0.7477,
+     "dont_mort_jour": 0.0
+    },
+    "1.0": {
+     "P_passage": 0.5888,
+     "dont_mort_jour": 0.0
+    },
+    "2.0": {
+     "P_passage": 0.4783,
+     "dont_mort_jour": 0.0
+    },
+    "5.0": {
+     "P_passage": 0.4557,
+     "dont_mort_jour": 0.0
+    }
+   },
+   "moyen_+0.10R": {
+    "0.25": {
+     "P_passage": 0.9947,
+     "dont_mort_jour": 0.0
+    },
+    "0.5": {
+     "P_passage": 0.9235,
+     "dont_mort_jour": 0.0
+    },
+    "1.0": {
+     "P_passage": 0.748,
+     "dont_mort_jour": 0.0
+    },
+    "2.0": {
+     "P_passage": 0.5993,
+     "dont_mort_jour": 0.0
+    },
+    "5.0": {
+     "P_passage": 0.5042,
+     "dont_mort_jour": 0.0
+    }
+   }
+  },
+  "Variante_terminaison_jour": {
+   "sans_avantage_net_-0.05R": {
+    "0.25": {
+     "P_passage": 0.014,
+     "dont_mort_jour": 0.0
+    },
+    "0.5": {
+     "P_passage": 0.1005,
+     "dont_mort_jour": 0.0
+    },
+    "1.0": {
+     "P_passage": 0.0698,
+     "dont_mort_jour": 0.893
+    },
+    "2.0": {
+     "P_passage": 0.1462,
+     "dont_mort_jour": 0.7917
+    },
+    "5.0": {
+     "P_passage": 0.2032,
+     "dont_mort_jour": 0.7968
+    }
+   },
+   "petit_+0.05R": {
+    "0.25": {
+     "P_passage": 0.9123,
+     "dont_mort_jour": 0.0
+    },
+    "0.5": {
+     "P_passage": 0.7358,
+     "dont_mort_jour": 0.0
+    },
+    "1.0": {
+     "P_passage": 0.2087,
+     "dont_mort_jour": 0.7667
+    },
+    "2.0": {
+     "P_passage": 0.2448,
+     "dont_mort_jour": 0.7157
+    },
+    "5.0": {
+     "P_passage": 0.2583,
+     "dont_mort_jour": 0.7417
+    }
+   },
+   "moyen_+0.10R": {
+    "0.25": {
+     "P_passage": 0.993,
+     "dont_mort_jour": 0.0
+    },
+    "0.5": {
+     "P_passage": 0.9168,
+     "dont_mort_jour": 0.0
+    },
+    "1.0": {
+     "P_passage": 0.3053,
+     "dont_mort_jour": 0.6818
+    },
+    "2.0": {
+     "P_passage": 0.3213,
+     "dont_mort_jour": 0.6465
+    },
+    "5.0": {
+     "P_passage": 0.3063,
+     "dont_mort_jour": 0.6937
+    }
+   }
+  },
+  "FTMO_2etapes": {
+   "sans_avantage_net_-0.05R": {
+    "0.25": {
+     "P_passage": 0.0018,
+     "dont_mort_jour": 0.0
+    },
+    "0.5": {
+     "P_passage": 0.0453,
+     "dont_mort_jour": 0.0
+    },
+    "1.0": {
+     "P_passage": 0.1267,
+     "dont_mort_jour": 0.0
+    },
+    "2.0": {
+     "P_passage": 0.121,
+     "dont_mort_jour": 0.78
+    },
+    "5.0": {
+     "P_passage": 0.065,
+     "dont_mort_jour": 0.935
+    }
+   },
+   "petit_+0.05R": {
+    "0.25": {
+     "P_passage": 0.9573,
+     "dont_mort_jour": 0.0
+    },
+    "0.5": {
+     "P_passage": 0.8017,
+     "dont_mort_jour": 0.0
+    },
+    "1.0": {
+     "P_passage": 0.5998,
+     "dont_mort_jour": 0.0
+    },
+    "2.0": {
+     "P_passage": 0.2892,
+     "dont_mort_jour": 0.639
+    },
+    "5.0": {
+     "P_passage": 0.0938,
+     "dont_mort_jour": 0.9062
+    }
+   },
+   "moyen_+0.10R": {
+    "0.25": {
+     "P_passage": 0.9997,
+     "dont_mort_jour": 0.0
+    },
+    "0.5": {
+     "P_passage": 0.9668,
+     "dont_mort_jour": 0.0
+    },
+    "1.0": {
+     "P_passage": 0.8092,
+     "dont_mort_jour": 0.0
+    },
+    "2.0": {
+     "P_passage": 0.3913,
+     "dont_mort_jour": 0.5577
+    },
+    "5.0": {
+     "P_passage": 0.128,
+     "dont_mort_jour": 0.872
+    }
+   }
+  }
+ },
+ "survie": {
+  "HyperGrowth_pause": {
+   "sans_avantage_net_-0.05R": {
+    "0.5": {
+     "survie_6mois": 0.1912,
+     "profit_moyen_pct_compte": 0.775
+    },
+    "1.0": {
+     "survie_6mois": 0.0812,
+     "profit_moyen_pct_compte": 0.978
+    },
+    "2.0": {
+     "survie_6mois": 0.0382,
+     "profit_moyen_pct_compte": 1.128
+    }
+   },
+   "petit_+0.05R": {
+    "0.5": {
+     "survie_6mois": 0.7662,
+     "profit_moyen_pct_compte": 9.624
+    },
+    "1.0": {
+     "survie_6mois": 0.5173,
+     "profit_moyen_pct_compte": 14.604
+    },
+    "2.0": {
+     "survie_6mois": 0.3215,
+     "profit_moyen_pct_compte": 19.639
+    }
+   },
+   "moyen_+0.10R": {
+    "0.5": {
+     "survie_6mois": 0.9185,
+     "profit_moyen_pct_compte": 18.364
+    },
+    "1.0": {
+     "survie_6mois": 0.734,
+     "profit_moyen_pct_compte": 30.986
+    },
+    "2.0": {
+     "survie_6mois": 0.483,
+     "profit_moyen_pct_compte": 43.115
+    }
+   }
+  },
+  "Variante_terminaison_jour": {
+   "sans_avantage_net_-0.05R": {
+    "0.5": {
+     "survie_6mois": 0.1818,
+     "profit_moyen_pct_compte": 0.694
+    },
+    "1.0": {
+     "survie_6mois": 0.0,
+     "profit_moyen_pct_compte": 0.0
+    },
+    "2.0": {
+     "survie_6mois": 0.0,
+     "profit_moyen_pct_compte": 0.0
+    }
+   },
+   "petit_+0.05R": {
+    "0.5": {
+     "survie_6mois": 0.7598,
+     "profit_moyen_pct_compte": 9.463
+    },
+    "1.0": {
+     "survie_6mois": 0.0,
+     "profit_moyen_pct_compte": 0.0
+    },
+    "2.0": {
+     "survie_6mois": 0.0,
+     "profit_moyen_pct_compte": 0.0
+    }
+   },
+   "moyen_+0.10R": {
+    "0.5": {
+     "survie_6mois": 0.9238,
+     "profit_moyen_pct_compte": 18.418
+    },
+    "1.0": {
+     "survie_6mois": 0.0002,
+     "profit_moyen_pct_compte": 0.016
+    },
+    "2.0": {
+     "survie_6mois": 0.0,
+     "profit_moyen_pct_compte": 0.0
+    }
+   }
+  },
+  "FTMO_2etapes": {
+   "sans_avantage_net_-0.05R": {
+    "0.5": {
+     "survie_6mois": 0.3655,
+     "profit_moyen_pct_compte": 0.848
+    },
+    "1.0": {
+     "survie_6mois": 0.1462,
+     "profit_moyen_pct_compte": 1.389
+    },
+    "2.0": {
+     "survie_6mois": 0.0,
+     "profit_moyen_pct_compte": 0.0
+    }
+   },
+   "petit_+0.05R": {
+    "0.5": {
+     "survie_6mois": 0.9173,
+     "profit_moyen_pct_compte": 10.282
+    },
+    "1.0": {
+     "survie_6mois": 0.6983,
+     "profit_moyen_pct_compte": 18.141
+    },
+    "2.0": {
+     "survie_6mois": 0.0,
+     "profit_moyen_pct_compte": 0.0
+    }
+   },
+   "moyen_+0.10R": {
+    "0.5": {
+     "survie_6mois": 0.9865,
+     "profit_moyen_pct_compte": 18.894
+    },
+    "1.0": {
+     "survie_6mois": 0.8827,
+     "profit_moyen_pct_compte": 35.989
+    },
+    "2.0": {
+     "survie_6mois": 0.0,
+     "profit_moyen_pct_compte": 0.0
+    }
+   }
+  }
+ },
+ "params": {
+  "cout_R": 0.05,
+  "trades_par_jour": 3,
+  "max_trades": 3000,
+  "chemins": 6000,
+  "graine": 20261205
+ }
+}

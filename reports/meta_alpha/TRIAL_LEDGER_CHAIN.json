@@ -9113,6 +9113,17 @@
     "resultat": "RAPPORT_FINAL_PROJET_2026.md (docs/checkpoints/): Partie A tableau de toutes les campagnes (copieur/grid, risque defini, MA, fade, R123, CAL, MA200, portefeuille, AB, simulateurs, classiques, overnight, ORB, FIBO, edge_finder, PANEL-C1 non execute) avec questions/donnees/resultats/hasard/verdicts/temps; B etabli/non etabli/impossible avec seuils (survie ORB ~5bp, Sharpe requis 2,17 vs 0,61, decomposition 88,8% = 21 structure + 23 trajectoire + 45 esperance, P sans avantage selon reglement); C pistes fermees detaillees avec preuves et temps economise; D pistes ouvertes classees (PANEL-C1 25-40% de SURVIT estime, cout reel MT5, forward ORB, regles firme, segment scelle, B&H reference); E donnees manquantes et ce qu elles debloquent. profitable_edge=False, aucun modele VALIDATED, demo uniquement."
    },
    "entry_hash": "983eb0a252a61df1e5544a5db16f4def0e5c3001d91e8f13a9b2cbb2288f9a4b"
+  },
+  {
+   "seq": 762,
+   "prev_hash": "983eb0a252a61df1e5544a5db16f4def0e5c3001d91e8f13a9b2cbb2288f9a4b",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ETUDE-PASSAGE-PROP",
+    "nature": "etude sources + mathematiques pures, aucun test de marche, aucune regle ajustee",
+    "resultat": "RAPPORT.md docs/checkpoints/ETUDE_PROP_PASSAGE/ + ci_tools/etude_passage_monte.py + 2 json. Sources classees (Barber Taiwan audite <1pct gagnants previsibles; FPFX 14pct passage/7pct payout AUTO-DECLARE non audite; Topstep/FTMO auto-declares; vendeurs anecdotes non verifiables). Mecanismes formalises (variance, reglement, repetitions, avantage minorite, survie). Monte Carlo pur (6000 chemins, cout 0.05R, graine fixee): sans avantage net -0.05R, P passage Hyper 1.5-34.9pct selon mise, FTMO 4.5-12.7pct, EV -282 a -509 par tentative de 540; a 0.00R net EV modele positive (+400 a +1300, asymetrie perte plafonnee, hypotheses favorables declarees); seuil EV>0 vers -0.02 a 0.00R net; a +0.05R passage 75-96pct survie 77-99pct. Verdict 10 lignes: pas de jeu rentable sans avantage prouve; seul un vrai avantage rend le jeu rentable."
+   },
+   "entry_hash": "74b9f72c1b20e87888f456e74dcb96e9d600b66c83c35646a2f56488dd9f2faf"
   }
  ]
 }
