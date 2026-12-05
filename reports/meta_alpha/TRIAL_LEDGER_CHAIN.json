@@ -9157,6 +9157,17 @@
     "resultat": "3 derniers mois complets (2026-06 a 2026-08, USTECH M1 Dukascopy): 83 jours, 58 trades, 24 sans signal, 1 saute range>1.5pct, total -11.25R brut, R moyen -0.194, solde simule 4712.41 sur 5000 (hypothese lots 1USD/point declaree, spread broker non inclus). Fichier reference_robot_2026-06_08.csv + REFERENCE_ROBOT_2026-06_08.md dans EA_FINAL. Sert de reference de comparaison Strategy Tester; pas un forward, pas une validation."
    },
    "entry_hash": "cd7890d22399d97e8b2cb97a1a2ec0c9816094e7b06956ed83091f75d75f4ecf"
+  },
+  {
+   "seq": 766,
+   "prev_hash": "cd7890d22399d97e8b2cb97a1a2ec0c9816094e7b06956ed83091f75d75f4ecf",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ORB125-ROBOT-PROLONGATION-DEC2026",
+    "nature": "collecte CI USTECH 2026-09 a 2026-12 puis logique EA inchangee, aucun parametre modifie",
+    "resultat": "110 trades 2026-06-01 a 2026-12-04, total -12,57R brut, solde 5000->4657,48 (-6,85pct). Plancher challenge -6pct (4700USD) franchi le 2026-09-01 (4688,99): compte elimine sans garde-fou. Garde-fou EA -4pct (4800) aurait arrete avant. Cible +10pct jamais approchee (max +3,54pct le 2026-06-18). Pire jour -0,5pct. Sep-dec: 52 trades -1,32R. Spread broker toujours non inclus (franchissements reels plus precoces). reference_robot_2026-06_aujourdhui.csv committe."
+   },
+   "entry_hash": "926d65d2746db2c4c61bba8198ce6ffe401a8057a0570f655b13d175baf4a65f"
   }
  ]
 }
