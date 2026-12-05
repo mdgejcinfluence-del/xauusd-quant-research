@@ -9124,6 +9124,17 @@
     "resultat": "RAPPORT.md docs/checkpoints/ETUDE_PROP_PASSAGE/ + ci_tools/etude_passage_monte.py + 2 json. Sources classees (Barber Taiwan audite <1pct gagnants previsibles; FPFX 14pct passage/7pct payout AUTO-DECLARE non audite; Topstep/FTMO auto-declares; vendeurs anecdotes non verifiables). Mecanismes formalises (variance, reglement, repetitions, avantage minorite, survie). Monte Carlo pur (6000 chemins, cout 0.05R, graine fixee): sans avantage net -0.05R, P passage Hyper 1.5-34.9pct selon mise, FTMO 4.5-12.7pct, EV -282 a -509 par tentative de 540; a 0.00R net EV modele positive (+400 a +1300, asymetrie perte plafonnee, hypotheses favorables declarees); seuil EV>0 vers -0.02 a 0.00R net; a +0.05R passage 75-96pct survie 77-99pct. Verdict 10 lignes: pas de jeu rentable sans avantage prouve; seul un vrai avantage rend le jeu rentable."
    },
    "entry_hash": "74b9f72c1b20e87888f456e74dcb96e9d600b66c83c35646a2f56488dd9f2faf"
+  },
+  {
+   "seq": 763,
+   "prev_hash": "74b9f72c1b20e87888f456e74dcb96e9d600b66c83c35646a2f56488dd9f2faf",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ORB125-EA-FINAL",
+    "nature": "code MQL5, regle figee inchangee (SPEC_ORB_125), demo uniquement, aucun test de marche",
+    "resultat": "Livrables EA_FINAL/: ORB125_EA.mq5 (lot via OrderCalcProfit controle tick value, arrondi dessous, saut journalise si < lot min, plafond dur risque 1pct refus INIT, specs symbole imprimees/controlees a l INIT, decalage serveur->NY auto GMT+DST US ou manuel + auto-controle volume tolerance 15min declaree: incoherence = pas de trade + alerte, reprise lendemain, arret total apres 3 jours consecutifs, garde-fous perte jour 2pct et DD initial 4pct persistants, etat persistant variables globales, reconnexion resynchronisee, journal CSV avec ecart distance reelle vs largeur range par trade), README (tableau lots CORRIGE range max 375 pts: 500USD saute au range max, seuil aucun saut ~750-800USD sous hypotheses, reference forward demo 5000USD capital courant = convention backtest), journal_modele.csv. Feries US: VERIFIE backtest sans calendrier (CFD cote les feries, 16 trades feries, aucune seance ecourtee dans 1486 jours) donc EA aligne sans calendrier. Compilation MT5 et Strategy Tester a faire par l utilisateur (procedure dans README), comparaison Python prevue a reception."
+   },
+   "entry_hash": "f9e224ed836c9a80a8bfa7fc5c33cf40ed88122749f514e2390c9b99abf7613a"
   }
  ]
 }
