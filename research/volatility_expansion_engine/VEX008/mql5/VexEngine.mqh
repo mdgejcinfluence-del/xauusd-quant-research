@@ -68,6 +68,8 @@ public:
                        double bid_h, double bid_l, double ask_h, double ask_l)
    {
       has_event=false;
+      int age_at_check=sm.age; // age vu par les controles (miroir Python: lu avant le step)
+      sm.age++;                // le step Python incremente l'age en debut d'etape (corrige VEX-011)
       int n=bar_count;
       ArrayResize(mids,n+1); ArrayResize(rets,n+1); ArrayResize(spreads,n+1);
       ArrayResize(highs,n+1); ArrayResize(lows,n+1);
@@ -175,7 +177,7 @@ public:
       {
          bool qualified=(score!=EMPTY_VALUE && score>=cfg.score_hold && jclass!="UNKNOWN_JUMP" && unc<=cfg.uncertainty_max);
          if(qualified) sm.Transition(VS_EXPANSION,err);
-         else if(sm.age>=cfg.confirm_bars) sm.Transition(VS_NORMAL,err);
+         else if(age_at_check>=cfg.confirm_bars) sm.Transition(VS_NORMAL,err);
       }
       else if(sm.state==VS_EXPANSION || sm.state==VS_EXPANSION_MATURE)
       {
@@ -187,7 +189,7 @@ public:
             double amp_pct=EMPTY_VALUE;
             int na=ArraySize(completed_amps);
             if(na>=5){ int c=0; for(int i=0;i<na;i++) if(completed_amps[i]<=ep_amp) c++; amp_pct=(double)c/na; }
-            mature=(sm.age>cfg.min_state_bars && ep_amp>0 &&
+            mature=(age_at_check>cfg.min_state_bars && ep_amp>0 &&
                     ((amp_pct!=EMPTY_VALUE && amp_pct>=cfg.maturity_amplitude_pct) || eff<cfg.efficiency_reflux_ratio*ep_amp));
          }
          if(sm.state==VS_EXPANSION && mature) sm.Transition(VS_EXPANSION_MATURE,err);
@@ -198,7 +200,6 @@ public:
          if(pct!=EMPTY_VALUE && pct<=cfg.q_compression) sm.Transition(VS_CONTRACTION,err);
          else if(score!=EMPTY_VALUE && score<cfg.score_decay && (pct==EMPTY_VALUE || pct<=cfg.q_normal)) sm.Transition(VS_NORMAL,err);
       }
-      sm.age++;
       VexState cur=sm.state;
       if(cur==VS_TRANSITION && prev!=VS_TRANSITION)
       {
