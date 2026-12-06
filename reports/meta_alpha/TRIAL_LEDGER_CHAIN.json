@@ -9656,6 +9656,17 @@
     "resultat": "Echantillon: 31/68 evenements exploitables (< seuil gele 40): 15 perdus par JOURS ENTIERS absents des fichiers mensuels (trouvailles audit qualite), 13 sans impulsion, 5 sans reference, 4 figes. Metrique principale: difference appariee mediane evenements-temoins net120 = -5.16 bp, IC95 [-41.4;+17.1], IC90 [-40.4;+13.3]. Ni distinction (+5bp/IC excluant 0) ni equivalence (+-10bp) atteintes: le test IC-002 est indecidable, PAS un DUPLICATE demontre. VERDICT: STATISTICAL_POWER_INSUFFICIENT. Aucun moteur justifie, aucune ER-004 demarree. profitable_edge=False."
    },
    "entry_hash": "09b4dd13cf7c2cca58ab88b811ddb6829684d514a4eb44c065b1098cc9911bc2"
+  },
+  {
+   "seq": 810,
+   "prev_hash": "09b4dd13cf7c2cca58ab88b811ddb6829684d514a4eb44c065b1098cc9911bc2",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "META-001",
+    "nature": "Audit global dintegrite du corpus XAUUSD (34 fichiers M1, 1196640 barres), descriptif uniquement: aucun fichier source modifie, aucune donnee reconstruite, aucun backtest, aucun test consomme (compteur inchange 135)",
+    "resultat": "143 journees ouvre es absentes DANS les mois presents (aucun mois complet); 0 interruption intra-journee >5min car les journees presentes sont remplies de barres figees (33.46% du corpus, 54% sur pause 21-24 UTC); Bid/Ask sans anomalie dure (0 spread negatif/nul/>50bp, mediane 1.94bp); timestamps ordonnes, 0 doublon, UTC confirmee. Impacts documentes sans refaire les etudes: VEX (durees/etats tronques ou enchaines, parite 1728/1728 non remise en cause), FA fermee (veille non adjacente, revisites enjambees - reserves renforcent la fermeture), IC (impulsions de redemarrage apres figees), ER (37/68 evenements non retenus expliques: 15 jours manquants, 13 sans impulsion, 5 sans reference, 4 figes). Classification de 1029 journees fournie. VERDICT: CORPUS_INTEGRITY_LIMITED. Options de recuperation listees, aucune lancee. profitable_edge=False."
+   },
+   "entry_hash": "87af2c0c0d1b91159abf5d6a378a9b80425499371d50fa7a39756f5880c6695e"
   }
  ]
 }

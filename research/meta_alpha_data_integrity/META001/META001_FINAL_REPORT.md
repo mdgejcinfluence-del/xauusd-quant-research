@@ -1,0 +1,11 @@
+# META001_FINAL_REPORT — quelles périodes sont utilisables, pour quoi, avec quelles réserves
+QUESTION DE CLÔTURE : quelles périodes du corpus META ALPHA sont réellement utilisables, pour quels types d'études, et quelles conclusions antérieures nécessitent une réserve supplémentaire ?
+FAITS MESURÉS (aucune source modifiée, aucune donnée reconstruite) :
+- 34 fichiers mensuels, 1,196,640 barres M1, 2021-01 → 2026-05 non contigus (34 mois sur 65).
+- **143 journées ouvrées entièrement absentes à l'intérieur des mois « présents »** (META001_MISSING_DAYS.csv) ; aucun mois n'est complet ; à l'intérieur des journées présentes, en revanche, aucune interruption >5 min : l'absence y est masquée par des barres remplies.
+- **Barres figées : 33.46 % du corpus** (bid OHLC identiques), 30 % en sessions actives, 54 % sur la pause 21-24 UTC ; séquences de 30 min et plus fréquentes (META001_FROZEN_BARS.csv). Elles imitent du temps de marché qui n'a pas existé.
+- Bid/Ask : aucune anomalie dure (spreads négatifs : 0 ; nuls : 0 ; >50 bp : 0) ; spread médian 1.94 bp, p99 11.82 bp — les coûts sont mesurables là où le marché bouge, fictifs là où les barres sont figées.
+- Timestamps : ordre strict, 0 doublon ; convention UTC confirmée et inchangée.
+UTILISABILITÉ PAR TYPE D'ÉTUDE : études descriptives robustes aux trous et conscientisées aux figées : utilisable avec la classification fournie (META001_QUALITY_CLASSIFICATION.csv, 1 029 journées classées) ; études événementielles à fenêtre courte autour d'instants exogènes : utilisable seulement événement par événement après contrôle de la journée (c'est ce qui a coûté 15 événements à ER-003) ; études exigeant adjacence calendaire (veille, revisites multi-jours, durées d'états, références roulantes longues) : structurellement biaisées sur ce corpus — réserves attachées à VEX, FA et IC dans les rapports d'impact, sans qu'aucune étude soit refaite.
+**VERDICT : `CORPUS_INTEGRITY_LIMITED`.**
+Le corpus n'est pas corrompu au sens Bid/Ask/timestamps (intégrité formelle bonne), mais sa couverture réelle est un échantillon de journées parsemé de remplissage : acceptable pour décrire, insuffisant pour enchaîner du temps calendaire. Aucune mission corrective n'est lancée ; les options (réexport propre, forward seul, usage conscientisé) attendent la décision du fondateur. profitable_edge = False.

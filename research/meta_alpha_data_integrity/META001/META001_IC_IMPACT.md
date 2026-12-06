@@ -1,0 +1,6 @@
+# META001_IC_IMPACT — biais possibles pour IC-001 / IC-002
+IC-002 a détecté des impulsions sur 239 328 barres M5 reconstruites depuis ce corpus M1, avec fenêtres de référence passées. Effets de l'audit :
+1. Impulsions « de redémarrage » : après une séquence figée ou une journée absente, la première barre active concentre un mouvement qui n'est pas une impulsion de marché ordinaire. Une fraction des impulsions IC peut être de cette nature (artefacts de reprise), biaisant l'échantillon vers des continuations/retournements atypiques.
+2. Continuation mesurée à +120 min : lorsque la fenêtre enjambe une pause quotidienne remplie de figées ou une journée absente traitée comme adjacente, le « rendement à 120 min » mélange du temps de marché et du temps mort — bruit additif, atténuation des effets dans les deux sens.
+3. Le contrôle FA-002 utilisé comme comparaison partage le même corpus : la protection différentielle existe, mais les deux bras héritent des mêmes artefacts de reprise.
+Le verdict IC-002 (net120 OOS −3,13 bp, PHENOMENON_PRESENT_NOT_ECONOMICALLY_EXPLOITABLE) reste le résultat du protocole exécuté ; la réserve est que son échantillon d'impulsions est contaminé par une proportion inconnue d'artefacts de données. Une re-mesure exigerait un corpus propre et un NOUVEAU préenregistrement — non entrepris ici, aucune étude de performance refaite.

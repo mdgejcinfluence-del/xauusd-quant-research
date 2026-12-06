@@ -1,0 +1,7 @@
+# META001_TIMESTAMP_AUDIT — timestamps (contrôle E)
+- Ordre chronologique : strictement croissant à l'intérieur de chaque fichier ; désordres détectés : 0.
+- Doublons : 0 timestamp dupliqué dans les fichiers audités.
+- Timestamps manquants : il n'existe pas de « trous de minutes » à l'intérieur des journées présentes (chaque journée présente compte ses minutes de 00:00 à 23:59, les minutes sans marché étant remplies de barres figées — voir FROZEN_BARS) ; le manque se situe au niveau JOURNÉE ENTIÈRE (143 jours ouvrés absents dans les mois présents, META001_MISSING_DAYS.csv) et au niveau MOIS ENTIERS absents entre 2021-01 et 2026-05 (34 mois présents sur 65).
+- Interruptions intrajournalières >5 min à l'intérieur d'une journée présente : 0 (META001_INTRADAY_GAPS.csv) — conséquence directe du remplissage : l'absence de marché se manifeste en barres figées, pas en lignes manquantes. Toute méthode qui chercherait des « gaps » de timestamps raterait donc le phénomène réel.
+- Pauses normales : la pause quotidienne de l'or et les week-ends sont absorbés dans les barres figées (session BREAK_21_24 : 54.3 % de figées) ; elles ne doivent pas être confondues avec les journées ouvrées absentes, qui elles sont anormales.
+- Convention temporelle : UTC, établie en ER-002 par trois contrôles indépendants ; le présent audit n'apporte aucun élément la contredisant (activité nulle les samedis enregistrés, structure hebdomadaire cohérente) et ne la modifie pas.

@@ -1,0 +1,7 @@
+# META001_RECOVERY_OPTIONS — options de récupération (AUCUNE lancée)
+Constat préalable : aucune reconstruction artificielle n'est envisageable — une journée absente ne se réinvente pas. Les seules options honnêtes :
+1. RÉEXPORT PROPRE DEPUIS LA SOURCE D'ORIGINE (MT5/broker du programme) : réexporter les mêmes mois en exigeant la continuité des journées ouvrées, avec contrôle automatique jour manquant à l'export. Coût : nul (pas d'achat) ; prérequis : accès à la plateforme d'origine et preuve que son historique local est lui-même complet.
+2. SOURCE TICK/BARRES ALTERNATIVE DÉJÀ AU PROGRAMME : vérifier si les corpus tick existants du programme (campagnes antérieures) couvrent les journées absentes en XAUUSD et peuvent alimenter des barres M1 — à auditer avec le même protocole avant tout usage, jamais par fusion silencieuse de fournisseurs (les spreads et l'horloge différeraient).
+3. FORWARD UNIQUEMENT : renoncer à réparer l'historique et accumuler les événements futurs sur un flux contrôlé en continu (chaque publication NFP/CPI = un événement daté, ~24/an) ; lent mais irréprochable — c'est la voie déjà prévue comme vrai hors-échantillon en ER-002/ER-003.
+4. NE RIEN RÉCUPÉRER : accepter le corpus comme échantillon de journées documenté (le présent audit le rend au moins utilisable en connaissance de cause pour des études descriptives robustes aux trous).
+Toute option exige une décision du fondateur ; la présente mission n'en lance aucune. Aucun téléchargement ni achat n'a été effectué.
