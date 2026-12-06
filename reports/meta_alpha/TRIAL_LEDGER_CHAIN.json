@@ -9245,6 +9245,17 @@
     "spec": "PROTOCOLE.md research/external_strategy_discovery/ETUDE_VOLUME/: parts de volume horaires 9h30-16h ET, jours communs, moitie description / moitie confirmation, seuils figes SUFFISANT (corr mediane >=0,80, pointe a +-1h >=70pct, erreur mediane <=5 pts), INSUFFISANT (<0,50), PARTIEL, NEEDS_DATA si source futures (Yahoo NQ=F via CI) inaccessible ou <15 jours communs. Aucune substitution de source sans amendement. Categorie A reste vide."
    },
    "entry_hash": "89edde9796add4f146c5bfd2781c0bda29c2fc7e9094f63783c1c6ebefada1a0"
+  },
+  {
+   "seq": 774,
+   "prev_hash": "89edde9796add4f146c5bfd2781c0bda29c2fc7e9094f63783c1c6ebefada1a0",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ETUDE-VOLUME-001",
+    "nature": "etude de donnees preenregistree (registre 773), aucune strategie, aucun seuil ajuste",
+    "resultat": "Source futures NQ Yahoo via CI OK (13300 barres, 60 jours). 40 jours communs, confirmation 20j: correlation mediane des parts horaires 0,601 (seuil 0,80: ECHEC), pointe a +-1h 95pct OK, erreur mediane 3,77 pts OK; description 0,354. VERDICT selon seuils figes: PARTIEL. Le tick volume Dukascopy retrouve la forme grossiere mais PAS les niveaux fins (POC/LVN): voie substitut CFD fermee pour EXT-013/014, qui restent en B; seule voie restante = donnees futures reelles payantes (decision hors etude). Categorie A toujours vide."
+   },
+   "entry_hash": "1ce432d599de96ef3841e48566bb5ffe9cfa6d3b9ced2ccd7eb12205cfe60713"
   }
  ]
 }

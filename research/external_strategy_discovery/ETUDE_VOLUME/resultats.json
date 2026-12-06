@@ -1,0 +1,19 @@
+{
+ "jours_communs": 40,
+ "periode": "2026-09-28 -> 2026-12-04",
+ "description": {
+  "bloc": "premiere moitie",
+  "jours": 20,
+  "corr_mediane": 0.354,
+  "accord_pointe_1h_pct": 95.0,
+  "erreur_moy_mediane_pts": 3.96
+ },
+ "confirmation": {
+  "bloc": "seconde moitie (seuils)",
+  "jours": 20,
+  "corr_mediane": 0.601,
+  "accord_pointe_1h_pct": 95.0,
+  "erreur_moy_mediane_pts": 3.77
+ },
+ "verdict_selon_seuils_figes": "PARTIEL"
+}
