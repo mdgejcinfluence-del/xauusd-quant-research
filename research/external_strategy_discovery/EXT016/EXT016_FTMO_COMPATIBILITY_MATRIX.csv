@@ -1,0 +1,6 @@
+candidate,gate1_source,gate2_reproductibilite,gate3_audit,gate4_edge_net,gate5_robustesse,"gate6_FTMO (+10/+5, jour 5%, max 10%, min 4j)",gate7_simulation_challenge,verdict
+EXT-017 VPIN,mecanisme clair,sans PnL annonce,biais: classement des trades a auditer,bloque: sens agresseur absent,non testee,signal de regime seulement: compatibilite indirecte,non simulee (pas de strategie),B NEEDS_DATA
+EXT-018 py-market-profile (outil),code propre BSD,calcul reproductible,n/a,depend de la donnee (ETUDE-VOLUME-001: PARTIEL),n/a,outil,non simulee,B (outil)
+EXT-019 nq-strategy-builder,framework documente,resultats individuels non reproduits,risque majeur: selection multiple par generation,inconnu,inconnue,strategies ICT CFD a demontrer une par une,non simulee,C NOT_REPRODUCIBLE
+EXT-020 CVD MT5,indicateur clair,calcul reproductible,approximation tick volume,bloque: matiere premiere PARTIELLE,non testee,brique MT5 native,non simulee,B (brique)
+EXT-013/014 Volume Profile (rappel),auteur honnete,sur ses 60 jours seulement,"variante choisie parmi 5, zero cout",inconnu (donnees),inconnue,niveaux fins impossibles en tick volume CFD,non simulee,B NEEDS_DATA (inchange)

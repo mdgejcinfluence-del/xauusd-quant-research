@@ -1,0 +1,23 @@
+depot,fonction,niveau_inspection,statut
+microsoft/qlib,moteur ML,metadonnees,Round 1 (EXT-001)
+QuantConnect/Lean,moteur evenementiel,metadonnees,Round 1
+polakowo/vectorbt,moteur vectorise,metadonnees,Round 1
+nkaz001/hftbacktest,backtest L2,metadonnees,Round 1
+freqtrade/freqtrade-strategies,bibliotheque indicateurs,clone partiel,Round 1: DUPLICATE
+je-suis-tm/quant-trading,recueil classique,clone+lecture,Round 1: DUPLICATE
+aoki-h-jp/funding-rate-arbitrage,funding crypto,clone+inspection,Round 1: SUSPENDU (EXT-008)
+fraserjohnstone/pairs-trading-backtest-system,paires,clone+inspection,Round 1: DUPLICATE
+shubhamcodez/Market-Impact-Model,imbalance,clone+inspection,Round 1: NEEDS_DATA
+Shavershian96/trading-ml-lab,ML meta-labeling,clone+inspection,Round 1: INSUFFICIENT_EVIDENCE
+matiasjuarezau-prog/Volume-Profile-Backtesting,volume profile,clone+lecture,Round 1: B (EXT-013)
+Pavlovic2001/Algorithmic-Trading-and-Bias-Prediction,volume profile LEAN,clone+lecture,Round 1: B (EXT-014)
+JoelPasapera/ExpertAdvisory,moteur XAUUSD,clone+lecture,Round 1: C (EXT-015)
+tensecrocodile/xauusd-trading-strategy,EMA or,clone,Round 1: D (EXT-016)
+yt-feng/VPIN,toxicite du flux (VPIN),clone+lecture notebook,Round 2: voir EXT-017
+bfolkens/py-market-profile,bibliotheque Volume Profile,clone+lecture,Round 2: outil (EXT-018)
+nessos666/nq-strategy-builder,framework decouverte NQ (ICT),clone+lecture docs,Round 2: voir EXT-019
+EarnForex/Cumulative-Volume-Delta,indicateur CVD MT5,clone+lecture,Round 2: voir EXT-020
+zadescoxp/order-flow-screener,screener order flow crypto,metadonnees,Round 2: hors perimetre FTMO CFD
+mahmoud20138/OrderFlow-Analysis-Pro,order flow Bybit+MT5,metadonnees,Round 2: a auditer si besoin footprint MT5
+s583381747/nq-quant,ICT NQ,metadonnees,"Round 2: famille structure ICT, non audite"
+dws-data/nas-orb-backtester,ORB NQ,metadonnees,Round 2: DUPLICATE (ORB ferme)

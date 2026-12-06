@@ -1,0 +1,3 @@
+element,etat,motif
+Acces Kaggle depuis l'environnement,"BLOQUE (HTTP 000 confirme, comme Dukascopy direct)",Contournement possible par CI GitHub Actions (telechargement authentifie par secret Kaggle de l'utilisateur) - non lance: aucun secret fourni et aucun notebook cible identifie
+Notebooks strategies FTMO-perimetre,NON INSPECTES,Consequence directe du blocage ci-dessus; ne pas pretendre le contraire

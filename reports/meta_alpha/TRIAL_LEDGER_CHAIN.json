@@ -9256,6 +9256,17 @@
     "resultat": "Source futures NQ Yahoo via CI OK (13300 barres, 60 jours). 40 jours communs, confirmation 20j: correlation mediane des parts horaires 0,601 (seuil 0,80: ECHEC), pointe a +-1h 95pct OK, erreur mediane 3,77 pts OK; description 0,354. VERDICT selon seuils figes: PARTIEL. Le tick volume Dukascopy retrouve la forme grossiere mais PAS les niveaux fins (POC/LVN): voie substitut CFD fermee pour EXT-013/014, qui restent en B; seule voie restante = donnees futures reelles payantes (decision hors etude). Categorie A toujours vide."
    },
    "entry_hash": "1ce432d599de96ef3841e48566bb5ffe9cfa6d3b9ced2ccd7eb12205cfe60713"
+  },
+  {
+   "seq": 775,
+   "prev_hash": "1ce432d599de96ef3841e48566bb5ffe9cfa6d3b9ced2ccd7eb12205cfe60713",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "EXT016-ROUND2",
+    "nature": "decouverte externe round 2 + intelligence fournisseurs futures; aucun code externe execute, aucun backtest, aucun achat",
+    "resultat": "Livrables research/external_strategy_discovery/EXT016/ (15 fichiers). Axe A: 23 depots inventories sur 2 rounds, EXT-017 VPIN (mesure de regime, NEEDS_DATA sens agresseur), EXT-018 outil Volume Profile, EXT-019 framework ICT NQ (C: generateur de variantes, selection), EXT-020 CVD MT5 (brique, matiere PARTIELLE). Strategies nouvelles completes: 0. Reproduites: 0. Candidate A: AUCUNE (A vide explicite). Kaggle toujours bloque direct. Axe B: Databento recommande (usage-based des 0,50 USD/GB, Standard 199 USD/mois, credit 125 USD, trades depuis 2010, MBO depuis 2017) devant IQFeed (tick 180j, ~212 USD/mois) et CME DataMine (licence); Polygon hors perimetre futures. Decision d achat au fondateur, aucun achat fait. FTMO 2-Step a re-verifier sur pages officielles avant validation."
+   },
+   "entry_hash": "52ec39c93ebade74e55c3dec453df814f821e6a5329469ad7ce8076c3d25ff9c"
   }
  ]
 }

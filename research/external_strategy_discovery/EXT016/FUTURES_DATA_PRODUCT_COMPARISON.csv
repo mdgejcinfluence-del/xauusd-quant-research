@@ -1,0 +1,4 @@
+niveau,contenu,ce_que_ca_permet,ce_que_ca_ne_permet_pas,fournisseur_le_moins_cher_suffisant,prix_indicatif_source
+Niveau 1 OHLCV,bougies + volume total par barre,profils de volume grossiers et Volume Profile quotidien approche,ni sens agresseur ni niveaux intra-barre fiables,Databento usage-based (schemas OHLCV) ou Standard 199$/mois,"des 0,50 $/GB; Standard 199 $/mois (2026)"
+Niveau 2 Trades,transactions individuelles horodatees prix/taille,CVD reel, VPIN, imbalance de trades, profils fins par prix,ni profondeur ni files d attente,Databento usage-based (schema trades),"au Go selon schema (portail Databento, consulte 2026-12-06)"
+Niveau 3 Market Depth,carnet par prix (MBP) ou par ordre (MBO),order book imbalance, absorption, files d attente,pas gratuit; volumes de donnees tres eleves (MBO),Databento (MBO depuis 2017-05-21) ou Sierra+Denali pour le recent,"Standard inclut 1 mois L2/L3; au-dela usage/Plus 1750 $/mois"
