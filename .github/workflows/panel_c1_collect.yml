@@ -1,0 +1,25 @@
+name: PANEL-C1 collecte D1
+on:
+  push: { paths: ['import_trigger/panel_c1_collect.txt'] }
+permissions: { contents: write }
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix: { cible: ['GBPUSD','AUDUSD','USDCAD','USDCHF','NZDUSD','JPN225','UK100','FRA40','AUS200','XAGUSD'] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: python3 ci_tools/panel_c1_collect.py ${{ matrix.cible }}
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/checkpoints/PROGRAMME_EDGE/EDGE_FINDER/panel_c1_data || true
+          git diff --cached --quiet && exit 0
+          git commit -m "PANEL-C1 collecte D1 ${{ matrix.cible }}"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin arena/afe12737-xauusd-quant-research && git push origin HEAD:arena/afe12737-xauusd-quant-research && break || sleep 20; done
