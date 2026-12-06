@@ -1,0 +1,16 @@
+repository,url,etoiles_2026-12-05,licence,fonction_reelle,niveau_inspection
+microsoft/qlib,https://github.com/microsoft/qlib,50879,MIT,Moteur de recherche ML,inspecte (metadonnees API)
+QuantConnect/Lean,https://github.com/QuantConnect/Lean,22895,Apache-2.0,Moteur backtest/evenementiel,inspecte (metadonnees)
+polakowo/vectorbt,https://github.com/polakowo/vectorbt,10054,a verifier,Moteur vectorise,inspecte (metadonnees)
+nautechsystems/nautilus_trader,https://github.com/nautechsystems/nautilus_trader,32075,LGPL-3.0,Moteur execution evenementielle,inspecte (metadonnees)
+nkaz001/hftbacktest,https://github.com/nkaz001/hftbacktest,5188,MIT,Backtest microstructure L2,inspecte (metadonnees)
+freqtrade/freqtrade-strategies,https://github.com/freqtrade/freqtrade-strategies,5699,GPL-3.0,Bibliotheque de strategies crypto,"clone partiel, familles identifiees"
+jesse-ai/example-strategies,https://github.com/jesse-ai/example-strategies,182,MIT,Exemples de strategies,metadonnees
+hummingbot/hummingbot,https://github.com/hummingbot/hummingbot,21523,Apache-2.0,Market making crypto,metadonnees
+je-suis-tm/quant-trading,https://github.com/je-suis-tm/quant-trading,11398,voir depot,Recueil de strategies classiques,CLONE + lecture du code
+aoki-h-jp/funding-rate-arbitrage,https://github.com/aoki-h-jp/funding-rate-arbitrage,315,voir LICENSE.md,Arbitrage de funding crypto,CLONE + inspection securite/code
+fraserjohnstone/pairs-trading-backtest-system,https://github.com/fraserjohnstone/pairs-trading-backtest-system,23,voir depot,Paires crypto,CLONE + inspection
+shubhamcodez/Market-Impact-Model,https://github.com/shubhamcodez/Market-Impact-Model,38,voir depot,Imbalance de flux (cours ATQS),CLONE + inspection
+Shavershian96/trading-ml-lab,https://github.com/Shavershian96/trading-ml-lab,0,MIT,XGBoost meta-labeling MNQ,CLONE + inspection README/code
+50shadesofgwei/funding-rate-arbitrage,https://github.com/50shadesofgwei/funding-rate-arbitrage,186,voir depot,Recherche d arbitrage de funding,metadonnees (recherche)
+sap215/StatArbPairsTrading,https://github.com/sap215/StatArbPairsTrading,71,voir depot,Paires (didactique),metadonnees (recherche)

@@ -1,0 +1,6 @@
+strategy_id,nom,tentative,resultat,decision,motif
+EXT-008,funding-rate-arbitrage,reproduction de la detection d ecarts de funding,"non lancee: aucune donnee de funding multi-bourses en local, acces API bourses hors perimetre autorise",NEEDS_DATA,"La bibliotheque detecte, ne trade pas: aucune rentabilite annoncee a reproduire"
+EXT-011,trading-ml-lab MNQ,"reproduction du Sharpe 7,28 annonce","impossible: donnees Databento payantes absentes, modeles fournis sans les donnees",INSUFFICIENT_EVIDENCE,"Seuils choisis retrospectivement probables ('Good Hours', meta>=0,45): annonce non auditable"
+EXT-009,pairs-trading crypto,reproduction backtest,non lancee: mecanisme deja refute chez META ALPHA (CLASSIQUES-123) sur nos marches; pas de donnees crypto locales,DUPLICATE,Relancer serait refaire une campagne fermee sous un autre nom (interdit mission section 2)
+EXT-006/007,"indicateurs classiques (freqtrade, quant-trading)",reproduction,"non lancee: familles deja rejetees (MA-058 a 071, CLASSIQUES-121 a 123, ORB-125)",DUPLICATE,Aucun mecanisme nouveau identifie a la lecture du code
+EXT-010,Market-Impact imbalance,reproduction regression imbalance,"non lancee: exige flux signe/carnet, absent de nos ticks prix",NEEDS_DATA,Traduire en bougies serait exactement la reduction interdite (mission section 11)

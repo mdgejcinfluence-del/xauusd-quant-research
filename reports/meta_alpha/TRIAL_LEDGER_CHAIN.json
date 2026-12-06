@@ -9212,6 +9212,17 @@
     "resultat": "RAPPORT_FINAL_COMPLET_2026.md (docs/checkpoints/): sommaire cliquable, sections 0-10 demandees. Decomposition ORB-125 complete (backtest +0,074R p=0,035 non significatif; rejeu 110 trades -12,57R 5000->4657 USD; juin-aout DEJA VU 58 trades -11,25R; sept-dec seul hors echantillon 52 trades -0,026R brut IC95 [-0,34;+0,29], rejeu Python Dukascopy cout 0bp, PAS une execution MT5). Pistes fermees avec temps economise, pistes ouvertes classees (tendance lente compte personnel la mieux soutenue, PANEL-C1 25-40pct, cout reel, segment scelle), 12 lecons, section challenges (audite <1pct Barber vs auto-declare FPFX 14/7pct), arbre de decision 4 chemins (B recommande), risque copie trader (grille sans stop, scenario -63,9pct, perte non bornee), glossaire + fichiers/commits + reproduction."
    },
    "entry_hash": "0f61f45e6410ffc707f7257ffbab652f8a99e71daaa92957cef15854ae77f57f"
+  },
+  {
+   "seq": 771,
+   "prev_hash": "0f61f45e6410ffc707f7257ffbab652f8a99e71daaa92957cef15854ae77f57f",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "EXTERNAL-DISCOVERY-30MIN",
+    "nature": "recherche externe GitHub, inspection de code en lecture seule, AUCUN code externe execute, AUCUN backtest lance",
+    "resultat": "FINAL_30_MIN_REPORT.md + STRATEGY_REGISTRY.csv (12 entrees) + REPOSITORY_INVENTORY.csv (15 depots) dans research/external_strategy_discovery/. 5 depots clones/inspectes. Familles: indicateurs classiques et paires = DUPLICATE (deja refutes); funding crypto EXT-008 = mecanisme nouveau, NEEDS_DATA; imbalance EXT-010 NEEDS_DATA (intraduisible en prix seuls); meta-labeling EXT-011 INSUFFICIENT_EVIDENCE (Sharpe 7,28 annonce, seuils/heures retrospectifs, donnees Databento absentes). Kaggle confirme bloque (HTTP 000), contournement CI non lance. Aucune strategie reproductible en l etat; prochaine etape = acquisition historique funding multi-bourses via CI puis preenregistrement seulement. Branche dediee non creee (session verrouillee sur la branche Arena), main intacte."
+   },
+   "entry_hash": "dff9e7bc29682bbd4ad311147bb3f6df5a05bfb0da45cce7fe4f1520ad78f48c"
   }
  ]
 }
