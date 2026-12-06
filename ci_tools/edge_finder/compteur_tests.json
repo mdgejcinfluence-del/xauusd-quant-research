@@ -1,5 +1,5 @@
 {
- "tests_consommes": 133,
+ "tests_consommes": 134,
  "journal": [
   {
    "numero": 127,
@@ -25,6 +25,11 @@
    "numero": 133,
    "test": "MRE001_EVENT_STUDY",
    "detail": "Etude Mean Reversion preenregistree consommee AVANT calcul; 128/129 reserves PANEL-C1/RSI2 non lances"
+  },
+  {
+   "numero": 134,
+   "test": "FA004_EVENT_STUDY",
+   "detail": "Etude acceptation temporelle echouee (primaire) + revisite multi-jours (secondaire declaree) preenregistree, consommee AVANT calcul; critere de fermeture de famille fige"
   }
  ]
 }

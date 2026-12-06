@@ -9576,6 +9576,31 @@
     "resultat": "18 livrables research/failed_auction_engine/FA003/. Relecture des originaux: le negatif FA-002 condamne la confirmation par reintegration seule (non discriminante, invalidation 50.8 pour cent) et le fade a 120 min, pas lexigence dacceptation temporelle (FA-C, jamais testee) ni la revisite multi-jours Barros (allegation praticienne falsifiable). Methodes M3/M2b seules differenciees+faisables+non mesurees; order flow infaisable sur CFD. Architecture conceptuelle preparatoire centree Acceptance Monitoring, aucun seuil fige. VERDICT: RESEARCH_REQUIRES_FURTHER_WORK (etude preenregistree M3/M2b requise avant toute conception). FA-004 non demarree."
    },
    "entry_hash": "aab3124a39ff937d47bb86ccea4f1fd5d99913e3842081e4f87ba848873a1488"
+  },
+  {
+   "seq": 803,
+   "prev_hash": "aab3124a39ff937d47bb86ccea4f1fd5d99913e3842081e4f87ba848873a1488",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "FA-004",
+    "nature": "etude evenementielle accepation temporelle echouee (primaire) + revisite multi-jours (secondaire) preenregistree AVANT tout calcul; test multiplicite 134; critere de fermeture de famille fige",
+    "preregistration_sha256": "PLACEHOLDER",
+    "primary": "B=reintegration avec closes_beyond<=2 vs A=FA-002 reintegrated, fenetre 12 barres M5, niveaux veille ex ante"
+   },
+   "entry_hash": "88c899c184852d33c58434523bc9139554a37ba4f32d42083b6fd51cf760278b"
+  },
+  {
+   "seq": 804,
+   "prev_hash": "88c899c184852d33c58434523bc9139554a37ba4f32d42083b6fd51cf760278b",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "FA-004",
+    "nature": "correction dinscription AVANT tout calcul: la seq 803 porte preregistration_sha256=PLACEHOLDER par erreur de saisie; hashes reels calcules avant execution",
+    "preregistration_sha256": "c055e6b6fefa462b0d00858ffccb9c499de06ba5386a812bd9bc3a8c1384bacf",
+    "config_sha256": "bd76baab5a6264b552f41daea27f8c7f8081c324f430d5903e1de2daa0003126",
+    "impact": "nul: fichiers inchanges, verification sha256sum au commit"
+   },
+   "entry_hash": "d19c1bbc4022f1c2e21694588c9c484b144105e2970d646a6ec90b11b733f901"
   }
  ]
 }

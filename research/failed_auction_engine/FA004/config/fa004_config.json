@@ -1,0 +1,54 @@
+{
+ "version": "FA004-1.0",
+ "bar_minutes": 5,
+ "max_gap_minutes": 10,
+ "min_prior_day_m5_bars": 200,
+ "window_bars": 12,
+ "no_accept_max_closes_beyond": 2,
+ "accept_min_closes_beyond": 6,
+ "refractory_bars_after_resolution": 12,
+ "invalidation_window_bars": 24,
+ "horizons_minutes": [
+  5,
+  15,
+  30,
+  60,
+  120
+ ],
+ "slippage_scenarios_bp_hypothetical": [
+  0,
+  0.5,
+  1.0,
+  2.0
+ ],
+ "degraded_spread_bp": 5.0,
+ "revisit_day_offsets": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "discrimination_min_bp": 2.0,
+ "revisit_min_diff_points": 10.0,
+ "sessions_recorded_time": {
+  "asie": "00-07",
+  "europe": "07-12",
+  "chevauchement": "12-17",
+  "amerique": "17-21",
+  "nuit": "21-24"
+ },
+ "samples": {
+  "DEV": "2021-01/2023-12",
+  "VAL": "2024-01/2024-04",
+  "OOS": "2025-01/2026-05"
+ },
+ "bootstrap": {
+  "seed": 20261206,
+  "draws": 2000,
+  "cluster": "day"
+ },
+ "multiplicity_test_number": 134,
+ "primary_metric": "median net120 fade: B (no temporal acceptance) vs A (FA-002 reintegrated), OOS"
+}
