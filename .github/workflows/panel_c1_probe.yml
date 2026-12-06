@@ -1,5 +1,8 @@
 name: PANEL-C1 probe D1
-on: { workflow_dispatch: }
+on:
+  push:
+    paths: ['import_trigger/panel_c1_probe.txt']
+  workflow_dispatch:
 permissions: { contents: write }
 jobs:
   probe:
