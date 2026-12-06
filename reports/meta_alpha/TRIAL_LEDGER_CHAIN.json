@@ -9565,6 +9565,17 @@
     "resultat": "17 livrables research/engine2_scientific_discovery/M2_001/. Familles intraday prix seuls epuisees par mesure (FA/IC/MRE) ou infaisables (order flow sans carnet); momentum lent gele avec PANEL-C1; lead-lag sens utile refute (or mene argent, WGC 2026; replication preenregistree nette negative); COT suit les prix (49.7 pour cent predictif). Candidat principal recommande: Event Reaction Engine (reactions or aux annonces programmees, IMF WP/09/140, canal taux reels), conditionne a un audit de calendrier historique. Alternatives: extremes COT hebdo, divergence relative D1. VERDICT: READY_FOR_CANDIDATE_PRE_REGISTRATION (mission distincte, non demarree). profitable_edge=False."
    },
    "entry_hash": "4f7e3bdadfc2127724baf4a51f86b851e662ea2919073fd23864e8c59856f52c"
+  },
+  {
+   "seq": 802,
+   "prev_hash": "4f7e3bdadfc2127724baf4a51f86b851e662ea2919073fd23864e8c59856f52c",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "FA-003",
+    "nature": "recherche scientifique approfondie Failed Auction, documentaire uniquement: aucun backtest, aucun test consomme (compteur inchange 133), FA-001/FA-002/VEX intacts",
+    "resultat": "18 livrables research/failed_auction_engine/FA003/. Relecture des originaux: le negatif FA-002 condamne la confirmation par reintegration seule (non discriminante, invalidation 50.8 pour cent) et le fade a 120 min, pas lexigence dacceptation temporelle (FA-C, jamais testee) ni la revisite multi-jours Barros (allegation praticienne falsifiable). Methodes M3/M2b seules differenciees+faisables+non mesurees; order flow infaisable sur CFD. Architecture conceptuelle preparatoire centree Acceptance Monitoring, aucun seuil fige. VERDICT: RESEARCH_REQUIRES_FURTHER_WORK (etude preenregistree M3/M2b requise avant toute conception). FA-004 non demarree."
+   },
+   "entry_hash": "aab3124a39ff937d47bb86ccea4f1fd5d99913e3842081e4f87ba848873a1488"
   }
  ]
 }
