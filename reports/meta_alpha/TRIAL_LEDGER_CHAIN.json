@@ -9542,6 +9542,18 @@
     "resultat": "Deviation z>=2 vs reference prix 60min: 966 evenements (OOS 296, Q1 vrai) mais retour a la reference minoritaire (37.8 pour cent contre 68.2 pour cent dinvalidations), brut120 OOS +1.24 non significatif, net120 -1.13 bp, negatif aux 5 horizons, instable par annee (2025 -2.95, 2026 +6.03 IC 32bp). Chevauchement IC-002: 90.5 pour cent; sous-ensemble sans IC n=23 inexploitable. VERDICT CARTOGRAPHIE FIGEE: PHENOMENON_PRESENT_NOT_ECONOMICALLY_EXPLOITABLE. Candidat suivant propose: PANEL-C1 deja preenregistre ou forward VEX (donnees post-preenregistrement). profitable_edge=False."
    },
    "entry_hash": "a6b47d82093c1b875f8bdf327c3dbe0828eabd84897030155b67dcaabbdc9283"
+  },
+  {
+   "seq": 800,
+   "prev_hash": "a6b47d82093c1b875f8bdf327c3dbe0828eabd84897030155b67dcaabbdc9283",
+   "entry": {
+    "type": "ARRET_FONDATEUR",
+    "campaign": "PANEL-C1",
+    "statut": "CANCELLED_BY_FOUNDER_METHODOLOGY_REVIEW",
+    "nature": "arret controle decide par le fondateur le 2026-12-06 19:11 UTC pendant la collecte CI; rapport PANEL_C1_STOP_REPORT.md",
+    "resultat": "Execution interrompue en phase de collecte: 32/40 blocs D1 commises, porte qualite non evaluee, etape A ecrite mais JAMAIS executee, aucun calcul de performance, tests 128/129 NON consommes, verrou jamais ouvert, preenregistrement seq 758/759 intact. Ce statut ne signifie pas que l hypothese est fausse. PANEL-C2 interdit sans nouvelle instruction."
+   },
+   "entry_hash": "d8da23a74196453857d3fadc93dfe8f54b564b78996333262d1cdfcf408b963a"
   }
  ]
 }
