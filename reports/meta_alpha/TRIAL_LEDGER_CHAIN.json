@@ -9612,6 +9612,17 @@
     "resultat": "Axe principal REFUTE dans son sens: B (reintegration sans acceptation temporelle, 986) invalidee 59.5 pour cent contre 35.4, fade net120 OOS -5.11 bp contre -3.88 controle (difference -1.23, critere fige +2.0: Q2 FAUX; Q3/Q4/Q5 faux). Axe secondaire REFUTE comme propriete distinctive: revisite B 75.1 pour cent contre C acceptees 86.9 (diff -11.8 pts IC [-16.8;-6.7]). Cartographie figee: FAMILY_CLOSED. Aucun FA-005, aucun moteur. profitable_edge=False."
    },
    "entry_hash": "248d6e9d4694091d409c16e87ebea2bf79f0ea76e844475174da720e421411d9"
+  },
+  {
+   "seq": 806,
+   "prev_hash": "248d6e9d4694091d409c16e87ebea2bf79f0ea76e844475174da720e421411d9",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ER-001",
+    "nature": "recherche scientifique Event Reaction, documentaire uniquement: aucun backtest, aucun test consomme (compteur inchange 134), aucun preenregistrement cree, missions anterieures intactes",
+    "resultat": "25 livrables research/event_reaction_engine/ER001/. Incorporation des surprises rapide (~1 min Treasuries, Balduzzi 2001; Andersen 2007) et reaction or specifique (IMF WP/09/140): le spike est la phase la moins executable. Candidat principal: reaction post-digestion aux annonces programmees conditionnee par linformation exogene, contre impulsions ordinaires appariees (test de duplication IC ecrit davance). Points durs nommes: calendrier officiel gratuit a construire, fuseau a aligner descriptivement, consensus historique peut-etre indisponible (options honnetes), puissance bornee. Alternatives: filtre de non-reaction; transmission differee taux/dollar. VERDICT: READY_FOR_CANDIDATE_PRE_REGISTRATION (ER-002 non demarree). profitable_edge=False."
+   },
+   "entry_hash": "ff6c1d3bdbf817f2216dd16b09fae271d7bbebf75274ce1c981cceb1b55dbaaa"
   }
  ]
 }
