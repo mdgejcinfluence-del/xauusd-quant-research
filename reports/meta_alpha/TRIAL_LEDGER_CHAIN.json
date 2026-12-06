@@ -9234,6 +9234,17 @@
     "resultat": "EXT-008 suspendue (hors perimetre). 8 recherches GitHub familles ciblees, 4 depots clones/lus (Volume Profile QQQ + LEAN NQ, ExpertAdvisory, EMA XAUUSD). CLASSEMENT_PROP_FIRM.md: A= AUCUNE candidate (code+donnees+resultats credibles+mecanisme nouveau jamais reunis); B= Volume Profile EXT-013/014 (nouveau, exige vrai volume futures ou validation du tick volume CFD; annonce auteur: 60 jours, sans couts, variante 5 choisie parmi 5); C= EXT-015/011 resultats; D= EXT-016 EMA et doublons. Rappel chiffre: +15pct/63j exige Sharpe ~2,2, aucune candidate ne le documente. Prochaine action proposee: etude de donnees tick volume vs volume futures, preenregistree, avant tout test de strategie. Registre strategies porte a 16 entrees."
    },
    "entry_hash": "396772c0273f53151ec78be5c2a3aef4aa4e4b4600d4cfa344d48ea043f793be"
+  },
+  {
+   "seq": 773,
+   "prev_hash": "396772c0273f53151ec78be5c2a3aef4aa4e4b4600d4cfa344d48ea043f793be",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "ETUDE-VOLUME-001",
+    "question": "Le tick volume Dukascopy USTECH reproduit-il le profil journalier du volume reel des futures Nasdaq NQ? (etude de donnees pour EXT-013/014, aucune strategie)",
+    "spec": "PROTOCOLE.md research/external_strategy_discovery/ETUDE_VOLUME/: parts de volume horaires 9h30-16h ET, jours communs, moitie description / moitie confirmation, seuils figes SUFFISANT (corr mediane >=0,80, pointe a +-1h >=70pct, erreur mediane <=5 pts), INSUFFISANT (<0,50), PARTIEL, NEEDS_DATA si source futures (Yahoo NQ=F via CI) inaccessible ou <15 jours communs. Aucune substitution de source sans amendement. Categorie A reste vide."
+   },
+   "entry_hash": "89edde9796add4f146c5bfd2781c0bda29c2fc7e9094f63783c1c6ebefada1a0"
   }
  ]
 }
