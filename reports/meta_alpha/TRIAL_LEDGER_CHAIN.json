@@ -9388,6 +9388,17 @@
     "resultat": "Anomalie temporelle EXPLIQUEE (rejeu historique d initialisation non etiquete: evenements 2020 imprimes en dec 2026, deux horodatages corrects dans leur referentiel) et CORRIGEE par etiquetage [REPLAY]/[LIVE] + option de silence (recompilation requise). Replay Python frais: reference reproduite a l identique 1049 detections / 1032 evenements / 12 faux departs / 5 interruptions UNKNOWN, IDs uniques, prefixe temps reel identique au run tronque. Parite: compilation et execution reelle du MQL5 prouvees chez l utilisateur (etape A); comparaison ligne a ligne outillee (VexParityTest, test court) mais NON executee faute de MT5 dans l environnement - declaree, pas maquillee en preuve. VERDICT: VEX_PARITY_VALIDATED_WITH_LIMITATIONS."
    },
    "entry_hash": "e1a39d4c8d8b35e247a0ebc7aa81f500f8b17c4cad095f36f31be54ed98fbd34"
+  },
+  {
+   "seq": 787,
+   "prev_hash": "e1a39d4c8d8b35e247a0ebc7aa81f500f8b17c4cad095f36f31be54ed98fbd34",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-010",
+    "nature": "livraison du test court de parite MT5, en attente du fichier utilisateur",
+    "resultat": "Archive VEX010_test_parite_MT5.zip (8 fichiers): indicateur corrige [REPLAY]/[LIVE], moteur, script de parite corrige (defaut reel de lecture d en-tete CSV: 1 champ consomme au lieu de 7, corrige avant livraison), vex_vectors_input.csv (1728 barres, scenario expansion progressive), procedure pas a pas. Reference Python generee: VEX010_EXPECTED_PYTHON_STATES.csv (12 detections, 8 evenements attendus, config reduite des vecteurs). Sortie attendue: MQL5/Files/vex_vectors_output.csv a transmettre brut. Parite NON declaree avant comparaison."
+   },
+   "entry_hash": "7d982f6a132618427367206fc6f82ce84cf0e1e356288269c0add26a0824fd36"
   }
  ]
 }

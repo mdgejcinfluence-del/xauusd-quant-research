@@ -22,7 +22,8 @@ void OnStart()
    cfg.rv_window_bars=4; cfg.profile_min_obs=3; cfg.pct_min_obs=10; cfg.warmup_bars=4;
    cfg.refractory_bars=4; cfg.confirm_bars=3; cfg.min_state_bars=2; cfg.recovery_bars=2;
    CVexEngine engine; engine.Init(cfg);
-   FileReadString(hin); // en-tete
+   // en-tete: 7 champs a consommer (ts;bid_c;ask_c;bid_h;bid_l;ask_h;ask_l)
+   for(int h=0;h<7;h++) FileReadString(hin);
    while(!FileIsEnding(hin))
    {
       string ts_s=FileReadString(hin);
