@@ -9223,6 +9223,17 @@
     "resultat": "FINAL_30_MIN_REPORT.md + STRATEGY_REGISTRY.csv (12 entrees) + REPOSITORY_INVENTORY.csv (15 depots) dans research/external_strategy_discovery/. 5 depots clones/inspectes. Familles: indicateurs classiques et paires = DUPLICATE (deja refutes); funding crypto EXT-008 = mecanisme nouveau, NEEDS_DATA; imbalance EXT-010 NEEDS_DATA (intraduisible en prix seuls); meta-labeling EXT-011 INSUFFICIENT_EVIDENCE (Sharpe 7,28 annonce, seuils/heures retrospectifs, donnees Databento absentes). Kaggle confirme bloque (HTTP 000), contournement CI non lance. Aucune strategie reproductible en l etat; prochaine etape = acquisition historique funding multi-bourses via CI puis preenregistrement seulement. Branche dediee non creee (session verrouillee sur la branche Arena), main intacte."
    },
    "entry_hash": "dff9e7bc29682bbd4ad311147bb3f6df5a05bfb0da45cce7fe4f1520ad78f48c"
+  },
+  {
+   "seq": 772,
+   "prev_hash": "dff9e7bc29682bbd4ad311147bb3f6df5a05bfb0da45cce7fe4f1520ad78f48c",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "EXTERNAL-PROP-CORRECTION",
+    "nature": "recherche externe ciblee prop firm, inspection de code, aucun code execute, aucun backtest",
+    "resultat": "EXT-008 suspendue (hors perimetre). 8 recherches GitHub familles ciblees, 4 depots clones/lus (Volume Profile QQQ + LEAN NQ, ExpertAdvisory, EMA XAUUSD). CLASSEMENT_PROP_FIRM.md: A= AUCUNE candidate (code+donnees+resultats credibles+mecanisme nouveau jamais reunis); B= Volume Profile EXT-013/014 (nouveau, exige vrai volume futures ou validation du tick volume CFD; annonce auteur: 60 jours, sans couts, variante 5 choisie parmi 5); C= EXT-015/011 resultats; D= EXT-016 EMA et doublons. Rappel chiffre: +15pct/63j exige Sharpe ~2,2, aucune candidate ne le documente. Prochaine action proposee: etude de donnees tick volume vs volume futures, preenregistree, avant tout test de strategie. Registre strategies porte a 16 entrees."
+   },
+   "entry_hash": "396772c0273f53151ec78be5c2a3aef4aa4e4b4600d4cfa344d48ea043f793be"
   }
  ]
 }
