@@ -1,5 +1,5 @@
 {
- "tests_consommes": 132,
+ "tests_consommes": 133,
  "journal": [
   {
    "numero": 127,
@@ -20,6 +20,11 @@
    "numero": 132,
    "test": "IC002_EVENT_STUDY",
    "detail": "Etude d evenements Impulse Continuation preenregistree (hypothese nulle retournement) consomme AVANT calcul; 128/129 restent reserves PANEL-C1/RSI2 non lances"
+  },
+  {
+   "numero": 133,
+   "test": "MRE001_EVENT_STUDY",
+   "detail": "Etude Mean Reversion preenregistree consommee AVANT calcul; 128/129 reserves PANEL-C1/RSI2 non lances"
   }
  ]
 }

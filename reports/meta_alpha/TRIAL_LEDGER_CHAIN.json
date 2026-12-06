@@ -9517,6 +9517,20 @@
     "resultat": "Impulsions qualifiees 4207 (OOS 1345, Q1 vrai) mais continuation nette negative a tous horizons figes: net120 OOS mediane -3.13 bp IC grappes [-5.10;-0.94], brut -1.16 bp; temoins ordinaires apparies -2.59 bp (Q2 faux: limpulsion fait pire); aucune annee positive sur 6 (2026 -5.99); avec ou sans expansion VEX le suivi perd. VERDICT CARTOGRAPHIE FIGEE: PHENOMENON_PRESENT_NOT_ECONOMICALLY_EXPLOITABLE. Les 3 moteurs candidats sont mesures: aucun edge directionnel demontre; profitable_edge=False."
    },
    "entry_hash": "b9a77fdc1d749871f2fbbd1bb270bcad5b0c36b9c343e410498a6dfa5e0e4613"
+  },
+  {
+   "seq": 798,
+   "prev_hash": "b9a77fdc1d749871f2fbbd1bb270bcad5b0c36b9c343e410498a6dfa5e0e4613",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "MRE-001",
+    "nature": "etude Mean Reversion preenregistree AVANT tout calcul; test multiplicite 133; hypothese en partie generee par FA-002/IC-002 sur memes donnees, declaree non independante; regle anti-duplication Q2/Q7",
+    "preregistration_sha256": "7618ff6f45ac1284f96aa60a8cb7929477499ef396aef8b251308876ba4cd5a2",
+    "config_sha256": "6d2f2cdf77d2927e8b6fe365efa0181cc4af6000b74513a4be85c03b1bcfe29c",
+    "primary": "deviation z=(mid-moyenne 12 clotures passees)/sigma passee >= 2.0, fade vers reference figee",
+    "verdict_criteria": "Q1-Q7 et cartographie figes dans MRE001_PREREGISTRATION.md"
+   },
+   "entry_hash": "1fbdc062cc9b30a9e104654547d0d2057fe374226f1bd403675ecf045708d488"
   }
  ]
 }
