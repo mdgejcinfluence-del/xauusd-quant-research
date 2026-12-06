@@ -9267,6 +9267,17 @@
     "resultat": "Livrables research/external_strategy_discovery/EXT016/ (15 fichiers). Axe A: 23 depots inventories sur 2 rounds, EXT-017 VPIN (mesure de regime, NEEDS_DATA sens agresseur), EXT-018 outil Volume Profile, EXT-019 framework ICT NQ (C: generateur de variantes, selection), EXT-020 CVD MT5 (brique, matiere PARTIELLE). Strategies nouvelles completes: 0. Reproduites: 0. Candidate A: AUCUNE (A vide explicite). Kaggle toujours bloque direct. Axe B: Databento recommande (usage-based des 0,50 USD/GB, Standard 199 USD/mois, credit 125 USD, trades depuis 2010, MBO depuis 2017) devant IQFeed (tick 180j, ~212 USD/mois) et CME DataMine (licence); Polygon hors perimetre futures. Decision d achat au fondateur, aucun achat fait. FTMO 2-Step a re-verifier sur pages officielles avant validation."
    },
    "entry_hash": "52ec39c93ebade74e55c3dec453df814f821e6a5329469ad7ce8076c3d25ff9c"
+  },
+  {
+   "seq": 776,
+   "prev_hash": "52ec39c93ebade74e55c3dec453df814f821e6a5329469ad7ce8076c3d25ff9c",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-RESEARCH",
+    "nature": "revue scientifique + architecture, AUCUN EA, AUCUN test de marche, AUCUN seuil de strategie choisi",
+    "resultat": "16 livrables dans research/volatility_expansion_engine/: definition defendable (hausse de RV desaisonnalisee persistante), estimateurs (RV+BV, ATR secours), desaisonnalisation multiplicative walk-forward obligatoire, transition CUSUM vs seuil simple a comparer honnetement, taxonomie F1-F10 avec rejets testables, etude d evenements preenregistrable (MFE/MAE, continuation, couts conditionnels), architecture A-M etats NORMAL->...->NO TRADE. Avertissement d anteriorite consigne: contraction->expansion deja rejetee (MA-058 a 071); si le phenomene net est le meme, VEX sera classee DUPLICATE. Reponse Q15: oui pour l etude d evenements preenregistree, non pour toute strategie/robot. Kaggle toujours bloque direct (consigne)."
+   },
+   "entry_hash": "360ba5922a339c5a8136f6db8834ac12588b31aecfd6ea984015d81fb175a80c"
   }
  ]
 }

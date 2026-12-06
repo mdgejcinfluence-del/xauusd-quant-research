@@ -1,0 +1,7 @@
+depot,auteur,etoiles,licence,langage,methode,donnees,usage_possible,temps_reel_incremental,reproductible,note
+zhaokg/Rbeast,zhaokg,379,voir depot,Python/R,Séries temporelles (décomposition + ruptures BEAST),données génériques,détection de ruptures probabiliste,oui (hors ligne),possible,oui,Référence rupture probabiliste ; pas temps réel strict
+alan-turing-institute/TCPD,Alan Turing Institute,163,voir depot,Python,Benchmark de change-point detection,datasets du depot,plusieurs algorithmes comparés,oui (benchmark),selon algorithme,oui,Base de comparaison des détecteurs
+cruiseresearchgroup/TSCP2,CRUISE research,83,voir depot,Python,Change-point sur séries temporelles,génériques,apprentissage de représentations,partiel,partiel,oui,"Piste recherche, pas un produit"
+NavnoorBawa/Volatility-Surface-Anomaly-Detection-Trading-System,NavnoorBawa,29,voir depot,Python,Surface de volatilité options,options,anomalies de surface,oui,oui,oui,"Hors sujet direct (options), méthode d'anomalie intéressante"
+etatx0/Regime-Switch,etatx0,13,voir depot,Python,Regime switching,génériques,Markov-switching,oui,oui,oui,Petit projet à auditer avant usage
+chibui191/bitcoin_volatility_forecasting,chibui191,313,voir depot,Python,Prévision de volatilité crypto (GARCH et variantes),OHLCV crypto,GARCH/EGARCH/GJR,oui,oui,oui,Bon exemple pédagogique de comparaison GARCH ; marché hors périmètre

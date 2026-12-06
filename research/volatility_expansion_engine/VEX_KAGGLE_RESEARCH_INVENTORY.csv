@@ -1,0 +1,3 @@
+element,etat,motif
+Acces Kaggle direct,"BLOQUE (HTTP 000, re-verifie aux rounds precedents)",Contournement CI possible avec secret Kaggle de l'utilisateur; aucun notebook VEX cible sans acces
+Datasets tick/order book Kaggle,NON INSPECTES,"A auditer (provenance, biais) si l'acces CI est mis en place"
