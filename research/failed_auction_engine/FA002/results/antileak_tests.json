@@ -1,0 +1,6 @@
+{
+ "events_total": 1498,
+ "sampled": 200,
+ "truncation_reproduced": 200,
+ "level_exante_assertion": "PASS (all level bars belong to previous day only)"
+}
