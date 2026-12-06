@@ -9531,6 +9531,17 @@
     "verdict_criteria": "Q1-Q7 et cartographie figes dans MRE001_PREREGISTRATION.md"
    },
    "entry_hash": "1fbdc062cc9b30a9e104654547d0d2057fe374226f1bd403675ecf045708d488"
+  },
+  {
+   "seq": 799,
+   "prev_hash": "1fbdc062cc9b30a9e104654547d0d2057fe374226f1bd403675ecf045708d488",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "MRE-001",
+    "nature": "recherche + etude evenements preenregistree (seq 798, test 133); anti-fuite 200/200, replay hash identique; temoins apparies (script corrige avant resultats, documente)",
+    "resultat": "Deviation z>=2 vs reference prix 60min: 966 evenements (OOS 296, Q1 vrai) mais retour a la reference minoritaire (37.8 pour cent contre 68.2 pour cent dinvalidations), brut120 OOS +1.24 non significatif, net120 -1.13 bp, negatif aux 5 horizons, instable par annee (2025 -2.95, 2026 +6.03 IC 32bp). Chevauchement IC-002: 90.5 pour cent; sous-ensemble sans IC n=23 inexploitable. VERDICT CARTOGRAPHIE FIGEE: PHENOMENON_PRESENT_NOT_ECONOMICALLY_EXPLOITABLE. Candidat suivant propose: PANEL-C1 deja preenregistre ou forward VEX (donnees post-preenregistrement). profitable_edge=False."
+   },
+   "entry_hash": "a6b47d82093c1b875f8bdf327c3dbe0828eabd84897030155b67dcaabbdc9283"
   }
  ]
 }

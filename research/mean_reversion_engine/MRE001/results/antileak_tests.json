@@ -1,0 +1,6 @@
+{
+ "events_total": 966,
+ "sampled": 200,
+ "truncation_reproduced": 200,
+ "reference_strictly_past": "PASS"
+}
