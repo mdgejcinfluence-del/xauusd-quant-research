@@ -1,0 +1,162 @@
+{
+ "GBPUSD": {
+  "month_day1": {
+   "ok": true,
+   "bytes": 467,
+   "records": 31,
+   "first_record": [
+    0,
+    127184,
+    127274,
+    127155,
+    127347,
+    3278.47998046875
+   ]
+  },
+  "month_day1_2007": {
+   "ok": false
+  }
+ },
+ "AUDUSD": {
+  "month_day1": {
+   "ok": false
+  },
+  "month_day1_2007": {
+   "ok": true,
+   "bytes": 458,
+   "records": 31,
+   "first_record": [
+    0,
+    78941,
+    79000,
+    78693,
+    79062,
+    232292.390625
+   ]
+  }
+ },
+ "USDCAD": {
+  "month_day1": {
+   "ok": false
+  },
+  "month_day1_2007": {
+   "ok": true,
+   "bytes": 462,
+   "records": 31,
+   "first_record": [
+    0,
+    116475,
+    116400,
+    116334,
+    116630,
+    189677.9375
+   ]
+  }
+ },
+ "USDCHF": {
+  "month_day1": {
+   "ok": true,
+   "bytes": 465,
+   "records": 31,
+   "first_record": [
+    0,
+    83934,
+    84194,
+    83862,
+    84233,
+    6791.58984375
+   ]
+  },
+  "month_day1_2007": {
+   "ok": true,
+   "bytes": 466,
+   "records": 31,
+   "first_record": [
+    0,
+    121882,
+    121657,
+    121622,
+    121922,
+    346415.21875
+   ]
+  }
+ },
+ "NZDUSD": {
+  "month_day1": {
+   "ok": true,
+   "bytes": 467,
+   "records": 31,
+   "first_record": [
+    0,
+    63183,
+    63139,
+    63126,
+    63245,
+    2428.4599609375
+   ]
+  },
+  "month_day1_2007": {
+   "ok": true,
+   "bytes": 478,
+   "records": 31,
+   "first_record": [
+    0,
+    70526,
+    70504,
+    70299,
+    70539,
+    136687.90625
+   ]
+  }
+ },
+ "JPN225": {
+  "month_day1": {
+   "ok": false
+  },
+  "month_day1_2007": {
+   "ok": false
+  }
+ },
+ "UK100": {
+  "month_day1": {
+   "ok": true,
+   "bytes": 563,
+   "records": 31,
+   "first_record": [
+    0,
+    7729474,
+    7732549,
+    7729474,
+    7736157,
+    0.0019829999655485153
+   ]
+  },
+  "month_day1_2007": {
+   "ok": false
+  }
+ },
+ "FRA40": {
+  "month_day1": {
+   "ok": false
+  },
+  "month_day1_2007": {
+   "ok": false
+  }
+ },
+ "AUS200": {
+  "month_day1": {
+   "ok": false
+  },
+  "month_day1_2007": {
+   "ok": false
+  }
+ },
+ "XAGUSD": {
+  "month_day1": {
+   "ok": false
+  },
+  "month_day1_2007": {
+   "ok": false
+  }
+ }
+}
