@@ -16,10 +16,12 @@ input int InpProfileDays=60;
 input int InpProfileMinObs=10;
 input double InpScoreOn=2.0;
 input bool InpVerboseLog=false;
+input bool InpPrintHistoricalEvents=true; // evenements du rejeu initial (etiquetes [REPLAY])
 
 CVexEngine engine;
 double EventBuffer[];
 int processed_up_to=-1; // dernier index (serie chronologique) deja traite
+bool initial_replay_done=false; // faux pendant le premier balayage historique (VEX-009)
 
 int OnInit()
 {
@@ -53,11 +55,24 @@ int OnCalculate(const int rates_total, const int prev_calculated,
       if(engine.has_event)
       {
          EventBuffer[rates_total-1-i]=low[i];
-         Print("VEX EVENT ", engine.last_event.timestamp, " score=", DoubleToString(engine.last_event.seasonal_score,4),
-               " jump=", engine.last_event.jump_class, " U=", DoubleToString(engine.last_event.uncertainty,3));
+         // Distinction VEX-009: rejeu historique d'initialisation vs nouvelle barre en temps reel.
+         if(!initial_replay_done)
+         {
+            if(InpPrintHistoricalEvents)
+               Print("VEX EVENT [REPLAY] ", engine.last_event.timestamp, " score=", DoubleToString(engine.last_event.seasonal_score,4),
+                     " jump=", engine.last_event.jump_class, " U=", DoubleToString(engine.last_event.uncertainty,3));
+         }
+         else
+            Print("VEX EVENT [LIVE] ", engine.last_event.timestamp, " score=", DoubleToString(engine.last_event.seasonal_score,4),
+                  " jump=", engine.last_event.jump_class, " U=", DoubleToString(engine.last_event.uncertainty,3));
       }
       if(InpVerboseLog) Print("VEX bar ", TimeToString(time[i]), " state=", VexStateName(st));
    }
    if(last_closed>processed_up_to) processed_up_to=last_closed;
+   if(!initial_replay_done && processed_up_to>=last_closed)
+   {
+      initial_replay_done=true;
+      Print("VEX: rejeu historique termine (", processed_up_to+1, " barres). Les prochains evenements seront etiquetes [LIVE].");
+   }
    return(rates_total);
 }

@@ -9377,6 +9377,17 @@
     "resultat": "Paquet installable dans VEX008/livraison_etape_A/: 5 fichiers MQL5 + VexParityTest.mq5 + PROCEDURE_ETAPE_A.md + zip. Protocole en deux temps consigne: l utilisateur compile et teste court sur MT5 demo (criteres et checklist fournis), AUCUN backtest long avant sa confirmation explicite. Etape B (parite et historiques longs cote developpement) en attente."
    },
    "entry_hash": "7bd962fed0d2c62b03c4c63dd174d7d03bf52adc5d0c9d7863620a785dd79947"
+  },
+  {
+   "seq": 786,
+   "prev_hash": "7bd962fed0d2c62b03c4c63dd174d7d03bf52adc5d0c9d7863620a785dd79947",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-009",
+    "nature": "etape B: replay historique, investigation timestamps, parite; aucun trading",
+    "resultat": "Anomalie temporelle EXPLIQUEE (rejeu historique d initialisation non etiquete: evenements 2020 imprimes en dec 2026, deux horodatages corrects dans leur referentiel) et CORRIGEE par etiquetage [REPLAY]/[LIVE] + option de silence (recompilation requise). Replay Python frais: reference reproduite a l identique 1049 detections / 1032 evenements / 12 faux departs / 5 interruptions UNKNOWN, IDs uniques, prefixe temps reel identique au run tronque. Parite: compilation et execution reelle du MQL5 prouvees chez l utilisateur (etape A); comparaison ligne a ligne outillee (VexParityTest, test court) mais NON executee faute de MT5 dans l environnement - declaree, pas maquillee en preuve. VERDICT: VEX_PARITY_VALIDATED_WITH_LIMITATIONS."
+   },
+   "entry_hash": "e1a39d4c8d8b35e247a0ebc7aa81f500f8b17c4cad095f36f31be54ed98fbd34"
   }
  ]
 }
