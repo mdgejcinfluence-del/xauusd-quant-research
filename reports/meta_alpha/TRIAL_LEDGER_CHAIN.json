@@ -9554,6 +9554,17 @@
     "resultat": "Execution interrompue en phase de collecte: 32/40 blocs D1 commises, porte qualite non evaluee, etape A ecrite mais JAMAIS executee, aucun calcul de performance, tests 128/129 NON consommes, verrou jamais ouvert, preenregistrement seq 758/759 intact. Ce statut ne signifie pas que l hypothese est fausse. PANEL-C2 interdit sans nouvelle instruction."
    },
    "entry_hash": "d8da23a74196453857d3fadc93dfe8f54b564b78996333262d1cdfcf408b963a"
+  },
+  {
+   "seq": 801,
+   "prev_hash": "d8da23a74196453857d3fadc93dfe8f54b564b78996333262d1cdfcf408b963a",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "M2-001",
+    "nature": "cartographie scientifique moteur 2, recherche documentaire uniquement: aucun backtest, aucun test de multiplicite consomme (compteur inchange 133), aucun verrou touche, PANEL-C1 intact non repris",
+    "resultat": "17 livrables research/engine2_scientific_discovery/M2_001/. Familles intraday prix seuls epuisees par mesure (FA/IC/MRE) ou infaisables (order flow sans carnet); momentum lent gele avec PANEL-C1; lead-lag sens utile refute (or mene argent, WGC 2026; replication preenregistree nette negative); COT suit les prix (49.7 pour cent predictif). Candidat principal recommande: Event Reaction Engine (reactions or aux annonces programmees, IMF WP/09/140, canal taux reels), conditionne a un audit de calendrier historique. Alternatives: extremes COT hebdo, divergence relative D1. VERDICT: READY_FOR_CANDIDATE_PRE_REGISTRATION (mission distincte, non demarree). profitable_edge=False."
+   },
+   "entry_hash": "4f7e3bdadfc2127724baf4a51f86b851e662ea2919073fd23864e8c59856f52c"
   }
  ]
 }
