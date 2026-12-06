@@ -1,0 +1,236 @@
+{
+ "instrument": "USDCHF",
+ "code": "USDCHF",
+ "bloc": "2016_2020",
+ "mois": {
+  "2016-01": {
+   "present": false
+  },
+  "2016-02": {
+   "present": true,
+   "records": 29
+  },
+  "2016-03": {
+   "present": true,
+   "records": 31
+  },
+  "2016-04": {
+   "present": true,
+   "records": 30
+  },
+  "2016-05": {
+   "present": true,
+   "records": 31
+  },
+  "2016-06": {
+   "present": true,
+   "records": 30
+  },
+  "2016-07": {
+   "present": true,
+   "records": 31
+  },
+  "2016-08": {
+   "present": true,
+   "records": 31
+  },
+  "2016-09": {
+   "present": true,
+   "records": 30
+  },
+  "2016-10": {
+   "present": true,
+   "records": 31
+  },
+  "2016-11": {
+   "present": true,
+   "records": 30
+  },
+  "2016-12": {
+   "present": false
+  },
+  "2017-01": {
+   "present": true,
+   "records": 31
+  },
+  "2017-02": {
+   "present": true,
+   "records": 28
+  },
+  "2017-03": {
+   "present": false
+  },
+  "2017-04": {
+   "present": true,
+   "records": 30
+  },
+  "2017-05": {
+   "present": true,
+   "records": 31
+  },
+  "2017-06": {
+   "present": false
+  },
+  "2017-07": {
+   "present": true,
+   "records": 31
+  },
+  "2017-08": {
+   "present": false
+  },
+  "2017-09": {
+   "present": false
+  },
+  "2017-10": {
+   "present": true,
+   "records": 31
+  },
+  "2017-11": {
+   "present": true,
+   "records": 30
+  },
+  "2017-12": {
+   "present": true,
+   "records": 31
+  },
+  "2018-01": {
+   "present": false
+  },
+  "2018-02": {
+   "present": true,
+   "records": 28
+  },
+  "2018-03": {
+   "present": true,
+   "records": 31
+  },
+  "2018-04": {
+   "present": false
+  },
+  "2018-05": {
+   "present": false
+  },
+  "2018-06": {
+   "present": false
+  },
+  "2018-07": {
+   "present": true,
+   "records": 31
+  },
+  "2018-08": {
+   "present": true,
+   "records": 31
+  },
+  "2018-09": {
+   "present": true,
+   "records": 30
+  },
+  "2018-10": {
+   "present": true,
+   "records": 31
+  },
+  "2018-11": {
+   "present": true,
+   "records": 30
+  },
+  "2018-12": {
+   "present": true,
+   "records": 31
+  },
+  "2019-01": {
+   "present": true,
+   "records": 31
+  },
+  "2019-02": {
+   "present": true,
+   "records": 28
+  },
+  "2019-03": {
+   "present": true,
+   "records": 31
+  },
+  "2019-04": {
+   "present": true,
+   "records": 30
+  },
+  "2019-05": {
+   "present": true,
+   "records": 31
+  },
+  "2019-06": {
+   "present": false
+  },
+  "2019-07": {
+   "present": false
+  },
+  "2019-08": {
+   "present": true,
+   "records": 31
+  },
+  "2019-09": {
+   "present": true,
+   "records": 30
+  },
+  "2019-10": {
+   "present": true,
+   "records": 31
+  },
+  "2019-11": {
+   "present": false
+  },
+  "2019-12": {
+   "present": true,
+   "records": 31
+  },
+  "2020-01": {
+   "present": true,
+   "records": 31
+  },
+  "2020-02": {
+   "present": true,
+   "records": 29
+  },
+  "2020-03": {
+   "present": false
+  },
+  "2020-04": {
+   "present": true,
+   "records": 30
+  },
+  "2020-05": {
+   "present": false
+  },
+  "2020-06": {
+   "present": true,
+   "records": 30
+  },
+  "2020-07": {
+   "present": true,
+   "records": 31
+  },
+  "2020-08": {
+   "present": true,
+   "records": 31
+  },
+  "2020-09": {
+   "present": true,
+   "records": 30
+  },
+  "2020-10": {
+   "present": true,
+   "records": 31
+  },
+  "2020-11": {
+   "present": true,
+   "records": 30
+  },
+  "2020-12": {
+   "present": true,
+   "records": 31
+  }
+ },
+ "mois_presents": 45,
+ "premier": "2016-02-01",
+ "dernier": "2020-12-31",
+ "jours": 1368
+}
