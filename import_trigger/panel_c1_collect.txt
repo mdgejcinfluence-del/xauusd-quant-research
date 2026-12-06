@@ -1,1 +1,1 @@
-collecte D1 panel-c1
+collecte D1 v2 par blocs

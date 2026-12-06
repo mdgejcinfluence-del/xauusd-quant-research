@@ -5,21 +5,23 @@ permissions: { contents: write }
 jobs:
   collecte:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 10
-      matrix: { cible: ['GBPUSD','AUDUSD','USDCAD','USDCHF','NZDUSD','JPN225','UK100','FRA40','AUS200','XAGUSD'] }
+      max-parallel: 20
+      matrix:
+        cible: ['GBPUSD','AUDUSD','USDCAD','USDCHF','NZDUSD','JPN225','UK100','FRA40','AUS200','XAGUSD']
+        bloc: ['2006 2010','2011 2015','2016 2020','2021 2026']
     steps:
       - uses: actions/checkout@v4
         with: { ref: arena/afe12737-xauusd-quant-research }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
-      - run: python3 ci_tools/panel_c1_collect.py ${{ matrix.cible }}
+      - run: python3 ci_tools/panel_c1_collect.py ${{ matrix.cible }} ${{ matrix.bloc }}
       - if: always()
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/checkpoints/PROGRAMME_EDGE/EDGE_FINDER/panel_c1_data || true
           git diff --cached --quiet && exit 0
-          git commit -m "PANEL-C1 collecte D1 ${{ matrix.cible }}"
+          git commit -m "PANEL-C1 collecte D1 ${{ matrix.cible }} ${{ matrix.bloc }}"
           for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin arena/afe12737-xauusd-quant-research && git push origin HEAD:arena/afe12737-xauusd-quant-research && break || sleep 20; done
