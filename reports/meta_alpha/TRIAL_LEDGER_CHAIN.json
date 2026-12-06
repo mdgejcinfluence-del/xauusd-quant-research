@@ -9634,6 +9634,17 @@
     "resultat": "13 livrables research/event_reaction_engine/ER002/. Horloge corpus etablie UTC par 3 controles independants (pause quotidienne DST-US 21/22h, ouverture dimanche 18h ET, pics FOMC 18h ete/19h hiver UTC). Calendrier officiel gratuit faisable (Fed: 43 dates FOMC extraites; archives BLS annuelles). Consensus historique ex ante gratuit: categorie A VIDE (achat/reconstruction interdits) -> hypothese surprise-consensus differee. Echantillon: 34 mois non contigus, ~68 evenements 08:30 ET, 21 FOMC; puissance insuffisante par categorie (MDE 12-17bp), limite en regroupe (8-12bp). VERDICT faisabilite: DATA_FEASIBILITY_LIMITED. Decision: READY_WITH_REDUCED_SCOPE: 1 hypothese regroupee NFP+CPI post-digestion 15min vs impulsions ordinaires appariees, test de non-duplication IC-002 a critere fige (+5bp). Preregistration conditionnelle commitee, test RESERVE non consomme; ER-003 non autorisee. profitable_edge=False."
    },
    "entry_hash": "abb5c082c0f4e960e4904841e831ae30ce0ba07d2561f70ad0c3b70e86941f3e"
+  },
+  {
+   "seq": 808,
+   "prev_hash": "abb5c082c0f4e960e4904841e831ae30ce0ba07d2561f70ad0c3b70e86941f3e",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "ER-003",
+    "nature": "Gel avant calcul (commit 7abff622): integrite protocole ER-002 verifiee, amendement v1.1, calendrier BLS 68 evenements gele sha256 a80c5ed3. CORRECTION transparente: la consommation du test par multiplicity.py avait echoue (numpy absent), le compteur est mis a jour par edition directe dans le commit suivant immediatement, toujours AVANT tout calcul de performance.",
+    "resultat": "Test ER003_EVENT_STUDY consomme: compteur 134 -> 135. Aucun calcul de performance effectue a ce stade. profitable_edge=False."
+   },
+   "entry_hash": "9dbd0714bd4686133957574820e20f84c6dd14fa2b5639fe223fcdb048bd78df"
   }
  ]
 }

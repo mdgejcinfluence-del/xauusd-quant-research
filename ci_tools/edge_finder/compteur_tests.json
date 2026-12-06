@@ -1,5 +1,5 @@
 {
- "tests_consommes": 134,
+ "tests_consommes": 135,
  "journal": [
   {
    "numero": 127,
@@ -30,6 +30,11 @@
    "numero": 134,
    "test": "FA004_EVENT_STUDY",
    "detail": "Etude acceptation temporelle echouee (primaire) + revisite multi-jours (secondaire declaree) preenregistree, consommee AVANT calcul; critere de fermeture de famille fige"
+  },
+  {
+   "numero": 135,
+   "test": "ER003_EVENT_STUDY",
+   "detail": "Etude evenementielle Event Reaction preenregistree (ER002 protocole 5e12ef92 + amendement v1.1 cadre equivalence +-10bp) consommee AVANT calcul; calendrier BLS gele sha256 a80c5ed3. NOTE: consommation effectuee par edition directe du compteur, multiplicity.py inexecutable dans le sandbox (numpy absent) - corrige immediatement apres le commit de gel 7abff622, avant tout calcul."
   }
  ]
 }
