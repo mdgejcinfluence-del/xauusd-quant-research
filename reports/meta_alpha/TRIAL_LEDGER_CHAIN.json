@@ -9311,6 +9311,17 @@
     "resultat": "VEX_EVENT_STUDY_PREREGISTRATION fige: barres M1 bid/ask XAUUSD 34 mois non contigus (1 196 640 lignes, audit mesure: doublons 0, spread negatif 0, spread median ~2-2,5 bp, fuseau non confirme), M5 median, RV60/BV60, desaisonnalisation walk-forward 60 j par creneau, seuil simple score 2,0 vs CUSUM (k=0,25, h=1,0), refraction 1 h, dev 2021-2023 / eval 2024-2026 sans ajustement, criteres Q1/Q2/Q3 figes, test multiplicite 130 consomme AVANT calcul (128/129 reserves PANEL-C1). KB consolidee: 16 connaissances, 8 sources independantes dedupliquees, decisions D1-D14 tracees."
    },
    "entry_hash": "2b3a997ffc411efb3098a9bdaf936d202328c1e87da357d89d51c03c410e5406"
+  },
+  {
+   "seq": 780,
+   "prev_hash": "2b3a997ffc411efb3098a9bdaf936d202328c1e87da357d89d51c03c410e5406",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-004",
+    "nature": "etude d evenements executee selon protocole fige (registre 779, test 130), descriptive non directionnelle",
+    "resultat": "Seuil simple RETENU contre CUSUM (eval: 1302 vs 4008 alarmes, CUSUM fausses alertes massives au sens du protocole, biais de delai declare). Q1 remplie: amplitude restante mediane 42 bp a 2h en evaluation (>=3x spread a l alarme 1,71 bp) mais |mouvement cloture| tres inferieur (aller-retour dominant): phenomene reel, AUCUNE rentabilite demontree. Part de sauts mediane 0,11 (expansions surtout graduelles). Stabilite 2021-2026 signee pareil (Q3 remplie pour le phenomene), preuve NON CONCLUANTE au sens fort (donnees deja lues). Hypothese spread-explose-en-expansion REFUTEE en mediane sur ces donnees; creneau 21h-23h (heure enregistree, fuseau non confirme) degrade 2,3-3,6 bp. Duplication MA: information nouvelle sur la persistance, aucune rehabilitation des breakouts rejetes. VERDICT: READY_WITH_DOCUMENTED_LIMITATIONS. 26 livrables VEX004."
+   },
+   "entry_hash": "e8dcfae69db09ec95a7b4f7c87087b1215573d5a7f749c31da51469a08d86699"
   }
  ]
 }

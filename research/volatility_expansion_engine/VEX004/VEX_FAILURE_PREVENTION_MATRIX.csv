@@ -1,0 +1,11 @@
+id,probleme,prevention,statut_VEX004
+P01,Fuite de futur (profil/HTF),"Walk-forward strict, jour courant exclu; test de troncature",OUI (etude conforme)
+P02,Seuil universel copie,Scores relatifs desaisonnalises/percentiles,OUI (D8 tranchee)
+P03,Saut pris pour regime,Classification BV (part de sauts),"OUI (mediane mesuree 0,11)"
+P04,Expansion mature tradee,Maturite relative a l historique recent,CONCEPTION (a implementer)
+P05,Couts optimistes,Spread mesure par etat/creneau; veto creneau illiquide,OUI (mesure)
+P06,Compression fantome (trous),Veto qualite; aucun calcul a travers un trou >10 min,OUI (etude conforme)
+P07,Surajustement par filtres,Compteur de tests (n=130); valeur ajoutee par couche,OUI (gouvernance)
+P08,Signaux repetes,"Machine a etats, hysteresis, refraction",CONCEPTION
+P09,Dependance periode,Scores relatifs; stabilite 6 annees verifiee,OUI (pour le phenomene)
+P10,Transposition futures vers CFD,Revalidation sur l instrument trade (forward),DIFFERE (avant tout robot)
