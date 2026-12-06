@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VEXEvent",
+  "type": "object",
+  "required": [
+    "event_id",
+    "timestamp",
+    "instrument",
+    "timeframe",
+    "engine_version",
+    "config_hash",
+    "state",
+    "previous_state",
+    "volatility",
+    "seasonal_score",
+    "execution_status"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "instrument": {
+      "type": "string"
+    },
+    "timeframe": {
+      "type": "string"
+    },
+    "engine_version": {
+      "type": "string"
+    },
+    "config_hash": {
+      "type": "string"
+    },
+    "state": {
+      "enum": [
+        "NORMAL",
+        "CONTRACTION",
+        "TRANSITION",
+        "EXPANSION",
+        "EXPANSION_MATURE",
+        "DECAY",
+        "UNKNOWN"
+      ]
+    },
+    "previous_state": {
+      "type": "string"
+    },
+    "volatility": {
+      "type": "object",
+      "properties": {
+        "rv_bp": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "bv_bp": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "jump_share": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "jump_class": {
+          "enum": [
+            "GRADUAL",
+            "JUMP_DOMINANT",
+            "UNKNOWN_JUMP"
+          ]
+        }
+      }
+    },
+    "seasonal_score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "percentile": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "expansion_intensity": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "persistence": {
+      "type": "object",
+      "properties": {
+        "age_bars": {
+          "type": "integer"
+        },
+        "realized_amplitude_bp": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "amplitude_percentile": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "maturity": {
+          "type": "string"
+        }
+      }
+    },
+    "spread": {
+      "type": "object",
+      "properties": {
+        "current_bp": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "state_quantile": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "uncertainty_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "execution_status": {
+      "enum": [
+        "EXEC_OK",
+        "EXEC_DEGRADED",
+        "EXEC_BLOCKED"
+      ]
+    },
+    "execution_causes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "directional": {
+      "type": "string",
+      "description": "NOT_EVALUATED tant que le module 10 est desactive"
+    },
+    "diagnostics": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

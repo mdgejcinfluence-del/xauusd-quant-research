@@ -9322,6 +9322,17 @@
     "resultat": "Seuil simple RETENU contre CUSUM (eval: 1302 vs 4008 alarmes, CUSUM fausses alertes massives au sens du protocole, biais de delai declare). Q1 remplie: amplitude restante mediane 42 bp a 2h en evaluation (>=3x spread a l alarme 1,71 bp) mais |mouvement cloture| tres inferieur (aller-retour dominant): phenomene reel, AUCUNE rentabilite demontree. Part de sauts mediane 0,11 (expansions surtout graduelles). Stabilite 2021-2026 signee pareil (Q3 remplie pour le phenomene), preuve NON CONCLUANTE au sens fort (donnees deja lues). Hypothese spread-explose-en-expansion REFUTEE en mediane sur ces donnees; creneau 21h-23h (heure enregistree, fuseau non confirme) degrade 2,3-3,6 bp. Duplication MA: information nouvelle sur la persistance, aucune rehabilitation des breakouts rejetes. VERDICT: READY_WITH_DOCUMENTED_LIMITATIONS. 26 livrables VEX004."
    },
    "entry_hash": "e8dcfae69db09ec95a7b4f7c87087b1215573d5a7f749c31da51469a08d86699"
+  },
+  {
+   "seq": 781,
+   "prev_hash": "e8dcfae69db09ec95a7b4f7c87087b1215573d5a7f749c31da51469a08d86699",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-005",
+    "nature": "conception technique definitive, AUCUN code moteur produit",
+    "resultat": "14 livrables research/volatility_expansion_engine/VEX005/: architecture en couches (coeur deterministe Python de reference + portage MQL5, parite par vecteurs), specification mathematique complete (RV/BV/sauts, desaisonnalisation walk-forward, percentiles, seuil simple principal, CUSUM journalise seulement), contrats des 14 modules, machine a etats 7 etats avec transitions interdites et UNKNOWN normal, schema JSON d evenement valide, configuration (defauts = valeurs figees de l etude etiquetees non optimisees; parametres sans source = a calibrer par procedure de plateau), executions separees de la detection (creneau 21h-23h parametre desactivable, slippage declare non modelise), modele d incertitude, gestion d erreurs, strategie de tests anti-fuite, plan en 5 phases. VERDICT: READY_FOR_IMPLEMENTATION (instrument de mesure journalise; ni trading ni exploitation valides; limitations L1-L9 opposables)."
+   },
+   "entry_hash": "cdc2bc9b70e159b04e180c3a6d80ce580e5f3d391c9460d17882cda87f7459b4"
   }
  ]
 }
