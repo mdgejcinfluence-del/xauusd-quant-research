@@ -1,0 +1,50 @@
+{
+ "version": "IC002-1.0",
+ "bar_minutes": 5,
+ "max_gap_minutes": 10,
+ "window_bars": 6,
+ "vol_prior_bars": 12,
+ "score_threshold": 2.0,
+ "efficiency_threshold": 0.5,
+ "control_score_range": [
+  0.5,
+  1.5
+ ],
+ "refractory_bars": 12,
+ "invalidation_window_bars": 24,
+ "horizons_minutes": [
+  5,
+  15,
+  30,
+  60,
+  120
+ ],
+ "slippage_scenarios_bp_hypothetical": [
+  0,
+  0.5,
+  1.0,
+  2.0
+ ],
+ "degraded_spread_bp": 5.0,
+ "maturity_score_descriptive": 3.0,
+ "sessions_recorded_time": {
+  "asie": "00-07",
+  "europe": "07-12",
+  "chevauchement": "12-17",
+  "amerique": "17-21",
+  "nuit": "21-24"
+ },
+ "samples": {
+  "DEV": "2021-01/2023-12",
+  "VAL": "2024-01/2024-04",
+  "OOS": "2025-01/2026-05"
+ },
+ "bootstrap": {
+  "seed": 20261206,
+  "draws": 2000,
+  "cluster": "day"
+ },
+ "multiplicity_test_number": 132,
+ "primary_metric": "median net executable continuation move at 120min, OOS",
+ "null_hypothesis": "reversal or no exploitable continuation after detection"
+}

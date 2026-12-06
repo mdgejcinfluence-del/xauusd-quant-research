@@ -9480,6 +9480,32 @@
     "resultat": "17 livrables research/impulse_continuation_engine/IC001/. Momentum prouve ailleurs (TSMOM mensuel deja alloue PANEL-C1 non lance; motif intraday de seance Gao/Baltussen eteint en replication post-2013); a lhorizon minutes-heures evenementiel la litterature predit autant le retournement de liquidite. Distinction information/liquidite non observable sur flux CFD (ni flux signe, ni carnet, ni volume reel): qualification par trajet de prix seulement. Definitions candidates IC-A (deplacement normalise x efficacite), IC-B persistance (correllee), IC-C seance (secondaire). Avertissement: hypothese de continuation en partie generee par le temoin FA-002 sur les memes donnees, a declarer en IC-002. VERDICT: READY_FOR_TARGETED_EVENT_STUDY. profitable_edge=False."
    },
    "entry_hash": "d5f5b6fe4c563fa0fd479cd836008f67595d7a8b9b40830ec06b51d681bfbe6a"
+  },
+  {
+   "seq": 795,
+   "prev_hash": "d5f5b6fe4c563fa0fd479cd836008f67595d7a8b9b40830ec06b51d681bfbe6a",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "IC-002",
+    "nature": "etude d evenements Impulse Continuation preenregistree AVANT tout calcul; test multiplicite 132; hypothese nulle = retournement; hypothese en partie generee par le temoin FA-002 sur memes donnees, declaree non independante",
+    "preregistration_sha256": null,
+    "primary": "IC-A fenetre 6 barres M5, score=D/(sigma passee*sqrt(1/2)) >= 2.0 et efficacite >= 0.5",
+    "verdict_criteria": "Q1-Q7 et cartographie figes dans IC002_PREREGISTRATION.md"
+   },
+   "entry_hash": "59d7d105b2fdf7f2d316d9be0866da41b587007bc6089c0627fb7bbc31befa27"
+  },
+  {
+   "seq": 796,
+   "prev_hash": "59d7d105b2fdf7f2d316d9be0866da41b587007bc6089c0627fb7bbc31befa27",
+   "entry": {
+    "type": "CORRECTION",
+    "campaign": "IC-002",
+    "nature": "correction d inscription AVANT tout calcul: lentree seq 795 contient preregistration_sha256=null par erreur de saisie; les hashes reels, calcules avant execution, sont ceux-ci",
+    "preregistration_sha256": "5413ffd308d831d31b7f01af5df5f700b0f21f2d36d48c3ac4a3ce70f63e05f7",
+    "config_sha256": "8a535085afaa592d3d0eb3c8531b54c3d76063577047b0da0b9e2c73633cba4c",
+    "impact": "nul sur le protocole: fichiers inchanges, hashes verifies par sha256sum au commit"
+   },
+   "entry_hash": "771d6f52d7e44f953eb7fa3b5ab3a48efd080424bc56a624fb91493c391a8726"
   }
  ]
 }

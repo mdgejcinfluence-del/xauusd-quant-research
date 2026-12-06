@@ -1,5 +1,5 @@
 {
- "tests_consommes": 131,
+ "tests_consommes": 132,
  "journal": [
   {
    "numero": 127,
@@ -15,6 +15,11 @@
    "numero": 131,
    "test": "FA002_EVENT_STUDY",
    "detail": "Etude d evenements Failed Auction preenregistree (descriptive, mouvement apres confirmation) consomme AVANT calcul; 128/129 restent reserves PANEL-C1/RSI2 non lances"
+  },
+  {
+   "numero": 132,
+   "test": "IC002_EVENT_STUDY",
+   "detail": "Etude d evenements Impulse Continuation preenregistree (hypothese nulle retournement) consomme AVANT calcul; 128/129 restent reserves PANEL-C1/RSI2 non lances"
   }
  ]
 }
