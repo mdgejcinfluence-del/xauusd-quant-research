@@ -9410,6 +9410,17 @@
     "resultat": "1728 lignes comparees: 1718 exactes (99,42%), 8 evenements aux timestamps IDENTIQUES, detections TRANSITION 12=12 et EXPANSION 8=8 des deux cotes. 10 divergences, cause racine unique: increment d age en fin de barre (MQL5) vs debut d etape (Python) -> conditions d age (expiration de confirmation x4, maturite x3 episodes) declenchees 1 barre plus tot en MQL5; aucune divergence de formule. Correction age_at_check appliquee a VexEngine.mqh (3 copies, archives regenerees), referentiel Python intact. Journal MT5 audite: execution du script confirmee, distincte des 1679 messages de l indicateur. VERDICT: VEX_PARITY_VALIDATED_WITH_LIMITATIONS (re-exécution courte du script corrige requise pour viser 1728/1728)."
    },
    "entry_hash": "d0c9e31b896fb7ab180f8c4964ba38c390923abafb9e1154f061e5cbf7422d43"
+  },
+  {
+   "seq": 789,
+   "prev_hash": "d0c9e31b896fb7ab180f8c4964ba38c390923abafb9e1154f061e5cbf7422d43",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-012",
+    "nature": "verification du paquet corrige et livraison, en attente du fichier utilisateur",
+    "resultat": "Archive VEX010_test_parite_MT5.zip verifiee par lecture: 8 fichiers au commit 3ce3d25e, correction age_at_check presente (3 occurrences) dans le VexEngine.mqh de l archive, 1728 barres d entree. Lien direct fourni. En attente du nouveau vex_vectors_output.csv pour la comparaison finale (cible 1728/1728, 12 detections, 8 evenements)."
+   },
+   "entry_hash": "819ff1369d5601ce5a89f6b414eb09e0af98acf7b4fc5d6c171f31953110c2a9"
   }
  ]
 }
