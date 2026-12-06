@@ -29,6 +29,7 @@ class VexEngine:
         last_alarm = -10**9
         cusum = 0.0
         episode = None        # suivi d'expansion en cours
+        completed_amplitudes = []  # amplitudes des episodes EXPANSION clos (reference relative de maturite)
         warm = 0
         for t, b in enumerate(bars):
             date = b.ts.date(); slot = b.ts.hour * 12 + b.ts.minute // 5
@@ -67,7 +68,13 @@ class VexEngine:
                 amp = (episode["hi"] - episode["lo"]) / episode["start_mid"] * 1e4
                 episode["amplitude_bp"] = amp
                 # maturité relative: l'amplitude a cessé de croître (efficacité en reflux)
-                mature = amp > 0 and abs(math.log(b.mid / episode["start_mid"])) * 1e4 < 0.35 * amp and sm.age > cfg.min_state_bars
+                eff = abs(math.log(b.mid / episode["start_mid"])) * 1e4
+                amp_pct = (sum(1 for a in completed_amplitudes if a <= amp) / len(completed_amplitudes)
+                           if len(completed_amplitudes) >= 5 else None)
+                episode["amplitude_percentile"] = amp_pct
+                mature = sm.age > cfg.min_state_bars and amp > 0 and (
+                    (amp_pct is not None and amp_pct >= cfg.maturity_amplitude_pct)
+                    or eff < cfg.efficiency_reflux_ratio * amp)
             prev = sm.state
             obs = dict(score=score, pct=pct, alarm=alarm, qualified=qualified, mature=mature,
                        healthy=healthy, uncertainty_high=unc > cfg.uncertainty_max,
@@ -77,8 +84,11 @@ class VexEngine:
                 last_alarm = t
                 episode = {"start": t, "start_mid": b.mid, "hi": b.mid, "lo": b.mid, "alarmed": True, "amplitude_bp": 0.0}
             if state in ("NORMAL", "CONTRACTION", "UNKNOWN"):
+                if episode is not None and episode.get("reached_expansion"):
+                    completed_amplitudes.append(episode["amplitude_bp"])
                 episode = None  # l'episode est clos hors du cluster TRANSITION..DECAY
             if state == "EXPANSION" and prev == "TRANSITION":
+                if episode is not None: episode["reached_expansion"] = True
                 exec_status, causes = execution_status(b, state, flags[t], past_spreads, cfg)
                 eid = hashlib.sha256(f"{self.instrument}|{b.ts.isoformat()}|{cfg.engine_version}|{cfg.hash()}".encode()).hexdigest()[:16]
                 ev = {
@@ -95,7 +105,9 @@ class VexEngine:
                     "execution_status": exec_status, "execution_causes": causes,
                     "directional": "NOT_EVALUATED",
                     "diagnostics": {"flag": flags[t], "cusum_reference": round(cusum, 4),
-                                    "profile_obs": prof_n, "uncertainty_components": ucomp}}
+                                    "profile_obs": prof_n, "uncertainty_components": ucomp,
+                                    "past_episodes_n": len(completed_amplitudes),
+                                    "past_amplitude_median_bp": (sorted(completed_amplitudes)[len(completed_amplitudes)//2] if completed_amplitudes else None)}}
                 events.append(ev)
                 records.append(dict(kind="EVENT", **ev))
             elif state == "TRANSITION" and prev != "TRANSITION":

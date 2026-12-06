@@ -21,6 +21,7 @@ class VexConfig:
     q_compression: float = 0.20         # conception (percentile relatif)
     q_normal: float = 0.50              # conception
     maturity_amplitude_pct: float = 0.80  # conception (relatif)
+    efficiency_reflux_ratio: float = 0.35  # TO_CALIBRATE: reflux d'efficacite (etait code en dur en VEX-006, corrige VEX-007)
     max_gap_seconds: int = 600          # protocole fige (trou > 10 min)
     degraded_slots_enabled: bool = False  # observation etude, NON universel
     degraded_slot_start_hour: int = 21
@@ -36,7 +37,7 @@ class VexConfig:
     cusum_h: float = 1.0                # ne declenche rien
     direction_enabled: bool = False     # D10 non tranchee
     engine_version: str = "VEX-1.0.0"
-    TO_CALIBRATE = ("uncertainty_max", "confirm_bars", "min_state_bars")
+    TO_CALIBRATE = ("uncertainty_max", "confirm_bars", "min_state_bars", "efficiency_reflux_ratio")
 
     def hash(self) -> str:
         return hashlib.sha256(json.dumps(asdict(self), sort_keys=True).encode()).hexdigest()[:16]

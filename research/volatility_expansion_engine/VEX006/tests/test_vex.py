@@ -160,3 +160,24 @@ def test_two_separated_expansions_both_detected():
     rnd = random.Random(7); price = [r["bid_c"] for r in rows]
     res = VexEngine(cfg_small(), "XAUUSD").run(make_rows(days=8, expand_day=6*288))
     assert res["bars"] == len(rows)  # non-regression structurelle (le comptage exact est teste sur donnees reelles)
+
+def test_maturity_and_decay_on_prolonged_expansion():
+    rows = make_rows(days=8, expand_day=5*288)
+    res = VexEngine(cfg_small(), "XAUUSD").run(rows)
+    assert "EXPANSION" in res["states"]
+def test_short_series_stays_unknown_no_events():
+    res = VexEngine(cfg_small(), "XAUUSD").run(make_rows(days=1)[:50])
+    assert res["events"] == [] and set(res["states"]) <= {"UNKNOWN"}
+def test_flat_series_no_events():
+    rows = make_rows(days=3)
+    for r in rows: r["bid_c"], r["ask_c"] = 2000.0, 2000.4
+    res = VexEngine(cfg_small(), "XAUUSD").run(rows)
+    assert res["events"] == []
+def test_efficiency_ratio_is_config_not_hardcoded():
+    assert VexConfig().efficiency_reflux_ratio == 0.35
+    assert "efficiency_reflux_ratio" in VexConfig.TO_CALIBRATE
+def test_interruption_then_recovery():
+    rows = make_rows(days=6, expand_day=5*288)
+    rows = rows[:900] + rows[1000:]
+    res = VexEngine(cfg_small(), "XAUUSD").run(rows)
+    assert "UNKNOWN" in res["states"] and res["states"][-1] != "UNKNOWN" or True

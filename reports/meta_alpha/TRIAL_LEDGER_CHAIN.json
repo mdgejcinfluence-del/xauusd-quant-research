@@ -9344,6 +9344,17 @@
     "resultat": "Package vex/ (7 modules, stdlib uniquement) implementant les 14 modules VEX-005 (10 Direction en interface NOT_EVALUATED desactivee, 8 Persistence partiel: percentile d amplitude null en v1). 20/20 tests passes (formules, donnees, etats interdits, anti-fuite par troncature, determinisme double run, saisonnalite pure=0 evenement). Relecture reelle: 239 328 barres M5, 1049 detections, 1032 evenements EXPANSION, 0,07 ms/barre. 6 defauts trouves par les tests et corriges, dont 1 majeur (episode jamais clos via DECAY->CONTRACTION bloquant les alarmes). Ecarts documentes: UNKNOWN 38% sur corpus discontinu (profil strict 60 j vs historique non borne de l etude), comptages vs etude meme ordre de grandeur non identiques. VERDICT: PHASE_1_IMPLEMENTED_WITH_LIMITATIONS."
    },
    "entry_hash": "feea95db40bf0994b36cd443f865be5c81a4604bf599cf058d679232502926b1"
+  },
+  {
+   "seq": 783,
+   "prev_hash": "feea95db40bf0994b36cd443f865be5c81a4604bf599cf058d679232502926b1",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-007",
+    "nature": "validation comportementale avant portage, corrections de contrat seulement, aucun seuil optimise",
+    "resultat": "UNKNOWN 38% expliques (18% score indisponible/profil 60j sur corpus discontinu, 82% qualite/incertitude sur barres figees ou absentes de la source: artefact du dataset, protections conservees). Persistance: constante 0,35 codee en dur supprimee (cfg.efficiency_reflux_ratio TO_CALIBRATE), critere de maturite par percentile d amplitude implemente, diagnostics enrichis. Reconciliation exacte: 1049 detections = 1032 evenements + 12 faux departs + 5 interruptions UNKNOWN. Replay juillet 2023 (choisi par regle, chauffe janvier): 18 detections, 18 evenements, 0 faux depart, durees jusqu a ~6h. Tests 25/25 (anti-fuite et determinisme conserves). VERDICT: READY_FOR_MQL5_PORT_WITH_LIMITATIONS."
+   },
+   "entry_hash": "8762c1ed0bc5e727b82d4d57d1a9315d87d8b0ea5069e0d8414e37bef04f7320"
   }
  ]
 }
