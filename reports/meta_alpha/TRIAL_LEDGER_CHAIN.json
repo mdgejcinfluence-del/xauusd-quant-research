@@ -9201,6 +9201,17 @@
     "resultat": "USTECH 2012-2026: strategie nette fin5/cout2 +121,0pct DD -17,6pct Sharpe 0,72 vs B&H net +503,9pct DD -38,3pct; fin3 +149,2 vs +668,4; fin7cout6 +91,0 vs +374,5. US500 fin5 +55,9 DD -17,9 vs B&H +228,9 DD -32,6. Elle ne bat le B&H qu en drawdown (~moitie), jamais en rendement (3 a 5x moins), y compris par unite de DD. 403 changements USTECH (28 entrees), pire sous l eau ~30 mois USTECH, ~59 mois US500 pire scenario. 2022: -6,5 vs -35,6. 3 derniers mois = 7 changements, ne prouvent rien. Preuve NON CONCLUANTE (famille deja testee TREND-113/edge_finder). FICHE.md + resultats.json commits; dimensionnement 500-10000 USD et forward demo 3 mois avec arret DD>8pct inscrits."
    },
    "entry_hash": "d6f8506c8f7d47f7f1d33fff0bbe63499865b5d35c4113e44a477dbab1dacffc"
+  },
+  {
+   "seq": 770,
+   "prev_hash": "d6f8506c8f7d47f7f1d33fff0bbe63499865b5d35c4113e44a477dbab1dacffc",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "RAPPORT-FINAL-COMPLET",
+    "nature": "rapport final unique, aucun nouveau test, aucun nouveau calcul, aucune regle modifiee",
+    "resultat": "RAPPORT_FINAL_COMPLET_2026.md (docs/checkpoints/): sommaire cliquable, sections 0-10 demandees. Decomposition ORB-125 complete (backtest +0,074R p=0,035 non significatif; rejeu 110 trades -12,57R 5000->4657 USD; juin-aout DEJA VU 58 trades -11,25R; sept-dec seul hors echantillon 52 trades -0,026R brut IC95 [-0,34;+0,29], rejeu Python Dukascopy cout 0bp, PAS une execution MT5). Pistes fermees avec temps economise, pistes ouvertes classees (tendance lente compte personnel la mieux soutenue, PANEL-C1 25-40pct, cout reel, segment scelle), 12 lecons, section challenges (audite <1pct Barber vs auto-declare FPFX 14/7pct), arbre de decision 4 chemins (B recommande), risque copie trader (grille sans stop, scenario -63,9pct, perte non bornee), glossaire + fichiers/commits + reproduction."
+   },
+   "entry_hash": "0f61f45e6410ffc707f7257ffbab652f8a99e71daaa92957cef15854ae77f57f"
   }
  ]
 }
