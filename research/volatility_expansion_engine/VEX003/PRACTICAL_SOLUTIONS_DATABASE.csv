@@ -1,0 +1,11 @@
+id,solution,source,niveau_preuve,benefice,limite
+S01,"Squeeze = armement, entree a la sortie de compression",Praticiens TTM/Bollinger (guides),C rapporte,Reduit les faux departs,Retard d'une confirmation
+S02,Ratio TR/ATR + pente ATR (double vitesse),"LuxAlgo, praticiens",C,Alerte rapide + confirmation stable,Deux parametres a justifier
+S03,Percentile de volatilite par instrument,"LuxAlgo, VEX-002",B (convergent),Seuils relatifs auto-adaptatifs,Fenetre de distribution arbitraire
+S04,Desaisonnalisation par creneau/session,"LuxAlgo (effet horloge), Andersen-Bollerslev",A/B,Supprime le confondant n1,Instabilite DST/regimes
+S05,Separation sauts/diffusion (BV),Barndorff-Nielsen & Shephard,A,Distingue annonce et regime,Exige haute frequence propre
+S06,CUSUM avec arbitrage delai/fausses alertes explicite,Page 1954; litterature sequentielle recente,A (theorie),"Un seul bouton, interpretable",Optimalite gaussienne degradee par queues epaisses
+S07,Couts conditionnels par etat + veto execution,"Campagnes META ALPHA (2-5 bp fatals), microstructure",A/B (chez nous),Empeche de trader l'inexecutable,Peut refuser presque tout: a mesurer
+S08,"Tests anti-repainting (replay, reload, alertes)",Guides TradingView documentes,B,Detecte les fuites de futur avant usage,Ne prouve pas l'absence totale
+S09,Direction en couche separee et supprimable,Consensus praticiens + litterature,A (principe),Evite de pretendre predire le signe,Peut conclure 'aucune direction': resultat valide
+S10,Maturite: deplacement deja realise,"Praticiens (fresh vs mature), VEX-001 F7",B/C,Evite l'entree en fin d'expansion,Distribution de reference instable
