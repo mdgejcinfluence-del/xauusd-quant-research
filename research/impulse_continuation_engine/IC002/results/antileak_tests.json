@@ -1,0 +1,6 @@
+{
+ "events_total": 4207,
+ "sampled": 200,
+ "truncation_reproduced": 200,
+ "sigma_strictly_prior": "PASS (asserted per sampled event)"
+}

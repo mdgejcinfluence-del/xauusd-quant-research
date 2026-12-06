@@ -9506,6 +9506,17 @@
     "impact": "nul sur le protocole: fichiers inchanges, hashes verifies par sha256sum au commit"
    },
    "entry_hash": "771d6f52d7e44f953eb7fa3b5ab3a48efd080424bc56a624fb91493c391a8726"
+  },
+  {
+   "seq": 797,
+   "prev_hash": "771d6f52d7e44f953eb7fa3b5ab3a48efd080424bc56a624fb91493c391a8726",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "IC-002",
+    "nature": "etude d evenements preenregistree executee (protocole seq 795-796, test 132); anti-fuite troncation 200/200, replay hash identique, bootstrap par grappes de jours",
+    "resultat": "Impulsions qualifiees 4207 (OOS 1345, Q1 vrai) mais continuation nette negative a tous horizons figes: net120 OOS mediane -3.13 bp IC grappes [-5.10;-0.94], brut -1.16 bp; temoins ordinaires apparies -2.59 bp (Q2 faux: limpulsion fait pire); aucune annee positive sur 6 (2026 -5.99); avec ou sans expansion VEX le suivi perd. VERDICT CARTOGRAPHIE FIGEE: PHENOMENON_PRESENT_NOT_ECONOMICALLY_EXPLOITABLE. Les 3 moteurs candidats sont mesures: aucun edge directionnel demontre; profitable_edge=False."
+   },
+   "entry_hash": "b9a77fdc1d749871f2fbbd1bb270bcad5b0c36b9c343e410498a6dfa5e0e4613"
   }
  ]
 }
