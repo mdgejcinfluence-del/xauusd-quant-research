@@ -9366,6 +9366,17 @@
     "resultat": "6 fichiers MQL5 (config, mesures, machine a etats, moteur complet, indicateur d observation sans capacite d ordre, script de parite par fichiers) + vecteurs communs JSON (7 scenarios, etats barre par barre, auto-verifies cote Python par parity_harness) + CSV compagnon. Formules et transitions portees sans approximation, TO_CALIBRATE preserves, percentile d amplitude et cloture d episode VEX-007 reproduits. LIMITES DECLAREES: compilation MetaEditor NON executee (absent de l environnement) et parite MQL5 outillee mais non executee: preuves a produire dans MT5 par l utilisateur. event_id formats differents entre implementations (declare). VERDICT: MQL5_PORT_IMPLEMENTED_WITH_LIMITATIONS."
    },
    "entry_hash": "6b4bf250afc0e9ef6a8732168117e245efd5dc65609840f7b7c30b08bc721109"
+  },
+  {
+   "seq": 785,
+   "prev_hash": "6b4bf250afc0e9ef6a8732168117e245efd5dc65609840f7b7c30b08bc721109",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-008-ADDENDUM",
+    "nature": "etape A livree, etape B NON lancee (en attente de confirmation utilisateur)",
+    "resultat": "Paquet installable dans VEX008/livraison_etape_A/: 5 fichiers MQL5 + VexParityTest.mq5 + PROCEDURE_ETAPE_A.md + zip. Protocole en deux temps consigne: l utilisateur compile et teste court sur MT5 demo (criteres et checklist fournis), AUCUN backtest long avant sa confirmation explicite. Etape B (parite et historiques longs cote developpement) en attente."
+   },
+   "entry_hash": "7bd962fed0d2c62b03c4c63dd174d7d03bf52adc5d0c9d7863620a785dd79947"
   }
  ]
 }
