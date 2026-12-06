@@ -9333,6 +9333,17 @@
     "resultat": "14 livrables research/volatility_expansion_engine/VEX005/: architecture en couches (coeur deterministe Python de reference + portage MQL5, parite par vecteurs), specification mathematique complete (RV/BV/sauts, desaisonnalisation walk-forward, percentiles, seuil simple principal, CUSUM journalise seulement), contrats des 14 modules, machine a etats 7 etats avec transitions interdites et UNKNOWN normal, schema JSON d evenement valide, configuration (defauts = valeurs figees de l etude etiquetees non optimisees; parametres sans source = a calibrer par procedure de plateau), executions separees de la detection (creneau 21h-23h parametre desactivable, slippage declare non modelise), modele d incertitude, gestion d erreurs, strategie de tests anti-fuite, plan en 5 phases. VERDICT: READY_FOR_IMPLEMENTATION (instrument de mesure journalise; ni trading ni exploitation valides; limitations L1-L9 opposables)."
    },
    "entry_hash": "cdc2bc9b70e159b04e180c3a6d80ce580e5f3d391c9460d17882cda87f7459b4"
+  },
+  {
+   "seq": 782,
+   "prev_hash": "cdc2bc9b70e159b04e180c3a6d80ce580e5f3d391c9460d17882cda87f7459b4",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-006",
+    "nature": "implementation Phase 1: referentiel Python, aucun trading, aucun MQL5, aucun Gemini",
+    "resultat": "Package vex/ (7 modules, stdlib uniquement) implementant les 14 modules VEX-005 (10 Direction en interface NOT_EVALUATED desactivee, 8 Persistence partiel: percentile d amplitude null en v1). 20/20 tests passes (formules, donnees, etats interdits, anti-fuite par troncature, determinisme double run, saisonnalite pure=0 evenement). Relecture reelle: 239 328 barres M5, 1049 detections, 1032 evenements EXPANSION, 0,07 ms/barre. 6 defauts trouves par les tests et corriges, dont 1 majeur (episode jamais clos via DECAY->CONTRACTION bloquant les alarmes). Ecarts documentes: UNKNOWN 38% sur corpus discontinu (profil strict 60 j vs historique non borne de l etude), comptages vs etude meme ordre de grandeur non identiques. VERDICT: PHASE_1_IMPLEMENTED_WITH_LIMITATIONS."
+   },
+   "entry_hash": "feea95db40bf0994b36cd443f865be5c81a4604bf599cf058d679232502926b1"
   }
  ]
 }
