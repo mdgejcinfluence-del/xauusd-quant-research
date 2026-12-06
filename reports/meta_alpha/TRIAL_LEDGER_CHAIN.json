@@ -9278,6 +9278,17 @@
     "resultat": "16 livrables dans research/volatility_expansion_engine/: definition defendable (hausse de RV desaisonnalisee persistante), estimateurs (RV+BV, ATR secours), desaisonnalisation multiplicative walk-forward obligatoire, transition CUSUM vs seuil simple a comparer honnetement, taxonomie F1-F10 avec rejets testables, etude d evenements preenregistrable (MFE/MAE, continuation, couts conditionnels), architecture A-M etats NORMAL->...->NO TRADE. Avertissement d anteriorite consigne: contraction->expansion deja rejetee (MA-058 a 071); si le phenomene net est le meme, VEX sera classee DUPLICATE. Reponse Q15: oui pour l etude d evenements preenregistree, non pour toute strategie/robot. Kaggle toujours bloque direct (consigne)."
    },
    "entry_hash": "360ba5922a339c5a8136f6db8834ac12588b31aecfd6ea984015d81fb175a80c"
+  },
+  {
+   "seq": 777,
+   "prev_hash": "360ba5922a339c5a8136f6db8834ac12588b31aecfd6ea984015d81fb175a80c",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-002",
+    "nature": "dossier documentaire et conception, AUCUN code, AUCUN test, AUCUN seuil fige",
+    "resultat": "14 livrables dans research/volatility_expansion_engine/VEX002/: 15 methodes cataloguees et comparees (RV+BV principales, saisonnalisation obligatoire, CUSUM vs seuil simple differes a l etude), architecture 9 couches a veto, machine a etats avec UNKNOWN, corpus verifie (barres M1 bid/ask XAUUSD 2021-2026 dans le depot; corpus ticks 685M rapporte non re-inventorie ici, packs scellés non ouverts), 8 questions ouvertes, decisions D1-D6 prises et D7-D11 differees. Fin de VEX-002 n autorise PAS a coder: prochaine etape = etude d evenements preenregistree ou abandon. Avertissement duplicata MA maintenu."
+   },
+   "entry_hash": "bcc612c7cf8111c584f22c0fb4c2b16a548e295780f5d3e049484ef1713a7752"
   }
  ]
 }
