@@ -9443,6 +9443,21 @@
     "resultat": "16 livrables research/failed_auction_engine/FA001/: mecanisme micro-fonde (Osler 2003 clusters de stops), theorie AMT (valeur, POC-TPO, excess/poor highs, Failed Auction de Barros sur IB), taxonomie (sweep=SFP=false breakout meme evenement; poor high, pullback, saut d annonce distincts), 4 definitions causales candidates FA-A/B/C/D sans choix, preuves sobres (comptage NQ: le sweep predit la rotation mieux que le signe; esperance nette demontree nulle part; signal SSRN fragile que l or accepterait ses breakouts), donnees bid/ask suffisantes pour prix/temps, POC volume declasse en POC-TPO (tick volume PARTIEL), architecture 15 modules avec niveaux EX ANTE anti-fuite, 12 questions repondues en etat. VERDICT: READY_FOR_TARGETED_EVENT_STUDY (etude preenregistree comme juge, avertissement de duplication interne oppose)."
    },
    "entry_hash": "119626a3127b5c21805ef3b4ddefb74fe3be8973bcbaf06637b6ba914f57376c"
+  },
+  {
+   "seq": 792,
+   "prev_hash": "119626a3127b5c21805ef3b4ddefb74fe3be8973bcbaf06637b6ba914f57376c",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "FA-002",
+    "nature": "etude d evenements Failed Auction preenregistree AVANT tout calcul d evenement; test multiplicite 131 consomme",
+    "preregistration_sha256": "370d0b0f3069bd70cd7039066044457b2cb721eb7f9d8771ab3be18ae0d54345",
+    "config_sha256": "0fcbd823acce66d4037ab4c35d82c981713cb45a07a6ddda0eec18b61bfaf1a3",
+    "primary": "FA-A sweep extremes veille + reintegration sous 12 barres M5",
+    "secondary": "FA-B Initial Balance 07:00-08:00 heure enregistree, descriptive",
+    "verdict_criteria": "Q1-Q5 figes dans FA002_PREREGISTRATION.md"
+   },
+   "entry_hash": "7cfc523c36e496b7a4f4bd18046c799bd354be1e7bb7e2a831887ab7639e0b89"
   }
  ]
 }

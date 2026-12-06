@@ -1,0 +1,5 @@
+{
+ "FA002_PREREGISTRATION.md": "370d0b0f3069bd70cd7039066044457b2cb721eb7f9d8771ab3be18ae0d54345",
+ "config/fa002_config.json": "0fcbd823acce66d4037ab4c35d82c981713cb45a07a6ddda0eec18b61bfaf1a3",
+ "note": "hashes enregistres dans TRIAL_LEDGER_CHAIN avant tout calcul d evenement"
+}
