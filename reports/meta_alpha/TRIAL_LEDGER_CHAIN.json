@@ -9623,6 +9623,17 @@
     "resultat": "25 livrables research/event_reaction_engine/ER001/. Incorporation des surprises rapide (~1 min Treasuries, Balduzzi 2001; Andersen 2007) et reaction or specifique (IMF WP/09/140): le spike est la phase la moins executable. Candidat principal: reaction post-digestion aux annonces programmees conditionnee par linformation exogene, contre impulsions ordinaires appariees (test de duplication IC ecrit davance). Points durs nommes: calendrier officiel gratuit a construire, fuseau a aligner descriptivement, consensus historique peut-etre indisponible (options honnetes), puissance bornee. Alternatives: filtre de non-reaction; transmission differee taux/dollar. VERDICT: READY_FOR_CANDIDATE_PRE_REGISTRATION (ER-002 non demarree). profitable_edge=False."
    },
    "entry_hash": "ff6c1d3bdbf817f2216dd16b09fae271d7bbebf75274ce1c981cceb1b55dbaaa"
+  },
+  {
+   "seq": 807,
+   "prev_hash": "ff6c1d3bdbf817f2216dd16b09fae271d7bbebf75274ce1c981cceb1b55dbaaa",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ER-002",
+    "nature": "Definition candidat Event Reaction + audits de faisabilite descriptifs (horloge, calendrier, consensus, comptages, puissance, spreads). Aucun calcul de performance directionnelle, aucun test consomme (compteur inchange 134), aucun code de trading, familles fermees intactes",
+    "resultat": "13 livrables research/event_reaction_engine/ER002/. Horloge corpus etablie UTC par 3 controles independants (pause quotidienne DST-US 21/22h, ouverture dimanche 18h ET, pics FOMC 18h ete/19h hiver UTC). Calendrier officiel gratuit faisable (Fed: 43 dates FOMC extraites; archives BLS annuelles). Consensus historique ex ante gratuit: categorie A VIDE (achat/reconstruction interdits) -> hypothese surprise-consensus differee. Echantillon: 34 mois non contigus, ~68 evenements 08:30 ET, 21 FOMC; puissance insuffisante par categorie (MDE 12-17bp), limite en regroupe (8-12bp). VERDICT faisabilite: DATA_FEASIBILITY_LIMITED. Decision: READY_WITH_REDUCED_SCOPE: 1 hypothese regroupee NFP+CPI post-digestion 15min vs impulsions ordinaires appariees, test de non-duplication IC-002 a critere fige (+5bp). Preregistration conditionnelle commitee, test RESERVE non consomme; ER-003 non autorisee. profitable_edge=False."
+   },
+   "entry_hash": "abb5c082c0f4e960e4904841e831ae30ce0ba07d2561f70ad0c3b70e86941f3e"
   }
  ]
 }

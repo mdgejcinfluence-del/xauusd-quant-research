@@ -1,0 +1,12 @@
+# ER002_FINAL_REPORT — décision argumentée
+MISSION : définir le candidat Event Reaction et n'autoriser un préenregistrement de performance que si données et puissance le justifient. Aucun calcul de performance n'a été effectué ; compteur de multiplicité inchangé (134) ; familles fermées et moteurs existants intacts.
+CE QUE LA PHASE 1 A ÉTABLI :
+1. Le calendrier officiel gratuit existe (Fed extrait : 43 dates FOMC ; archives BLS annuelles pour NFP/CPI à 08:30 ET) — la reconstruction mécanique reste à committer en ER-003, avant usage.
+2. L'horloge du corpus est l'UTC, démontrée par trois contrôles indépendants fondés sur l'activité et la volatilité absolue (pause quotidienne suivant le DST américain, ouverture dominicale, pics FOMC à 18/19 UTC selon la saison) — pas sur les seuls spreads, comme exigé.
+3. Le consensus historique ex ante gratuit N'EXISTE PAS de façon vérifiable : la catégorie A est vide. L'hypothèse « surprise-consensus » d'ER-001 est donc différée, non maquillée : ni achat, ni reconstruction.
+4. L'échantillon est petit (34 mois non contigus ; ~68 événements 08:30 ET ; 21 FOMC) et la puissance est insuffisante par catégorie (MDE 12-17 bp) et limite en regroupé (MDE 8-12 bp) au regard d'effets plausibles après coûts (spread médian ~2 bp, p90 6,7 bp).
+5. Les spreads Bid/Ask sont mesurables en M1 autour des annonces, à condition d'exclure les minutes figées (30-43 % des barres selon les mois) ; le slippage reste inconnu.
+VERDICT PHASE 2 : `DATA_FEASIBILITY_LIMITED`.
+DÉCISION DE CLÔTURE : `READY_WITH_REDUCED_SCOPE`.
+Périmètre réduit autorisé par les audits : UNE hypothèse regroupée NFP+CPI, post-digestion (15 min), contre impulsions ordinaires appariées, dont l'enjeu explicite est le test de non-duplication vis-à-vis d'IC-002 — si les trajectoires coïncident, le verdict sera DUPLICATE et la famille se fermera sans moteur. Le protocole correspondant est figé et commité (ER002_PREREGISTRATION.md) à titre CONDITIONNEL : test réservé, non consommé ; son activation, la construction hashée du calendrier BLS et l'exécution appartiennent à une mission ER-003 distincte, non autorisée par le présent rapport.
+Le but n'était pas de produire un troisième moteur à tout prix : il était de déterminer si cette famille contient une information indépendante et mesurable. Réponse à ce stade : peut-être, dans un périmètre étroit, et seulement si elle survit à la comparaison avec les impulsions ordinaires. profitable_edge = False.
