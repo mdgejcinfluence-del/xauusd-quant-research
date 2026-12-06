@@ -1,0 +1,17 @@
+affirmation,preuve,type,niveau,statut
+Clustering et persistance de la volatilite,Fait etabli (Engle/Bollerslev; syntheses),connaissance,A,CONFIRME
+RV somme des rendements carres intraday,Andersen-Bollerslev; VEX-002,connaissance,A,CONFIRME
+BV robuste aux sauts; RV-BV = part de sauts,Barndorff-Nielsen & Shephard 2004,connaissance,A,CONFIRME
+Arbitrage delai/fausses alertes incompressible,Page 1954; Yu et al. 2020-23,connaissance,A,CONFIRME
+CUSUM vs seuil simple: meme courbe sous queues epaisses,Syntheses risque 2026 + ETUDE VEX-004,connaissance,B,CONFIRME
+Profil intraday fort; desaisonnalisation walk-forward obligatoire,Andersen-Bollerslev; LuxAlgo (horloge ATR),connaissance,A/B,CONFIRME
+Le spread s elargit avec la volatilite,Microstructure classique; campagnes META ALPHA,connaissance,A/B,CONFIRME
+Chevauchement Londres-NY: liquidite max; annonces 8h30 ET; creux 17h ET,Sources datees 2026 + mesure VEX-004,connaissance,B,A VERIFIER (fuseau)
+"Squeeze = armement, pas entree; confirmation orthogonale",Guides praticiens documentes,connaissance,C,CONFIRME (comme regle de prudence)
+F01-F15 (15 echecs documentes),VEX-003 FAILURE_CASES_DATABASE,connaissance,B,CONFIRME
+S01-S10 classees,VEX-003 PRACTICAL_SOLUTIONS_DATABASE,connaissance,B/C,CONFIRME
+Aucun depot public ne fournit desaisonnalisation+couts+tests stricts,Inventaires VEX-001/003,connaissance,B,CONFIRME
+"HAR: amplitude previsible multi-horizons, pas le signe",Corsi 2009,connaissance,A,CONFIRME
+"D1-D6, D12-D14; D7-D11 tranchees/differees par l etude",VEX-002/003/004,connaissance,B,CONFIRME
+Barres M1 bid/ask 34 mois non contigus; fuseau non confirme; doublons 0,Audit VEX-004 mesure,connaissance,A (mesure),CONFIRME
+"Spread median ~2,0-2,5 bp, p95 7-13 bp (M1, par mois)",Audit VEX-004 mesure,connaissance,A (mesure),CONFIRME

@@ -1,0 +1,15 @@
+decision,intitule,justifiee_par,statut_apres_VEX004
+D1,Desaisonnaliser avant detecter,KB-006,CONFIRMEE
+D2,"RV+BV mesure principale, ATR secours","KB-002, KB-003",CONFIRMEE
+D3,Direction couche separee supprimable,"KB-001, KB-013",CONFIRMEE
+D4,UNKNOWN sortie normale,KB-015,CONFIRMEE
+D5,Etude d evenements avant robot,KB-010,CONFIRMEE (etude faite)
+D6,Couts conditionnels des l etude,"KB-007, KB-016",CONFIRMEE
+D7,Estimateur/frequence exacts,Etude VEX-004 (M5/M1),TRANCHEE pour l etude; a revalider en conception
+D8,Detecteur de transition,CUSUM_VS_SIMPLE_THRESHOLD,TRANCHEE par l etude
+D9,Seuils numeriques des etats,PARAMETER_STABILITY,DIFFEREE a la conception (plateaux seulement)
+D10,Couche directionnelle,OUT_OF_SAMPLE (secondaire),DIFFEREE: valeur ajoutee non demontree
+D11,Role du volume,ETUDE-VOLUME-001 (PARTIEL),EXCLU du coeur
+D12,Jump/Persistence/Execution en vetos separes,KB-010,CONFIRMEE
+D13,Incertitude attachee aux etats,Vol-of-vol (VEX-003),CONFIRMEE
+D14,Matrice d echecs opposable,KB-010,CONFIRMEE

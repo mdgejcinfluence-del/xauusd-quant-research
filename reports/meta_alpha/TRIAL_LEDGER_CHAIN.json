@@ -9300,6 +9300,17 @@
     "resultat": "21 livrables dans research/volatility_expansion_engine/VEX003/: audit VEX-001/002 (architecture 9->14 modules: Jump, Persistence, Execution, Uncertainty separes en vetos), 15 cas d echec documentes avec solutions et limites, 10 solutions classees A-E, contradictions confrontees (CUSUM vs seuil simple: meme courbe delai/fausses alertes; temoignages squeeze vs rejets MA compatibles), XAUUSD sessions/annonces/creux documentes, matrice de prevention opposable, decisions D12-D14 nouvelles, Q1-Q3 bloquantes identifiees. Limites declarees: forums non balayes exhaustivement, corpus ticks non re-inventorie, maturite empirique toujours nulle. Fin de VEX-003 n autorise PAS a coder."
    },
    "entry_hash": "7f426661f3cdf0c02c646b7d2baf8ae6103b764dd6b9aae0ad58807754022b0a"
+  },
+  {
+   "seq": 779,
+   "prev_hash": "7f426661f3cdf0c02c646b7d2baf8ae6103b764dd6b9aae0ad58807754022b0a",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "VEX-004",
+    "nature": "protocole FIGE avant calcul + base de connaissances consolidee",
+    "resultat": "VEX_EVENT_STUDY_PREREGISTRATION fige: barres M1 bid/ask XAUUSD 34 mois non contigus (1 196 640 lignes, audit mesure: doublons 0, spread negatif 0, spread median ~2-2,5 bp, fuseau non confirme), M5 median, RV60/BV60, desaisonnalisation walk-forward 60 j par creneau, seuil simple score 2,0 vs CUSUM (k=0,25, h=1,0), refraction 1 h, dev 2021-2023 / eval 2024-2026 sans ajustement, criteres Q1/Q2/Q3 figes, test multiplicite 130 consomme AVANT calcul (128/129 reserves PANEL-C1). KB consolidee: 16 connaissances, 8 sources independantes dedupliquees, decisions D1-D14 tracees."
+   },
+   "entry_hash": "2b3a997ffc411efb3098a9bdaf936d202328c1e87da357d89d51c03c410e5406"
   }
  ]
 }

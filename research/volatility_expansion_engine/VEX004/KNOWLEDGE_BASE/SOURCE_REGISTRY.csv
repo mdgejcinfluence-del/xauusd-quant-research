@@ -1,0 +1,9 @@
+source,nature,date,sujet,niveau,limites
+Andersen & Bollerslev 1997-98,academique,1997-98,"RV, saisonnalite",A,Profil variable par place
+Barndorff-Nielsen & Shephard 2004,academique,2004,"BV, sauts",A,HF propre requise
+Page 1954; Yu et al. 2020-23,academique,1954; 2020-23,"CUSUM, bornes de delai",A,Hypotheses gaussiennes/sous-gaussiennes
+Corsi 2009 (HAR),academique,2009,Prevision d amplitude,A,Pas de signe
+Guides LuxAlgo/PropLedger/ChartMath 2025-26,praticien documente,2025-26,"ATR, squeeze, echecs",C,Temoignages/backtests d auteurs
+Guides TradingView repainting,documentation plateforme,2023-26,Fuites de futur,B,"Specifique Pine, mecanisme general"
+FXNX/TMGM/GoldScalpers/blog MQL5 2026,web date,2026,"Sessions or, spreads",B/C,A re-mesurer par broker
+"Campagnes META ALPHA (MA, OVERNIGHT-124, ORB-125)",experience propre,2021-2026,"Couts fatals 2-5 bp, rejets",A (chez nous),Donnees deja lues: non concluant en preuve

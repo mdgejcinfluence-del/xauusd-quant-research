@@ -1,0 +1,17 @@
+id,categorie,titre,source,niveau_preuve,limites,statut,modules_concernes
+KB-001,Scientific Foundations,Clustering et persistance de la volatilite,Fait etabli (Engle/Bollerslev; syntheses),A,Ne donne pas le signe,CONFIRME,Regime/Persistence
+KB-002,Volatility Measurement,RV somme des rendements carres intraday,Andersen-Bollerslev; VEX-002,A,Bruit microstructure si trop fin,CONFIRME,Volatility Measurement
+KB-003,Jump Detection,BV robuste aux sauts; RV-BV = part de sauts,Barndorff-Nielsen & Shephard 2004,A,Exige frequence propre; approximee sur M5,CONFIRME,Jump Classification
+KB-004,Regime Detection,Arbitrage delai/fausses alertes incompressible,Page 1954; Yu et al. 2020-23,A,Bornes sous hypotheses,CONFIRME,Regime/State Machine
+KB-005,Regime Detection,CUSUM vs seuil simple: meme courbe sous queues epaisses,Syntheses risque 2026 + ETUDE VEX-004,B,A trancher sur nos donnees (fait: voir resultats),CONFIRME,Regime Detection
+KB-006,Intraday Seasonality,Profil intraday fort; desaisonnalisation walk-forward obligatoire,Andersen-Bollerslev; LuxAlgo (horloge ATR),A/B,Instabilite DST/regimes,CONFIRME,Seasonal Adjustment
+KB-007,Market Microstructure,Le spread s elargit avec la volatilite,Microstructure classique; campagnes META ALPHA,A/B,Mesure broker-specifique,CONFIRME,Execution Conditions
+KB-008,XAUUSD Characteristics,Chevauchement Londres-NY: liquidite max; annonces 8h30 ET; creux 17h ET,Sources datees 2026 + mesure VEX-004,B,Heure enregistree non confirmee UTC,A VERIFIER (fuseau),Data Input/Execution
+KB-009,Trader Experiences,"Squeeze = armement, pas entree; confirmation orthogonale",Guides praticiens documentes,C,"Temoignages, pas preuves",CONFIRME (comme regle de prudence),Expansion Qualification
+KB-010,Failure Cases,F01-F15 (15 echecs documentes),VEX-003 FAILURE_CASES_DATABASE,B,Matrice de prevention opposable,CONFIRME,Tous modules
+KB-011,Practical Solutions,S01-S10 classees,VEX-003 PRACTICAL_SOLUTIONS_DATABASE,B/C,Limites par solution,CONFIRME,Conception
+KB-012,Open Source Implementations,Aucun depot public ne fournit desaisonnalisation+couts+tests stricts,Inventaires VEX-001/003,B,Ecosysteme pauvre en detection rigoureuse,CONFIRME,Aucun (reference)
+KB-013,Mathematical Models,"HAR: amplitude previsible multi-horizons, pas le signe",Corsi 2009,A,Prevision d amplitude seulement,CONFIRME,Persistence Assessment
+KB-014,Architecture Decisions,"D1-D6, D12-D14; D7-D11 tranchees/differees par l etude",VEX-002/003/004,B,Voir DESIGN_DECISION_TRACEABILITY,CONFIRME,Architecture
+KB-015,Data Quality,Barres M1 bid/ask 34 mois non contigus; fuseau non confirme; doublons 0,Audit VEX-004 mesure,A (mesure),Pas de ticks; pas avant 2021 dans le depot,CONFIRME,Data Quality
+KB-016,Execution Conditions,"Spread median ~2,0-2,5 bp, p95 7-13 bp (M1, par mois)",Audit VEX-004 mesure,A (mesure),Slippage inconnu: scenarios etiquetes,CONFIRME,Execution Conditions

@@ -1,0 +1,2 @@
+# XAUUSD
+KB-008, KB-016 ; audit detaille XAUUSD_EVIDENCE_AUDIT.

@@ -1,1 +1,15 @@
-{"tests_consommes": 127, "journal": [{"numero": 127, "test": "HERITAGE_PROJET", "detail": "127 tests consommes avant edge_finder (PHASE1_BILAN, registre seq 753)"}]}
+{
+ "tests_consommes": 130,
+ "journal": [
+  {
+   "numero": 127,
+   "test": "HERITAGE_PROJET",
+   "detail": "127 tests consommes avant edge_finder (PHASE1_BILAN, registre seq 753)"
+  },
+  {
+   "numero": 130,
+   "test": "VEX004_EVENT_STUDY",
+   "detail": "Etude d evenements preenregistree VEX-004 (descriptive, non directionnelle) consomme AVANT calcul; 128/129 restent reserves PANEL-C1/RSI2 non lances"
+  }
+ ]
+}
