@@ -1,0 +1,4 @@
+{
+ "truncation_test": "31/31",
+ "rule": "impulsion [t0-1, t0+14] inchangee quand toutes les barres > t0+14 sont supprimees"
+}

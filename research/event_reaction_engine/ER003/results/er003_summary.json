@@ -1,0 +1,67 @@
+{
+ "n_events_retained": 31,
+ "n_no_impulse": 13,
+ "n_excluded_frozen": 4,
+ "n_missing_window": 15,
+ "n_pairs_full": 23,
+ "event_net120_median": -0.04386008195277255,
+ "control_net120_median": -11.253918201070807,
+ "event_gross120_median": 1.8258480872463891,
+ "cluster_diff_median": -5.161893422624876,
+ "cluster_diff_ci95": [
+  -41.37362175436057,
+  17.081299345264874
+ ],
+ "cluster_diff_ci90": [
+  -40.38572891477459,
+  13.334756050146595
+ ],
+ "cluster_gross_median": -4.842248925673707,
+ "event_continuation_rate": 0.4838709677419355,
+ "control_continuation_rate": 0.425,
+ "event_mfe_median": 31.296939999045783,
+ "event_mae_median": -34.329405564280435,
+ "control_mfe_median": 23.669519222458433,
+ "control_mae_median": -30.692708272243564,
+ "dissipation_median": -0.060253317948595016,
+ "spread_release_median": 1.8678175511925774,
+ "spread_post_median": 1.7647237307225276,
+ "spread_entry_median": 1.8425021580339402,
+ "by_type": {
+  "NFP": {
+   "n": 13,
+   "net120_median": 28.803736786358275,
+   "continuation": 0.6923076923076923
+  },
+  "CPI": {
+   "n": 18,
+   "net120_median": -20.921247097845672,
+   "continuation": 0.3333333333333333
+  }
+ },
+ "by_period": {
+  "DEV_2021_2023": {
+   "n_events": 12,
+   "cluster_diff_median": 17.081299345264874,
+   "event_net120_median": 3.540290332451557
+  },
+  "VAL_2024_2025": {
+   "n_events": 11,
+   "cluster_diff_median": -33.91767589174184,
+   "event_net120_median": -20.661697800345298
+  },
+  "OOS_2026": {
+   "n_events": 8,
+   "cluster_diff_median": 3.5390193366674474,
+   "event_net120_median": 34.46874051412329
+  }
+ },
+ "robust_no_top3_impulse": {
+  "n": 28,
+  "cluster_diff_median": -1.8222368180094577
+ },
+ "loo_cluster_diff_range": [
+  -7.988881276357931,
+  -2.33490556889182
+ ]
+}

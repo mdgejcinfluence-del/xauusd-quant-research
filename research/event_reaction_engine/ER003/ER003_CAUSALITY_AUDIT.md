@@ -1,0 +1,5 @@
+# ER003_CAUSALITY_AUDIT — anti-fuite et causalité (Phase 3)
+- L'impulsion de digestion n'utilise que les barres [t0−1, t0+14] ; l'entrée simulée est à t0+15 aux prix exécutables ; aucune information postérieure à l'entrée n'intervient dans la sélection ni dans l'appariement (volatilité 24 h strictement antérieure, seuil de référence strictement antérieur, témoins définis par leurs propres fenêtres passées).
+- Test de troncation : en supprimant toutes les barres postérieures à t0+14, l'impulsion calculée est IDENTIQUE pour 31/31 événements retenus (results/er003_antileak.json).
+- Le calendrier est exogène (dates officielles BLS gelées et hashées avant calcul, sha256 a80c5ed3…) : aucun événement déplacé vers un prix, aucune date choisie après observation.
+- Limite causale déclarée : sans consensus, la « surprise » n'est pas mesurée ; la causalité revendiquée est seulement celle du calendrier (l'information arrive à t0), pas celle d'un écart aux anticipations. Aucune corrélation rapportée ici n'est présentée comme une causalité exploitable.

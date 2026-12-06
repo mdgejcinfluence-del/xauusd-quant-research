@@ -1,0 +1,7 @@
+# ER003_DATA_QUALITY — audit qualité (Phase 3)
+- Timestamps : horloge UTC confirmée (ER-002) ; conversions DST américain appliquées date par date dans le calendrier gelé ; aucun décalage détecté sur les fenêtres retenues.
+- Barres manquantes : trous de JOURS ENTIERS à l'intérieur des fichiers mensuels (tous les mois : 17-30 jours présents sur 28-31) — 15 événements exclus pour fenêtre incomplète. C'est la première cause de perte d'échantillon, devant les minutes figées.
+- Barres figées : 4 événements exclus (>20 % dans [0, +30 min]) ; dans les fenêtres retenues, les minutes figées résiduelles sont comptées dans le fichier d'exclusions et ne sont jamais traitées comme des observations de marché normales.
+- Bid/Ask invalides : aucun ask < bid détecté sur les fenêtres retenues ; spreads médians : à la publication 1.87 bp, post-digestion [15,30] 1.76 bp, à l'entrée 1.84 bp. NOTE : le spread médian post-digestion n'est que marginalement inférieur au spread de publication sur ce flux M1 CFD — la fenêtre de 15 min n'est donc PAS démontrée comme une normalisation complète du spread ; elle est une convention figée qui écarte le spike, pas une garantie (conformément à la consigne de la mission).
+- Chevauchements : aucune paire NFP/CPI à <4 h aux dates retenues ; aucun événement retenu ne chevauche un autre événement du calendrier gelé.
+- Gaps de marché : pauses quotidiennes et week-ends hors fenêtres d'étude (publications 08:30 ET en pleine session).

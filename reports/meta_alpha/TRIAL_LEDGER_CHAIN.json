@@ -9645,6 +9645,17 @@
     "resultat": "Test ER003_EVENT_STUDY consomme: compteur 134 -> 135. Aucun calcul de performance effectue a ce stade. profitable_edge=False."
    },
    "entry_hash": "9dbd0714bd4686133957574820e20f84c6dd14fa2b5639fe223fcdb048bd78df"
+  },
+  {
+   "seq": 809,
+   "prev_hash": "9dbd0714bd4686133957574820e20f84c6dd14fa2b5639fe223fcdb048bd78df",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ER-003",
+    "nature": "Etude evenementielle Event Reaction executee selon protocole ER-002 (5e12ef92) + amendement v1.1 gele avant calcul; test 135 consomme avant calcul; calendrier BLS 68 evenements sha a80c5ed3; anti-fuite troncation 31/31",
+    "resultat": "Echantillon: 31/68 evenements exploitables (< seuil gele 40): 15 perdus par JOURS ENTIERS absents des fichiers mensuels (trouvailles audit qualite), 13 sans impulsion, 5 sans reference, 4 figes. Metrique principale: difference appariee mediane evenements-temoins net120 = -5.16 bp, IC95 [-41.4;+17.1], IC90 [-40.4;+13.3]. Ni distinction (+5bp/IC excluant 0) ni equivalence (+-10bp) atteintes: le test IC-002 est indecidable, PAS un DUPLICATE demontre. VERDICT: STATISTICAL_POWER_INSUFFICIENT. Aucun moteur justifie, aucune ER-004 demarree. profitable_edge=False."
+   },
+   "entry_hash": "09b4dd13cf7c2cca58ab88b811ddb6829684d514a4eb44c065b1098cc9911bc2"
   }
  ]
 }
