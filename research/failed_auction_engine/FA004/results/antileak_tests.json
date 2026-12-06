@@ -1,0 +1,6 @@
+{
+ "events_total": 4663,
+ "sampled": 200,
+ "truncation_reproduced": 200,
+ "levels_strictly_prior": "PASS"
+}

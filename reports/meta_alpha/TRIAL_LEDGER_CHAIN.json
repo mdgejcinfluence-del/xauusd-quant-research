@@ -9601,6 +9601,17 @@
     "impact": "nul: fichiers inchanges, verification sha256sum au commit"
    },
    "entry_hash": "d19c1bbc4022f1c2e21694588c9c484b144105e2970d646a6ec90b11b733f901"
+  },
+  {
+   "seq": 805,
+   "prev_hash": "d19c1bbc4022f1c2e21694588c9c484b144105e2970d646a6ec90b11b733f901",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "FA-004",
+    "nature": "etude evenementielle preenregistree executee (seq 803-804, test 134); anti-fuite 200/200, replay hash identique; controle FA-002 reproduit exactement (DEV -2.44/VAL +0.50/OOS -3.88)",
+    "resultat": "Axe principal REFUTE dans son sens: B (reintegration sans acceptation temporelle, 986) invalidee 59.5 pour cent contre 35.4, fade net120 OOS -5.11 bp contre -3.88 controle (difference -1.23, critere fige +2.0: Q2 FAUX; Q3/Q4/Q5 faux). Axe secondaire REFUTE comme propriete distinctive: revisite B 75.1 pour cent contre C acceptees 86.9 (diff -11.8 pts IC [-16.8;-6.7]). Cartographie figee: FAMILY_CLOSED. Aucun FA-005, aucun moteur. profitable_edge=False."
+   },
+   "entry_hash": "248d6e9d4694091d409c16e87ebea2bf79f0ea76e844475174da720e421411d9"
   }
  ]
 }
