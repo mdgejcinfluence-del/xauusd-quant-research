@@ -9421,6 +9421,17 @@
     "resultat": "Archive VEX010_test_parite_MT5.zip verifiee par lecture: 8 fichiers au commit 3ce3d25e, correction age_at_check presente (3 occurrences) dans le VexEngine.mqh de l archive, 1728 barres d entree. Lien direct fourni. En attente du nouveau vex_vectors_output.csv pour la comparaison finale (cible 1728/1728, 12 detections, 8 evenements)."
    },
    "entry_hash": "819ff1369d5601ce5a89f6b414eb09e0af98acf7b4fc5d6c171f31953110c2a9"
+  },
+  {
+   "seq": 790,
+   "prev_hash": "819ff1369d5601ce5a89f6b414eb09e0af98acf7b4fc5d6c171f31953110c2a9",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "VEX-012",
+    "nature": "comparaison finale apres correction age_at_check, fichier utilisateur reel",
+    "resultat": "PARITE PARFAITE: 1728/1728 lignes identiques (timestamps, etats, evenements), 0 divergence, transitions 123=123 identiques, detections 12=12, evenements 8=8 aux memes timestamps, les 10 divergences VEX-011 toutes disparues aux barres attendues. VERDICT: VEX_PARITY_VALIDATED. Cloture technique de VEX redigee (moteur 1 clos: instrument de mesure, aucune direction demontree, aucun trading) et protocole de forward de mesure prepare (a preenregistrer, lancement decide par le fondateur)."
+   },
+   "entry_hash": "bc7a4ddfd9cfecb57600e9d0d0f36dd2c3f5957cef02588cf5d728efcb9629c3"
   }
  ]
 }
