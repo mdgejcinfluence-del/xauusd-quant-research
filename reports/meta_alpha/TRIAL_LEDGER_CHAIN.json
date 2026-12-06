@@ -9469,6 +9469,17 @@
     "resultat": "FA-A: 1498 confirmes (DEV 993, VAL 147, OOS 358), taux confirmation 32.1 pour cent. Phenomene present et detectable causalement (Q1 vrai) MAIS mouvement fade apres confirmation negatif en OOS a tous horizons figes: net120 mediane -3.88 bp IC95 [-9.03;-0.76], brut -1.86 bp (echoue avant couts), invalidation 50.8 pour cent, temoins franchissements acceptes -4.22 bp (la reintegration ne discrimine pas). FA-B meme conclusion descriptive. Complementarite VEX: different mais non exploitable. VERDICT FIGE PAR CARTOGRAPHIE PREENREGISTREE: PHENOMENON_PRESENT_NOT_ECONOMICALLY_EXPLOITABLE. Aucun moteur de trading FA justifie; profitable_edge=False."
    },
    "entry_hash": "323bf27052b1e74712789b9192223cb4621f43e47f44d190c78de2f14e3b7443"
+  },
+  {
+   "seq": 794,
+   "prev_hash": "323bf27052b1e74712789b9192223cb4621f43e47f44d190c78de2f14e3b7443",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "IC-001",
+    "nature": "recherche scientifique moteur 3 Impulse Continuation, aucun developpement, aucune etude lancee, FA-C/FA-D non rouvertes",
+    "resultat": "17 livrables research/impulse_continuation_engine/IC001/. Momentum prouve ailleurs (TSMOM mensuel deja alloue PANEL-C1 non lance; motif intraday de seance Gao/Baltussen eteint en replication post-2013); a lhorizon minutes-heures evenementiel la litterature predit autant le retournement de liquidite. Distinction information/liquidite non observable sur flux CFD (ni flux signe, ni carnet, ni volume reel): qualification par trajet de prix seulement. Definitions candidates IC-A (deplacement normalise x efficacite), IC-B persistance (correllee), IC-C seance (secondaire). Avertissement: hypothese de continuation en partie generee par le temoin FA-002 sur les memes donnees, a declarer en IC-002. VERDICT: READY_FOR_TARGETED_EVENT_STUDY. profitable_edge=False."
+   },
+   "entry_hash": "d5f5b6fe4c563fa0fd479cd836008f67595d7a8b9b40830ec06b51d681bfbe6a"
   }
  ]
 }
