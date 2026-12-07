@@ -21,6 +21,8 @@ def _fetch_one(args):
     import urllib.request, lzma, time
     last=None
     for attempt in range(5):
+        # 404 = partition reellement absente chez le fournisseur: aucun retry (correctif V3.1:
+        # retryer les absences legitimes coutait des minutes par partition et saturait le job).
         try:
             req=urllib.request.Request(url, headers={"User-Agent":"META-ALPHA-ADS003/1.3"})
             raw=urllib.request.urlopen(req, timeout=30).read()
@@ -29,6 +31,8 @@ def _fetch_one(args):
             return {"partition_id":pid,"provider":"Dukascopy","period":pid,"url":url,"local_path":str(fn),"rows":"","sha256":file_sha256(fn),"status":"VERIFIED","reason":""}
         except Exception as e:
             last=e
+            if "404" in str(e):
+                return {"partition_id":pid,"provider":"Dukascopy","period":pid,"url":url,"local_path":"","rows":"","sha256":"","status":"ABSENT_NO_DATA","reason":"HTTP 404 (aucune donnee fournisseur pour cette heure)"}
             # Backoff progressif avec jitter: les 503/timeouts du serveur imposent une cadence moderee.
             import random
             time.sleep(min(30, 2**attempt) + random.uniform(0,1))

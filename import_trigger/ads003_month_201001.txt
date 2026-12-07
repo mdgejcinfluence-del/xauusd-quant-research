@@ -1,1 +1,1 @@
-ADS-003 acquisition janvier 2010 complet - declenchement
+ADS-003 janvier 2010 relance avec commits incrementaux et 404 sans retry

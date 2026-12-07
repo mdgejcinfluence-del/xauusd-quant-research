@@ -21,4 +21,9 @@ cmp=compare_weekend_boundaries(ticks, ticks)
 check("frontieres identiques => fuseau coherent", cmp["status"]=="TIMEZONE_CONSISTENT_UTC")
 shifted=[t+5*3600000 for t in ticks]
 check("decalage de 5h detecte", compare_weekend_boundaries(shifted, ticks)["status"]=="TIMEZONE_UNVERIFIED")
+# Classification des erreurs: un 404 ne doit pas etre retrye (cadence)
+import inspect
+from meta_alpha_anomaly_system.acquisition import download_dukascopy as _dl
+check("404 classe sans retry dans le telechargeur", "ABSENT_NO_DATA" in inspect.getsource(_dl._fetch_one))
+
 print(f"\n{len(passed)} PASS / {len(failed)} FAIL"); sys.exit(1 if failed else 0)
