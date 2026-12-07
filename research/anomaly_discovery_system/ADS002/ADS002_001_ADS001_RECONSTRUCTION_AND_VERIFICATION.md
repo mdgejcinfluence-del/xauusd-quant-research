@@ -1,0 +1,6 @@
+# ADS002_001 — Reconstruction et vérification d'ADS-001
+Relecture intégrale du paquet `meta_alpha_anomaly_system/`, des 31 livrables ADS-001, du registre (816 entrées, chaîne vérifiée, tête b1dbb139), du compteur (136, inchangé) et du commit 47c31b63.
+Réexécution le 2026-12-07: les 22 tests d'acceptation ADS-001 PASSENT à nouveau (22/0). Le pipeline ADS-001 reste reproductible (lecture en flux du fichier joint, hash fdce55a8... identique).
+Points vérifiés spécifiquement: (1) les portes qualité classent EXCLUDED_FROZEN_GT30 et bloquent l'artefact gelé synthétique; (2) le moteur de coûts retourne NOT_COMPUTABLE sans Bid/Ask, sans commission ou sans swap requis; (3) le profil FTMO_TARGET ne contient AUCUNE valeur héritée de HFM (test ajouté ADS-002); (4) le holdout chronologique 60/20/20 est structurel (split avant tout choix); (5) les PDF sont régénérés depuis les mêmes lignes que les CSV (même source rows dans pipeline.py).
+Composants réutilisés sans reconstruction: audit, resample, scanners, validation, coûts, dépendance, bibliothèque, PDF. Ajouts ADS-002: acquisition Dukascopy (plan/reprise/hash/décodage .bi5), audit Bid/Ask dédié, agrégation ticks -> M1 Bid/Ask.
+Défaut confirmé d'ADS-001 (déjà documenté): le fichier long 2010-2026 n'a ni Bid/Ask ni provenance — ADS-002 ne peut pas le "réparer", seulement le reclasser et chercher une source indépendante.

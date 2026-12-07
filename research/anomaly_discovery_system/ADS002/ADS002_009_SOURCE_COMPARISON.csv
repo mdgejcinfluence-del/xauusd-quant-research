@@ -1,0 +1,7 @@
+source,dataset,periode_reelle,granularite,bid_ask,provenance,lignes,statut_ads002
+Export présumé HFM (corpus A),BARS_XAUUSD_*.csv.gz (34),2021-01 a 2026-05 non contigu,M1,OUI,,1196640,REFERENCE Bid/Ask du programme (limitations META-001)
+Inconnue (corpus B),XAUUSD_part_01..07.parquet.part,2010-01-01 a 2026-08-30,M1 prix uniques,NON,NON ETABLIE,5874003,PARTIALLY_USABLE / PROVENANCE_UNKNOWN
+Dukascopy (corpus C),duka_2026-*.parquet,2026-10/11 partiel,ticks agreges ms,OUI,Dukascopy (manifeste),,ACCEPTE prospectif
+Dukascopy (cible),flux .bi5 2010-2026,non acquise,ticks,OUI (format),Dukascopy,0,NON ACQUIS (reseau sandbox)
+HistData,HISTDATA_T_XAUUSD_201001.zip,2010-01 echantillon,ticks,selon fichier,HistData,,CONTROLE seulement
+Stooq,STOOQ_XAUUSD_DAILY.csv,quotidien,D1,NON,Stooq,,CONTROLE seulement

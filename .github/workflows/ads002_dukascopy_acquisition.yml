@@ -1,0 +1,30 @@
+name: ADS-002 Dukascopy acquisition (manuel, fondateur)
+# A lancer MANUELLEMENT depuis l'onglet Actions (ou gh workflow run) avec une petite période d'abord.
+# Le runner CI a un accès réseau ouvert (contrairement au sandbox de l'agent).
+# Les artefacts CI ne sont PAS un stockage permanent: transférer ensuite vers le stockage durable META ALPHA.
+on:
+  workflow_dispatch:
+    inputs:
+      start_month: {description: "AAAA-MM debut", required: true, default: "2010-01"}
+      end_month: {description: "AAAA-MM fin", required: true, default: "2010-01"}
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Telechargement reprenable + journal
+        run: |
+          python -m meta_alpha_anomaly_system.acquisition.download_dukascopy \
+            --start "${{ inputs.start_month }}" --end "${{ inputs.end_month }}" \
+            --out data/raw/dukascopy/xauusd \
+            --log ADS002_004_DUKASCOPY_DOWNLOAD_LOG.csv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dukascopy-xauusd-${{ inputs.start_month }}_${{ inputs.end_month }}
+          path: |
+            data/raw/dukascopy/xauusd
+            ADS002_004_DUKASCOPY_DOWNLOAD_LOG.csv
+          retention-days: 90

@@ -1,0 +1,9 @@
+parameter,value,status,note
+contract_size_oz,,UNKNOWN,ne pas copier HFM (100 oz)
+point_value,,UNKNOWN,
+spread_typical_bp,,UNKNOWN,"a observer en forward FTMO, jamais depuis HFM"
+commission_per_lot,,UNKNOWN,
+swap_long_points,,UNKNOWN,
+swap_short_points,,UNKNOWN,
+rollover,,UNKNOWN,
+slippage,,UNKNOWN,inexistant en demo au sens reel; a documenter comme tel

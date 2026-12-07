@@ -1,0 +1,5 @@
+artifact,provider,period,granularity,bid_ask,rows,sha_or_manifest,status,storage
+BARS_XAUUSD_*.csv.gz (34),export presume HFM,2021/2026 non contigu,M1,OUI,1196640,META-001 manifest,ACCEPTED_WITH_LIMITATIONS,depot Git (existant)
+XAUUSD_part_01..07.parquet.part,UNKNOWN,2010-01-01/2026-08-30,M1 uniques,NON,5874003,fdce55a8c8a76c417765ad020794866bb36e5b166c130d2bb4deb2aeeeab91d0 (joint),PARTIALLY_USABLE,racine depot (fragments)
+duka_2026-*.parquet,Dukascopy,2026-10/11,ticks->barres,OUI,,COLLECT_MANIFEST.json,ACCEPTED,research/MA-EDGE-02/data
+flux .bi5 historique,Dukascopy,2010-2026 cible,ticks,OUI,0,,NOT_ACQUIRED,data/raw/dukascopy/xauusd (via CI)

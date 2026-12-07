@@ -1,0 +1,4 @@
+# ADS002_010 — Architecture du corpus de référence
+Arborescence créée dans le dépôt: data/raw/{dukascopy,kaggle,existing_corpus,other_providers}/xauusd/, data/{normalized,validated,rejected,derived,manifests,quality_reports,source_metadata}/ (.gitkeep; les données volumineuses ne se committent pas).
+Schéma normalisé cible (champs explicitement absents si indisponibles): timestamp_utc, bid, ask, mid, spread, volume (typé: tick_count ne devient jamais un volume négocié), source, instrument, timeframe, quality_status, partition_id. Aucun Bid/Ask reconstruit depuis un Mid sans marquage RECONSTRUCTED. Séparation stricte par fournisseur; aucune fusion silencieuse.
+État: architecture et outils prêts; le corpus de référence Bid/Ask long n'existe pas encore physiquement (acquisition en attente du pilote CI).

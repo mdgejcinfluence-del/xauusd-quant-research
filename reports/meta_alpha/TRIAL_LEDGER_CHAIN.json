@@ -9733,6 +9733,17 @@
     "resultat": "Paquet meta_alpha_anomaly_system/ (3 portes, scanners, stats FDR/bootstrap/holdout, couts Bid/Ask NOT_COMPUTABLE honnete, dependance, bibliotheque, PDF, pipeline); tests acceptation EXECUTES 22 PASS/0 FAIL. Corpus: A Bid/Ask 2021-2026 troue (META-001), B prix uniques 2010-2026 5 874 003 barres provenance inconnue (PARTIALLY_USABLE), C Dukascopy court. Acquisition Kaggle impossible (aucun identifiant configure), Dukascopy bloque par reseau sandbox (a executer en CI). Pilote: 27 candidats DISCOVERED exploratoires, net NOT_COMPUTABLE, ZERO anomalie qualifiee. 31 livrables research/anomaly_discovery_system/. Verdict DATA_FOUNDATION_AND_DISCOVERY_ENGINE_DELIVERED_WITH_ACQUISITION_BLOCKED_BY_ENVIRONMENT"
    },
    "entry_hash": "b1dbb13965c21015583cb3e9be6e2bcac4bdff40a2260340a7cb3d227086fc1d"
+  },
+  {
+   "seq": 817,
+   "prev_hash": "b1dbb13965c21015583cb3e9be6e2bcac4bdff40a2260340a7cb3d227086fc1d",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ADS-002",
+    "nature": "Acquisition Bid/Ask, corpus de référence et validation indépendante des 27 candidats ADS-001. Aucun preregistre, compteur inchange 136",
+    "resultat": "Phase A: 22 tests ADS-001 re-executes PASS. Acquisition Dukascopy REELLEMENT tentee depuis le sandbox: 744 partitions journalisees FAILED_OR_ABSENT (TLS, reseau sandbox ferme vers fournisseur/Kaggle); telechargeur reprenable + journal + workflow CI manuel livres (pilote 2010-01 a declencher par le fondateur). Modules ajoutes: decodeur .bi5 teste, ticks->M1 Bid/Ask, audit Bid/Ask dedie; 12 tests ADS-002 PASS (total 34/0). Reevaluation independante descriptive: 23h UTC retrouve en signe sur corpus A independant (+2,83bp) et 2 sous-periodes B; 22h UTC NON confirme (+0,21 sur A). 27 candidats restent DISCOVERED, 0 valide, 0 qualifie, 0 rejete. FTMO regles officielles verifiees 2026-12-07 sur ftmo.com; profil FTMO tout UNKNOWN. Proposition de preregistre sessions redigee NON enregistree. 33 livrables research/anomaly_discovery_system/ADS002/. Verdict ACQUISITION_BLOCKED(sandbox)+COST_PROFILE_INCOMPLETE+PREREGISTRATION_PROPOSABLE"
+   },
+   "entry_hash": "2dca2b87e045622c078a1def91f638bea4d05b922c5adc3dd5ed2fd503146b00"
   }
  ]
 }

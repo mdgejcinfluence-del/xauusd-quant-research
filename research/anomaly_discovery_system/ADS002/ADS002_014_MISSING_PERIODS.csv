@@ -1,0 +1,5 @@
+period,provider,reason,status
+2010-01 a 2020-12,Dukascopy cible,flux .bi5 non acquis (reseau sandbox),NOT_ACQUIRED
+2021-01 a 2026-05 (143 journées ouvrees),corpus A,jours absents constates META-001 (liste dans META001/MISSING_DAYS.csv),ABSENT_DU_CORPUS
+2010-2026 (3 695 trous >1h non decomposes),corpus B,week-ends/feries et interruptions non separes en mode flux,A_DECOMPOSER
+2026-09 a 2026-12,tous,au-dela du corpus B (fin 2026-08-30); decembre limite a la date reelle d execution,NON_COUVERT

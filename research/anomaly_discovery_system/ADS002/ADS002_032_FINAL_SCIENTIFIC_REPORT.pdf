@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Length 1463 >>
+stream
+BT /F1 13 Tf 56 800 Td (Rapport final ADS-002) Tj ET
+BT /F1 9 Tf 56 770 Td (# ADS002_031 ? RAPPORT SCIENTIFIQUE FINAL ADS-002 [2026-12-07]) Tj ET
+BT /F1 9 Tf 56 755 Td () Tj ET
+BT /F1 9 Tf 56 740 Td (## Verdicts combines) Tj ET
+BT /F1 9 Tf 56 725 Td (**ACQUISITION_BLOCKED [dans le sandbox] + COST_PROFILE_INCOMPLETE + SCIENTIFIC_PREREGISTRATION_PROPOSABLE [sou) Tj ET
+BT /F1 9 Tf 56 710 Td () Tj ET
+BT /F1 9 Tf 56 695 Td (## Reponses aux 36 questions) Tj ET
+BT /F1 9 Tf 56 680 Td (A. Corpus. 1] Initialement: corpus A Bid/Ask M1 2021-2026 [34 fichiers, 1 196 640 barres], corpus B prix uniqu) Tj ET
+BT /F1 9 Tf 56 665 Td (B. Fournisseurs. 11] Dukascopy: non telecharge [bloque], pilote CI pret. 12] Kaggle examines: aucun directemen) Tj ET
+BT /F1 9 Tf 56 650 Td (C. Couts. 16] HFM documente au niveau page officielle [contrat, tick, swaps en magnitude, triple mercredi, rol) Tj ET
+BT /F1 9 Tf 56 635 Td (D. Anomalies. 21] Les 27 candidats restent DISCOVERED, conserves integralement. 22] 23h UTC: retrouve en signe) Tj ET
+BT /F1 9 Tf 56 620 Td (E. Infrastructure. 28] Oui pour les briques testees [Bid/Ask, ticks, reprise, couts]; branchement Parquet Duka) Tj ET
+BT /F1 9 Tf 56 605 Td (F. Decision. 33] Un preregistre peut etre PROPOSE [ADS002_028] mais ne doit etre lance qu avec votre autorisat) Tj ET
+BT /F1 9 Tf 56 590 Td () Tj ET
+BT /F1 9 Tf 56 575 Td (Aucun chiffre n est gonfle: zero anomalie validee, zero ligne de marche acquise pendant ADS-002.) Tj ET
+endstream
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Contents 1 0 R /Resources << /Font << /F1 2 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000001523 00000 n 
+0000001593 00000 n 
+0000001719 00000 n 
+0000001776 00000 n 
+
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+1825
+%%EOF

@@ -1,0 +1,12 @@
+parameter,value,unit,status,source
+contract_size,100,oz/lot,VERIFIED_OFFICIAL_PAGE,HFM metals page (STR-002)
+price_increment,0.01,USD,VERIFIED_OFFICIAL_PAGE,HFM metals page
+tick_value,1,USD/lot,VERIFIED_OFFICIAL_PAGE,HFM metals page
+swap_points_side1,0.0,points,VERIFIED_OFFICIAL_MAGNITUDE,HFM metals page
+swap_points_side2,-64.91,points,VERIFIED_OFFICIAL_MAGNITUDE,HFM metals page
+swap_long_attribution,negative (long pays),-,INDICATIVE_SECONDARY_SOURCES,a confirmer par capture MT5
+triple_swap_day,Wednesday,,VERIFIED_OFFICIAL_PAGE,HFM metals page
+rollover,00:00 server (GMT+2/+3),,VERIFIED_OFFICIAL_PAGE,HFM metals page
+account_type,,,UNKNOWN,capture MT5 requise
+commission_effective,,,UNKNOWN,capture MT5 / relevé requis
+slippage_observed,,,UNKNOWN,forward seulement

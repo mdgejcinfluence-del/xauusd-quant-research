@@ -1,0 +1,2 @@
+# ADS002_025 — Reconstruction des 27 candidats ADS-001
+Registre exact: research/anomaly_discovery_system/ANOMALY_LIBRARY_002_INITIAL_CATALOG.csv — ANOM-000001 à 000024 = TEMPORAL_SESSION heure_utc=0..23 (H1 DERIVED depuis M1 du corpus B), ANOM-000025/26/27 = VOLATILITY_REGIME low/mid/high. Tous: statut DISCOVERED, effet brut en bp, net NOT_COMPUTABLE, data_hash fdce55a8..., protocole ADS-001-v1, échantillon = corpus B complet 2010-2026 (découverte et mesure confondues). Les 27 sont conservés intégralement; aucun n'est supprimé ni promu par ADS-002.
