@@ -1,19 +1,19 @@
 {
- "files": 1,
+ "files": 71,
  "corrupted": 0,
- "ticks": 224,
+ "ticks": 98710,
  "price_scale_chosen": 1000,
- "first_tick_ms": 1262304121950,
- "last_tick_ms": 1262307414276,
+ "first_tick_ms": 1262563201751,
+ "last_tick_ms": 1262912398568,
  "bidask_audit": {
-  "n": 224,
+  "n": 98710,
   "invalid_prices": 0,
   "negative_spread": 0,
   "extreme_spread_gt200bp": 0,
-  "spread_median_bp": 4.615,
-  "spread_p99_bp": 6.44
+  "spread_median_bp": 4.47,
+  "spread_p99_bp": 6.281
  },
- "m1_bars": 19,
- "days": 1,
+ "m1_bars": 300,
+ "days": 5,
  "hourly_drift_mid_bp": {}
 }
