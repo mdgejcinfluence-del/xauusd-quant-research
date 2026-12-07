@@ -1,0 +1,36 @@
+{
+ "month": "2010-01",
+ "duka_ticks": 540404,
+ "ref_minutes": 28649,
+ "matched_minutes": 23275,
+ "scale": {
+  "stats": {
+   "100": {
+    "n": 23275,
+    "median_abs_diff_bp": 90022.25,
+    "p90_abs_diff_bp": 90026.74
+   },
+   "1000": {
+    "n": 23275,
+    "median_abs_diff_bp": 2.23,
+    "p90_abs_diff_bp": 2.67
+   },
+   "100000": {
+    "n": 23275,
+    "median_abs_diff_bp": 9899.98,
+    "p90_abs_diff_bp": 9899.98
+   }
+  },
+  "chosen_scale": 1000,
+  "verdict": "PRICE_SCALE_VERIFIED"
+ },
+ "timezone": {
+  "duka_last_before_gap_ms": 1264791588587,
+  "duka_first_after_gap_ms": 1264975209251,
+  "ref_last_before_gap_ms": 1262383080000,
+  "ref_first_after_gap_ms": 1262559600000,
+  "delta_close_hours": 669.03,
+  "status": "TIMEZONE_UNVERIFIED"
+ },
+ "reference": "corpus B (fichier independant, horloge UTC etablie ER-002, provenance inconnue declaree)"
+}
