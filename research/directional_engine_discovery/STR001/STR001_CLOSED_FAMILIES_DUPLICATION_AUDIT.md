@@ -1,0 +1,7 @@
+# STR001_CLOSED_FAMILIES_DUPLICATION_AUDIT — audit de duplication (obligatoire)
+CONTRE IMPULSE CONTINUATION (fermée) : le candidat ne déclenche sur aucun déplacement de prix ; pas d'impulsion, pas de correction, pas de reprise. Le risque de duplication viendrait d'ajouter une « confirmation » de prix en début de fenêtre — explicitement proscrit dans la spécification. Test de duplication constructible pour la mission suivante : la dérive de fenêtre doit exister sur les jours SANS aucune impulsion qualifiée au sens IC-002 ; si elle n'existe que les jours d'impulsion, c'est IC rebaptisé.
+CONTRE MEAN REVERSION (mesurée, MRE-001) : aucun retour à une référence ; la détention de fenêtre suit le sens de la dérive moyenne, elle ne fade rien.
+CONTRE FAILED AUCTION (fermée) : aucun niveau, aucun extrême, aucun rejet ; les « sweeps de session » des formations appartiennent à cette parenté et sont écartés pour cette raison.
+CONTRE EVENT REACTION (suspendue) : le candidat EXCLUT les jours de publication de sa fenêtre (régime d'exception) au lieu de les exploiter ; le calendrier sert de filtre, pas de déclencheur. Si l'effet n'existait que les jours de publication, ce serait ER — test constructible également.
+CONTRE VEX : voir livrable dédié (état de prix contre régime calendaire).
+CONTRE PANEL-C1 / momentum lent : échelle horaire contre mensuelle ; le momentum de session de Gao (famille 2) reste plus proche d'IC-C (déjà décrit dans IC-001 comme secondaire) — raison de son classement en alternative et non en principal.

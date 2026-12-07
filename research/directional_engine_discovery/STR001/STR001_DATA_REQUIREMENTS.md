@@ -1,0 +1,4 @@
+# STR001_DATA_REQUIREMENTS — données nécessaires (et leur statut chez nous)
+DISPONIBLES : barres M1 bid/ask XAUUSD (corpus META-001 classifié) ; horloge UTC établie (ER-002) — les bornes Londres se convertissent proprement ; calendrier BLS gelé (ER-003, sha a80c5ed3) réutilisable comme filtre d'exception sans rouvrir ER.
+À DOCUMENTER AVANT TOUTE ÉTUDE : le SWAP overnight réel du broker de démonstration et ses spreads nocturnes typiques (sans eux, le phénomène est inmesurable économiquement — équivalent du « consensus » pour ER) ; les horaires exacts des fixings LBMA actuels (administration ICE Benchmark : AM 10:30, PM 15:00 heure de Londres) à vérifier sur source institutionnelle au moment de la formalisation.
+NON REQUIS : consensus, carnet d'ordres, flux de fixing, données payantes. C'est l'avantage décisif du candidat sur Event Reaction au stade actuel du programme.

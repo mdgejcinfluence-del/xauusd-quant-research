@@ -1,0 +1,6 @@
+# STR001_ADVANCED_PRACTICAL_KNOWLEDGE — connaissances avancées documentées (avec niveau de preuve)
+- « La prime est dans la détention, pas dans le déclenchement » (B/C) : l'asymétrie overnight se capte en ÉTANT positionné pendant la fenêtre, pas en réagissant à un signal — cela déplace le problème du moteur vers la gestion des fenêtres d'exposition et des coûts de détention (swap).
+- Le fixing PM concentre le vrai flux (A) : volume et volatilité y sont anormaux de façon mesurée ; les praticiens expérimentés y voient une fenêtre d'observation du flux institutionnel, pas une fenêtre d'entrée retail.
+- Les bornes de session qui comptent sont institutionnelles (fix AM 10:30 Londres, fix PM 15:00 Londres, ouverture COMEX), pas les heures rondes des plateformes (B/C) — sur notre corpus UTC, elles exigent une conversion DST Londres exacte, faute de quoi le phénomène est décalé d'une heure la moitié de l'année.
+- Le swap CFD peut inverser le signe du phénomène (C, mécaniquement vérifiable chez chaque broker) : toute étude qui ignore le financement overnight sur un phénomène overnight est invalide par construction.
+- Les années de « manipulation du fix » (2004-2013, allégations documentées, réforme 2015) contaminent les longues séries : les régularités autour du fix mesurées avant 2015 ne sont pas un fait de marché actuel (A/B).

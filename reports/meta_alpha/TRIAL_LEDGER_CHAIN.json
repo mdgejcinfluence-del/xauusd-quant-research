@@ -9700,6 +9700,17 @@
     "resultat": "4207 candidates (detection IC-002 reproduite), 431 exclues par filtre (R1=301 retrouves exactement), 3776 admissibles, 2905 reprises confirmees. Metrique principale: net120 sequences mediane -3.05bp IC95[-3.90;-1.84], negatif DEV/VAL/OOS; difference vs sequences temoins +0.17bp IC90[-0.69;+0.91] entierement dans equivalence +-10bp. Fait decisif: delai median de reprise 1 barre, profondeur mediane de correction 0 - la sequence degenere en continuation immediate deja refutee. VERDICT: NO_REPRODUCIBLE_CONTINUATION_SEQUENCE. Recommandation: fermer la famille Impulse Continuation dans le perimetre etudie, pas de conception IC-003. profitable_edge=False."
    },
    "entry_hash": "8cefaf8cbec11be497ab21d2a1482503dfe349cb41e34cb5d5f8e114112b1494"
+  },
+  {
+   "seq": 814,
+   "prev_hash": "8cefaf8cbec11be497ab21d2a1482503dfe349cb41e34cb5d5f8e114112b1494",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "STR-001",
+    "nature": "Recherche documentaire externe uniquement (aucun calcul sur le corpus, aucun preregistre, aucun code). Familles passees a laudit de duplication VEX/FA/IC/ER/MRE. Sources verifiees et classees A-D (registre CSV)",
+    "resultat": "26 livrables research/directional_engine_discovery/STR001/. Candidat principal: asymetrie directionnelle de sessions sur lor (derive positive des heures de clientele asiatique vs negative des heures occidentales; Blose-Gondhalekar-Kort 2018 niveau A, Donati-Jung 2019 B, corroboration fixings LBMA C). Aucun declencheur de prix (non-duplication IC conditionnee a proscrire toute confirmation), donnees deja disponibles (UTC etablie, META-001, calendrier BLS gele), complementaire VEX. Reserves nommees: swap/spread nocturne CFD non documentes, erosion possible de lanomalie, bornes a figer par les institutions. Ecartes: sweep-reversal (duplication FA/MRE), epuisement post-choc (deja refute IC/MRE), fixing (information inaccessible), momentum de session (alternative, proche IC-C), order flow (donnees absentes). VERDICT: READY_FOR_CANDIDATE_RESEARCH_DESIGN. Aucune suite demarree. profitable_edge=False."
+   },
+   "entry_hash": "2150bacd8ec208e078c9f04786d55e7a58f17a0a792630c0e2ca543cb1ec29fc"
   }
  ]
 }
