@@ -1,0 +1,4 @@
+{
+ "replay": "hashes CSV identiques apres re-execution complete",
+ "antifuite": "par construction verifiee dans le code gele: score sigma strictement anterieure, filtre sur minutes <= detection, classification au premier passage sur clotures <= barre courante, mesure a partir de la barre suivant la confirmation"
+}

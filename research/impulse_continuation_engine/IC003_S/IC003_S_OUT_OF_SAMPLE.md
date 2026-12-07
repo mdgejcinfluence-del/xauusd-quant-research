@@ -1,0 +1,2 @@
+# IC003_S_OUT_OF_SAMPLE — hors échantillon (critères gelés)
+Séquences complètes par échantillon (net120 médian) : DEV -3.438 bp (n=1656, IC95 [-4.216 ; -2.144]) ; VAL -1.461 bp (n=305) ; OOS -2.767 bp (n=936, IC95 [-5.26 ; 0.003]). Le signe est négatif ou nul partout : il n'existe aucune période où la séquence laisse un mouvement positif à confirmer hors échantillon. L'hypothèse nulle H0c (instabilité) est sans objet : c'est la négativité qui est stable.

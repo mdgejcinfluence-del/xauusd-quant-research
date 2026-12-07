@@ -1,0 +1,7 @@
+# IC003_S_LIMITATIONS — limites déclarées
+1. Dégénérescence de la définition gelée : la reprise ne requérait aucune correction minimale ; délai médian 1 barre et profondeur médiane 0 montrent que la « séquence » mesurée est le plus souvent une continuation immédiate. Une définition exigeant une correction réelle (profondeur minimale > 0) serait une AUTRE hypothèse : la tester maintenant, après avoir vu ce résultat, constituerait un choix de seuil informé par les données — interdit par le protocole et par la mission. Elle ne pourrait procéder que d'un nouveau préenregistrement motivé indépendamment, décision du fondateur.
+2. La correction est mesurée sur clôtures M5 : les excursions intra-barre ne sont pas vues ; profondeur et premier passage sont donc conservateurs.
+3. Corpus META-001 limité : segments et journées absentes réduisent et sélectionnent l'échantillon ; le filtre anti-redémarrage retire 10,2 % des candidates — nécessaire, mais l'échantillon admissible n'est pas « le marché », c'est le marché des journées propres.
+4. Les témoins « confirment » aussi souvent (machinerie identique) : c'est précisément le test de non-duplication, et il est négatif pour la séquence.
+5. Coûts : nets de spread uniquement ; commission inconnue, slippage inobservable — sans objet pour le verdict (le brut est négatif), rappelés pour qu'aucun chiffre ne soit cité comme « net complet ».
+6. Aucune affirmation de rentabilité individuelle ou d'orchestration.
