@@ -1,0 +1,45 @@
+name: ADS-003 Acquisition + verification janvier 2010 complet
+on:
+  push:
+    branches: ["arena/afe12737-xauusd-quant-research"]
+    paths: ["import_trigger/ads003_month_201001.txt"]
+permissions: { contents: write }
+jobs:
+  month:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q pyarrow
+      - name: Acquisition janvier 2010 (cadence moderee, 2 passes)
+        run: |
+          mkdir -p research/anomaly_discovery_system/ADS003/months/2010-01
+          python3 -m meta_alpha_anomaly_system.acquisition.download_dukascopy \
+            --start 2010-01 --end 2010-01 --workers 3 \
+            --out data/raw/dukascopy/xauusd \
+            --log research/anomaly_discovery_system/ADS003/months/2010-01/download_log.csv
+          python3 -m meta_alpha_anomaly_system.acquisition.download_dukascopy \
+            --start 2010-01 --end 2010-01 --workers 3 \
+            --out data/raw/dukascopy/xauusd \
+            --log research/anomaly_discovery_system/ADS003/months/2010-01/download_log.csv
+      - name: Validation + verification echelle/fuseau contre reference independante
+        run: |
+          cat XAUUSD_part_01.parquet.part XAUUSD_part_02.parquet.part XAUUSD_part_03.parquet.part XAUUSD_part_04.parquet.part XAUUSD_part_05.parquet.part XAUUSD_part_06.parquet.part XAUUSD_part_07.parquet.part > /tmp/ref_joined.parquet
+          python3 -m meta_alpha_anomaly_system.acquisition.pilot_validate \
+            data/raw/dukascopy/xauusd research/anomaly_discovery_system/ADS003/months/2010-01
+          python3 -m meta_alpha_anomaly_system.acquisition.month_verification \
+            data/raw/dukascopy/xauusd /tmp/ref_joined.parquet 2010-01 research/anomaly_discovery_system/ADS003/months/2010-01
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ads003-2010-01-results, path: research/anomaly_discovery_system/ADS003/months/2010-01/, retention-days: 90 }
+      - name: Commit des resultats mensuels
+        run: |
+          git config user.email "ci@meta-alpha"; git config user.name "META ALPHA CI"
+          git status --short
+          git add research/anomaly_discovery_system/ADS003/months/2010-01/
+          git commit -m "CI ADS-003: janvier 2010 complet (acquisition + verification echelle/fuseau)"
+          git pull --rebase origin arena/afe12737-xauusd-quant-research
+          git push origin arena/afe12737-xauusd-quant-research

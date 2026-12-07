@@ -20,15 +20,18 @@ def _fetch_one(args):
     pid,url,fn,log = args
     import urllib.request, lzma, time
     last=None
-    for attempt in range(3):
+    for attempt in range(5):
         try:
-            req=urllib.request.Request(url, headers={"User-Agent":"META-ALPHA-ADS003/1.2"})
+            req=urllib.request.Request(url, headers={"User-Agent":"META-ALPHA-ADS003/1.3"})
             raw=urllib.request.urlopen(req, timeout=30).read()
             lzma.decompress(raw)
             pathlib.Path(fn).write_bytes(raw)
             return {"partition_id":pid,"provider":"Dukascopy","period":pid,"url":url,"local_path":str(fn),"rows":"","sha256":file_sha256(fn),"status":"VERIFIED","reason":""}
         except Exception as e:
-            last=e; time.sleep(2*(attempt+1))
+            last=e
+            # Backoff progressif avec jitter: les 503/timeouts du serveur imposent une cadence moderee.
+            import random
+            time.sleep(min(30, 2**attempt) + random.uniform(0,1))
     return {"partition_id":pid,"provider":"Dukascopy","period":pid,"url":url,"local_path":"","rows":"","sha256":"","status":"FAILED_OR_ABSENT","reason":str(last)[:120]}
 
 def run(start,end,outdir,log,workers=1,only_days=None):
