@@ -5,7 +5,7 @@ Règles: une partition déjà VERIFIED avec SHA conforme n'est jamais retéléch
 vérifié (non vide, décompressible) avant d'être journalisé VERIFIED."""
 import argparse, lzma, pathlib, sys, urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
-from meta_alpha_anomaly_system.acquisition.dukascopy import append_log, file_sha256, is_complete
+from meta_alpha_anomaly_system.acquisition.dukascopy import append_log, file_sha256, is_complete, is_complete
 
 BASE="https://datafeed.dukascopy.com/datafeed"
 
@@ -18,31 +18,37 @@ def month_iter(start, end):
 
 def _fetch_one(args):
     pid,url,fn,log = args
-    import urllib.request, lzma
-    try:
-        req=urllib.request.Request(url, headers={"User-Agent":"META-ALPHA-ADS003/1.1"})
-        raw=urllib.request.urlopen(req, timeout=30).read()
-        lzma.decompress(raw)
-        pathlib.Path(fn).write_bytes(raw)
-        return {"partition_id":pid,"provider":"Dukascopy","period":pid,"url":url,"local_path":str(fn),"rows":"","sha256":file_sha256(fn),"status":"VERIFIED","reason":""}
-    except Exception as e:
-        return {"partition_id":pid,"provider":"Dukascopy","period":pid,"url":url,"local_path":"","rows":"","sha256":"","status":"FAILED_OR_ABSENT","reason":str(e)[:120]}
+    import urllib.request, lzma, time
+    last=None
+    for attempt in range(3):
+        try:
+            req=urllib.request.Request(url, headers={"User-Agent":"META-ALPHA-ADS003/1.2"})
+            raw=urllib.request.urlopen(req, timeout=30).read()
+            lzma.decompress(raw)
+            pathlib.Path(fn).write_bytes(raw)
+            return {"partition_id":pid,"provider":"Dukascopy","period":pid,"url":url,"local_path":str(fn),"rows":"","sha256":file_sha256(fn),"status":"VERIFIED","reason":""}
+        except Exception as e:
+            last=e; time.sleep(2*(attempt+1))
+    return {"partition_id":pid,"provider":"Dukascopy","period":pid,"url":url,"local_path":"","rows":"","sha256":"","status":"FAILED_OR_ABSENT","reason":str(last)[:120]}
 
 def run(start,end,outdir,log,workers=1,only_days=None):
     out=pathlib.Path(outdir); out.mkdir(parents=True,exist_ok=True)
-    done=set()
+    done={}
     lp=pathlib.Path(log)
     if lp.exists():
         import csv
-        done={r["partition_id"] for r in csv.DictReader(open(lp)) if r.get("status")=="VERIFIED"}
+        for r in csv.DictReader(open(lp)):
+            if r.get("status")=="VERIFIED": done[r["partition_id"]]=r.get("sha256","")
+    # Reprise SURE: une partition n'est sautee que si le fichier local existe ET son SHA correspond au journal.
+    # (Correctif ADS-003: un journal commis sans les fichiers, sur runner ephemere, ne doit pas faire croire a une presence.)
     tasks=[]
     for y,m in month_iter(start,end):
         days = only_days if only_days else range(1,32)
         for day in days:
             for hh in range(24):
                 pid=f"DUKA-XAUUSD-ticks-{y}-{m:02d}-{day:02d}-{hh:02d}h"
-                if pid in done: continue
                 fn=out/f"{y}-{m:02d}-{day:02d}-{hh:02d}h_ticks.bi5"
+                if pid in done and is_complete(fn, done[pid] or None): continue
                 url=f"{BASE}/XAUUSD/{y}/{m-1:02d}/{day:02d}/{hh:02d}h_ticks.bi5"
                 tasks.append((pid,url,str(fn),log))
     if workers>1:

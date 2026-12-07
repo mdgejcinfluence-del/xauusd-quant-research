@@ -26,4 +26,9 @@ _ticks=[{"ts_ms":h*3600000+m*60000,"bid":2000.0,"ask":2000.5} for h in (0,13,23)
 _b=_t2m(_ticks)
 check("agregation M1 couvre plusieurs heures", len({b["ts_ms"]//3600000 for b in _b})==3)
 
+# Regression ADS-003: reprise sure - un journal VERIFIED sans fichier local ne doit pas sauter la partition
+import tempfile, os
+from meta_alpha_anomaly_system.acquisition.dukascopy import is_complete as _ic
+check("reprise sure: fichier absent malgre journal => non complet", not _ic("/tmp/fichier_inexistant_ads003.bi5", None))
+
 print(f"\n{len(passed)} PASS / {len(failed)} FAIL"); sys.exit(1 if failed else 0)
