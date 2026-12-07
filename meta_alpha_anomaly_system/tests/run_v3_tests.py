@@ -20,3 +20,8 @@ from meta_alpha_anomaly_system.acquisition.dukascopy import missing_partitions, 
 plan=plan_partitions(2010,2010)
 check("reprise: aucune perte de partitions planifiees", len(missing_partitions(plan,[]))==12)
 print(f"\n{len(passed)} PASS / {len(failed)} FAIL"); sys.exit(1 if failed else 0)
+# Regression ADS-003: base horaire du validateur (les ticks doivent couvrir 24h, pas 1h)
+from meta_alpha_anomaly_system.data_audit.bidask import ticks_to_m1_bars as _t2m
+_ticks=[{"ts_ms":h*3600000+m*60000,"bid":2000.0,"ask":2000.5} for h in (0,13,23) for m in (0,30)]
+_b=_t2m(_ticks)
+check("agregation M1 couvre plusieurs heures", len({b["ts_ms"]//3600000 for b in _b})==3)

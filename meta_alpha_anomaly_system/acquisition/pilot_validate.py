@@ -32,7 +32,7 @@ def main(indir, outdir):
         # nom: AAAA-MM-JJ-HHh_ticks.bi5 ; base jour en ms epoch UTC
         import datetime
         p=fn.name.split('-'); y,m,d=int(p[0]),int(p[1]),int(p[2]); hh=int(p[3][:2])
-        base=int(datetime.datetime(y,m,d,hh,tzinfo=datetime.timezone.utc).timestamp()*1000)-hh*3600000
+        base=int(datetime.datetime(y,m,d,hh,tzinfo=datetime.timezone.utc).timestamp()*1000)  # debut de l'heure (ms dans le fichier = decalage DANS l'heure)
         try: ticks=decode_bi5_ticks(fn.read_bytes(), scale, base) if scale else []
         except Exception: ticks=[]
         all_ticks+=ticks

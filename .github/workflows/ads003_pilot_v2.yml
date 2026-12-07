@@ -20,6 +20,12 @@ jobs:
             --start 2010-01 --end 2010-01 --days 4,5,6,7,8 --workers 16 \
             --out data/raw/dukascopy/xauusd \
             --log research/anomaly_discovery_system/ADS003/ADS003_006_DOWNLOAD_LOG_FULL.csv
+      - name: Seconde passe de reprise (echec transitoires 503/timeout)
+        run: |
+          python3 -m meta_alpha_anomaly_system.acquisition.download_dukascopy \
+            --start 2010-01 --end 2010-01 --days 4,5,6,7,8 --workers 8 \
+            --out data/raw/dukascopy/xauusd \
+            --log research/anomaly_discovery_system/ADS003/ADS003_006_DOWNLOAD_LOG_FULL.csv
       - name: Diagnostic et validation
         run: |
           { echo "fichiers bi5:"; find data/raw/dukascopy/xauusd -name "*.bi5" | wc -l
