@@ -1,0 +1,12 @@
+boundary,institution,local_timezone,local_time,type,utc_conversion,dst_rule,special_days,source
+LBMA_FIX_AM,IBA/LBMA,Europe/London,10:30,event,10:30 GMT hiver / 09:30 UTC ete (BST),Dernier dim. mars - dernier dim. octobre = BST,Jours feries UK: pas de fixing,https://www.ice.com/iba/lbma-precious-metals
+LBMA_FIX_PM,IBA/LBMA,Europe/London,15:00,event,15:00 UTC hiver / 14:00 UTC ete,idem,Jours feries UK,https://www.ice.com/iba/lbma-precious-metals
+LONDON_OTC_CORE,Marche OTC Londres,Europe/London,08:00-16:30,session,08:00-16:30 UTC hiver / 07:00-15:30 UTC ete,BST,Feries UK reduisent lactivite,Convention institutionnelle (STR-002)
+COMEX_GLOBEX,CME Globex,America/New_York,18:00 veille - 17:00 ET,session quasi continue,22:00/23:00 UTC -> 21:00/22:00 UTC selon DST US,EDT 2e dim. mars - 1er dim. novembre,Feries US CME,https://www.cmegroup.com (horaires Globex metaux)
+COMEX_CORE_US_HOURS,CME / marche US,America/New_York,08:30-13:30 ET (donnees + coeur liquide),session,13:30-18:30 UTC (EST) / 12:30-17:30 UTC (EDT),DST US,Publications 08:30 ET,Calendrier BLS gele ER-003
+SHFE_DAY,Shanghai Futures Exchange,Asia/Shanghai (UTC+8),09:00-15:30,session,01:00-07:30 UTC toute lannee,Aucun DST,Feries chinois,Horaires SHFE publics
+SHFE_NIGHT,SHFE,Asia/Shanghai,21:00-02:30,session,13:00-18:30 UTC,Aucun DST,Feries chinois,Horaires SHFE publics
+TOCOM_DAY,Japan Exchange (TOCOM),Asia/Tokyo (UTC+9),session de jour (seances),approx. 00:00-06:00 UTC,Aucun DST,Feries japonais,Horaires JPX publics
+GOLD_DAILY_BREAK,Globex / marche or,America/New_York,17:00-18:00 ET,pause,22:00-23:00 UTC (EST) / 21:00-22:00 UTC (EDT),DST US,Quotidienne,Corroboree par le corpus (ER-002)
+HFM_ROLLOVER,HFM (broker),Serveur GMT+2/+3,00:00 serveur,evenement de cout,22:00 UTC hiver / 21:00 UTC ete,DST europeen serveur,Triple swap mercredi,https://www.hfm.com/int/en/trading-instruments/metals
+HFM_TRADING_BREAK,HFM,Serveur GMT+2/+3,23:58-01:05 serveur,pause de cotation,approx. 21:58-23:05 UTC hiver / 20:58-22:05 UTC ete,DST europeen,Quotidienne,Page officielle HFM (consultee STR-002)

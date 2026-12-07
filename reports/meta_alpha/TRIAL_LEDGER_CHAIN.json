@@ -9711,6 +9711,17 @@
     "resultat": "26 livrables research/directional_engine_discovery/STR001/. Candidat principal: asymetrie directionnelle de sessions sur lor (derive positive des heures de clientele asiatique vs negative des heures occidentales; Blose-Gondhalekar-Kort 2018 niveau A, Donati-Jung 2019 B, corroboration fixings LBMA C). Aucun declencheur de prix (non-duplication IC conditionnee a proscrire toute confirmation), donnees deja disponibles (UTC etablie, META-001, calendrier BLS gele), complementaire VEX. Reserves nommees: swap/spread nocturne CFD non documentes, erosion possible de lanomalie, bornes a figer par les institutions. Ecartes: sweep-reversal (duplication FA/MRE), epuisement post-choc (deja refute IC/MRE), fixing (information inaccessible), momentum de session (alternative, proche IC-C), order flow (donnees absentes). VERDICT: READY_FOR_CANDIDATE_RESEARCH_DESIGN. Aucune suite demarree. profitable_edge=False."
    },
    "entry_hash": "2150bacd8ec208e078c9f04786d55e7a58f17a0a792630c0e2ca543cb1ec29fc"
+  },
+  {
+   "seq": 815,
+   "prev_hash": "2150bacd8ec208e078c9f04786d55e7a58f17a0a792630c0e2ca543cb1ec29fc",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "STR-002",
+    "nature": "Audit de constructibilite de lasymetrie de sessions sur lor: documentaire + audits descriptifs de couverture/qualite uniquement. Aucun rendement calcule, aucun preregistre, compteur inchange 136",
+    "resultat": "24 livrables research/directional_engine_discovery/STR002/. Sessions institutionnelles etablies (fixings ICE 10:30/15:00 Londres verifies sur source officielle, COMEX/SHFE/TOCOM, DST par place, semaines asymetriques). Broker du programme identifie: HFM; page officielle consultee: XAUUSD swap en points 0.0/-64.91 (magnitude verifiee, sens long negatif selon sources secondaires - a confirmer par capture MT5), triple mercredi, rollover 00:00 serveur = 21/22h UTC, swap-free 45 jours selon compte; ordre de grandeur swap long ~-2.5bp/nuit, ne frappant que les detentions franchissant le rollover. Corpus: 831 journees presentes nominalement completes en minutes mais 143 journees absentes et fenetres figees ~30% (54% nuit morte); matrice 170 lignes. Type de compte reel et historique des swaps: UNKNOWN (registre des manques). Non-duplication confirmee, tests constructibles. VERDICT: READY_WITH_DATA_LIMITATIONS. Conditions: bornes institutionnelles figees converties par date, fenetres par categorie de qualite, puissance sur fenetres propres, question economique suspendue a la documentation du compte. Aucune suite demarree. profitable_edge=False."
+   },
+   "entry_hash": "64075a76ac131ea2ca4ced5c71a8eb3f71053f7cc99a6efb2524eb196345e634"
   }
  ]
 }

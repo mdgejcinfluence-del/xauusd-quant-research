@@ -1,0 +1,8 @@
+id,item,status,impact,how_to_resolve,blocking_for
+M1,"Type de compte HFM du programme + specifications MT5 capturees (swap signe, commission)",UNKNOWN,Chiffrage economique definitif impossible,Capture d ecran MT5 du compte de demonstration du programme,Q3 exploitabilite
+M2,Historique des swaps appliques,UNKNOWN,Le swap est ajuste quotidiennement par le broker,Archivage forward quotidien ou fenetres evitant le rollover,Q3
+M3,Spreads executables reels du compte,INDICATIVE_ONLY,Les valeurs affichees sont des minima par type de compte,Capture MT5 + forward demo,Q3
+M4,Slippage aux bornes et au rollover,UNKNOWN,Inobservable en barres,Forward demo seulement,Q3
+M5,Origine exacte de lexport du corpus (fournisseur/serveur),UNKNOWN,Projection des spreads du corpus vers HFM hypothetique,Documentation interne a retrouver,Interpretation des couts historiques
+M6,Calendrier des feries par place (UK/US/Chine/Japon) par annee,PARTIAL,Fenetres supprimees ou deplacees,Calendriers institutionnels publics annuels,Formalisation
+M7,Regles prop-firm (si visee) sur swap/detention,UNKNOWN,"Bloque lexploitation, pas la science",Lecture officielle de la firme choisie,Exploitation

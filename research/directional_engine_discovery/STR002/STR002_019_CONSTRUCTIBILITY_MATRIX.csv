@@ -1,0 +1,14 @@
+dimension,status,evidence,deliverables
+Definition institutionnelle des sessions,Partielle,"Bornes officielles verifiees (IBA, CME, SHFE) mais choix du systeme de fenetres non encore fige","STR002_002, STR002_004"
+Conversion UTC et DST,Verifiee,Regles par place etablies; semaines asymetriques identifiees,STR002_003
+Couverture du corpus,Limitee,831 journees presentes mais 143 journees ouvre es absentes; fenetres propres a compter par categorie,"STR002_010, STR002_011"
+Continuite des fenetres,Limitee,Fenetres inter-journees coupees par les absences; regles de completude definies,STR002_013
+Qualite des prix,Limitee,Bid/ask mesurables quand le marche bouge; figees et origine dexport inconnue,STR002_014
+Figees,Partiellement maitrisees,"Categories de qualite proposees, aucun seuil applique",STR002_012
+Swap overnight,Partiel,"Magnitude officielle HFM (~-64.91 pts, triple mercredi, rollover 22/21 UTC) mais sens des colonnes et compte reel non confirmes; historique inconnu","STR002_006, STR002_009"
+Spread nocturne,Partiel,"Corpus ~3.25bp sur 21-24 UTC (observe), affiche broker indicatif seulement",STR002_007
+Couts dexecution,Partiels,Commission et slippage inconnus pour le compte,STR002_008
+Mesures statistiques,Constructibles,"Cadre complet propose, aucune mesure de performance effectuee",STR002_015
+Risque de duplication,Faible,Aucune condition de prix; tests de duplication constructibles,STR002_016
+Complementarite avec VEX,Theorique,"Orthogonalite de construction, aucune independance demontree",STR002_016
+Donnees supplementaires,Necessaires (pour Q3),Specifications du compte + archivage swap; non requises pour definir letude,"STR002_009, STR002_020"
