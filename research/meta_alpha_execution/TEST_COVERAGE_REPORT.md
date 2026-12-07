@@ -1,0 +1,2 @@
+# TEST_COVERAGE_REPORT (2026-12-07, executions reelles)
+ADS-001: 22 PASS/0 (meta_alpha_anomaly_system/tests/run_acceptance_tests.py). ADS-002: 12 PASS/0 (run_ads002_tests.py). Mandat V2: 21 PASS/0 (run_v2_tests.py) — environnements (causalite, anti-peche, INSUFFICIENT_DATA), indicateurs (invariance au futur), coordination (conflit, mode securise, repli Gemini sans cle), Risk Manager (6 regles), orchestrateur observation, co-signaux. Total: 55 PASS / 0 FAIL. Les tests synthetiques valident les comportements techniques, jamais une anomalie.

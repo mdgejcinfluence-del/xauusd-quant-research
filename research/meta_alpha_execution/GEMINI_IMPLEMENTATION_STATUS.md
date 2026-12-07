@@ -1,0 +1,2 @@
+# GEMINI_IMPLEMENTATION_STATUS
+Livre: meta_alpha_anomaly_system/coordination/gemini_adapter.py — validation des rapports moteurs, coordinateur deterministe (conflits => abstention; jamais d'autorisation, transmission au Risk Manager), mode securise, adaptateur Gemini a budget d'appels borne avec repli securise automatique sans GEMINI_API_KEY. Teste avec reponses simulees (deterministe). Non fait: branchement API reel (aucune cle fournie, aucune facturation autorisee) — le point d'integration est marque dans le code.

@@ -1,0 +1,2 @@
+# DATA_ACQUISITION_STATUS
+Voir EXECUTION_STATUS Phase 1 et ADS002/ADS003. Fait nouveau de ce mandat: diagnostic confirme que le premier run CI s'etait arrete sur un defaut du journal (corrige, commit b9e86bb2). Le second run est en cours; ses resultats (commit if:always()) seront audites a reception avant toute conclusion sur l'echelle de prix, le fuseau et la couverture de janvier 2010. Acquisition complete: interdite tant que le pilote n'est pas valide.

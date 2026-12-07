@@ -1,0 +1,2 @@
+# RESEARCH_SOURCES
+FTMO, ftmo.com/en/trading-objectives (officiel, verifie 2026-12-07): regles 1-Step/2-Step. HFM, page officielle metaux (STR-002): contrat/swap/rollover. Dukascopy: format .bi5 documente (structure 20 octets big-endian) — echelle/fuseau a prouver sur le pilote complet. Litterature anomalies: registre ADS-001 ANOMALY_RESEARCH_002_SOURCE_REGISTER.csv (grades A-D). Aucune source nouvelle n'a ete necessaire pour les modules d'infrastructure livres; les recherches de phenomenes viendront avec la Phase 4.

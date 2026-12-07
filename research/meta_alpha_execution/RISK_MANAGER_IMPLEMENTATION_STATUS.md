@@ -1,0 +1,2 @@
+# RISK_MANAGER_IMPLEMENTATION_STATUS
+Livre: meta_alpha_anomaly_system/risk/risk_manager.py — controle deterministe: limites journaliere/totale (refus si atteintes ou inconnues), risque par position, positions simultanees, exposition directionnelle, arret d'urgence (reset gouverne). Teste: approbation conforme, refus risque excessif, refus etat manquant, refus limites inconnues, blocage d'urgence, reset non autorise refuse. Integration MT5: aucune (interdite a ce stade).

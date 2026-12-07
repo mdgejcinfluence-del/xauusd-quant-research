@@ -9744,6 +9744,17 @@
     "resultat": "Phase A: 22 tests ADS-001 re-executes PASS. Acquisition Dukascopy REELLEMENT tentee depuis le sandbox: 744 partitions journalisees FAILED_OR_ABSENT (TLS, reseau sandbox ferme vers fournisseur/Kaggle); telechargeur reprenable + journal + workflow CI manuel livres (pilote 2010-01 a declencher par le fondateur). Modules ajoutes: decodeur .bi5 teste, ticks->M1 Bid/Ask, audit Bid/Ask dedie; 12 tests ADS-002 PASS (total 34/0). Reevaluation independante descriptive: 23h UTC retrouve en signe sur corpus A independant (+2,83bp) et 2 sous-periodes B; 22h UTC NON confirme (+0,21 sur A). 27 candidats restent DISCOVERED, 0 valide, 0 qualifie, 0 rejete. FTMO regles officielles verifiees 2026-12-07 sur ftmo.com; profil FTMO tout UNKNOWN. Proposition de preregistre sessions redigee NON enregistree. 33 livrables research/anomaly_discovery_system/ADS002/. Verdict ACQUISITION_BLOCKED(sandbox)+COST_PROFILE_INCOMPLETE+PREREGISTRATION_PROPOSABLE"
    },
    "entry_hash": "2dca2b87e045622c078a1def91f638bea4d05b922c5adc3dd5ed2fd503146b00"
+  },
+  {
+   "seq": 818,
+   "prev_hash": "2dca2b87e045622c078a1def91f638bea4d05b922c5adc3dd5ed2fd503146b00",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "EXEC-V2-P1",
+    "nature": "Mandat autonome V2.0, execution par phases independantes: infrastructure environnements/indicateurs/coordination/Risk Manager/portefeuille observation. Aucun preregistre, compteur inchange 136, aucun moteur ni execution",
+    "resultat": "Modules livres et testes (55 tests cumules PASS: 22 ADS-001 + 12 ADS-002 + 21 V2): environnements causaux avec rejet code des variables non declarees; indicateurs communs a causalite prouvee; coordination deterministe + adaptateur Gemini a repli securise sans cle (aucun appel/facturation); Risk Manager deterministe a refus securise (limites inconnues, urgence a reset gouverne); orchestrateur en mode observation sans connecteur. Classification par mecanisme des 27 candidats (tous DISCOVERED, environnements non etudies). Pilote Dukascopy: run CI complet toujours en cours a l ecriture. Suivi: research/meta_alpha_execution/ (13 documents)"
+   },
+   "entry_hash": "3eb097425bce81b7104e60c501fca189b4e2e5237585758b44daed19a1c69c48"
   }
  ]
 }

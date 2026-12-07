@@ -1,0 +1,2 @@
+# INDICATOR_LIBRARY
+Cadre: meta_alpha_anomaly_system/indicators/framework.py. Communs disponibles: RealizedVolatility (question: regime de volatilite passee), CompressionRatio (question: compression vs passe). Chacun: calcul causal prouve par test d'invariance au futur. Specialises: aucun (justifie: aucune faiblesse de candidat cartographiee). Regle: un indicateur sans apport demontre ne devient jamais un filtre obligatoire; un outil de diagnostic peut etre conserve s'il est documente comme tel.
