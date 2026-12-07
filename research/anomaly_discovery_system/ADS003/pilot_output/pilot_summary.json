@@ -1,19 +1,56 @@
 {
- "files": 71,
+ "files": 17,
  "corrupted": 0,
- "ticks": 98710,
+ "ticks": 25666,
  "price_scale_chosen": 1000,
- "first_tick_ms": 1262563201751,
- "last_tick_ms": 1262912398568,
+ "first_tick_ms": 1262743202704,
+ "last_tick_ms": 1262915997297,
  "bidask_audit": {
-  "n": 98710,
+  "n": 25666,
   "invalid_prices": 0,
   "negative_spread": 0,
   "extreme_spread_gt200bp": 0,
-  "spread_median_bp": 4.47,
-  "spread_p99_bp": 6.281
+  "spread_median_bp": 4.044,
+  "spread_p99_bp": 6.218
  },
- "m1_bars": 300,
- "days": 5,
- "hourly_drift_mid_bp": {}
+ "m1_bars": 1019,
+ "days": 3,
+ "hourly_drift_mid_bp": {
+  "3": {
+   "n": 1,
+   "mean_bp": -4.085,
+   "median_bp": -4.085,
+   "sd_bp": null
+  },
+  "7": {
+   "n": 1,
+   "mean_bp": 10.616,
+   "median_bp": 10.616,
+   "sd_bp": null
+  },
+  "13": {
+   "n": 1,
+   "mean_bp": 77.996,
+   "median_bp": 77.996,
+   "sd_bp": null
+  },
+  "14": {
+   "n": 1,
+   "mean_bp": -25.974,
+   "median_bp": -25.974,
+   "sd_bp": null
+  },
+  "15": {
+   "n": 1,
+   "mean_bp": 67.56,
+   "median_bp": 67.56,
+   "sd_bp": null
+  },
+  "20": {
+   "n": 1,
+   "mean_bp": -15.282,
+   "median_bp": -15.282,
+   "sd_bp": null
+  }
+ }
 }

@@ -1,14 +1,14 @@
 fichiers bi5:
-71
+17
 statuts:
-     49 FAILED_OR_ABSENT
-     71 VERIFIED
+    120 FAILED_OR_ABSENT
+     88 VERIFIED
       1 status
 raisons top:
-     71 
-     26 The read operation timed out
-     22 HTTP Error 503: Service Unavailable
+     88 
+     72 HTTP Error 503: Service Unavailable
+     47 The read operation timed out
       1 reason
       1 Remote end closed connection without response
 VERIFIED:
-71
+88
