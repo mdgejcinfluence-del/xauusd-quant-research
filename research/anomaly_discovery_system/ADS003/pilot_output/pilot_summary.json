@@ -1,0 +1,19 @@
+{
+ "files": 1,
+ "corrupted": 0,
+ "ticks": 224,
+ "price_scale_chosen": 1000,
+ "first_tick_ms": 1262304121950,
+ "last_tick_ms": 1262307414276,
+ "bidask_audit": {
+  "n": 224,
+  "invalid_prices": 0,
+  "negative_spread": 0,
+  "extreme_spread_gt200bp": 0,
+  "spread_median_bp": 4.615,
+  "spread_p99_bp": 6.44
+ },
+ "m1_bars": 19,
+ "days": 1,
+ "hourly_drift_mid_bp": {}
+}
