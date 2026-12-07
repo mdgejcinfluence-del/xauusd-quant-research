@@ -9755,6 +9755,17 @@
     "resultat": "Modules livres et testes (55 tests cumules PASS: 22 ADS-001 + 12 ADS-002 + 21 V2): environnements causaux avec rejet code des variables non declarees; indicateurs communs a causalite prouvee; coordination deterministe + adaptateur Gemini a repli securise sans cle (aucun appel/facturation); Risk Manager deterministe a refus securise (limites inconnues, urgence a reset gouverne); orchestrateur en mode observation sans connecteur. Classification par mecanisme des 27 candidats (tous DISCOVERED, environnements non etudies). Pilote Dukascopy: run CI complet toujours en cours a l ecriture. Suivi: research/meta_alpha_execution/ (13 documents)"
    },
    "entry_hash": "3eb097425bce81b7104e60c501fca189b4e2e5237585758b44daed19a1c69c48"
+  },
+  {
+   "seq": 819,
+   "prev_hash": "3eb097425bce81b7104e60c501fca189b4e2e5237585758b44daed19a1c69c48",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ADS-003-V3",
+    "nature": "Continuation autonome V3: cloture de l audit du pilote Dukascopy, integration FTMO 2-Step au Risk Manager. Aucun preregistre, compteur inchange 136",
+    "resultat": "Pilote Dukascopy VALIDE AVEC LIMITATIONS: runs CI v2 (47794420045, 47795052351, 47795685767, resultats commit 17c890ee): 97/120 partitions horaires sur disque, 131 279 ticks decodes, 0 corrompu, 0 spread negatif, spread median 4,46bp, echelle /1000 plausible, 5 740 barres M1 Bid/Ask. 23 partitions manquantes par throttling serveur (503/timeouts journalises). Trois defauts corriges et testes: journal sans dossier parent, base horaire du validateur, reprise fondee sur le seul journal. Anomalie 23h: NON TESTEE par le pilote (n=4) - reste DISCOVERED. Profil FTMO 2-Step officiel charge dans le Risk Manager (8 tests V3 PASS; 63 tests cumules PASS). Acquisition progressive prete, non lancee en masse."
+   },
+   "entry_hash": "fa228ab231dc32c0c5a218fcde37366c4a512fca325053e77c2566c1d20eb220"
   }
  ]
 }
