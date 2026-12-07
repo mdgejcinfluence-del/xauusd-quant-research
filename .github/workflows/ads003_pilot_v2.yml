@@ -1,0 +1,45 @@
+name: ADS-003 Pilote v2 rapide (semaine ouvree 2010-01-04 a 08)
+on:
+  push:
+    branches: ["arena/afe12737-xauusd-quant-research"]
+    paths: ["import_trigger/ads003_pilot_v2.txt"]
+permissions: { contents: write }
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Telechargement parallele jours 4-8 (16 workers)
+        run: |
+          mkdir -p research/anomaly_discovery_system/ADS003/pilot_output
+          python3 -m meta_alpha_anomaly_system.acquisition.download_dukascopy \
+            --start 2010-01 --end 2010-01 --days 4,5,6,7,8 --workers 16 \
+            --out data/raw/dukascopy/xauusd \
+            --log research/anomaly_discovery_system/ADS003/ADS003_006_DOWNLOAD_LOG_FULL.csv
+      - name: Diagnostic et validation
+        run: |
+          { echo "fichiers bi5:"; find data/raw/dukascopy/xauusd -name "*.bi5" | wc -l
+            echo "statuts:"; cut -d, -f8 research/anomaly_discovery_system/ADS003/ADS003_006_DOWNLOAD_LOG_FULL.csv | sort | uniq -c
+            echo "raisons top:"; cut -d, -f9 research/anomaly_discovery_system/ADS003/ADS003_006_DOWNLOAD_LOG_FULL.csv | sort | uniq -c | sort -rn | head -5
+            echo "VERIFIED:"; grep -c VERIFIED research/anomaly_discovery_system/ADS003/ADS003_006_DOWNLOAD_LOG_FULL.csv || true
+          } | tee research/anomaly_discovery_system/ADS003/pilot_output/probe.txt
+          python3 -m meta_alpha_anomaly_system.acquisition.pilot_validate \
+            data/raw/dukascopy/xauusd research/anomaly_discovery_system/ADS003/pilot_output
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ads003-pilot-v2-results
+          path: research/anomaly_discovery_system/ADS003/
+          retention-days: 90
+      - name: Commit des resultats (sans masquage)
+        run: |
+          git config user.email "ci@meta-alpha"; git config user.name "META ALPHA CI"
+          git status --short
+          git add research/anomaly_discovery_system/ADS003/
+          git commit -m "CI ADS-003 v2: pilote rapide 2010-01-04 a 08 (resultats)"
+          git pull --rebase origin arena/afe12737-xauusd-quant-research
+          git push origin arena/afe12737-xauusd-quant-research
