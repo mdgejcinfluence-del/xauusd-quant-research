@@ -1,0 +1,4 @@
+artifact,provider,period,granularity,bid_ask,rows,sha256_joined_or_manifest,status,limitations
+BARS_XAUUSD_*.csv.gz (34),export presume HFM (non prouve),2021-2026 non contigu,M1,OUI,1196640,META-001 manifest,ACCEPTED_WITH_LIMITATIONS,"143 journées absentes; figées 33,46%"
+XAUUSD_part_01..07.parquet.part,UNKNOWN,2010-01-01/2026-08-30,M1 uniques,NON,5874003,calcule a l execution ADS-001 (pipeline_report.json),PARTIALLY_USABLE,provenance; pas de Bid/Ask
+duka_2026-*.parquet,Dukascopy,2026-10/11,ticks->barres,OUI,,COLLECT_MANIFEST.json,ACCEPTED,court; fournisseur

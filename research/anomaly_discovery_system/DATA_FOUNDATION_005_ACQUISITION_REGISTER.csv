@@ -1,0 +1,7 @@
+source,dataset,periode,granularite,bid_ask,chemin_ou_url,hash_ou_manifeste,statut,raison
+Programme (export presume HFM),bars M1 34 fichiers,2021-01 a 2026-05 non contigu,M1,OUI Bid/Ask,docs/checkpoints/PROGRAMME_EDGE/bars/,META-001 manifest,ACCEPTED_WITH_LIMITATIONS,"143 journées absentes; 33,46% figées; origine exacte inconnue"
+"Inconnue (Kaggle probable, non prouve)",XAUUSD_part_01..07.parquet.part,2010-01-01 a 2026-08-30,M1 prix uniques,NON,racine du depot (fragments),joint verifie ADS-001: 5 874 003 lignes,PARTIALLY_USABLE / PROVENANCE_UNKNOWN,pas de Bid/Ask; volume non interprete; source non documentee
+Dukascopy,duka_2026-10/11 journaliers,2026-10 a 2026-11 partiel,ticks agreges Bid/Ask ms,OUI,research/MA-EDGE-02/data/,COLLECT_MANIFEST.json,ACCEPTED (prospectif),periode courte; prix fournisseur
+HistData,HISTDATA_T_XAUUSD_201001.zip,2010-01 echantillon,ticks,selon fichier,research/HFM-NATIVE-DATA/external_reference/raw/,,PARTIALLY_USABLE,echantillon seulement
+Stooq,STOOQ_XAUUSD_DAILY.csv,quotidien,D1,NON,research/HFM-NATIVE-DATA/external_reference/raw/,,PARTIALLY_USABLE,controle seulement
+Dukascopy (cible),flux historique 2010-2026,2010-2026 (a acquerir),ticks/Bid-Ask,OUI,datafeed.dukascopy.com,a generer,NON ACQUIS (reseau sandbox),execution CI/fondateur requise

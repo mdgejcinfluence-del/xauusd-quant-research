@@ -1,0 +1,5 @@
+# DATA_FOUNDATION_003 — Dukascopy (ADS-001)
+Source: Dukascopy Bank, flux historique public (ticks et bougies Bid/Ask, .bi5 compresses par heure/jour), acces sans compte pour l'historique.
+Pendant ADS-001, le sandbox n'a PAS d'acces reseau sortant vers datafeed.dukascopy.com (politique d'environnement, confirme: aucune reponse); aucun telechargement n'a donc ete effectue ni simule. Le telechargement batch 2010-2026 doit etre execute par le CI GitHub ou une machine du fondateur avec le collecteur existant (research/MA-EDGE-02 montre le format cible et un manifeste fonctionnel).
+Faits etablis par le depot: le corpus prospectif 2026-10/11 existe, Bid/Ask ms, qualite controlee. Limites permanentes: prix Dukascopy != execution HFM/FTMO; spreads fournisseur; historique profond disponible mais volume = ticks fournisseur.
+Plan d'acquisition (pret a executer, non execute): 1) etendre le collecteur aux annees 2010-2026 par mois, reprise par manifeste; 2) convertir en Parquet normalise data/normalized/dukascopy/ avec provenance par partition; 3) auditer (porte 1) avant toute decouverte. Statut: SOURCE_IDENTIFIEE_NON_ACQUISE_DANS_CE_SANDBOX.

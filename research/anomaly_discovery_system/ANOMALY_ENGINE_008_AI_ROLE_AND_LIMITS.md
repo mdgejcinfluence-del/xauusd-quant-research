@@ -1,0 +1,1 @@
+# IA: lecture de sources, classification, propositions d hypotheses, redaction d explications. Interdits: declarer une anomalie validee, inventer un cout, estimer une probabilite de succes commercial, promouvoir un statut. Tout statut vient d une fonction testee sur des calculs reproductibles.

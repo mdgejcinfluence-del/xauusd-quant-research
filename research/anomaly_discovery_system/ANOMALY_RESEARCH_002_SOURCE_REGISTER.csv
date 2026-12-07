@@ -1,0 +1,13 @@
+ref,grade,type,mecanisme_ou_fait,lien_avec_xauusd
+ICE Benchmark Administration (officiel),A,institutionnel,Fixings LBMA 10:30/15:00 heure de Londres,fenetres institutionnelles definissables
+"Blose, Gondhalekar & Kort 2018, J. Economics and Finance, DOI 10.1007/s12197-017-9403-0",A,scientifique,"Overnight COMEX positif / jour negatif, apres couts faible",asymetrie de sessions or
+"Caminschi & Heaney 2014, J. Futures Markets",A,scientifique,Microstructure du fixing PM,comportement autour des fixings
+"Balduzzi, Elton & Green 2001; Andersen et al. 2007",A,scientifique,Ajustement ~1 min aux annonces,evenementiel (sans consensus: limite)
+"Roache & Rossi 2009, IMF WP/09/140",A,institutionnel,Reactions or/macro,contexte evenementiel
+"Cont, Kukanov & Stoikov 2014",A,scientifique,OFI exige la profondeur du carnet,famille INTERDITE sans carnet
+"Osler 2003, Journal of Finance",A,scientifique,Clustering des stops aux nombres ronds (FX),niveaux ronds a tester
+"Gao et al. 2018, JFE",A,scientifique,Momentum intraday (actions),transposabilite non etablie
+Donati & Jung 2019 (these CBS),B,academique,"Saisonnalite en chapeau, negatif apres couts",prudence couts
+Lucey & Tully 2005,B,academique,Saisonnalite de variance COMEX,regimes de volatilite
+"Haupt, dépôt GitHub divergence est-ouest",C,praticien,Appreciation overnight PM->AM 1968-2025,hypothese seulement
+"Resultats internes META ALPHA (FA/IC/ER/MRE, registre)",A-interne,resultats negatifs,Fades et continuations negatifs apres couts; ER puissance insuffisante,anti-repetition: ne pas retester les memes mecanismes sans hypothese nouvelle

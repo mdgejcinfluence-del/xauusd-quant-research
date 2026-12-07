@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Length 3906 >>
+stream
+BT /F1 13 Tf 56 800 Td (Catalogue anomalies ADS-001) Tj ET
+BT /F1 9 Tf 56 770 Td (META ALPHA - Catalogue des anomalies [ADS-001, EXPLORATOIRE, non valide]) Tj ET
+BT /F1 9 Tf 56 755 Td (ANOM-000001 | TEMPORAL_SESSION:hour_utc=0 | n=4265 | brut=-0.085 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 740 Td (ANOM-000002 | TEMPORAL_SESSION:hour_utc=1 | n=4267 | brut=0.839 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 725 Td (ANOM-000003 | TEMPORAL_SESSION:hour_utc=2 | n=4268 | brut=0.75 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 710 Td (ANOM-000004 | TEMPORAL_SESSION:hour_utc=3 | n=4268 | brut=-0.203 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 695 Td (ANOM-000005 | TEMPORAL_SESSION:hour_utc=4 | n=4268 | brut=-0.22 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 680 Td (ANOM-000006 | TEMPORAL_SESSION:hour_utc=5 | n=4268 | brut=0.53 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 665 Td (ANOM-000007 | TEMPORAL_SESSION:hour_utc=6 | n=4268 | brut=0.368 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 650 Td (ANOM-000008 | TEMPORAL_SESSION:hour_utc=7 | n=4268 | brut=-0.141 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 635 Td (ANOM-000009 | TEMPORAL_SESSION:hour_utc=8 | n=4268 | brut=-0.215 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 620 Td (ANOM-000010 | TEMPORAL_SESSION:hour_utc=9 | n=4268 | brut=-0.559 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 605 Td (ANOM-000011 | TEMPORAL_SESSION:hour_utc=10 | n=4268 | brut=-0.286 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 590 Td (ANOM-000012 | TEMPORAL_SESSION:hour_utc=11 | n=4268 | brut=0.198 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 575 Td (ANOM-000013 | TEMPORAL_SESSION:hour_utc=12 | n=4268 | brut=0.146 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 560 Td (ANOM-000014 | TEMPORAL_SESSION:hour_utc=13 | n=4268 | brut=-0.709 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 545 Td (ANOM-000015 | TEMPORAL_SESSION:hour_utc=14 | n=4268 | brut=-0.257 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 530 Td (ANOM-000016 | TEMPORAL_SESSION:hour_utc=15 | n=4268 | brut=0.32 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 515 Td (ANOM-000017 | TEMPORAL_SESSION:hour_utc=16 | n=4268 | brut=0.195 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 500 Td (ANOM-000018 | TEMPORAL_SESSION:hour_utc=17 | n=4249 | brut=-0.101 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 485 Td (ANOM-000019 | TEMPORAL_SESSION:hour_utc=18 | n=4218 | brut=0.114 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 470 Td (ANOM-000020 | TEMPORAL_SESSION:hour_utc=19 | n=4172 | brut=0.024 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 455 Td (ANOM-000021 | TEMPORAL_SESSION:hour_utc=20 | n=4158 | brut=-0.994 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 440 Td (ANOM-000022 | TEMPORAL_SESSION:hour_utc=21 | n=1804 | brut=-1.031 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 425 Td (ANOM-000023 | TEMPORAL_SESSION:hour_utc=22 | n=2993 | brut=2.771 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 410 Td (ANOM-000024 | TEMPORAL_SESSION:hour_utc=23 | n=4265 | brut=2.57 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 395 Td (ANOM-000025 | VOLATILITY_REGIME:low_vol | n=32802 | brut=0.163 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 380 Td (ANOM-000026 | VOLATILITY_REGIME:mid_vol | n=32802 | brut=0.24 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+BT /F1 9 Tf 56 365 Td (ANOM-000027 | VOLATILITY_REGIME:high_vol | n=32801 | brut=0.093 bp | statut=DISCOVERED | net=NOT_COMPUTABLE) Tj ET
+endstream
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Contents 1 0 R /Resources << /Font << /F1 2 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000003966 00000 n 
+0000004036 00000 n 
+0000004162 00000 n 
+0000004219 00000 n 
+
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+4268
+%%EOF

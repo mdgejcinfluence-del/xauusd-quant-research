@@ -1,0 +1,1 @@
+anomaly_id,name,family,mechanism,conditions,timeframes,n_obs,data_quality,detection_method,reference_hypothesis,gross_effect_bp,net_effect_bp,costs_profile,ci95,oos_result,sensitivity,dependencies,failure_conditions,risks,status,validation_date,protocol_version,data_hash,report_link

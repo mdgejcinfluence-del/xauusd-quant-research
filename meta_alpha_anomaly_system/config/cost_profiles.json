@@ -1,0 +1,6 @@
+{
+ "HFM": {"spread": "OBSERVED_FROM_ACCOUNT_REQUIRED", "commission_per_lot": null, "swap_long_points": -64.91, "swap_short_points": 0.0, "swap_attribution_status": "INDICATIVE_PENDING_MT5_CAPTURE", "slippage_bp": null, "contract_size_oz": 100, "point_value_usd_per_lot": 1.0, "source": "HFM official metals page consulted STR-002"},
+ "FTMO_TARGET": {"spread": null, "commission_per_lot": null, "swap_long_points": null, "swap_short_points": null, "slippage_bp": null, "contract_size_oz": null, "point_value_usd_per_lot": null, "note": "UNKNOWN - ne jamais copier HFM; a documenter depuis la firme choisie"},
+ "HISTORICAL_PROVIDER": {"spread": "FROM_BID_ASK_IF_PRESENT_ELSE_UNKNOWN", "commission_per_lot": null, "swap_long_points": null, "swap_short_points": null, "slippage_bp": null},
+ "GENERIC_SCENARIO": {"spread_bp": null, "commission_bp": null, "swap_bp_per_night": null, "slippage_bp": null, "note": "scenarios etiquetes uniquement, jamais des couts reels"}
+}

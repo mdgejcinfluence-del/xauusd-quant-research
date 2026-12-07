@@ -1,0 +1,49 @@
+%PDF-1.4
+1 0 obj
+<< /Length 1569 >>
+stream
+BT /F1 13 Tf 56 800 Td (Rapport final ADS-001) Tj ET
+BT /F1 9 Tf 56 770 Td (# META_ALPHA_ANOMALY_SYSTEM_FINAL_REPORT ? ADS-001 [2026-12-07]) Tj ET
+BT /F1 9 Tf 56 755 Td () Tj ET
+BT /F1 9 Tf 56 740 Td (## Ce qui a ete construit [reel, teste]) Tj ET
+BT /F1 9 Tf 56 725 Td (- Paquet `meta_alpha_anomaly_system/` : audit de données, resampling, portes qualite, 3 scanners [sessions, re) Tj ET
+BT /F1 9 Tf 56 710 Td (- Tests d'acceptation EXECUTES: 22 PASS / 0 FAIL [donnees, agregation, anomalie implantee retrouvee, serie nul) Tj ET
+BT /F1 9 Tf 56 695 Td (- Pilote reel: corpus long 2010-2026 lu en flux [5 874 003 barres M1; hash du fichier joint: fdce55a8c8a76c417) Tj ET
+BT /F1 9 Tf 56 680 Td () Tj ET
+BT /F1 9 Tf 56 665 Td (## Reponses aux 27 questions) Tj ET
+BT /F1 9 Tf 56 650 Td (Donnees. 1] Corpus existants: A Bid/Ask M1 2021-2026 troue [META-001/STR-002], B prix uniques 2010-2026 5,87 M) Tj ET
+BT /F1 9 Tf 56 635 Td (Infrastructure. 11] Paquet modulaire livre et teste [stdlib + pyarrow justifie]. 12] Trois portes implementees) Tj ET
+BT /F1 9 Tf 56 620 Td (Decouverte. 16] Familles v1: sessions, volatilite, dislocations; carnet d ordres interdit faute de profondeur;) Tj ET
+BT /F1 9 Tf 56 605 Td (Resultats. 21] Anomalies qualifiees: ZERO ? et c est le resultat honnete: aucune ne peut depasser DISCOVERED a) Tj ET
+BT /F1 9 Tf 56 590 Td () Tj ET
+BT /F1 9 Tf 56 575 Td (## Verdict) Tj ET
+BT /F1 9 Tf 56 560 Td (**DATA_FOUNDATION_AND_DISCOVERY_ENGINE_DELIVERED_WITH_ACQUISITION_BLOCKED_BY_ENVIRONMENT** ? moteur reel et te) Tj ET
+BT /F1 9 Tf 56 545 Td () Tj ET
+endstream
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Contents 1 0 R /Resources << /Font << /F1 2 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000001629 00000 n 
+0000001699 00000 n 
+0000001825 00000 n 
+0000001882 00000 n 
+
+trailer
+<< /Size 6 /Root 5 0 R >>
+startxref
+1931
+%%EOF

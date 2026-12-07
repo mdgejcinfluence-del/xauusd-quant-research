@@ -1,0 +1,4 @@
+# ANOMALY_LIBRARY_001 — Schema et statuts
+Schema: ANOMALY_LIBRARY_002_INITIAL_CATALOG.csv (colonnes: id ANOM-000001, nom, famille, mecanisme, conditions, timeframes, n, qualite des données, methode, hypothese de reference, effet brut bp, effet net bp, profil de couts, IC95, resultat OOS, sensibilite, dependances, conditions d echec, risques, statut, date, version du protocole, hash des données, lien rapport).
+Statuts: DISCOVERED -> UNDER_REVIEW -> STATISTICAL_CANDIDATE -> STATISTICALLY_VALIDATED -> ECONOMICALLY_QUALIFIED -> OOS_CONFIRMED -> FORWARD_PENDING -> FORWARD_CONFIRMED; branches REJECTED et INSUFFICIENT_DATA conservees a jamais.
+ADS-001: 27 entrees DISCOVERED (exploratoires, issues du corpus B prix uniques); fichier REJECTED vide a ce stade (aucun rejet prononce sans protocole); catalogue PDF genere par le pipeline avec les CSV.

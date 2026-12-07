@@ -1,0 +1,2 @@
+# Dependances
+Coeur: Python 3.11 stdlib. numpy + pyarrow: utilises uniquement par le pilote d integration (lecture Parquet) et installes dans un venv isole (/tmp/ads-venv pendant la mission ADS-001; a recreer via pip install numpy pyarrow). DuckDB/Polars/SciPy: NON installes - les modules actuels sont stdlib, l ajout devra etre justifie (voir ANOMALY_ENGINE_007). Aucun secret, aucune cle API dans le depot.

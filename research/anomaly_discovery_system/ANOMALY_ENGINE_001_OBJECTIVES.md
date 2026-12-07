@@ -1,0 +1,1 @@
+# Objectifs: decouvrir des regularites conditionnelles reproductibles, les soumettre a validation statistique puis economique, et ne promouvoir que celles qui survivent aux trois portes. Zero anomalie qualifiee est un resultat acceptable et publiable.

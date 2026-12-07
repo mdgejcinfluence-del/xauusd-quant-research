@@ -1,0 +1,1 @@
+# Limites actuelles: corpus long sans Bid/Ask ni provenance; Bid/Ask long troue; couts FTMO et type de compte HFM inconnus; pas de carnet d ordres; pas de consensus historique. Consequence: aucune anomalie ne peut depasser STATISTICAL_CANDIDATE aujourd hui, et meme ce statut exige un protocole preenregistre (autorisation fondateur) — ADS-001 s arrete a DISCOVERED.

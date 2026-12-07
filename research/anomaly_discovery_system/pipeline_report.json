@@ -1,0 +1,15 @@
+{
+ "audit": {
+  "n_bars": 5874003,
+  "duplicates": 0,
+  "invalid_prices": 0,
+  "frozen": 22767,
+  "frozen_pct": 0.388,
+  "first": "2010-01-01 00:02:00+00:00",
+  "last": "2026-08-30 23:58:00+00:00",
+  "gaps": "non mesures en mode flux (voir META-001 pour le corpus M1)"
+ },
+ "candidates": 27,
+ "source": "/tmp/xauusd_joined.parquet",
+ "data_hash": "fdce55a8c8a76c417765ad020794866bb36e5b166c130d2bb4deb2aeeeab91d0"
+}

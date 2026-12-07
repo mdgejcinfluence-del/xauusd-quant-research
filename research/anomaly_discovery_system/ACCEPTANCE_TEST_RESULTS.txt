@@ -1,0 +1,24 @@
+PASS doublon detecte
+PASS prix negatif detecte
+PASS agregation OHLC M1->H1
+PASS porte gel>30% exclue
+PASS anomalie implantee retrouvee (heure 14)
+PASS serie nulle: pas d effet fort
+PASS decoupage chronologique + holdout intact
+PASS BH controle les faux positifs (p uniformes)
+PASS BH detecte les vrais signaux
+PASS IC bootstrap borne
+PASS p-value petit effet nul
+PASS long paie le spread (ask->bid)
+PASS short paie le spread (bid->ask)
+PASS sans Bid/Ask => NOT_COMPUTABLE
+PASS couts inconnus FTMO => NOT_COMPUTABLE
+PASS swap manquant sur nuit => NOT_COMPUTABLE
+PASS seuil d annulation
+PASS correlation elevee detectee
+PASS co-pertes comptées
+PASS meme mecanisme jamais independant
+PASS dependance queue classee
+PASS artefact gele detecte (100% frozen)
+
+22 PASS / 0 FAIL

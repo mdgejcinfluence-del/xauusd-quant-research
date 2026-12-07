@@ -1,0 +1,1 @@
+# Dependance: au-dela de Pearson — taux de co-pertes, dependance de queue (co-pertes >35 % => TAIL_DEPENDENT), exposition directionnelle commune, et regle absolue: meme mecanisme = jamais independant, quel que soit le timeframe. Implementation: independence/dependence.py, testee.

@@ -9722,6 +9722,17 @@
     "resultat": "24 livrables research/directional_engine_discovery/STR002/. Sessions institutionnelles etablies (fixings ICE 10:30/15:00 Londres verifies sur source officielle, COMEX/SHFE/TOCOM, DST par place, semaines asymetriques). Broker du programme identifie: HFM; page officielle consultee: XAUUSD swap en points 0.0/-64.91 (magnitude verifiee, sens long negatif selon sources secondaires - a confirmer par capture MT5), triple mercredi, rollover 00:00 serveur = 21/22h UTC, swap-free 45 jours selon compte; ordre de grandeur swap long ~-2.5bp/nuit, ne frappant que les detentions franchissant le rollover. Corpus: 831 journees presentes nominalement completes en minutes mais 143 journees absentes et fenetres figees ~30% (54% nuit morte); matrice 170 lignes. Type de compte reel et historique des swaps: UNKNOWN (registre des manques). Non-duplication confirmee, tests constructibles. VERDICT: READY_WITH_DATA_LIMITATIONS. Conditions: bornes institutionnelles figees converties par date, fenetres par categorie de qualite, puissance sur fenetres propres, question economique suspendue a la documentation du compte. Aucune suite demarree. profitable_edge=False."
    },
    "entry_hash": "64075a76ac131ea2ca4ced5c71a8eb3f71053f7cc99a6efb2524eb196345e634"
+  },
+  {
+   "seq": 816,
+   "prev_hash": "64075a76ac131ea2ca4ced5c71a8eb3f71053f7cc99a6efb2524eb196345e634",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ADS-001",
+    "nature": "Mission fondatrice: fondation de données + moteur universel de decouverte d anomalies. Audit physique reel, code teste, pilote reel exploratoire. Aucun preregistre, compteur inchange 136",
+    "resultat": "Paquet meta_alpha_anomaly_system/ (3 portes, scanners, stats FDR/bootstrap/holdout, couts Bid/Ask NOT_COMPUTABLE honnete, dependance, bibliotheque, PDF, pipeline); tests acceptation EXECUTES 22 PASS/0 FAIL. Corpus: A Bid/Ask 2021-2026 troue (META-001), B prix uniques 2010-2026 5 874 003 barres provenance inconnue (PARTIALLY_USABLE), C Dukascopy court. Acquisition Kaggle impossible (aucun identifiant configure), Dukascopy bloque par reseau sandbox (a executer en CI). Pilote: 27 candidats DISCOVERED exploratoires, net NOT_COMPUTABLE, ZERO anomalie qualifiee. 31 livrables research/anomaly_discovery_system/. Verdict DATA_FOUNDATION_AND_DISCOVERY_ENGINE_DELIVERED_WITH_ACQUISITION_BLOCKED_BY_ENVIRONMENT"
+   },
+   "entry_hash": "b1dbb13965c21015583cb3e9be6e2bcac4bdff40a2260340a7cb3d227086fc1d"
   }
  ]
 }

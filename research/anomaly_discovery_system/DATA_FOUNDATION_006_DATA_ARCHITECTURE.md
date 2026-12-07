@@ -1,0 +1,6 @@
+# DATA_FOUNDATION_006 — Architecture du corpus de référence (ADS-001)
+Arborescence cible (a creer lors de l'acquisition, hors Git pour les donnees):
+data/ raw/<fournisseur>/ (brut immuable) ; normalized/<fournisseur>/ (Parquet UTC, bid/ask/mid/spread, volume typé) ; validated/ (sortie porte 1 avec verdict) ; rejected/ (partitions rejetees + raison) ; derived/ (timeframes reconstruits, marques DERIVED avec source et regle) ; manifests/ (CSV: fichier, fournisseur, periode, hash, lignes, statut, version du schema) ; quality_reports/ ; source_metadata/ (licences, pages, captures).
+Regles: jamais de fusion aveugle entre fournisseurs; chaque ligne/partition garde provider, source_file, source_hash; Bid/Ask separes; pas de timeframe derive presente comme natif; aucune donnee synthetique dans le corpus reel (les synthétiques vivent dans meta_alpha_anomaly_system/tests/).
+Outils: Parquet + pyarrow (justifies: lecture en flux des 5,87 M de lignes effectuee); DuckDB/Polars non installes (stdlib suffit aux modules actuels; a reevaluer si jointures multi-fournisseurs).
+Schéma normalisé cible: ts_utc, bid_o/h/l/c, ask_o/h/l/c, mid_close, spread_close, tick_volume (typé, jamais "volume" ambigu), provider, timeframe_status (NATIVE|DERIVED), source_hash.
