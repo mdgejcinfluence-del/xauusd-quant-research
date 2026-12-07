@@ -1,0 +1,9 @@
+# MASTER_ROADMAP — Feuille de route (dépendances réelles, pas de dates artificielles)
+Étape 0 (en cours, ADS-003): valider physiquement le pilote Dukascopy janvier 2010. Critère de passage: partitions décodées, échelle/fuseau prouvés, matrice de qualité; sinon boucler sur l'acquisition, pas sur la science.
+Étape 1: corpus Bid/Ask de référence (acquisition par CI mois par mois, normalisation, portes qualité, manifeste par partition) + capture MT5 HFM + choix du challenge FTMO. Passage: corpus classé, coûts HFM documentés ou explicitement bloqués.
+Étape 2: extension ADS — classification par mécanisme des 27 candidats, fiches des familles clôturées avec périmètre, module de cartographie des environnements. Passage: bibliothèque gouvernée complète, zéro candidat orphelin.
+Étape 3: première étude complète selon le nouveau cadre sur UNE famille (candidate naturelle: sessions/fenêtres institutionnelles, proposition ADS002_028 toujours non enregistrée) — recherche externe, hypothèses, environnements, puis préenregistrement UNIQUEMENT sur autorisation fondateur. Passage: verdict N1/N2 documenté, positif ou négatif.
+Étape 4: ingénierie des indicateurs de cette famille (comparaisons contrôlées), puis conception du moteur (N3/N4). Passage: moteur techniquement validé ou abandon motivé archivé.
+Étape 5: validation historique indépendante (N5, holdout intouché) puis forward sans ordres (N6). Passage: résultats nets Bid/Ask au profil visé, ou arrêt documenté.
+Étape 6: Risk Manager (spécification testée sur signaux simulés), puis architecture de coordination (Gemini niveau gratuit, mode sécurisé), puis ingénierie de portefeuille (N7) moteur par moteur. Passage: portefeuille simulé conforme aux limites FTMO du profil choisi.
+Étape 7 seulement, sur décision fondateur séparée: préparation d'exécution MT5. Aucune étape ne promet la cible de 15 %; chaque étape peut produire un arrêt honnête.
