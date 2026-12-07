@@ -31,6 +31,15 @@ jobs:
           ls -la data/raw/dukascopy/xauusd | head -5
           du -sh data/raw/dukascopy/xauusd || true
           find data/raw/dukascopy/xauusd -name "*.bi5" | wc -l
+      - name: Diagnostic du journal (toujours)
+        if: always()
+        run: |
+          mkdir -p research/anomaly_discovery_system/ADS003/pilot_output
+          { echo "fichiers bi5:"; find data/raw/dukascopy/xauusd -name "*.bi5" | wc -l
+            echo "statuts du journal:"; cut -d, -f8 research/anomaly_discovery_system/ADS003/ADS003_006_DOWNLOAD_LOG_FULL.csv | sort | uniq -c || true
+            echo "raisons (top):"; cut -d, -f9 research/anomaly_discovery_system/ADS003/ADS003_006_DOWNLOAD_LOG_FULL.csv | sort | uniq -c | sort -rn | head -5 || true
+            echo "premiers VERIFIED:"; grep VERIFIED research/anomaly_discovery_system/ADS003/ADS003_006_DOWNLOAD_LOG_FULL.csv | head -5 || true
+          } > research/anomaly_discovery_system/ADS003/pilot_output/probe.txt 2>&1 || true
       - name: Commit des resultats du pilote (toujours)
         if: always()
         run: |

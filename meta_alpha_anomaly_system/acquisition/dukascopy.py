@@ -42,7 +42,7 @@ def decode_bi5_ticks(raw, price_scale, day_start_ms):
 
 def append_log(log_path, row):
     fields=["partition_id","provider","period","url","local_path","rows","sha256","status","reason"]
-    p=pathlib.Path(log_path); new=not p.exists()
+    p=pathlib.Path(log_path); p.parent.mkdir(parents=True, exist_ok=True); new=not p.exists()
     with open(p,'a',newline='') as fh:
         w=csv.DictWriter(fh, fieldnames=fields)
         if new: w.writeheader()
