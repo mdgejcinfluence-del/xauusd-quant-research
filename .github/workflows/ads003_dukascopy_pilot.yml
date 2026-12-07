@@ -1,0 +1,41 @@
+name: ADS-003 Pilote Dukascopy 2010-01 (declenche par fichier trigger)
+on:
+  push:
+    branches: ["arena/afe12737-xauusd-quant-research"]
+    paths: ["import_trigger/ads003_pilot.txt"]
+permissions: { contents: write }
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Verifier la chaine du registre
+        run: python3 ci_tools/ledger_chain.py verify | grep -q "chaine valide" || { echo "CHAINE INVALIDE"; exit 1; }
+      - name: Telechargement pilote 2010-01 (reprenable, journalise)
+        run: |
+          python3 -m meta_alpha_anomaly_system.acquisition.download_dukascopy \
+            --start 2010-01 --end 2010-01 \
+            --out data/raw/dukascopy/xauusd \
+            --log research/anomaly_discovery_system/ADS003/ADS003_006_DOWNLOAD_LOG_FULL.csv || true
+      - name: Validation physique du pilote
+        run: |
+          python3 -m meta_alpha_anomaly_system.acquisition.pilot_validate \
+            data/raw/dukascopy/xauusd research/anomaly_discovery_system/ADS003/pilot_output || true
+      - name: Inventaire des fichiers produits
+        if: always()
+        run: |
+          ls -la data/raw/dukascopy/xauusd | head -5
+          du -sh data/raw/dukascopy/xauusd || true
+          find data/raw/dukascopy/xauusd -name "*.bi5" | wc -l
+      - name: Commit des resultats du pilote (toujours)
+        if: always()
+        run: |
+          git config user.email "ci@meta-alpha"; git config user.name "META ALPHA CI"
+          git add research/anomaly_discovery_system/ADS003/ data/raw/dukascopy/xauusd_manifest_note.txt 2>/dev/null || true
+          git add research/anomaly_discovery_system/ADS003/ || true
+          git commit -m "CI ADS-003: resultats pilote Dukascopy 2010-01 (telechargement + validation)" || echo "rien a committer"
+          git push origin arena/afe12737-xauusd-quant-research || true
