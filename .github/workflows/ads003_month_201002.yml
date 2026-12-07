@@ -1,0 +1,47 @@
+name: ADS-003 Acquisition fevrier 2010 (commits incrementaux par semaine)
+on:
+  push:
+    branches: ["arena/afe12737-xauusd-quant-research"]
+    paths: ["import_trigger/ads003_month_201002.txt"]
+permissions: { contents: write }
+jobs:
+  month:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: arena/afe12737-xauusd-quant-research }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q pyarrow
+      - name: Acquisition par tranches hebdomadaires avec commit apres chaque tranche
+        run: |
+          git config user.email "ci@meta-alpha"; git config user.name "META ALPHA CI"
+          mkdir -p research/anomaly_discovery_system/ADS003/months/2010-02
+          for days in "1,2,3,4,5,6,7" "8,9,10,11,12,13,14" "15,16,17,18,19,20,21" "22,23,24,25,26,27,28"; do
+            python3 -m meta_alpha_anomaly_system.acquisition.download_dukascopy \
+              --start 2010-02 --end 2010-02 --days "$days" --workers 4 \
+              --out data/raw/dukascopy/xauusd \
+              --log research/anomaly_discovery_system/ADS003/months/2010-02/download_log.csv || true
+            git add research/anomaly_discovery_system/ADS003/months/2010-02/download_log.csv || true
+            git commit -m "CI ADS-003: fevrier 2010 tranche $days (journal)" || echo "rien a committer"
+            git pull --rebase origin arena/afe12737-xauusd-quant-research || true
+            git push origin arena/afe12737-xauusd-quant-research || true
+          done
+      - name: Validation + verification echelle/fuseau contre reference independante
+        run: |
+          cat XAUUSD_part_01.parquet.part XAUUSD_part_02.parquet.part XAUUSD_part_03.parquet.part XAUUSD_part_04.parquet.part XAUUSD_part_05.parquet.part XAUUSD_part_06.parquet.part XAUUSD_part_07.parquet.part > /tmp/ref_joined.parquet
+          python3 -m meta_alpha_anomaly_system.acquisition.pilot_validate \
+            data/raw/dukascopy/xauusd research/anomaly_discovery_system/ADS003/months/2010-02
+          python3 -m meta_alpha_anomaly_system.acquisition.month_verification \
+            data/raw/dukascopy/xauusd /tmp/ref_joined.parquet 2010-02 research/anomaly_discovery_system/ADS003/months/2010-02
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ads003-2010-02-results, path: research/anomaly_discovery_system/ADS003/months/2010-02/, retention-days: 90 }
+      - name: Commit final des resultats mensuels
+        run: |
+          git config user.email "ci@meta-alpha"; git config user.name "META ALPHA CI"
+          git add research/anomaly_discovery_system/ADS003/months/2010-02/
+          git commit -m "CI ADS-003: fevrier 2010 (validation + verification echelle/fuseau)"
+          git pull --rebase origin arena/afe12737-xauusd-quant-research
+          git push origin arena/afe12737-xauusd-quant-research

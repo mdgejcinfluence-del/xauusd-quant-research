@@ -9777,6 +9777,17 @@
     "resultat": "Module verify_reference livre et teste (7 tests V3.1; 70 tests cumules PASS): recoupement d echelle contre corpus B (reference independante, horloge UTC ER-002), frontieres de week-end pour le fuseau, seuil de verification strict. HistData du depot = placeholder 0 octet (non utilise). Premier run mensuel (47801475332) annule au timeout 330 min sans depot exploitable: cause de cadence identifiee (retries sur 404 legitimes) corrigee (ABSENT_NO_DATA immediat). Run incremantal 47862184643 EN COURS: semaine 1 = 89/168 VERIFIED, 13 flux tronques rejetes par controle d integrite. Echelle/fuseau de janvier 2010: toujours PRICE_SCALE_UNVERIFIED/TIMEZONE_UNVERIFIED en attendant la verification finale du run. Aucune anomalie promue."
    },
    "entry_hash": "76e0270874a44ff34673f915a6c23bda189548e6b82b6d1a0709e94075f53425"
+  },
+  {
+   "seq": 821,
+   "prev_hash": "76e0270874a44ff34673f915a6c23bda189548e6b82b6d1a0709e94075f53425",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ADS-003-V32",
+    "nature": "Controle des 6 heures, finalisation du pilote janvier 2010 en cours, travaux independants. Aucun preregistre, compteur inchange 136",
+    "resultat": "Run 47862184643 toujours RUNNING (demarre 16:06Z): semaines 1-2 persistees sur la branche (190 VERIFIED / 146 FAILED_OR_ABSENT sur 336 tentatives; echecs = 503/timeouts/absences legitimes, flux tronques rejetes avant ecriture). Calcul consomme a date: run mensuel v1 5h30 (annule, rien depose), run incremantal ~2h a l ecriture, pilotes precedents ~35 min. Verifications echelle/fuseau: en attente de la fin du run (statuts inchanges PRICE_SCALE_UNVERIFIED/TIMEZONE_UNVERIFIED). Travaux independants: 6 tests de scenarios Risk Manager FTMO 2-Step PASS (76 tests cumules), workflow fevrier 2010 prepare non declenche. Anomalie 23h: DISCOVERED inchange."
+   },
+   "entry_hash": "fe1b6e19e1251289e0879db889e689a4d0004760add355e805c0b8cb54b02839"
   }
  ]
 }
