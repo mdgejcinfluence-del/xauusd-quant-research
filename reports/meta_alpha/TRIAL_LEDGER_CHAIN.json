@@ -9788,6 +9788,17 @@
     "resultat": "Run 47862184643 toujours RUNNING (demarre 16:06Z): semaines 1-2 persistees sur la branche (190 VERIFIED / 146 FAILED_OR_ABSENT sur 336 tentatives; echecs = 503/timeouts/absences legitimes, flux tronques rejetes avant ecriture). Calcul consomme a date: run mensuel v1 5h30 (annule, rien depose), run incremantal ~2h a l ecriture, pilotes precedents ~35 min. Verifications echelle/fuseau: en attente de la fin du run (statuts inchanges PRICE_SCALE_UNVERIFIED/TIMEZONE_UNVERIFIED). Travaux independants: 6 tests de scenarios Risk Manager FTMO 2-Step PASS (76 tests cumules), workflow fevrier 2010 prepare non declenche. Anomalie 23h: DISCOVERED inchange."
    },
    "entry_hash": "fe1b6e19e1251289e0879db889e689a4d0004760add355e805c0b8cb54b02839"
+  },
+  {
+   "seq": 822,
+   "prev_hash": "fe1b6e19e1251289e0879db889e689a4d0004760add355e805c0b8cb54b02839",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "META-ALPHA-FTMO-EA-V1",
+    "nature": "Mandat integral fondateur: robot MQL5 META ALPHA Selective Trend Expansion (conception + developpement). Aucun backtest (decision fondateur), aucun ordre execute, compteur inchange 136",
+    "resultat": "Paquet MQL5 livre (MQL5/Experts/META_ALPHA/): EA principal + 8 modules (compte/symbole/capital, 6 moteurs sequentiels sur bougies cloturees, Risk Manager FTMO 2-Step CE(S)T a verrouillages persistes, porte Gemini ponctuelle JSON stricte, execution OrderCheck/OrderCalcProfit, dashboard FR, modes OBSERVATION par defaut). 17 tests miroirs monetaires/calendaires PASS (95 tests cumules). COMPILATION BLOCKED: aucun MetaEditor/Wine/.NET dans le sandbox - aucun .ex5 livre, KeyManager.exe non compile (source C# livree). VEX non embarque (protocole gele conserve). Avantage statistique NOT_VALIDATED. Janvier 2010 Dukascopy: PRICE_SCALE_VERIFIED (ecart median 2,23 bp vs corpus B, 23 275 minutes appariees); fuseau: premiere methode defectueuse (plus longue interruption) remplacee par test de presence decalee (9 tests V3.1), janvier reste TIMEZONE_UNVERIFIED en attendant re-verification."
+   },
+   "entry_hash": "2828e204bc50611818dbbc79255a3a53dac7d73c75e960f35bda9c7b3ec6979c"
   }
  ]
 }

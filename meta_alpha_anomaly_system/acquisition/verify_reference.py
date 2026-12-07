@@ -34,6 +34,18 @@ def weekend_boundaries(tick_ms_sorted):
         if best is None or b-a>best[1]-best[0]: best=(a,b)
     return best
 
+def minute_presence_shift_test(duka_minutes_ms, ref_minutes_ms, max_shift_h=12):
+    """Test de fuseau robuste: pour chaque decalage horaire candidat, compte les minutes communes.
+    Le vrai fuseau maximise les recouvrements; un decalage d'1h ou plus le reduit nettement."""
+    ref=set(ref_minutes_ms); duka=list(duka_minutes_ms)
+    scores={}
+    for h in range(-max_shift_h, max_shift_h+1):
+        sh=h*3600000; scores[h]=sum(1 for t in duka if t+sh in ref)
+    best=max(scores, key=scores.get)
+    base=scores.get(0,0)
+    return {"best_shift_hours":best,"matches_at_0":base,"matches_at_best":scores[best],
+            "status":"TIMEZONE_CONSISTENT_UTC" if best==0 and base>0 else "TIMEZONE_UNVERIFIED","scores":scores}
+
 def compare_weekend_boundaries(duka_ticks_ms, ref_minutes_ms):
     d=weekend_boundaries(sorted(duka_ticks_ms)); r=weekend_boundaries(sorted(ref_minutes_ms))
     if not d or not r: return {"status":"TIMEZONE_UNVERIFIED","reason":"donnees insuffisantes"}

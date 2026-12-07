@@ -5,7 +5,7 @@ sa provenance inconnue est déclarée: le recoupement prouve la cohérence des p
 import json, lzma, pathlib, sys, datetime
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 from meta_alpha_anomaly_system.acquisition.dukascopy import TICK_STRUCT
-from meta_alpha_anomaly_system.acquisition.verify_reference import evaluate_scale, compare_weekend_boundaries, scale_candidates
+from meta_alpha_anomaly_system.acquisition.verify_reference import evaluate_scale, compare_weekend_boundaries, minute_presence_shift_test, scale_candidates
 
 def load_duka_raw(indir):
     recs=[]
@@ -40,7 +40,8 @@ def main():
         if minute in ref:
             for s in scale_candidates(): pairs[s].append((mid/s, ref[minute]))
     scale_result=evaluate_scale(pairs)
-    tz=compare_weekend_boundaries([r[0] for r in recs], sorted(ref.keys()))
+    tz=minute_presence_shift_test(sorted(minute_mid.keys()), sorted(ref.keys()))
+    tz["weekend_check_legacy"]=compare_weekend_boundaries([r[0] for r in recs], sorted(ref.keys()))
     result={"month":ym,"duka_ticks":len(recs),"ref_minutes":len(ref),"matched_minutes":len([1 for k in minute_mid if k in ref]),
             "scale":scale_result,"timezone":tz,
             "reference":"corpus B (fichier independant, horloge UTC etablie ER-002, provenance inconnue declaree)"}

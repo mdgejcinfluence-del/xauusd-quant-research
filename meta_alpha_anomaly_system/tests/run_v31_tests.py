@@ -26,4 +26,11 @@ import inspect
 from meta_alpha_anomaly_system.acquisition import download_dukascopy as _dl
 check("404 classe sans retry dans le telechargeur", "ABSENT_NO_DATA" in inspect.getsource(_dl._fetch_one))
 
+from meta_alpha_anomaly_system.acquisition.verify_reference import minute_presence_shift_test
+mins=list(range(0, 30*24*3600000, 60000))
+r=minute_presence_shift_test(mins, mins)
+check("presence sans decalage => UTC coherent", r["status"]=="TIMEZONE_CONSISTENT_UTC" and r["best_shift_hours"]==0)
+r2=minute_presence_shift_test([m+3600000 for m in mins], mins)
+check("presence decalee d'1h detectee", r2["status"]=="TIMEZONE_UNVERIFIED" and r2["best_shift_hours"]==-1)
+
 print(f"\n{len(passed)} PASS / {len(failed)} FAIL"); sys.exit(1 if failed else 0)

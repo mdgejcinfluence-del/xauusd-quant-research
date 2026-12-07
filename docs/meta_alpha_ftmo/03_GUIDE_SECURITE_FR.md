@@ -1,0 +1,4 @@
+# Guide de securite
+La cle Gemini ne doit jamais etre: ecrite dans un fichier partage (.set, .mq5), envoyee par messagerie, commitee dans Git, ni visible dans les journaux (le robot ne la journalise pas). L'utilitaire compagnon KeyManager (source C# livree) la stocke chiffree par Windows DPAPI; a defaut, utilisez le champ de saisie de l'EA et ne partagez pas vos captures d'ecran de parametres.
+Securites du robot: desarme si capital initial incertain, symbole non confirme comme or/USD, positions etrangeres detectees, calendrier economique indisponible, Gemini indisponible ou reponse illisible, limites atteintes. Les verrouillages officiels ne se debloquent pas par bouton. Le stop loss d'une position ouverte est heberge cote serveur: une panne Gemini ou Internet ne le desactive pas.
+Ne desactivez jamais le Risk Manager. Ne modifiez pas les limites pour "rattraper" l'objectif de 15 %: ce comportement est explicitement interdit par conception.
