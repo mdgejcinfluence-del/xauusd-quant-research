@@ -6,3 +6,5 @@ DATA-ACQ-FULL,Acquisition historique 2010-2026,NOT_STARTED,-,-,-,CI/Kaggle,inter
 ENV-MODULE,Module environnements,VALIDATED,2026-12-07,tests PASS,commit 8b04d35c,sandbox,-,application aux familles sous gouvernance,tests + revue
 RISK-FTMO2,Risk Manager profil FTMO 2-Step,VALIDATED,2026-12-07,7+1 tests V3 PASS,commit ec2556bb,-,-,tests limites 5%/10% + symbole UNKNOWN
 GEMINI-COORD,Coordination sans cle,VALIDATED,2026-12-07,repli securise teste,commit 8b04d35c,sandbox,aucune cle (decide),integration quand moteurs matures,-
+CI-47801475332,Acquisition janvier 2010 v1 (2 passes workers 3),FAILED,2026-12-07T10:34Z,cancelled au timeout 330 min; artefact 28 Ko injoignable depuis le sandbox (blob EOF),-,GitHub Actions,throttling serveur + retries sur 404 legitimes (corrige),supersede par run 47862184643,-
+CI-47862184643,Acquisition janvier 2010 incrementale par semaine,RUNNING,2026-12-07T16:06Z,semaine 1 journalisee: 89/168 VERIFIED - 79 echecs (503/timeouts/13 flux tronques rejetes),commit eb903e4e,GitHub Actions,throttling persistant,auditer a la fin du run puis verification echelle/fuseau,ADS003 months/2010-01/verification_2010-01.json

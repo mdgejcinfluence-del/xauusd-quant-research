@@ -9766,6 +9766,17 @@
     "resultat": "Pilote Dukascopy VALIDE AVEC LIMITATIONS: runs CI v2 (47794420045, 47795052351, 47795685767, resultats commit 17c890ee): 97/120 partitions horaires sur disque, 131 279 ticks decodes, 0 corrompu, 0 spread negatif, spread median 4,46bp, echelle /1000 plausible, 5 740 barres M1 Bid/Ask. 23 partitions manquantes par throttling serveur (503/timeouts journalises). Trois defauts corriges et testes: journal sans dossier parent, base horaire du validateur, reprise fondee sur le seul journal. Anomalie 23h: NON TESTEE par le pilote (n=4) - reste DISCOVERED. Profil FTMO 2-Step officiel charge dans le Risk Manager (8 tests V3 PASS; 63 tests cumules PASS). Acquisition progressive prete, non lancee en masse."
    },
    "entry_hash": "fa228ab231dc32c0c5a218fcde37366c4a512fca325053e77c2566c1d20eb220"
+  },
+  {
+   "seq": 820,
+   "prev_hash": "fa228ab231dc32c0c5a218fcde37366c4a512fca325053e77c2566c1d20eb220",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "ADS-003-V31",
+    "nature": "Cycle V3.1: verification independante echelle/fuseau (module+tests), durcissement acquisition, acquisition mensuelle incrementale. Aucun preregistre, compteur inchange 136",
+    "resultat": "Module verify_reference livre et teste (7 tests V3.1; 70 tests cumules PASS): recoupement d echelle contre corpus B (reference independante, horloge UTC ER-002), frontieres de week-end pour le fuseau, seuil de verification strict. HistData du depot = placeholder 0 octet (non utilise). Premier run mensuel (47801475332) annule au timeout 330 min sans depot exploitable: cause de cadence identifiee (retries sur 404 legitimes) corrigee (ABSENT_NO_DATA immediat). Run incremantal 47862184643 EN COURS: semaine 1 = 89/168 VERIFIED, 13 flux tronques rejetes par controle d integrite. Echelle/fuseau de janvier 2010: toujours PRICE_SCALE_UNVERIFIED/TIMEZONE_UNVERIFIED en attendant la verification finale du run. Aucune anomalie promue."
+   },
+   "entry_hash": "76e0270874a44ff34673f915a6c23bda189548e6b82b6d1a0709e94075f53425"
   }
  ]
 }
