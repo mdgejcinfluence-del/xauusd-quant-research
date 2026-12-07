@@ -1,0 +1,13 @@
+{
+ "profile": "FTMO_TARGET",
+ "challenge": "FTMO Challenge 2-Step",
+ "rules_source": "ftmo.com/en/trading-objectives, verifie le 2026-12-07",
+ "rules_version_date": "2026-12-07",
+ "phases": {
+   "challenge": {"profit_target_pct": 10, "max_daily_loss_pct": 5, "max_loss_pct": 10, "max_loss_type": "STATIC", "min_trading_days": 4},
+   "verification": {"profit_target_pct": 5, "max_daily_loss_pct": 5, "max_loss_pct": 10, "max_loss_type": "STATIC", "min_trading_days": 4},
+   "ftmo_account": {"profit_target_pct": null, "max_daily_loss_pct": 5, "max_loss_pct": 10, "max_loss_type": "STATIC", "min_trading_days": null}
+ },
+ "daily_loss_basis": "balance 00:00 CE(S)T moins 5% du capital initial; equity testee (Balance + P/L ouvert +/- Swaps - Commissions)",
+ "symbol_xauusd": {"contract_size_oz": null, "point_value": null, "spread_bp": null, "commission_per_lot": null, "swap_long_points": null, "swap_short_points": null, "rollover": null, "status": "UNKNOWN - ne jamais heriter de HFM"}
+}

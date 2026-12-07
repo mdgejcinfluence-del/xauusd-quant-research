@@ -1,0 +1,2 @@
+# PROJECT_STATUS (2026-12-07, mandat V3)
+Depart verifie: commit 8b04d35c, registre 818 valide (tete 3eb09742), compteur 136. Decision fondateur integree: challenge FTMO 2-Step (profil versionne charge dans le Risk Manager, tests PASS; specifications du symbole toujours UNKNOWN). Gemini: pas de cle demandee (decision fondateur), coordination en repli securise. Priorite immediate: clore l'audit du pilote Dukascopy (run en cours), puis pilote rapide sur jours ouvres, puis seulement acquisition progressive. Aucune anomalie validee; profitable_edge=False.

@@ -16,32 +16,45 @@ def month_iter(start, end):
         m+=1
         if m==13: y,m=y+1,1
 
-def run(start,end,outdir,log):
+def _fetch_one(args):
+    pid,url,fn,log = args
+    import urllib.request, lzma
+    try:
+        req=urllib.request.Request(url, headers={"User-Agent":"META-ALPHA-ADS003/1.1"})
+        raw=urllib.request.urlopen(req, timeout=30).read()
+        lzma.decompress(raw)
+        pathlib.Path(fn).write_bytes(raw)
+        return {"partition_id":pid,"provider":"Dukascopy","period":pid,"url":url,"local_path":str(fn),"rows":"","sha256":file_sha256(fn),"status":"VERIFIED","reason":""}
+    except Exception as e:
+        return {"partition_id":pid,"provider":"Dukascopy","period":pid,"url":url,"local_path":"","rows":"","sha256":"","status":"FAILED_OR_ABSENT","reason":str(e)[:120]}
+
+def run(start,end,outdir,log,workers=1,only_days=None):
     out=pathlib.Path(outdir); out.mkdir(parents=True,exist_ok=True)
     done=set()
     lp=pathlib.Path(log)
     if lp.exists():
         import csv
         done={r["partition_id"] for r in csv.DictReader(open(lp)) if r.get("status")=="VERIFIED"}
+    tasks=[]
     for y,m in month_iter(start,end):
-        for day in range(1,32):
+        days = only_days if only_days else range(1,32)
+        for day in days:
             for hh in range(24):
                 pid=f"DUKA-XAUUSD-ticks-{y}-{m:02d}-{day:02d}-{hh:02d}h"
                 if pid in done: continue
                 fn=out/f"{y}-{m:02d}-{day:02d}-{hh:02d}h_ticks.bi5"
                 url=f"{BASE}/XAUUSD/{y}/{m-1:02d}/{day:02d}/{hh:02d}h_ticks.bi5"
-                try:
-                    req=urllib.request.Request(url, headers={"User-Agent":"META-ALPHA-ADS002/1.0"})
-                    raw=urllib.request.urlopen(req, timeout=60).read()
-                    lzma.decompress(raw)  # vérifie l'intégrité du flux
-                    fn.write_bytes(raw)
-                    append_log(log, {"partition_id":pid,"provider":"Dukascopy","period":f"{y}-{m:02d}-{day:02d} {hh:02d}h",
-                                     "url":url,"local_path":str(fn),"rows":"","sha256":file_sha256(fn),"status":"VERIFIED","reason":""})
-                except Exception as e:
-                    append_log(log, {"partition_id":pid,"provider":"Dukascopy","period":f"{y}-{m:02d}-{day:02d} {hh:02d}h",
-                                     "url":url,"local_path":"","rows":"","sha256":"","status":"FAILED_OR_ABSENT","reason":str(e)[:120]})
-    print("termine (voir le journal)")
+                tasks.append((pid,url,str(fn),log))
+    if workers>1:
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(max_workers=workers) as ex:
+            for row in ex.map(_fetch_one, tasks): append_log(log, row)
+    else:
+        for t in tasks: append_log(log, _fetch_one(t))
+    print(f"termine: {len(tasks)} partitions tentees (voir le journal)")
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser(); ap.add_argument('--start',required=True); ap.add_argument('--end',required=True)
-    ap.add_argument('--out',required=True); ap.add_argument('--log',required=True); a=ap.parse_args(); run(a.start,a.end,a.out,a.log)
+    ap.add_argument('--out',required=True); ap.add_argument('--log',required=True)
+    ap.add_argument('--workers',type=int,default=1); ap.add_argument('--days',default='')
+    a=ap.parse_args(); run(a.start,a.end,a.out,a.log,workers=a.workers,only_days=[int(x) for x in a.days.split(',') if x] or None)

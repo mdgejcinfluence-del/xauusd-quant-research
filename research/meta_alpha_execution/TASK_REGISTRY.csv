@@ -1,0 +1,8 @@
+task_id,objective,status,launched,last_result,last_checkpoint,environment,errors,next_action,validation_criteria
+CI-47776438482,Pilote Dukascopy run 1,COMPLETED,2026-12-07,1 partition decodee (224 ticks),commit ea45ad5b,GitHub Actions,arret premature par defaut du journal (corrige),archive,-
+CI-47776688237,Pilote Dukascopy janvier 2010 complet,RUNNING,2026-12-07T08:01Z,toujours in_progress a 09:23Z (code sequentiel lent),commit b9e86bb2,GitHub Actions,risque timeout 120 min,attendre la fin puis auditer le commit if:always(),partitions decodes + matrices qualite commises
+ADS003-PILOT-V2,Pilote rapide semaine 2010-01-04 a 08 (workers paralleles),READY,non lance,telechargeur parallelise teste localement,local,depend de la fin du run precedent,lancer apres fin du run 47776688237,validation decodeur sur jours ouvres reels
+DATA-ACQ-FULL,Acquisition historique 2010-2026,NOT_STARTED,-,-,-,CI/Kaggle,interdite sans pilote valide,apres validation du pilote,manifeste complet audite
+ENV-MODULE,Module environnements,VALIDATED,2026-12-07,tests PASS,commit 8b04d35c,sandbox,-,application aux familles sous gouvernance,tests + revue
+RISK-FTMO2,Risk Manager profil FTMO 2-Step,IN_PROGRESS,2026-12-07,6 tests V3 PASS (local non pousse),local,-,commit apres fin du run CI,tests limites 5%/10%
+GEMINI-COORD,Coordination sans cle,VALIDATED,2026-12-07,repli securise teste,commit 8b04d35c,sandbox,aucune cle (decide),integration quand moteurs matures,-

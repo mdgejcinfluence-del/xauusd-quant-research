@@ -1,0 +1,3 @@
+# AUTONOMOUS_MONITORING (2026-12-07)
+Mecanisme reel: surveillance par l'agent a chaque session + TASK_REGISTRY.csv versionne + commits CI if:always() qui deposent leurs resultats sur la branche (reprendre = git pull + lire le registre). Aucune surveillance "permanente" n'est pretendue: entre les sessions, seuls les workflows CI deja lances vivent; l'etat fiable se retrouve via le registre et les journaux commites.
+Etat a l'ecriture: run 47776688237 RUNNING depuis 08:01Z (sequentiel lent, timeout job 120 min); decision: ne pas l'interrompre ni pousser de commit concurrent (risque de perdre son commit de resultats); relance rapide prete (jours ouvres, 16 workers) des sa fin.

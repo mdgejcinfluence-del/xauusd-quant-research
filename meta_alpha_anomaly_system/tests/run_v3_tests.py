@@ -1,0 +1,22 @@
+"""Tests V3: profil FTMO 2-Step integre au Risk Manager + telechargeur parallele (logique locale)."""
+import sys, json, pathlib
+sys.path.insert(0,'.')
+from meta_alpha_anomaly_system.risk.risk_manager import RiskManager
+passed=[]; failed=[]
+def check(n,c): (passed if c else failed).append(n); print(('PASS ' if c else 'FAIL ')+n)
+prof=json.loads(pathlib.Path('meta_alpha_anomaly_system/config/ftmo_2step_profile.json').read_text())
+ch=prof["phases"]["challenge"]
+check("regles 2-Step chargees (10/5/10/4j)", ch["profit_target_pct"]==10 and ch["max_daily_loss_pct"]==5 and ch["max_loss_pct"]==10 and ch["min_trading_days"]==4)
+check("symbole FTMO toujours UNKNOWN", prof["symbol_xauusd"]["swap_long_points"] is None and "UNKNOWN" in prof["symbol_xauusd"]["status"])
+rm=RiskManager({"max_daily_loss_pct":ch["max_daily_loss_pct"],"max_total_loss_pct":ch["max_loss_pct"],"max_risk_per_position_pct":1.0,"max_simultaneous_positions":3,"max_same_direction":2})
+acct={"equity":100000,"balance":100000,"day_start_balance":100000,"initial_capital":100000}
+check("dans les limites 2-Step: approuve", rm.check_proposal({"direction":"LONG","risk_pct":0.5},acct,[])["decision"]=="APPROVED_BY_RISK_MANAGER")
+acct_loss=dict(acct, equity=94900)
+check("perte jour >5% (equity sous balance00h-5%): refus", rm.check_proposal({"direction":"LONG","risk_pct":0.5},acct_loss,[])["rule"]=="DAILY_LOSS_LIMIT_REACHED")
+acct_dd=dict(acct, equity=89900, day_start_balance=89900)
+check("perte totale >10% statique: refus", rm.check_proposal({"direction":"LONG","risk_pct":0.5},acct_dd,[])["rule"]=="MAX_LOSS_LIMIT_REACHED")
+# telechargeur: la reprise lit le journal et saute les VERIFIED (teste sur le module de planification)
+from meta_alpha_anomaly_system.acquisition.dukascopy import missing_partitions, plan_partitions
+plan=plan_partitions(2010,2010)
+check("reprise: aucune perte de partitions planifiees", len(missing_partitions(plan,[]))==12)
+print(f"\n{len(passed)} PASS / {len(failed)} FAIL"); sys.exit(1 if failed else 0)
