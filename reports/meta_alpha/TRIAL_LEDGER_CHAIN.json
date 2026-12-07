@@ -9678,6 +9678,17 @@
     "resultat": "4206 impulsions recoupees: 301 redemarrages apres gel >=10min (7.2% vs temoins 1.0%), 417 references sigma >30% figees (9.9%), 575 jour ouvrable precedent absent (13.7%), 2722 sans drapeau (64.7%). Le resultat publie net120 OOS -3.13bp reste fiable dans son signe (homogene annees/horizons, negatif avant couts); les defauts imposent une reserve de mesure sans rehabiliter le phenomene. La sequence impulsion->correction->reprise, coeur du moteur vise, na jamais ete definie en seuils figes ni mesuree. VERDICT: ADDITIONAL_SCIENTIFIC_RESEARCH_REQUIRED. Proposition soumise au fondateur (non demarree): IC-003-S etude preenregistree de la sequence complete. Aucun IC-003 lance. profitable_edge=False."
    },
    "entry_hash": "8757e2819a3145ad5b08b521854ac2fe448a786a96de911db768e6e784f0e589"
+  },
+  {
+   "seq": 812,
+   "prev_hash": "8757e2819a3145ad5b08b521854ac2fe448a786a96de911db768e6e784f0e589",
+   "entry": {
+    "type": "PREREGISTRATION",
+    "campaign": "IC-003-S",
+    "nature": "Gel avant calcul: 10 livrables de definitions + preregistration (phases A/B/C, filtre anti-redemarrage, criteres figes, hypotheses nulles). Hash protocole ci-dessous.",
+    "resultat": "IC003_S_PREREGISTRATION.md sha256=986e0bb3c2bddb3c18bbe3b2878335bc9c8af618adc1284e18002a0e1bb6c484. Test IC003S_EVENT_STUDY consomme: compteur 135 -> 136 AVANT tout calcul. VEX en lecture seule, familles fermees intactes. profitable_edge=False."
+   },
+   "entry_hash": "05bdf739867cd8dade4250fc2ebc7c5fb218ce4f9269e0dc88cbbe78d3f14bd2"
   }
  ]
 }
