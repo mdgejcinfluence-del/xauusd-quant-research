@@ -1,0 +1,69 @@
+{
+ "month": "2010-02",
+ "duka_ticks": 582154,
+ "ref_minutes": 28009,
+ "matched_minutes": 24055,
+ "scale": {
+  "stats": {
+   "100": {
+    "n": 24055,
+    "median_abs_diff_bp": 90022.86,
+    "p90_abs_diff_bp": 90027.44
+   },
+   "1000": {
+    "n": 24055,
+    "median_abs_diff_bp": 2.29,
+    "p90_abs_diff_bp": 2.74
+   },
+   "100000": {
+    "n": 24055,
+    "median_abs_diff_bp": 9899.98,
+    "p90_abs_diff_bp": 9899.98
+   }
+  },
+  "chosen_scale": 1000,
+  "verdict": "PRICE_SCALE_VERIFIED"
+ },
+ "timezone": {
+  "best_shift_hours": 0,
+  "matches_at_0": 24055,
+  "matches_at_best": 24055,
+  "status": "TIMEZONE_CONSISTENT_UTC",
+  "scores": {
+   "-12": 20956,
+   "-11": 21203,
+   "-10": 21452,
+   "-9": 21721,
+   "-8": 21947,
+   "-7": 22118,
+   "-6": 22362,
+   "-5": 22613,
+   "-4": 22763,
+   "-3": 22946,
+   "-2": 23161,
+   "-1": 23454,
+   "0": 24055,
+   "1": 23527,
+   "2": 23250,
+   "3": 23025,
+   "4": 22743,
+   "5": 22484,
+   "6": 22227,
+   "7": 22008,
+   "8": 21753,
+   "9": 21529,
+   "10": 21289,
+   "11": 21033,
+   "12": 20796
+  },
+  "weekend_check_legacy": {
+   "duka_last_before_gap_ms": 1267221591636,
+   "duka_first_after_gap_ms": 1267398011116,
+   "ref_last_before_gap_ms": 1266011880000,
+   "ref_first_after_gap_ms": 1266188400000,
+   "delta_close_hours": 336.03,
+   "status": "TIMEZONE_UNVERIFIED"
+  }
+ },
+ "reference": "corpus B (fichier independant, horloge UTC etablie ER-002, provenance inconnue declaree)"
+}
