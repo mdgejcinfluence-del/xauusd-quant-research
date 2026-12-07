@@ -1,0 +1,7 @@
+kind,sample,n,prev_weekday_absent,next_weekday_absent,post_crosses_absent_day
+impulse,DEV,2412,324,342,51
+impulse,VAL,449,102,111,10
+impulse,OOS,1345,149,156,14
+control,DEV,1773,256,255,7
+control,VAL,380,83,120,12
+control,OOS,998,132,155,15

@@ -9667,6 +9667,17 @@
     "resultat": "143 journees ouvre es absentes DANS les mois presents (aucun mois complet); 0 interruption intra-journee >5min car les journees presentes sont remplies de barres figees (33.46% du corpus, 54% sur pause 21-24 UTC); Bid/Ask sans anomalie dure (0 spread negatif/nul/>50bp, mediane 1.94bp); timestamps ordonnes, 0 doublon, UTC confirmee. Impacts documentes sans refaire les etudes: VEX (durees/etats tronques ou enchaines, parite 1728/1728 non remise en cause), FA fermee (veille non adjacente, revisites enjambees - reserves renforcent la fermeture), IC (impulsions de redemarrage apres figees), ER (37/68 evenements non retenus expliques: 15 jours manquants, 13 sans impulsion, 5 sans reference, 4 figes). Classification de 1029 journees fournie. VERDICT: CORPUS_INTEGRITY_LIMITED. Options de recuperation listees, aucune lancee. profitable_edge=False."
    },
    "entry_hash": "87af2c0c0d1b91159abf5d6a378a9b80425499371d50fa7a39756f5880c6695e"
+  },
+  {
+   "seq": 811,
+   "prev_hash": "87af2c0c0d1b91159abf5d6a378a9b80425499371d50fa7a39756f5880c6695e",
+   "entry": {
+    "type": "RESULTS",
+    "campaign": "IC-002-R1",
+    "nature": "Audit dintegrite et reevaluation scientifique IC-002 face a META-001 (originaux relus: preenregistrement 5413ffd3, test 132, registre 795-797; META-001 registre 810). Audit dexposition descriptif uniquement sur les listes devenements publiees: aucun recalcul de performance, aucun code, familles fermees intactes",
+    "resultat": "4206 impulsions recoupees: 301 redemarrages apres gel >=10min (7.2% vs temoins 1.0%), 417 references sigma >30% figees (9.9%), 575 jour ouvrable precedent absent (13.7%), 2722 sans drapeau (64.7%). Le resultat publie net120 OOS -3.13bp reste fiable dans son signe (homogene annees/horizons, negatif avant couts); les defauts imposent une reserve de mesure sans rehabiliter le phenomene. La sequence impulsion->correction->reprise, coeur du moteur vise, na jamais ete definie en seuils figes ni mesuree. VERDICT: ADDITIONAL_SCIENTIFIC_RESEARCH_REQUIRED. Proposition soumise au fondateur (non demarree): IC-003-S etude preenregistree de la sequence complete. Aucun IC-003 lance. profitable_edge=False."
+   },
+   "entry_hash": "8757e2819a3145ad5b08b521854ac2fe448a786a96de911db768e6e784f0e589"
   }
  ]
 }

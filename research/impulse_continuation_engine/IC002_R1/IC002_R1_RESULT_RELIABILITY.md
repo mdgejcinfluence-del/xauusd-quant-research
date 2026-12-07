@@ -1,0 +1,8 @@
+# IC002_R1_RESULT_RELIABILITY — fiabilité des résultats publiés, un par un (Phase 3)
+1. « Impulsions détectables causalement (4 207) » — FIABLE comme fait de détection (anti-fuite 200/200, σ strictement antérieure) ; RÉSERVE : ~7-10 % de ces détections sont des redémarrages ou à référence figée (présent audit).
+2. « Net120 OOS −3,13 bp [−5,10 ; −0,94], négatif aux 5 horizons, 6 années sur 6 » — FIABLE dans son signe et son ordre de grandeur : homogénéité par année, par horizon et contre témoins ; les défauts du corpus ajoutent du bruit, mais aucun mécanisme identifié ne fabriquerait une négativité aussi régulière. NON DÉMONTRÉ au-delà : la valeur exacte au bp près sur un corpus propre.
+3. « Continuation formelle 45,8 % contre 31,6 % d'invalidations » — OBSERVÉ mais sans valeur prédictive (publié tel quel par IC-002) ; ne doit pas être cité comme argument pour un moteur de suivi.
+4. « Positif avant coûts ? Non (brut −1,16 bp) » — FIABLE et important : l'échec n'est pas un artefact de coûts ; tout futur design qui « réglerait les coûts » répondrait à côté.
+5. « Différent de VEX ? conceptuellement oui, économiquement non démontré » — INCHANGÉ par le présent audit ; la case « impulsion sans expansion » reste la bonne idée, son résultat reste négatif.
+6. Momentum de séance / sessions (secondaires descriptives) : FRAGILISÉES par META-001 (sessions traversées par les gels, 54 % de figées sur 21-24 UTC) — à ne pas utiliser pour paramétrer quoi que ce soit.
+7. Comparaison FA-002 : déjà déclarée non indépendante dans le préenregistrement ; le présent audit confirme que les deux études partagent corpus ET artefacts — réserve renforcée, famille FA non rouverte.
