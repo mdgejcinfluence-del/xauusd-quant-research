@@ -8,6 +8,7 @@
 #property version   "1.00"
 #property strict
 
+// Keep the complete META_ALPHA folder under MQL5/Experts; local includes below are relative to this EA tree.
 #include "Include\Core\Types.mqh"
 #include "Include\Core\Logger.mqh"
 #include "Include\Account\AccountEnv.mqh"
