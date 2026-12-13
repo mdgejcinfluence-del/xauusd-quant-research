@@ -47,6 +47,26 @@ class MetaAlphaPackageAudit(unittest.TestCase):
                 match = re.search(r"^#ifndef\s+(\w+)\s*\n#define\s+\1\b", text, re.MULTILINE)
                 self.assertIsNotNone(match, "missing or inconsistent #ifndef/#define guard")
 
+    def test_calendar_uses_mql5_calendar_value_time_field(self):
+        engines = (INCLUDE_ROOT / "Indicators" / "Engines.mqh").read_text(encoding="utf-8")
+        self.assertIn("values[i].time", engines)
+        self.assertNotIn("values[i].datetime", engines)
+
+    def test_filling_mode_is_symbol_aware_and_never_returns_for_market_execution(self):
+        execution = (INCLUDE_ROOT / "Execution" / "Execution.mqh").read_text(encoding="utf-8")
+        self.assertIn("SYMBOL_TRADE_EXEMODE", execution)
+        self.assertIn("SYMBOL_ORDER_MODE", execution)
+        self.assertIn("SYMBOL_FILLING_FOK", execution)
+        self.assertIn("SYMBOL_FILLING_IOC", execution)
+        self.assertIn("SYMBOL_TRADE_EXECUTION_MARKET", execution)
+        self.assertNotIn("SYMBOL_FILLING_RETURN", execution)
+        self.assertIn("filling = ORDER_FILLING_RETURN", execution)
+        market_branch = execution.split("if(execution == SYMBOL_TRADE_EXECUTION_MARKET)", 1)[1].split("if(execution == SYMBOL_TRADE_EXECUTION_REQUEST", 1)[0]
+        self.assertNotIn("ORDER_FILLING_RETURN", market_branch)
+        self.assertIn("CountMaPositions(const string symbol)", execution)
+        self.assertIn("HasForeignPositions()", execution)
+        self.assertIn("Send(const MA_Proposal", execution)
+
     def test_safety_components_remain_in_source(self):
         main = MAIN.read_text(encoding="utf-8")
         execution = (INCLUDE_ROOT / "Execution" / "Execution.mqh").read_text(encoding="utf-8")

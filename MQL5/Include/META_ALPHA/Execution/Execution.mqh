@@ -5,6 +5,65 @@
 #include <Trade\Trade.mqh>
 #include <META_ALPHA\Core\Types.mqh>
 
+// Choisit un remplissage réellement autorisé par le symbole et son mode d'exécution.
+// Le moteur n'envoie que des deals BUY/SELL; les types d'ordre non pris en charge sont refusés.
+bool MA_SelectFillingMode(const string symbol, const ENUM_ORDER_TYPE orderType,
+                          ENUM_ORDER_TYPE_FILLING &filling, string &reason) {
+   reason = "";
+   if(orderType != ORDER_TYPE_BUY && orderType != ORDER_TYPE_SELL) {
+      reason = "Type d'ordre non pris en charge par le moteur de deals";
+      return false;
+   }
+
+   long orderModes = 0;
+   long fillingFlags = 0;
+   long executionRaw = -1;
+   if(!SymbolInfoInteger(symbol, SYMBOL_ORDER_MODE, orderModes) ||
+      !SymbolInfoInteger(symbol, SYMBOL_FILLING_MODE, fillingFlags) ||
+      !SymbolInfoInteger(symbol, SYMBOL_TRADE_EXEMODE, executionRaw)) {
+      reason = "Propriétés d'exécution du symbole indisponibles";
+      return false;
+   }
+   if((orderModes & SYMBOL_ORDER_MARKET) == 0) {
+      reason = "Le symbole n'autorise pas les ordres au marché";
+      return false;
+   }
+
+   ENUM_SYMBOL_TRADE_EXECUTION execution = (ENUM_SYMBOL_TRADE_EXECUTION)executionRaw;
+   if(execution == SYMBOL_TRADE_EXECUTION_MARKET) {
+      // RETURN est interdit en Market Execution; seuls les flags réellement annoncés sont utilisables.
+      if((fillingFlags & SYMBOL_FILLING_FOK) != 0) {
+         filling = ORDER_FILLING_FOK;
+         return true;
+      }
+      if((fillingFlags & SYMBOL_FILLING_IOC) != 0) {
+         filling = ORDER_FILLING_IOC;
+         return true;
+      }
+      reason = "Market Execution sans mode FOK/IOC autorisé";
+      return false;
+   }
+
+   if(execution == SYMBOL_TRADE_EXECUTION_REQUEST ||
+      execution == SYMBOL_TRADE_EXECUTION_INSTANT ||
+      execution == SYMBOL_TRADE_EXECUTION_EXCHANGE) {
+      if((fillingFlags & SYMBOL_FILLING_FOK) != 0) {
+         filling = ORDER_FILLING_FOK;
+         return true;
+      }
+      if((fillingFlags & SYMBOL_FILLING_IOC) != 0) {
+         filling = ORDER_FILLING_IOC;
+         return true;
+      }
+      // RETURN est disponible pour ces modes sauf Market Execution.
+      filling = ORDER_FILLING_RETURN;
+      return true;
+   }
+
+   reason = "Mode d'exécution du symbole inconnu";
+   return false;
+}
+
 class MA_CostEngine {
 public:
    // Perte monetaire pour 1 lot entre entry et stop (toujours positive si calculable).
@@ -68,10 +127,11 @@ public:
       req.sl = p.stopLoss; req.tp = p.takeProfit;
       req.magic = (ulong)m_magic;
       req.comment = "META_ALPHA " + p.id;
-      req.type_filling = ORDER_FILLING_IOC;
-      long fillingMode = SymbolInfoInteger(p.symbol, SYMBOL_FILLING_MODE);
-      if((fillingMode & SYMBOL_FILLING_FOK) != 0) req.type_filling = ORDER_FILLING_FOK;
-      else if((fillingMode & SYMBOL_FILLING_RETURN) != 0) req.type_filling = ORDER_FILLING_RETURN;
+      string fillingReason;
+      if(!MA_SelectFillingMode(req.symbol, req.type, req.type_filling, fillingReason)) {
+         resultMsg = "Mode de remplissage refuse: " + fillingReason;
+         return false;
+      }
       MqlTradeCheckResult check;
       if(!OrderCheck(req, check)) { resultMsg = "OrderCheck refuse: " + check.comment; return false; }
       if(!OrderSend(req, res)) { resultMsg = StringFormat("OrderSend echoue: %s (retcode %u)", res.comment, res.retcode); return false; }

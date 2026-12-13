@@ -207,7 +207,7 @@ public:
          if(country.currency != "USD") continue;
          if(ev.importance != CALENDAR_IMPORTANCE_HIGH) continue;
          available = true;
-         int mins = (int)((values[i].datetime - from) / 60);
+         int mins = (int)((values[i].time - from) / 60);
          if(best == -9999 || MathAbs(mins) < MathAbs(best)) best = mins;
       }
       return best;
