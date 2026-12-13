@@ -3,7 +3,7 @@
 // balance 00:00 CE(S)T - 5% du capital initial, equity testee), perte max 10% statique, min 4 Trading Days.
 #ifndef META_ALPHA_RISK_MQH
 #define META_ALPHA_RISK_MQH
-#include "..\Core\Types.mqh"
+#include <META_ALPHA\Core\Types.mqh>
 
 // Conversion UTC -> CE(S)T (regle europeenne: CEST de fin mars a fin octobre).
 int MA_CetOffsetHours(datetime utc) {

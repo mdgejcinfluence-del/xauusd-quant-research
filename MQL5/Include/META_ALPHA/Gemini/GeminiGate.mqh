@@ -3,8 +3,8 @@
 // La cle n'est jamais journalisee. Sans reponse valide et positive: aucun ordre.
 #ifndef META_ALPHA_GEMINI_MQH
 #define META_ALPHA_GEMINI_MQH
-#include "..\Core\Types.mqh"
-#include "..\Core\Logger.mqh"
+#include <META_ALPHA\Core\Types.mqh>
+#include <META_ALPHA\Core\Logger.mqh>
 
 class MA_GeminiGate {
    string m_apiKey, m_model;

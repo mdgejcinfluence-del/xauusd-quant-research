@@ -1,7 +1,7 @@
 // Tableau de bord en francais (objets graphiques). Les boutons de reprise ne suppriment jamais un verrouillage officiel.
 #ifndef META_ALPHA_DASHBOARD_MQH
 #define META_ALPHA_DASHBOARD_MQH
-#include "..\Core\Types.mqh"
+#include <META_ALPHA\Core\Types.mqh>
 class MA_Dashboard {
    string m_prefix;
 public:

@@ -2,7 +2,7 @@
 // Aucun indicateur ne repeint: les valeurs passees ne sont jamais recalculees avec le futur.
 #ifndef META_ALPHA_INDICATORS_MQH
 #define META_ALPHA_INDICATORS_MQH
-#include "..\Core\Types.mqh"
+#include <META_ALPHA\Core\Types.mqh>
 
 class MA_IndicatorBase {
 protected:

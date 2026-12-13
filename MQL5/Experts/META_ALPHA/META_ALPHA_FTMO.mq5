@@ -8,15 +8,15 @@
 #property version   "1.00"
 #property strict
 
-// Keep the complete META_ALPHA folder under MQL5/Experts; local includes below are relative to this EA tree.
-#include "Include\Core\Types.mqh"
-#include "Include\Core\Logger.mqh"
-#include "Include\Account\AccountEnv.mqh"
-#include "Include\Indicators\Engines.mqh"
-#include "Include\Risk\RiskManager.mqh"
-#include "Include\Gemini\GeminiGate.mqh"
-#include "Include\Execution\Execution.mqh"
-#include "Include\Dashboard\Dashboard.mqh"
+// Custom headers live under MQL5/Include/META_ALPHA and use the terminal include search path.
+#include <META_ALPHA\Core\Types.mqh>
+#include <META_ALPHA\Core\Logger.mqh>
+#include <META_ALPHA\Account\AccountEnv.mqh>
+#include <META_ALPHA\Indicators\Engines.mqh>
+#include <META_ALPHA\Risk\RiskManager.mqh>
+#include <META_ALPHA\Gemini\GeminiGate.mqh>
+#include <META_ALPHA\Execution\Execution.mqh>
+#include <META_ALPHA\Dashboard\Dashboard.mqh>
 
 // --- Entrees utilisateur (francais) ---
 input MA_Mode InpMode = MA_OBSERVATION;                 // Mode de fonctionnement (OBSERVATION par defaut)

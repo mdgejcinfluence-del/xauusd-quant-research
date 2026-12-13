@@ -1,8 +1,8 @@
 // Detection du compte, du capital initial et du symbole. Une donnee inconnue desarme le robot.
 #ifndef META_ALPHA_ACCOUNT_MQH
 #define META_ALPHA_ACCOUNT_MQH
-#include "..\Core\Types.mqh"
-#include "..\Core\Logger.mqh"
+#include <META_ALPHA\Core\Types.mqh>
+#include <META_ALPHA\Core\Logger.mqh>
 
 class MA_AccountDetector {
 public:

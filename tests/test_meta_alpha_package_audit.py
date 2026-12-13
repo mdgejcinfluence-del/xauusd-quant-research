@@ -7,15 +7,16 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 EA = ROOT / "MQL5" / "Experts" / "META_ALPHA"
 MAIN = EA / "META_ALPHA_FTMO.mq5"
+INCLUDE_ROOT = ROOT / "MQL5" / "Include" / "META_ALPHA"
 HEADERS = [
-    EA / "Include" / "Core" / "Types.mqh",
-    EA / "Include" / "Core" / "Logger.mqh",
-    EA / "Include" / "Account" / "AccountEnv.mqh",
-    EA / "Include" / "Indicators" / "Engines.mqh",
-    EA / "Include" / "Risk" / "RiskManager.mqh",
-    EA / "Include" / "Gemini" / "GeminiGate.mqh",
-    EA / "Include" / "Execution" / "Execution.mqh",
-    EA / "Include" / "Dashboard" / "Dashboard.mqh",
+    INCLUDE_ROOT / "Core" / "Types.mqh",
+    INCLUDE_ROOT / "Core" / "Logger.mqh",
+    INCLUDE_ROOT / "Account" / "AccountEnv.mqh",
+    INCLUDE_ROOT / "Indicators" / "Engines.mqh",
+    INCLUDE_ROOT / "Risk" / "RiskManager.mqh",
+    INCLUDE_ROOT / "Gemini" / "GeminiGate.mqh",
+    INCLUDE_ROOT / "Execution" / "Execution.mqh",
+    INCLUDE_ROOT / "Dashboard" / "Dashboard.mqh",
 ]
 
 
@@ -26,7 +27,7 @@ class MetaAlphaPackageAudit(unittest.TestCase):
                 self.assertTrue(path.is_file(), f"missing package file: {path}")
                 self.assertGreater(path.stat().st_size, 0, f"empty package file: {path}")
 
-    def test_all_local_includes_resolve_from_the_including_file(self):
+    def test_custom_includes_resolve_from_mql5_include_root(self):
         sources = [MAIN, *HEADERS]
         include_pattern = re.compile(r'^\s*#include\s+["<]([^">]+)[">]', re.MULTILINE)
         for source in sources:
@@ -35,7 +36,7 @@ class MetaAlphaPackageAudit(unittest.TestCase):
                 # This is a standard MetaTrader library include, not a package file.
                 if include.casefold().startswith("trade\\"):
                     continue
-                target = source.parent / Path(include.replace("\\", "/"))
+                target = ROOT / "MQL5" / "Include" / Path(include.replace("\\", "/"))
                 with self.subTest(source=source.relative_to(ROOT), include=include):
                     self.assertTrue(target.is_file(), f"unresolved local include: {target}")
 
@@ -48,10 +49,10 @@ class MetaAlphaPackageAudit(unittest.TestCase):
 
     def test_safety_components_remain_in_source(self):
         main = MAIN.read_text(encoding="utf-8")
-        execution = (EA / "Include" / "Execution" / "Execution.mqh").read_text(encoding="utf-8")
-        account = (EA / "Include" / "Account" / "AccountEnv.mqh").read_text(encoding="utf-8")
-        risk = (EA / "Include" / "Risk" / "RiskManager.mqh").read_text(encoding="utf-8")
-        gemini = (EA / "Include" / "Gemini" / "GeminiGate.mqh").read_text(encoding="utf-8")
+        execution = (INCLUDE_ROOT / "Execution" / "Execution.mqh").read_text(encoding="utf-8")
+        account = (INCLUDE_ROOT / "Account" / "AccountEnv.mqh").read_text(encoding="utf-8")
+        risk = (INCLUDE_ROOT / "Risk" / "RiskManager.mqh").read_text(encoding="utf-8")
+        gemini = (INCLUDE_ROOT / "Gemini" / "GeminiGate.mqh").read_text(encoding="utf-8")
         self.assertIn("InpMode = MA_OBSERVATION", main)
         self.assertIn("OrderCalcProfit", execution)
         self.assertIn("OrderCheck", execution)

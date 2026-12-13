@@ -3,7 +3,7 @@
 #ifndef META_ALPHA_EXECUTION_MQH
 #define META_ALPHA_EXECUTION_MQH
 #include <Trade\Trade.mqh>
-#include "..\Core\Types.mqh"
+#include <META_ALPHA\Core\Types.mqh>
 
 class MA_CostEngine {
 public:
